@@ -117,20 +117,6 @@
 },
 {
 "date": "2026-12-03",
-"time": "03:30",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-03/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
 "time": "09:00",
 "title": "The Gingerbread Trail",
 "venue": "Uptown Saint John",
@@ -324,6 +310,20 @@
 "food"
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2026-12-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-03",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-03/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -1010,21 +1010,6 @@
 },
 {
 "date": "2026-12-05",
-"time": "01:00",
-"title": "St Nicholas Eve",
-"venue": "Anglican Church of the Resurrection",
-"address": "20 MacDonald Avenue, Grand Bay-Westfield, NB",
-"town": "Grand Bay-Westfield",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/st-nicholas-eve-tickets-2005591585421",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-05",
 "time": "09:00",
 "title": "Fullerton's Corner Market Christmas Sale",
 "venue": "Fullerton Farms & Corner Market",
@@ -1373,6 +1358,21 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-05",
+"time": "",
+"title": "St Nicholas Eve",
+"venue": "Anglican Church of the Resurrection",
+"address": "20 MacDonald Avenue, Grand Bay-Westfield, NB",
+"town": "Grand Bay-Westfield",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/st-nicholas-eve-tickets-2005591585421",
+"source": "Eventbrite",
+"multi": false
 },
 {
 "date": "2026-12-06",
@@ -1739,20 +1739,6 @@
 },
 {
 "date": "2026-12-08",
-"time": "03:30",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-08/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-08",
 "time": "09:00",
 "title": "The Gingerbread Trail",
 "venue": "Uptown Saint John",
@@ -1821,6 +1807,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-08",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-08/",
+"source": "Uptown Saint John",
+"multi": false
 },
 {
 "date": "2026-12-09",
@@ -2570,20 +2570,6 @@
 },
 {
 "date": "2026-12-13",
-"time": "03:30",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-13/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-13",
 "time": "09:00",
 "title": "The Gingerbread Trail",
 "venue": "Uptown Saint John",
@@ -2739,6 +2725,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-13/",
+"source": "Uptown Saint John",
+"multi": false
 },
 {
 "date": "2026-12-14",
@@ -3223,20 +3223,6 @@
 },
 {
 "date": "2026-12-18",
-"time": "03:30",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-18/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-18",
 "time": "09:00",
 "title": "The Gingerbread Trail",
 "venue": "Uptown Saint John",
@@ -3391,6 +3377,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-18",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-18/",
+"source": "Uptown Saint John",
+"multi": false
 },
 {
 "date": "2026-12-18",
@@ -3884,20 +3884,6 @@
 },
 {
 "date": "2026-12-23",
-"time": "03:30",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-23/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-23",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
 "venue": "",
@@ -4008,6 +3994,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-23",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-23/",
+"source": "Uptown Saint John",
+"multi": false
 },
 {
 "date": "2026-12-24",
@@ -4323,20 +4323,6 @@
 },
 {
 "date": "2026-12-28",
-"time": "03:30",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-28/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-28",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -4376,6 +4362,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-28",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-28/",
+"source": "Uptown Saint John",
+"multi": false
 },
 {
 "date": "2026-12-29",
@@ -4703,20 +4703,6 @@
 },
 {
 "date": "2027-01-02",
-"time": "03:30",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-02/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-01-02",
 "time": "10:00",
 "title": "The Saturday Bakery",
 "venue": "East Coast Bistro",
@@ -4784,5 +4770,19 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2027-01-02",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-02/",
+"source": "Uptown Saint John",
+"multi": false
 }
 ]

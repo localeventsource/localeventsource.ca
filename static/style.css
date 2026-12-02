@@ -120,6 +120,7 @@ h2 { font-size: clamp(1.3rem, 3.5vw, 1.7rem); }
 .meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .82rem; }
 .chip { border-radius: 6px; padding: 2px 8px; font-weight: 600; font-size: .78rem; color: var(--deep); }
 .chip-plain { background: #EEEAF7; color: var(--muted); }
+.chip-check { background: #FFF1D6; color: #6B4A12; border: 1px dashed #D6973F; }
 .src { color: var(--muted); }
 .map { font-weight: 600; }
 .empty { background: #fff; border: 1px dashed var(--comp); border-radius: var(--radius); padding: 20px; text-align: center; }
