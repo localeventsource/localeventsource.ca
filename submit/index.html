@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send us your event | Local Event Source</title>
+<meta name="description" content="Free listing on localeventsource.ca. Takes about 2 minutes.">
+<link rel="canonical" href="https://localeventsource.ca/submit/">
+<meta property="og:title" content="Send us your event | Local Event Source">
+<meta property="og:description" content="Free listing on localeventsource.ca. Takes about 2 minutes.">
+<meta property="og:url" content="https://localeventsource.ca/submit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Local Event Source">
+<meta name="theme-color" content="#6B3FD6">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to events</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="Local Event Source home">
+      <img src="/static/icon.svg" alt="" width="34" height="34">
+      <span>Local Event <b>Source</b></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/saint-john/">Saint John</a>
+      <a href="/about/">About</a>
+      <a class="btn btn-coral" href="/submit/">Add your event</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero hero-city">
+  <div class="wrap">
+    <p class="kicker">Free listing</p>
+    <h1>Send us your event</h1>
+    <p class="lede">Free listing on localeventsource.ca. Takes about 2 minutes. For a weekly event (trivia, open mic), fill this in once and pick "Weekly".</p>
+  </div>
+</section>
+
+<div class="wrap narrow">
+  <form id="submit-form" class="form" novalidate data-config="{&quot;action&quot;: &quot;https://docs.google.com/forms/d/1e4zS46cZR28PBnOSB__hBK_n_fpWx5wwRaww4JgLIl8/formResponse&quot;, &quot;fields&quot;: {&quot;event_name&quot;: &quot;entry.852174948&quot;, &quot;date&quot;: &quot;entry.147445515&quot;, &quot;start_time&quot;: &quot;entry.190196805&quot;, &quot;end_time&quot;: &quot;entry.1352818796&quot;, &quot;repeats&quot;: &quot;entry.1583708582&quot;, &quot;repeats_other&quot;: &quot;entry.1658205720&quot;, &quot;last_date&quot;: &quot;entry.56274233&quot;, &quot;venue_address&quot;: &quot;entry.1511354148&quot;, &quot;price_type&quot;: &quot;entry.1514503904&quot;, &quot;price_details&quot;: &quot;entry.1747295525&quot;, &quot;link&quot;: &quot;entry.769246428&quot;, &quot;description&quot;: &quot;entry.2120080939&quot;, &quot;poster_link&quot;: &quot;entry.1615203791&quot;, &quot;your_name&quot;: &quot;entry.389722193&quot;, &quot;your_email&quot;: &quot;entry.1889573666&quot;, &quot;permission&quot;: &quot;entry.1812980732&quot;}, &quot;view_url&quot;: &quot;https://docs.google.com/forms/d/1e4zS46cZR28PBnOSB__hBK_n_fpWx5wwRaww4JgLIl8/viewform&quot;}">
+    <fieldset>
+      <legend>The event</legend>
+
+      <label for="f-name">Event name <span class="req">*</span></label>
+      <input id="f-name" name="event_name" required maxlength="150" placeholder="e.g. Trivia Night">
+
+      <div class="grid3">
+        <div>
+          <label for="f-date">Date <span class="req">*</span></label>
+          <input id="f-date" name="date" type="date" required>
+        </div>
+        <div>
+          <label for="f-start">Start time <span class="req">*</span></label>
+          <input id="f-start" name="start_time" type="time" required>
+        </div>
+        <div>
+          <label for="f-end">End time</label>
+          <input id="f-end" name="end_time" type="time">
+        </div>
+      </div>
+
+      <label for="f-repeats">Does it repeat? <span class="req">*</span></label>
+      <select id="f-repeats" name="repeats" required>
+        <option>One time</option>
+        <option>Weekly</option>
+        <option>Every 2 weeks</option>
+        <option>Monthly</option>
+        <option>Other</option>
+      </select>
+      <div class="if-repeat" hidden>
+        <div class="grid2">
+          <div class="if-other" hidden>
+            <label for="f-other">How often?</label>
+            <input id="f-other" name="repeats_other" maxlength="100" placeholder="e.g. First Friday of the month">
+          </div>
+          <div>
+            <label for="f-last">Last date</label>
+            <input id="f-last" name="last_date" type="date">
+            <p class="help">Leave blank if it runs until further notice.</p>
+          </div>
+        </div>
+      </div>
+
+      <label for="f-venue">Venue and address <span class="req">*</span></label>
+      <input id="f-venue" name="venue_address" required maxlength="200" placeholder="e.g. Five &amp; Dime, 34 Grannan St, Saint John">
+
+      <label for="f-price">Price <span class="req">*</span></label>
+      <select id="f-price" name="price_type" required>
+        <option value="">Choose one</option>
+        <option>Free</option>
+        <option>Paid</option>
+        <option>Pay what you can</option>
+        <option>By donation</option>
+      </select>
+      <div class="if-paid" hidden>
+        <label for="f-pricetxt">Price</label>
+        <input id="f-pricetxt" name="price_details" maxlength="100" placeholder="e.g. $20 advance, $25 door">
+      </div>
+
+      <label for="f-link">Link for tickets or info</label>
+      <input id="f-link" name="link" type="url" maxlength="500" placeholder="Ticket page, Facebook event or website">
+
+      <label for="f-desc">Short description <span class="req">*</span></label>
+      <textarea id="f-desc" name="description" required maxlength="300" rows="3" placeholder="One or two plain sentences: who's playing, what to expect, age limit (19+) if any"></textarea>
+      <p class="help"><span id="desc-left">300</span> characters left</p>
+
+      <label for="f-poster">Poster or image link</label>
+      <input id="f-poster" name="poster_link" type="url" maxlength="500" placeholder="Link to your poster (Google Drive, Dropbox, Instagram post...)">
+      <p class="help">Or email the poster to <a href="mailto:events@localeventsource.ca">events@localeventsource.ca</a> with the event name. A poster helps your listing stand out.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>About you</legend>
+      <div class="grid2">
+        <div>
+          <label for="f-you">Your name <span class="req">*</span></label>
+          <input id="f-you" name="your_name" required maxlength="100" autocomplete="name">
+        </div>
+        <div>
+          <label for="f-email">Your email <span class="req">*</span></label>
+          <input id="f-email" name="your_email" type="email" required maxlength="150" autocomplete="email">
+        </div>
+      </div>
+      <p class="help">Only used to ask about this event if something's unclear.</p>
+    </fieldset>
+
+    <label class="check">
+      <input type="checkbox" name="permission" id="f-perm" required>
+      <span>I'm allowed to share this event and image. I give Local Event Source permission to list this event, and any future events I send, on localeventsource.ca, in its weekly email and on its social accounts, and to use the poster or image I share. I can ask for any listing to be removed at any time. <span class="req">*</span></span>
+    </label>
+
+    <p class="form-error" id="form-error" role="alert" hidden></p>
+    <button class="btn btn-coral btn-lg" type="submit" id="send">Send my event</button>
+    <p class="help">We check every event before it goes up, usually within 2 days.</p>
+  </form>
+
+  <div class="thanks" id="thanks" hidden tabindex="-1">
+    <h2>Thanks! Your event is in.</h2>
+    <p>We'll check your event and add it to localeventsource.ca, usually within 2 days. Questions: <a href="mailto:events@localeventsource.ca">events@localeventsource.ca</a></p>
+    <p><a class="btn btn-ghost" href="/submit/">Send another event</a></p>
+  </div>
+  <iframe name="lesform" id="lesform" title="Form sender" hidden></iframe>
+</div>
+<script src="/static/submit.js" defer></script>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <p class="foot-brand">Local Event Source</p>
+      <p>Every local event in one place. Starting in Greater Saint John, NB.</p>
+    </div>
+    <div>
+      <p><a href="/submit/">Add your event (free)</a></p>
+      <p><a href="/about/#venues">List your venue</a></p>
+      <p><a href="/about/">About</a></p>
+    </div>
+    <div>
+      <p><a href="mailto:hello@localeventsource.ca">hello@localeventsource.ca</a></p>
+      <p>Events: <a href="mailto:events@localeventsource.ca">events@localeventsource.ca</a></p>
+      <p><a href="https://www.instagram.com/localeventsource/" target="_blank" rel="noopener">Instagram @localeventsource</a></p>
+    </div>
+  </div>
+  <p class="wrap fine">Listings are gathered from public calendars and organizers. Times can change, so check the organizer's link before you go. &copy; 2026 Local Event Source</p>
+</footer>
+</body>
+</html>
