@@ -80,7 +80,11 @@
     if (countEl) countEl.textContent = n === 1 ? "1 event" : n + " events";
     if (empty) empty.hidden = n > 0;
     document.querySelectorAll("[data-when]").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-when") === state.when); });
-    document.querySelectorAll("[data-type]").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-type") === state.type); });
+    document.querySelectorAll("[data-type]").forEach(function (b) {
+      var on = b.getAttribute("data-type") === state.type;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
     if (pick) pick.classList.toggle("on", state.when === "date");
     var h = [];
     if (state.when !== "all") h.push("when=" + (state.when === "date" ? state.date : state.when));
@@ -103,7 +107,11 @@
     var b = e.target.closest("button");
     if (!b) return;
     if (b.hasAttribute("data-when")) { state.when = b.getAttribute("data-when"); state.date = ""; if (pick) pick.value = ""; }
-    if (b.hasAttribute("data-type")) state.type = b.getAttribute("data-type");
+    if (b.hasAttribute("data-type")) {
+      var t = b.getAttribute("data-type");
+      // Clicking the type that's already on turns it off (back to All types).
+      state.type = t && t === state.type ? "" : t;
+    }
     apply();
   });
   if (pick) pick.addEventListener("change", function () {
