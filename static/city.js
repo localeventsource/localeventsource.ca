@@ -40,7 +40,8 @@
   stick();
   window.addEventListener("resize", stick);
 
-  var state = { when: "all", date: "", type: "", town: "", q: "" };
+  // types: the type buttons that are on. Several can be on at once; an event shows if it has any of them.
+  var state = { when: "all", date: "", types: [], town: "", q: "" };
   var q = document.getElementById("q");
   var town = document.getElementById("town");
   var pick = document.getElementById("pickdate");
@@ -68,7 +69,10 @@
     events.forEach(function (ev) {
       var d = ev.getAttribute("data-date");
       var ok = d >= r[0] && d <= r[1];
-      if (ok && state.type) ok = (" " + ev.getAttribute("data-types") + " ").indexOf(" " + state.type + " ") >= 0;
+      if (ok && state.types.length) {
+        var has = " " + ev.getAttribute("data-types") + " ";
+        ok = state.types.some(function (t) { return has.indexOf(" " + t + " ") >= 0; });
+      }
       if (ok && state.town) ok = ev.getAttribute("data-town") === state.town;
       if (ok && needle) ok = ev.getAttribute("data-q").indexOf(needle) >= 0;
       ev.hidden = !ok;
@@ -81,25 +85,29 @@
     if (empty) empty.hidden = n > 0;
     document.querySelectorAll("[data-when]").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-when") === state.when); });
     document.querySelectorAll("[data-type]").forEach(function (b) {
-      var on = b.getAttribute("data-type") === state.type;
+      var t = b.getAttribute("data-type");
+      var on = t ? state.types.indexOf(t) >= 0 : !state.types.length;
       b.classList.toggle("on", on);
       b.setAttribute("aria-pressed", on ? "true" : "false");
     });
     if (pick) pick.classList.toggle("on", state.when === "date");
     var h = [];
     if (state.when !== "all") h.push("when=" + (state.when === "date" ? state.date : state.when));
-    if (state.type) h.push("type=" + state.type);
+    if (state.types.length) h.push("type=" + state.types.join(","));
     if (state.town) h.push("area=" + encodeURIComponent(state.town));
     var hash = h.length ? "#" + h.join("&") : "";
     if (location.hash !== hash) history.replaceState(null, "", location.pathname + location.search + hash);
   }
 
-  // Read a shared link (#when=weekend&type=music&area=Hampton).
+  // Read a shared link (#when=weekend&type=music,theatre&area=Hampton).
   location.hash.replace(/^#/, "").split("&").forEach(function (kv) {
     var p = kv.split("="), k = p[0], v = decodeURIComponent(p[1] || "");
     if (k === "when" && /^\d{4}-\d{2}-\d{2}$/.test(v)) { state.when = "date"; state.date = v; if (pick) pick.value = v; }
     else if (k === "when" && /^(today|tomorrow|weekend|week)$/.test(v)) state.when = v;
-    else if (k === "type" && document.querySelector('[data-type="' + v.replace(/[^a-z]/g, "") + '"]')) state.type = v;
+    else if (k === "type") v.split(",").forEach(function (t) {
+      t = t.replace(/[^a-z]/g, "");
+      if (t && state.types.indexOf(t) < 0 && document.querySelector('[data-type="' + t + '"]')) state.types.push(t);
+    });
     else if (k === "area") { state.town = v; if (town) town.value = v; }
   });
 
@@ -108,9 +116,11 @@
     if (!b) return;
     if (b.hasAttribute("data-when")) { state.when = b.getAttribute("data-when"); state.date = ""; if (pick) pick.value = ""; }
     if (b.hasAttribute("data-type")) {
-      var t = b.getAttribute("data-type");
-      // Clicking the type that's already on turns it off (back to All types).
-      state.type = t && t === state.type ? "" : t;
+      var t = b.getAttribute("data-type"), i = state.types.indexOf(t);
+      // A type button turns on or off by itself; "All types" clears them all.
+      if (!t) state.types = [];
+      else if (i >= 0) state.types.splice(i, 1);
+      else state.types.push(t);
     }
     apply();
   });
