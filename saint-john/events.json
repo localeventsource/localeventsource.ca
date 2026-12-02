@@ -15,21 +15,6 @@
 },
 {
 "date": "2026-12-02",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-02",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
@@ -212,20 +197,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/disney-lorcana-heroes-beacon",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "18:00",
-"title": "The Glo Soirée",
-"venue": "15 Pettingill Road, Quispamsis, NB, Canada",
-"address": "15 Pettingill Road, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/the-glo-soiree-tickets-2004981135549",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -584,6 +555,22 @@
 },
 {
 "date": "2026-12-04",
+"time": "16:00",
+"title": "The Mars Hotel Cocktail Lounge Uptown Sparkles",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife",
+"markets",
+"holiday"
+],
+"url": "https://uptownsj.com/event/the-mars-hotel-cocktail-lounge-uptown-sparkles/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-04",
 "time": "16:30",
 "title": "Holiday Dreamland Light Display",
 "venue": "Quispamsis Arts & Culture Park",
@@ -841,20 +828,6 @@
 {
 "date": "2026-12-04",
 "time": "18:30",
-"title": "Game Night",
-"venue": "Chroma NB",
-"address": "200 Carmarthen Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/game-night-tickets-2004289759625",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "18:30",
 "title": "Hampton's Winter Wonderland",
 "venue": "Town of Hampton",
 "address": "Hampton, NB",
@@ -878,20 +851,6 @@
 ],
 "url": "https://uptownsj.com/event/kylie-fox-live/",
 "source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "18:30",
-"title": "Ship Happens!",
-"venue": "Water Street Dinner Theater",
-"address": "110 Water Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.eventbrite.com/e/ship-happens-tickets-2003244475151",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1305,20 +1264,6 @@
 },
 {
 "date": "2026-12-05",
-"time": "18:30",
-"title": "Ship Happens!",
-"venue": "Water Street Dinner Theater",
-"address": "110 Water Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601743616",
-"source": "Eventbrite + Water Street Dinner Theatre",
-"multi": false
-},
-{
-"date": "2026-12-05",
 "time": "19:00",
 "title": "Saint John Flames Vs Miramichi Northmen",
 "venue": "Lord Beaverbrook Rink",
@@ -1358,21 +1303,6 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
-},
-{
-"date": "2026-12-05",
-"time": "",
-"title": "St Nicholas Eve",
-"venue": "Anglican Church of the Resurrection",
-"address": "20 MacDonald Avenue, Grand Bay-Westfield, NB",
-"town": "Grand Bay-Westfield",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/st-nicholas-eve-tickets-2005591585421",
-"source": "Eventbrite",
-"multi": false
 },
 {
 "date": "2026-12-06",
@@ -1563,21 +1493,6 @@
 ],
 "url": "https://uptownsj.com/event/christmas-from-the-heart-concert/",
 "source": "Uptown Saint John + Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-06",
-"time": "15:00",
-"title": "KidSing Senior Holiday Showcase 2026",
-"venue": "Kennebecasis Valley High School",
-"address": "398 Hampton Road, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/kidsing-senior-holiday-showcase-2026-tickets-2004096359159",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1797,20 +1712,6 @@
 {
 "date": "2026-12-08",
 "time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-08",
-"time": "",
 "title": "Happy Hour @ Britt’s",
 "venue": "",
 "address": "",
@@ -1850,20 +1751,6 @@
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
 "source": "Discover Saint John",
 "multi": true
-},
-{
-"date": "2026-12-09",
-"time": "13:00",
-"title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
-"venue": "Saint John",
-"address": "Virtual Via Zoom, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/reclaim-your-calm-a-working-moms-guide-to-self-care-saint-john-tickets-2002896986804",
-"source": "Eventbrite",
-"multi": false
 },
 {
 "date": "2026-12-09",
@@ -2108,20 +1995,6 @@
 },
 {
 "date": "2026-12-10",
-"time": "20:00",
-"title": "The Price Is Right Live - On Stage",
-"venue": "TD Station",
-"address": "99 Station Street, Saint John, NB E2L 4X4",
-"town": "Saint John",
-"types": [
-"sports"
-],
-"url": "https://www.discoversaintjohn.com/event/price-right-live-stage",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-10",
 "time": "21:00",
 "title": "Sarahtonein at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -2353,21 +2226,6 @@
 {
 "date": "2026-12-12",
 "time": "10:00",
-"title": "Christmas Watercolor Card Workshop at St. Paul's",
-"venue": "4 Church Ave",
-"address": "4 Church Avenue, Rothesay, NB",
-"town": "Rothesay",
-"types": [
-"arts",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/christmas-watercolor-card-workshop-at-st-pauls-tickets-2004832477910",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "10:00",
 "title": "Fort La Tour Parkrun Post-Run Meet-Up",
 "venue": "The Write Cup Bookstore Cafe",
 "address": "1 Market Square, Saint John, NB",
@@ -2553,20 +2411,6 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
-},
-{
-"date": "2026-12-12",
-"time": "",
-"title": "Forever Highland Christmas Closing",
-"venue": "Meenan's Cove Beach House",
-"address": "199 Model Farm Road, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/forever-highland-christmas-closing-tickets-2004196560865",
-"source": "Eventbrite",
-"multi": false
 },
 {
 "date": "2026-12-13",
@@ -3524,6 +3368,20 @@
 },
 {
 "date": "2026-12-19",
+"time": "16:30",
+"title": "Holiday Dreamland Light Display",
+"venue": "Quispamsis Arts & Culture Park",
+"address": "12 Landing Court, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
+"source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2026-12-19",
 "time": "17:00",
 "title": "Saturday Early Karaoke",
 "venue": "R-Bar",
@@ -3680,21 +3538,6 @@
 ],
 "url": "https://uptownsj.com/event/imperial-holiday-sing-along-4/",
 "source": "Uptown Saint John + Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"title": "Catherine Kennedy and friends Christmas Concert",
-"venue": "Saint John Arts Centre",
-"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
-"town": "Saint John",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/catherine-kennedy-and-friends-christmas-concert-tickets-2004011438158",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -3867,20 +3710,6 @@
 "url": "https://www.discoversaintjohn.com/event/elizabeth-ball-luke-francis-beirne-author-event",
 "source": "Discover Saint John",
 "multi": false
-},
-{
-"date": "2026-12-22",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
 },
 {
 "date": "2026-12-23",
@@ -4306,20 +4135,6 @@
 "url": "https://www.discoversaintjohn.com/event/saint-john-voices-2",
 "source": "Discover Saint John",
 "multi": false
-},
-{
-"date": "2026-12-27",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
 },
 {
 "date": "2026-12-28",
@@ -4782,6 +4597,4219 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/happy-hour-britts/2027-01-02/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-01-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-04",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-01-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-01-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-01-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-01-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-01-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-01-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-01-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-01-09/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-01-09/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "10:00",
+"title": "Winter Women's Wellness & Fitness Retreat",
+"venue": "Royal Canadian Legion Kennebecasis Branch 58",
+"address": "8 River Road, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/winter-womens-wellness-fitness-retreat-tickets-2003619729547",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-01-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-11",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "19:00",
+"title": "TIFF: The Stunt Driver",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.discoversaintjohn.com/event/tiff-stunt-driver",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "19:30",
+"title": "JAMES MULLINGER: UNPLANNED. UNSCRIPTED. OFF THE CUFF.",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-12/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-01-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "19:30",
+"title": "JAMES MULLINGER: UNPLANNED. UNSCRIPTED. OFF THE CUFF.",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-13/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-01-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-01-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "19:30",
+"title": "JAMES MULLINGER: UNPLANNED. UNSCRIPTED. OFF THE CUFF.",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-14/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-01-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-01-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-01-15/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-01-15/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "19:00",
+"title": "Stephen Lewis & Bobby Mahar – A Dave Matthews and Tim Reynolds Tribute",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/stephen-lewis-bobby-mahar-a-dave-matthews-and-tim-reynolds-tribute-tickets-2005733290264",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "19:30",
+"title": "JAMES MULLINGER: UNPLANNED. UNSCRIPTED. OFF THE CUFF.",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-15/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "10:00",
+"title": "Painting Floral Watercolors with Svitlana Goncharova",
+"venue": "La Belle Cabane",
+"address": "1013 Route 845, Kingston, NB",
+"town": "Kingston",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/painting-floral-watercolors-svitlana-goncharova-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-01-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-01-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "19:00",
+"title": "Saint John Flames Vs Dalhousie Marauders",
+"venue": "Lord Beaverbrook Rink",
+"address": "536 Main Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.eventbrite.ca/e/saint-john-flames-vs-dalhousie-marauders-tickets-1997567844195",
+"source": "Eventbrite + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "19:30",
+"title": "Bad Words for Sistema NB Saint John",
+"venue": "Wasted Day Brewing",
+"address": "36 Water Street, Saint John, NB E2L 2A5",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/bad-words-for-sistema-nb-saint-john/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "19:30",
+"title": "Zuppa: The Final Recordings of an Almost Extinct Bird",
+"venue": "",
+"address": "12 King Square South, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/zuppa-final-recordings-almost-extinct-bird",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-01-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-18",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-18",
+"time": "19:30",
+"title": "Little Red Warrior & His Lawyer",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/little-red-warrior-his-lawyer/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-01-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-01-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-01-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "19:00",
+"title": "Banff Centre Mountain Film Festival World Tour",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.discoversaintjohn.com/event/banff-centre-mountain-film-festival-world-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "19:00",
+"title": "Saint John Sea Dogs vs. Moncton Wildcats",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-moncton-wildcats-3",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-01-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-01-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-01-22/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-01-22/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-22/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-01-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "14:00",
+"title": "Live & Local with The Partyline Band",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://marketsquaresj.com/event/live-local-with-the-partyline-band/",
+"source": "Market Square + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-01-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "17:30",
+"title": "A Light In the Winter",
+"venue": "87 Carleton St",
+"address": "87 Carleton Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/a-light-in-the-winter-tickets-2002965246972",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "19:30",
+"title": "Puuluup",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/puuluup/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "13:00",
+"title": "007: From Russia With Love | The Spy Who Loved Me",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/007-from-russia-with-love-the-spy-who-loved-me/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "15:00",
+"title": "Saint John Sea Dogs vs. Gatineau Olympiques",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-gatineau-olympiques-1",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-01-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-25",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-25",
+"time": "19:00",
+"title": "Retro Film: The Crow",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/retro-film-the-crow/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-26",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-01-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-01-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "20:00",
+"title": "Tenille Townes",
+"venue": "",
+"address": "12 King Square South, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/tenille-townes-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-01-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "19:00",
+"title": "Riverdance",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.discoversaintjohn.com/event/riverdance",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-01-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-01-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-01-29/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-01-29/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "19:30",
+"title": "YAMATO the Drummers of Japan",
+"venue": "",
+"address": "12 King Square South, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/yamato-drummers-japan",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "19:30",
+"title": "YAMATO the Drummers of Japan - World Tour 2027",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/yamato-the-drummers-of-japan-world-tour-2027/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-01-30/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "16:00",
+"title": "Saint John Sea Dogs vs Chicoutimi Sagueneens",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-chicoutimi-sagueneens-1",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-01-30/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-31",
+"time": "13:00",
+"title": "007: GoldenEye | Casino Royale",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/007-goldeneye-casino-royale/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-31",
+"time": "15:00",
+"title": "Saint John Sea Dogs vs. Sherbrooke Phoenix",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-sherbrooke-phoenix-2",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-31",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-01-31/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-01",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-01",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-01/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-02",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-03",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-03",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-02-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-03",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-03",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-02-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-02-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-02-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-02-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-02-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-02-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "19:00",
+"title": "Movement for Wellness",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.discoversaintjohn.com/event/movement-wellness",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "19:30",
+"title": "Take This Waltz: Celebrating the Music of Leonard Cohen",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/take-this-waltz-celebrating-the-music-of-leonard-cohen/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-02-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-02-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-07",
+"time": "15:00",
+"title": "Saint John Sea Dogs vs. Halifax Moosheads",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-halifax-moosheads-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-07",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-02-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-08",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-02-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-02-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-02-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "19:30",
+"title": "Classic Albums Live: The Cars",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.discoversaintjohn.com/event/classic-albums-live-cars",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-02-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-02-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-02-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "17:30",
+"title": "Galentine's Day Pre-Show Cocktail Tasting",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"nightlife",
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/galentines-day-pre-show-cocktail-tasting",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-02-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "19:00",
+"title": "Retro Film: The Devil Wears Prada",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/retro-film-the-devil-wears-prada/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-02-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-02-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-02-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-15",
+"time": "15:00",
+"title": "Saint John Sea Dogs vs. Cape Breton Screaming Eagles",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-cape-breton-screaming-eagles-6",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-15",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "19:00",
+"title": "TIFF: You Had to Be There",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.discoversaintjohn.com/event/tiff-you-had-be-there",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-17",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-17",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-02-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-17",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-17",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-02-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-02-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "19:00",
+"title": "Saint John Sea Dogs vs. Halifax Mooseheads",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-halifax-mooseheads-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "19:30",
+"title": "Hold onto Your Butts",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/hold-onto-your-butts/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-02-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-02-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-02-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-02-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-02-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-02-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "19:30",
+"title": "Catch Me!",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/catch-me/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-21",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-02-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-21",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-22",
+"time": "09:30",
+"title": "REDKEN CANADA - HAIRCOLOR PORTFOLIO",
+"venue": "Holiday Inn Express & Suites Saint John Harbour Side by IHG",
+"address": "Chesley Drive, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/redken-canada-haircolor-portfolio-tickets-2004679089120",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-22",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-23",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-24",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-24",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-02-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-24",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-24",
+"time": "19:00",
+"title": "Saint John Sea Dogs vs. Shawinigan Cataractes",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-shawinigan-cataractes-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-24",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-02-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-25",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-02-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-25",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-25",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-02-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-25",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-02-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-02-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "18:00",
+"title": "Over There / Là-Bas L'Aubergine Theatre",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/over-there-la-bas-laubergine-theatre/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-02-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "19:00",
+"title": "Saint John Sea Dogs vs. Newfoundland Regiment",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-newfoundland-regiment-2",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-02-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "16:00",
+"title": "Saint John Sea Dogs vs. Blainville-Boisbriand Armada",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-blainville-boisbriand-armada-1",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-02-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-28",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-02-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-01",
+"time": "14:00",
+"title": "Retro Film: Pokemon The Movie 2000",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/retro-film-pokemon-the-movie-2000/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-01",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-02",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
+"time": "18:00",
+"title": "Blippi Live!",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/blippi-live",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
+"time": "20:00",
+"title": "Landslide: An EPIC Fleetwood Mac Sing-Along with Choir! Choir! Choir!",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.discoversaintjohn.com/event/landslide-epic-fleetwood-mac-sing-along-choir-choir-choir",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-03-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-04",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-04",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-04",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-03-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-04",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-03-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-05",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-05",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-03-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-05",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-03-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-03-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "16:00",
+"title": "Saint John Sea Dogs vs. Charlottetown Islanders",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-charlottetown-islanders-2",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-03-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-07",
+"time": "15:00",
+"title": "Saint John Sea Dogs vs. Victoriaville Tigres",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-victoriaville-tigres-1",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-07",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-03-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-07",
+"time": "19:30",
+"title": "By a Thread: One Fell Swoop Circus",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/by-a-thread-one-fell-swoop-circus/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-08",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-08",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "19:30",
+"title": "SNB: Verdi Requiem",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.discoversaintjohn.com/event/snb-verdi-requiem",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-10",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-10",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-10",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-10",
+"time": "19:30",
+"title": "Hotel California: The Original Eagles Tribute",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.discoversaintjohn.com/event/hotel-california-original-eagles-tribute",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-10",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-03-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "19:30",
+"title": "The Espionage Orchestra",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/the-espionage-orchestra/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-03-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-03-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-12",
+"time": "12:00",
+"title": "Saint John Home Show",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-home-show",
+"source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2027-03-12",
+"time": "16:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-12",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-03-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-12",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-03-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-12",
+"time": "19:30",
+"title": "Can You Sing Canada presents Saint John Sings!",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/can-you-sing-canada-presents-saint-john-sings/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "09:00",
+"title": "Opportunity Bridal - Wedding Dress Sale - Saint John",
+"venue": "Saint John Trade & Convention Centre",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"markets"
+],
+"url": "https://www.eventbrite.ca/e/opportunity-bridal-wedding-dress-sale-saint-john-tickets-2004923054828",
+"source": "Eventbrite + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "10:00",
+"title": "Saint John Home Show",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-home-show",
+"source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2027-03-13",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-03-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-03-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "19:30",
+"title": "Ben Caplan",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.discoversaintjohn.com/event/ben-caplan-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "20:00",
+"title": "Montreal’s Derek Seguin is coming to 'Laughs at the Lake!'",
+"venue": "Lily Lake Pavilion",
+"address": "55 Lake Drive, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/montreals-derek-seguin-is-coming-to-laughs-at-the-lake-tickets-2003696724842",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-14",
+"time": "10:00",
+"title": "Saint John Home Show",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-home-show",
+"source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2027-03-14",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-03-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-15",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "19:30",
+"title": "Murder on the Orient Express",
+"venue": "",
+"address": "12 Kings Square South, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/murder-orient-express",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-03-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "19:30",
+"title": "Murder on the Orient Express",
+"venue": "",
+"address": "12 Kings Square South, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/murder-orient-express",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-03-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-03-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-03-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-03-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "19:30",
+"title": "Murder on the Orient Express",
+"venue": "",
+"address": "12 Kings Square South, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/murder-orient-express",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-03-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "14:00",
+"title": "Murder on the Orient Express",
+"venue": "",
+"address": "12 Kings Square South, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/murder-orient-express",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "14:00",
+"title": "St. Malachy’s Memorial High School presents Grease The Musical Saturday 2pm",
+"venue": "St. Malachy's Memorial High School",
+"address": "2-20 Leinster Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.eventbrite.ca/e/st-malachys-memorial-high-school-presents-grease-the-musical-saturday-2pm-tickets-2004389049604",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "16:00",
+"title": "Saint John Sea Dogs vs. Charlottetown Islanders",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-charlottetown-islanders-3",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-03-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "19:00",
+"title": "St. Malachy’s Memorial High School presents Grease The Musical Saturday 7pm",
+"venue": "St. Malachy's Memorial High School",
+"address": "2-20 Leinster Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.eventbrite.ca/e/st-malachys-memorial-high-school-presents-grease-the-musical-saturday-7pm-tickets-2004389088721",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "19:30",
+"title": "Murder on the Orient Express",
+"venue": "",
+"address": "12 Kings Square South, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.discoversaintjohn.com/event/murder-orient-express",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-21",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-03-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-22",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-23",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-23",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-24",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-24",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-24",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-24",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-03-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "17:00",
+"title": "7th Annual Night of Influence Awards Gala & Dinner",
+"venue": "Riverside Country Club",
+"address": "2524 Rothesay Road, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.ca/e/7th-annual-night-of-influence-awards-gala-dinner-tickets-2004316409335",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "19:30",
+"title": "Steven Page",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/steven-page/",
+"source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "21:00",
+"title": "Sarahtonein at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2027-03-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "",
+"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
+"venue": "Beer Bread",
+"address": "7 Market Square, Saint John, NB E2l 1e8",
+"town": "Saint John",
+"types": [
+"music",
+"food"
+],
+"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-03-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-26",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-03-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-26",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-26",
+"time": "19:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-26",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-03-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-03-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "14:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-03-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "19:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "09:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "14:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-03-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "19:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-29",
+"time": "09:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-29",
+"time": "14:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-29",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-29",
+"time": "19:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-30",
+"time": "09:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-30",
+"time": "14:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-30",
+"time": "17:00",
+"title": "Moosehead Brewery Tour",
+"venue": "Moosehead Breweries",
+"address": "89 Main Street West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-30",
+"time": "19:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "08:00",
+"title": "Southern Chicken Wedneday @ Britt's",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-31/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "09:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "14:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-03-31/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "19:00",
+"title": "BKT World Men's Curling",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-03-31/",
 "source": "Uptown Saint John",
 "multi": false
 }
