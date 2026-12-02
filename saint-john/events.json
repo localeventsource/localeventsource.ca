@@ -1010,6 +1010,21 @@
 },
 {
 "date": "2026-12-05",
+"time": "01:00",
+"title": "St Nicholas Eve",
+"venue": "Anglican Church of the Resurrection",
+"address": "20 MacDonald Avenue, Grand Bay-Westfield, NB",
+"town": "Grand Bay-Westfield",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/st-nicholas-eve-tickets-2005591585421",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "09:00",
 "title": "Fullerton's Corner Market Christmas Sale",
 "venue": "Fullerton Farms & Corner Market",
@@ -4769,19 +4784,5 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
-},
-{
-"date": "2027-01-03",
-"time": "17:00",
-"title": "Early Sunday Karaoke",
-"venue": "R-Bar",
-"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-01-03/",
-"source": "Uptown Saint John",
-"multi": false
 }
 ]
