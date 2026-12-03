@@ -123,6 +123,10 @@ h2 { font-size: clamp(1.3rem, 3.5vw, 1.7rem); }
 .chip-check { background: #FFF1D6; color: #6B4A12; border: 1px dashed #D6973F; }
 .src { color: var(--muted); }
 .map { font-weight: 600; }
+.src a { color: inherit; text-decoration: underline; text-decoration-color: rgba(94,88,115,.4); }
+.src a:hover { color: var(--main); }
+.go-src { display: inline-block; margin-top: 8px; padding: 6px 14px; border-radius: 999px; background: var(--main); color: #fff; font-weight: 600; font-size: .85rem; text-decoration: none; }
+.go-src:hover, .go-src:focus { background: var(--shade); color: #fff; }
 .empty { background: #fff; border: 1px dashed var(--comp); border-radius: var(--radius); padding: 20px; text-align: center; }
 .highlights .event { grid-template-columns: 130px 1fr; }
 @media (max-width: 560px) {
