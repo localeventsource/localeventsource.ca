@@ -1829,6 +1829,22 @@
 },
 {
 "date": "2026-12-09",
+"time": "11:30",
+"title": "North of Union Christmas Series: talk + candlelight carol concert",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"music",
+"community",
+"holiday"
+],
+"url": "https://sjartscentre.ca/north-of-union-christmas-series-dec-2-9-16th-2026/",
+"source": "Saint John Arts Centre",
+"multi": false
+},
+{
+"date": "2026-12-09",
 "time": "13:00",
 "title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
 "venue": "Saint John",
@@ -1895,6 +1911,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/open-mic-night",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "19:00",
+"title": "12th Annual Mayor's Tree Lighting (storm date Dec 16)",
+"venue": "Rothesay Common",
+"address": "24 Gondola Point Road, Rothesay, NB E2E 5J7",
+"town": "Rothesay",
+"types": [
+"holiday"
+],
+"url": "https://www.rothesay.ca/event/12th-annual-mayors-tree-lighting/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "19:00",
+"title": "Saint John Sea Dogs vs. Newfoundland Regiment",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.ticketmaster.ca/saint-john-sea-dogs-vs-newfoundland-saint-john-new-brunswick-12-09-2026/event/31006529CEBE753C",
+"source": "Ticketmaster",
 "multi": false
 },
 {
@@ -2390,6 +2434,20 @@
 {
 "date": "2026-12-12",
 "time": "11:00",
+"title": "Believe in Wishes Train Ride",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.universe.com/events/believe-in-wishes-train-ride-tickets-QZ936K",
+"source": "Ticketmaster",
+"multi": true
+},
+{
+"date": "2026-12-12",
+"time": "11:00",
 "title": "FREE Santa Photos This Holiday Season at Market Square!",
 "venue": "Market Square",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
@@ -2617,6 +2675,21 @@
 ],
 "url": "https://uptownsj.com/event/the-nutcracker/",
 "source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "15:00",
+"title": "Back In Time Big Band: Swinging Into Christmas",
+"venue": "Westfield United Church",
+"address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
+"town": "Grand Bay-Westfield",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/back-in-time-big-band-presents-swinging-into-christmas/",
+"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -2873,6 +2946,22 @@
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-16",
+"time": "11:30",
+"title": "North of Union Christmas Series: talk + candlelight carol concert",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"music",
+"community",
+"holiday"
+],
+"url": "https://sjartscentre.ca/north-of-union-christmas-series-dec-2-9-16th-2026/",
+"source": "Saint John Arts Centre",
+"multi": false
 },
 {
 "date": "2026-12-16",
@@ -3301,6 +3390,22 @@
 },
 {
 "date": "2026-12-18",
+"time": "19:30",
+"title": "Does She Know It's Christmas? (holiday drag musical)",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"theatre",
+"nightlife"
+],
+"url": "https://www.showpass.com/does-she-know-its-christmas/",
+"source": "Showpass (Saint John Theatre Company)",
+"multi": true
+},
+{
+"date": "2026-12-18",
 "time": "22:00",
 "title": "DETTY DECEMBER",
 "venue": "CRAVE LOUNGE",
@@ -3526,6 +3631,21 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/candlelight-christmas-carols-strings",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
+"title": "Cool Chicks & Ugly Doclings Christmas Concert 2026",
+"venue": "Westfield United Church",
+"address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
+"town": "Grand Bay-Westfield",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/westfield-united-church-presents-cool-chicks-ugly-doclings-christmas-concert-2026/",
+"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -5341,6 +5461,20 @@
 },
 {
 "date": "2027-01-16",
+"time": "18:30",
+"title": "Candlelight: Tribute to Adele",
+"venue": "Trinity Anglican Church",
+"address": "115 Charlotte St, Saint John, NB E2L 2J2",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://feverup.com/m/701375",
+"source": "Fever",
+"multi": false
+},
+{
+"date": "2027-01-16",
 "time": "19:00",
 "title": "Saint John Flames Vs Dalhousie Marauders",
 "venue": "Lord Beaverbrook Rink",
@@ -5379,6 +5513,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/zuppa-final-recordings-almost-extinct-bird",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "20:30",
+"title": "Candlelight: Queen vs. ABBA",
+"venue": "Trinity Anglican Church",
+"address": "115 Charlotte St, Saint John, NB E2L 2J2",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://feverup.com/m/701385",
+"source": "Fever",
 "multi": false
 },
 {
@@ -5647,6 +5795,20 @@
 ],
 "url": "https://uptownsj.com/event/live-jazz-fridays/2027-01-22/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:30",
+"title": "Stevie Ray Vaughan Tribute (winter blues series)",
+"venue": "Water Street Dinner Theatre",
+"address": "110 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.tickettailor.com/events/musicrunsthroughit/2331963",
+"source": "Ticket Tailor (Music Runs Through It)",
 "multi": false
 },
 {
@@ -6255,6 +6417,20 @@
 },
 {
 "date": "2027-02-04",
+"time": "19:30",
+"title": "We Were Here (theatre; by Clyde A. Wray)",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/we-were-here/",
+"source": "Showpass (Saint John Theatre Company)",
+"multi": true
+},
+{
+"date": "2027-02-04",
 "time": "21:00",
 "title": "Sarahtonein at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -6452,6 +6628,20 @@
 "multi": false
 },
 {
+"date": "2027-02-09",
+"time": "19:30",
+"title": "National Theatre Live: Hay Fever (screening)",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/national-theatre-live-hay-fever/",
+"source": "Showpass (Saint John Theatre Company)",
+"multi": false
+},
+{
 "date": "2027-02-10",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -6547,6 +6737,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/classic-albums-live-cars",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "19:30",
+"title": "Mid-Winter Jazz Fest: Dee Hernandez - Ella Fitzgerald Tribute",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.showpass.com/dee-hernandez-ella/",
+"source": "Showpass (Saint John Theatre Company)",
 "multi": false
 },
 {
@@ -6665,6 +6869,20 @@
 "multi": false
 },
 {
+"date": "2027-02-12",
+"time": "19:30",
+"title": "Mid-Winter Jazz Fest: Karine",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.showpass.com/karine/",
+"source": "Showpass (Saint John Theatre Company)",
+"multi": false
+},
+{
 "date": "2027-02-13",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -6690,6 +6908,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-02-13/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "19:30",
+"title": "Mid-Winter Jazz Fest: Mike Biggar Jazz & Blues Revue (over 75% sold)",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.showpass.com/mike-biggar-jazz-blues-revue/",
+"source": "Showpass (Saint John Theatre Company)",
 "multi": false
 },
 {
@@ -6990,6 +7222,20 @@
 },
 {
 "date": "2027-02-20",
+"time": "18:30",
+"title": "Candlelight: Tribute to Michael Jackson",
+"venue": "Trinity Anglican Church",
+"address": "115 Charlotte St, Saint John, NB E2L 2J2",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://feverup.com/m/701374",
+"source": "Fever",
+"multi": false
+},
+{
+"date": "2027-02-20",
 "time": "19:30",
 "title": "Catch Me!",
 "venue": "Imperial Theatre",
@@ -7000,6 +7246,20 @@
 ],
 "url": "https://uptownsj.com/event/catch-me/",
 "source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "20:30",
+"title": "Candlelight: Tribute to Coldplay",
+"venue": "Trinity Anglican Church",
+"address": "115 Charlotte St, Saint John, NB E2L 2J2",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://feverup.com/m/859263",
+"source": "Fever",
 "multi": false
 },
 {
@@ -7085,6 +7345,20 @@
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
 "multi": false
+},
+{
+"date": "2027-02-23",
+"time": "19:30",
+"title": "Lady Day at Emerson's Bar and Grill (Atlantic Repertory Company)",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-grill/",
+"source": "Showpass (Saint John Theatre Company)",
+"multi": true
 },
 {
 "date": "2027-02-24",
@@ -7355,6 +7629,34 @@
 "multi": false
 },
 {
+"date": "2027-02-27",
+"time": "18:00",
+"title": "Candlelight: The Lord of the Rings",
+"venue": "Trinity Anglican Church",
+"address": "115 Charlotte St, Saint John, NB E2L 2J2",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://feverup.com/m/797141",
+"source": "Fever",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "20:00",
+"title": "Candlelight: Vivaldi's Four Seasons",
+"venue": "Trinity Anglican Church",
+"address": "115 Charlotte St, Saint John, NB E2L 2J2",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://feverup.com/m/701376",
+"source": "Fever",
+"multi": false
+},
+{
 "date": "2027-02-28",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -7609,6 +7911,20 @@
 "multi": false
 },
 {
+"date": "2027-03-05",
+"time": "19:30",
+"title": "Alfie Zappacosta",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/alfie-zappacosta-7/",
+"source": "Showpass (Saint John Theatre Company)",
+"multi": false
+},
+{
 "date": "2027-03-06",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -7732,6 +8048,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "19:30",
+"title": "National Theatre Live: The Motive and the Cue (screening)",
+"venue": "BMO Studio Theatre",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/the-motive-and-the-cue/",
+"source": "Showpass (Saint John Theatre Company)",
 "multi": false
 },
 {
@@ -8310,6 +8640,21 @@
 ],
 "url": "https://uptownsj.com/event/live-jazz-fridays/2027-03-19/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "19:30",
+"title": "Campbell & Johnston with the Black Market Band",
+"venue": "Water Street Dinner Theatre",
+"address": "110 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"music",
+"markets"
+],
+"url": "https://www.tickettailor.com/events/musicrunsthroughit/2332017",
+"source": "Ticket Tailor (Music Runs Through It)",
 "multi": false
 },
 {
