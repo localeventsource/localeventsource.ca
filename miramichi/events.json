@@ -1,24 +1,10 @@
 [
 {
 "date": "2026-12-05",
-"time": "19:00",
-"title": "The Grand Tour - With A Dash of Christmas",
-"venue": "James M Hill High School Theatre",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://miramichi.tickit.ca/events/35129-the-grand-tour-with-a-dash-of-christmas",
-"source": "Tickit",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "",
+"time": "08:00",
 "title": "Breakfast with Santa and Christmas Market",
-"venue": "Millerton, New Brunswick",
-"address": "4968 HWY-108, Miramichi River Valley, NB E1V, Miramichi, NB",
+"venue": "Millerton",
+"address": "4968 Route 108, Millerton (Miramichi River Valley), NB",
 "town": "Miramichi",
 "types": [
 "family",
@@ -31,44 +17,46 @@
 },
 {
 "date": "2026-12-05",
-"time": "",
-"title": "The Grand Tour With A Dash of Christmas - Miramichi, NB",
-"venue": "James M Hill Memorial High School",
-"address": "128 Henderson St., Miramichi, NB, Miramichi, NB",
+"time": "19:00",
+"title": "The Grand Tour - With A Dash of Christmas",
+"venue": "James M Hill Memorial High School Theatre",
+"address": "128 Henderson Street, Miramichi, NB",
 "town": "Miramichi",
 "types": [
+"music",
 "holiday"
 ],
-"url": "https://allevents.in/miramichi/the-grand-tour-with-a-dash-of-christmas-miramichi-nb/200030413732648",
-"source": "AllEvents",
+"url": "https://miramichi.tickit.ca/events/35129-the-grand-tour-with-a-dash-of-christmas",
+"source": "Tickit + AllEvents",
 "multi": false
 },
 {
 "date": "2026-12-06",
-"time": "",
-"title": "Community Christmas Tree Event",
-"venue": "224 South Napan Road",
-"address": "224 S Napan Rd, Greater Miramichi RD, NB E1N, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://allevents.in/miramichi/community-christmas-tree-event/200031131617926",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-06",
-"time": "",
-"title": "Greater Miramichi Community Market CHRISTMAS MARKET",
-"venue": "345 McKenna Ave., Miramichi, NB, Canada",
-"address": "345 McKenna Ave, Miramichi, NB E1V 3S9, Miramichi, NB",
+"time": "12:00",
+"title": "Greater Miramichi Community Market - Christmas Markets",
+"venue": "Greater Miramichi Community Market",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
 "town": "Miramichi",
 "types": [
 "markets",
 "holiday"
 ],
-"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-market/200031170405944",
+"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-markets/200031035451811",
+"source": "AllEvents",
+"multi": true
+},
+{
+"date": "2026-12-06",
+"time": "13:00",
+"title": "Community Christmas Tree Event",
+"venue": "224 South Napan Road",
+"address": "224 South Napan Road, Napan, NB",
+"town": "Napan",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://allevents.in/miramichi/community-christmas-tree-event/200031131617926",
 "source": "AllEvents",
 "multi": false
 },
