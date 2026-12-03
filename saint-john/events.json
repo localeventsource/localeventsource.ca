@@ -1,106 +1,5 @@
 [
 {
-"date": "2026-12-02",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2026-12-02/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-02",
-"time": "16:00",
-"title": "After School Special",
-"venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/after-school-special/2026-12-02/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-02",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-02",
-"time": "18:00",
-"title": "Workshop Wednesday: BLING Christmas Tree",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"arts",
-"holiday"
-],
-"url": "https://marketsquaresj.com/event/workshop-wednesday-bling-christmas-tree/",
-"source": "Market Square",
-"multi": false
-},
-{
-"date": "2026-12-02",
-"time": "19:00",
-"title": "Stadacona Band Holiday Tour",
-"venue": "Imperial Theatre",
-"address": "12 King Square South, Saint John, NB E2L 5B8",
-"town": "Saint John",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/stadacona-band-holiday-tour",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-02",
-"time": "20:00",
-"title": "Open Mic Night at O’Leary’s Pub",
-"venue": "O’Leary’s Pub",
-"address": "46 Princess Street, Saint John, NB E2L 1K2",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2026-12-02/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-02",
-"time": "",
-"title": "Gingerbread Trail 2026",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://uptownsj.com/event/gingerbread-trail-2026/",
-"source": "Uptown Saint John",
-"multi": true
-},
-{
 "date": "2026-12-03",
 "time": "09:00",
 "title": "The Gingerbread Trail",
@@ -159,20 +58,6 @@
 },
 {
 "date": "2026-12-03",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-03",
 "time": "17:00",
 "title": "Market Mingle",
 "venue": "Saint John City Market",
@@ -183,20 +68,6 @@
 ],
 "url": "https://uptownsj.com/event/market-mingle-2/",
 "source": "Uptown Saint John + Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "18:00",
-"title": "Disney Lorcana at Heroes' Beacon",
-"venue": "Heroes' Beacon Comics & Games",
-"address": "25 Charlotte St, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.discoversaintjohn.com/event/disney-lorcana-heroes-beacon",
-"source": "Discover Saint John",
 "multi": false
 },
 {
@@ -283,6 +154,21 @@
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2026-12-03/",
 "source": "Uptown Saint John",
 "multi": false
+},
+{
+"date": "2026-12-03",
+"time": "",
+"title": "Gingerbread Trail 2026",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://uptownsj.com/event/gingerbread-trail-2026/",
+"source": "Uptown Saint John",
+"multi": true
 },
 {
 "date": "2026-12-03",
@@ -1887,6 +1773,20 @@
 {
 "date": "2026-12-08",
 "time": "",
+"title": "Explore the Lights at Hampton's Town Square",
+"venue": "Hampton Town Square",
+"address": "625 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
+"source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2026-12-08",
+"time": "",
 "title": "Happy Hour @ Britt’s",
 "venue": "",
 "address": "",
@@ -1926,6 +1826,20 @@
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-09",
+"time": "13:00",
+"title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
+"venue": "Saint John",
+"address": "Virtual Via Zoom, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/reclaim-your-calm-a-working-moms-guide-to-self-care-saint-john-tickets-2002896986804",
+"source": "Eventbrite",
+"multi": false
 },
 {
 "date": "2026-12-09",
@@ -2080,6 +1994,22 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "16:00",
+"title": "Saint John Holiday Book Market",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"markets",
+"arts",
+"holiday"
+],
+"url": "https://uptownsj.com/event/saint-john-holiday-book-market/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -2575,6 +2505,21 @@
 },
 {
 "date": "2026-12-12",
+"time": "21:00",
+"title": "Albert Coombes - Live Comedy at Roofhound Brewing Co",
+"venue": "Roof Hound Brewing Co.",
+"address": "573 Main Street, Kingston, NS",
+"town": "Kingston",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.eventbrite.ca/e/albert-coombes-live-comedy-at-roofhound-brewing-co-tickets-2004555668967",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
@@ -2672,21 +2617,6 @@
 ],
 "url": "https://uptownsj.com/event/the-nutcracker/",
 "source": "Uptown Saint John + Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "16:00",
-"title": "Winter Solstice & Contemporary Dance Project",
-"venue": "Dennis Knibb Auditorium ( Saint John High School)",
-"address": "200 Prince William St., Saint John, NB",
-"town": "Saint John",
-"types": [
-"arts",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/winter-solstice-contemporary-dance-project-tickets-2003859383358",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -3887,6 +3817,20 @@
 "multi": false
 },
 {
+"date": "2026-12-22",
+"time": "",
+"title": "Explore the Lights at Hampton's Town Square",
+"venue": "Hampton Town Square",
+"address": "625 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
+"source": "Discover Saint John",
+"multi": true
+},
+{
 "date": "2026-12-23",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -4310,6 +4254,20 @@
 "url": "https://www.discoversaintjohn.com/event/saint-john-voices-2",
 "source": "Discover Saint John",
 "multi": false
+},
+{
+"date": "2026-12-27",
+"time": "",
+"title": "Explore the Lights at Hampton's Town Square",
+"venue": "Hampton Town Square",
+"address": "625 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
+"source": "Discover Saint John",
+"multi": true
 },
 {
 "date": "2026-12-28",
@@ -4833,6 +4791,20 @@
 },
 {
 "date": "2027-01-06",
+"time": "12:00",
+"title": "Aligning Passion with Profession: Your Soul's Journey - Saint John",
+"venue": "Saint John, New Brunswick, Canada",
+"address": "Virtual via Zoom, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/aligning-passion-with-profession-your-souls-journey-saint-john-tickets-2002469690750",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-06",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
@@ -5016,16 +4988,16 @@
 "multi": false
 },
 {
-"date": "2027-01-10",
-"time": "10:00",
-"title": "Winter Women's Wellness & Fitness Retreat",
-"venue": "Royal Canadian Legion Kennebecasis Branch 58",
-"address": "8 River Road, Rothesay, NB",
-"town": "Rothesay",
+"date": "2027-01-09",
+"time": "20:00",
+"title": "Next Stop Comedy at Chopshaven! - Saint John, NB",
+"venue": "Chopshaven",
+"address": "535 Westmorland Rd, Saint John, NB",
+"town": "Saint John",
 "types": [
-"community"
+"theatre"
 ],
-"url": "https://www.eventbrite.ca/e/winter-womens-wellness-fitness-retreat-tickets-2003619729547",
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-chopshaven-saint-john-nb-tickets-2004166307376",
 "source": "Eventbrite",
 "multi": false
 },
@@ -5407,6 +5379,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/zuppa-final-recordings-almost-extinct-bird",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "12:00",
+"title": "RETURN TO HER - Saint John",
+"venue": "Saint John",
+"address": "Virtual Via Zoom, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/return-to-her-saint-john-tickets-2002894091143",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -7017,6 +7003,20 @@
 "multi": false
 },
 {
+"date": "2027-02-20",
+"time": "",
+"title": "KV Sip & Savour",
+"venue": "KV Legion Branch 58",
+"address": "8 River Road, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/kv-sip-savour-tickets-1992641607689",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2027-02-21",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -7310,6 +7310,20 @@
 ],
 "url": "https://uptownsj.com/event/the-saturday-bakery/2027-02-27/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "12:30",
+"title": "Cerberus Strength - Natural Atlantic Canada's Strongest 2027",
+"venue": "319 City Rd",
+"address": "319 City Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/cerberus-strength-natural-atlantic-canadas-strongest-2027-tickets-2003619181909",
+"source": "Eventbrite",
 "multi": false
 },
 {
