@@ -306,6 +306,7 @@
 "address": "101 Germain St, Saint John, NB E2L 2E5",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -336,11 +337,12 @@
 "address": "Saint John, NB",
 "town": "Saint John",
 "types": [
+"community",
 "family",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
+"source": "Discover Saint John + Uptown Saint John",
 "multi": true
 },
 {
@@ -351,6 +353,7 @@
 "address": "88 King Street, Saint John, NB E2L 1G4",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -362,10 +365,11 @@
 "date": "2026-12-04",
 "time": "10:00",
 "title": "Emporia Uptown Sparkles",
-"venue": "",
-"address": "",
-"town": "",
+"venue": "Emporia",
+"address": "116 Prince William Street, Saint John, NB",
+"town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -396,6 +400,7 @@
 "address": "94 Germain St, Saint John, NB E2L 2E7",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -411,11 +416,27 @@
 "address": "39 King Street, Saint John",
 "town": "Saint John",
 "types": [
-"markets",
 "arts",
+"markets",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/uptown-sparkle-tattoos-with-ink-addicts/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "11:00",
+"title": "Uptown Sparkles at Memory Made Gifts",
+"venue": "Memory Made Gifts",
+"address": "120 Germain Street, Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"community",
+"markets",
+"holiday"
+],
+"url": "https://uptownsj.com/event/uptown-sparkles-at-memory-made-gifts/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -427,6 +448,7 @@
 "address": "29 Duke St., Saint John, NB E2L 1M9",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -442,8 +464,8 @@
 "address": "24 Coburg st, Saint John, NB E2L 3J5",
 "town": "Saint John",
 "types": [
-"markets",
 "food",
+"markets",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/wok-in-asian-cuisine-uptown-uptown-sparkles-special/",
@@ -472,8 +494,8 @@
 "address": "89 Canterbury St, Saint John, NB E2L 2C7",
 "town": "Saint John",
 "types": [
-"markets",
 "arts",
+"markets",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/winter-solstice-at-fever-dream-tattoo/",
@@ -532,6 +554,7 @@
 "address": "53 King Street, Saint John, NB E2L 1G5",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -557,16 +580,16 @@
 "date": "2026-12-04",
 "time": "16:00",
 "title": "The Mars Hotel Cocktail Lounge Uptown Sparkles",
-"venue": "",
-"address": "",
-"town": "",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB",
+"town": "Saint John",
 "types": [
 "nightlife",
 "markets",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/the-mars-hotel-cocktail-lounge-uptown-sparkles/",
-"source": "Uptown Saint John",
+"source": "Uptown Saint John + The Mars Hotel",
 "multi": false
 },
 {
@@ -577,6 +600,7 @@
 "address": "12 Landing Court, Quispamsis, NB",
 "town": "Quispamsis",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
@@ -606,6 +630,7 @@
 "address": "39 King Street, Saint John, NB E2L 4W3",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -636,10 +661,25 @@
 "address": "39 King Street, Saint John, NB E2L 4W3",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/cricket-cove-at-uptown-sparkles/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "17:00",
+"title": "East Coast Mystic Tarot Reading",
+"venue": "96 Princess st",
+"address": "96 Princess st, Saint John, NB E2L 1K7",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://uptownsj.com/event/east-coast-mystic-tarot-reading/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -651,6 +691,7 @@
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -706,13 +747,27 @@
 {
 "date": "2026-12-04",
 "time": "17:00",
+"title": "Oddities Pop Up",
+"venue": "96 Princess st",
+"address": "96 Princess st, Saint John, NB E2L 1K7",
+"town": "Saint John",
+"types": [
+"markets"
+],
+"url": "https://uptownsj.com/event/oddities-pop-up/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "17:00",
 "title": "Rebecca Aldernet Art Studio at Uptown Sparkles",
 "venue": "RA Studio",
 "address": "87 Canterbury Street, Saint John, NB E2L 2C7",
 "town": "Saint John",
 "types": [
-"markets",
 "arts",
+"markets",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/rebecca-aldernet-art-studio-at-uptown-sparkles/",
@@ -727,11 +782,25 @@
 "address": "20 Peel Plaza, Saint John, NB E2L 3G6",
 "town": "Saint John",
 "types": [
-"markets",
 "arts",
+"markets",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/saint-john-arts-centre-warming-spot-at-uptown-sparkles/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "17:00",
+"title": "Simmer Pot Drop In",
+"venue": "96 Princess st",
+"address": "96 Princess st, Saint John, NB E2L 1K7",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://uptownsj.com/event/simmer-pot-drop-in/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -743,12 +812,28 @@
 "address": "115 Charlotte Street, Saint John, NB E2L 2J2",
 "town": "Saint John",
 "types": [
-"markets",
 "community",
+"markets",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/trinity-church-uptown-sparkles/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "17:00",
+"title": "Uptown Sparkles - Stone Church",
+"venue": "Stone Church",
+"address": "87 Carleton St, Saint John, NB E2L 2Z2",
+"town": "Saint John",
+"types": [
+"community",
+"markets",
+"holiday"
+],
+"url": "https://uptownsj.com/event/uptown-sparkles-stone-church/",
+"source": "Uptown Saint John + Stone Church + City of Saint John",
 "multi": false
 },
 {
@@ -775,6 +860,7 @@
 "address": "Saint John, NB",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
 "holiday"
 ],
@@ -790,7 +876,7 @@
 "address": "25 Charlotte St, Saint John, NB E2L 2H3",
 "town": "Saint John",
 "types": [
-"community"
+"family"
 ],
 "url": "https://uptownsj.com/event/warm-up-at-heroes-beacon-with-games-and-an-amazing-selfie-spot/",
 "source": "Uptown Saint John",
@@ -828,11 +914,27 @@
 {
 "date": "2026-12-04",
 "time": "18:30",
+"title": "Game Night",
+"venue": "Chroma NB",
+"address": "200 Carmarthen Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"family",
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/game-night-tickets-2004289759625",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "18:30",
 "title": "Hampton's Winter Wonderland",
 "venue": "Town of Hampton",
 "address": "Hampton, NB",
 "town": "Hampton",
 "types": [
+"family",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/hamptons-winter-wonderland",
@@ -855,6 +957,20 @@
 },
 {
 "date": "2026-12-04",
+"time": "18:30",
+"title": "Ship Happens! (sold out)",
+"venue": "Water Street Dinner Theatre",
+"address": "110 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2003244475151",
+"source": "Water Street Dinner Theatre (Eventbrite page)",
+"multi": false
+},
+{
+"date": "2026-12-04",
 "time": "19:00",
 "title": "Holly Jolly Jazz with Mike Biggar & Band",
 "venue": "Trinity Galleries",
@@ -870,7 +986,7 @@
 {
 "date": "2026-12-04",
 "time": "19:00",
-"title": "Saint John Sea Dogs vs. Halifax Moosheads",
+"title": "Saint John Sea Dogs vs. Halifax Mooseheads",
 "venue": "TD Station",
 "address": "99 Station Street, Saint John, NB E2L 4X4",
 "town": "Saint John",
@@ -878,7 +994,7 @@
 "sports"
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-halifax-moosheads",
-"source": "Discover Saint John",
+"source": "Discover Saint John + Saint John Sea Dogs",
 "multi": false
 },
 {
@@ -917,6 +1033,7 @@
 "address": "625 Main Street, Hampton, NB",
 "town": "Hampton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
@@ -945,9 +1062,9 @@
 "address": "62 Water Street, Saint John, NB E2L 5G1",
 "town": "Saint John",
 "types": [
+"community",
 "markets",
-"arts",
-"holiday"
+"arts"
 ],
 "url": "https://uptownsj.com/event/the-sewists-uptown-sparkles-embroidery-pop-in/",
 "source": "Uptown Saint John",
@@ -961,7 +1078,7 @@
 "address": "87 Canterbury Street, Saint John, NB",
 "town": "Saint John",
 "types": [
-"community"
+"arts"
 ],
 "url": "https://uptownsj.com/event/warm-up-at-glass-roots/",
 "source": "Uptown Saint John",
@@ -990,8 +1107,8 @@
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
 "town": "Saint John",
 "types": [
-"family",
 "food",
+"family",
 "holiday"
 ],
 "url": "https://uptownsj.com/event/saint-john-harbourfront-hotel-third-annual-breakfast-with-santa/",
@@ -1006,6 +1123,7 @@
 "address": "Saint John, NB",
 "town": "Saint John",
 "types": [
+"community",
 "family",
 "holiday"
 ],
@@ -1021,8 +1139,8 @@
 "address": "1 Market Square, Saint John, NB",
 "town": "Saint John",
 "types": [
-"sports",
-"community"
+"community",
+"sports"
 ],
 "url": "https://www.discoversaintjohn.com/event/fort-la-tour-parkrun-post-run-meet",
 "source": "Discover Saint John",
@@ -1036,6 +1154,7 @@
 "address": "Hampton, NB",
 "town": "Hampton",
 "types": [
+"family",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/hamptons-winter-wonderland",
@@ -1073,12 +1192,29 @@
 },
 {
 "date": "2026-12-05",
+"time": "10:00",
+"title": "Winter Wonderland Games, Music, and Crafts!",
+"venue": "Hampton Community Library",
+"address": "1075 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"family",
+"music",
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/winter-wonderland-games-music-and-crafts",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "11:00",
 "title": "Ornament Mandala Art Workshop",
 "venue": "La Belle Cabane",
 "address": "1013 Route 845, Kingston, NB",
 "town": "Kingston",
 "types": [
+"community",
 "arts",
 "holiday"
 ],
@@ -1186,7 +1322,7 @@
 "sports"
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-baie-comeau-drakkar-1",
-"source": "Discover Saint John",
+"source": "Discover Saint John + Saint John Sea Dogs",
 "multi": false
 },
 {
@@ -1197,6 +1333,7 @@
 "address": "12 Landing Court, Quispamsis, NB",
 "town": "Quispamsis",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
@@ -1211,6 +1348,7 @@
 "address": "67 Ragged Point Road, Saint John, NB",
 "town": "Saint John",
 "types": [
+"music",
 "family",
 "holiday"
 ],
@@ -1226,25 +1364,10 @@
 "address": "2 Charlotte Street, Saint John, NB E2L 2J7",
 "town": "Saint John",
 "types": [
+"music",
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2026-12-05/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "17:00",
-"title": "Uptown Sparkles - Stone Church",
-"venue": "Stone Church",
-"address": "87 Carleton St, Saint John, NB E2L 2Z2",
-"town": "Saint John",
-"types": [
-"markets",
-"community",
-"holiday"
-],
-"url": "https://uptownsj.com/event/uptown-sparkles-stone-church/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -1256,10 +1379,25 @@
 "address": "Intersection of Nerepis Road and Mullen Lane, Grand Bay-Westfield, NB",
 "town": "Grand Bay-Westfield",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/grand-bay-westfield-mayors-tree-lighting-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "18:30",
+"title": "Ship Happens! (sold out)",
+"venue": "Water Street Dinner Theatre",
+"address": "110 Water Street, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601743616",
+"source": "Water Street Dinner Theatre (Eventbrite page)",
 "multi": false
 },
 {
@@ -1298,11 +1436,27 @@
 "address": "625 Main Street, Hampton, NB",
 "town": "Hampton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-05",
+"time": "",
+"title": "St Nicholas Eve",
+"venue": "Anglican Church of the Resurrection",
+"address": "20 MacDonald Avenue, Grand Bay-Westfield, NB",
+"town": "Grand Bay-Westfield",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/st-nicholas-eve-tickets-2005591585421",
+"source": "Eventbrite",
+"multi": false
 },
 {
 "date": "2026-12-06",
@@ -1312,6 +1466,7 @@
 "address": "Saint John, NB",
 "town": "Saint John",
 "types": [
+"community",
 "family",
 "holiday"
 ],
@@ -1327,6 +1482,7 @@
 "address": "1 Market Square, Saint John, NB",
 "town": "Saint John",
 "types": [
+"community",
 "arts"
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-writes-0",
@@ -1387,8 +1543,8 @@
 "address": "67 ragged point road, Saint John, NB",
 "town": "Saint John",
 "types": [
-"family",
-"arts"
+"arts",
+"family"
 ],
 "url": "https://www.eventbrite.com/e/mvmt-dancing-candy-canes-tickets-2003475283505",
 "source": "Eventbrite",
@@ -1445,6 +1601,7 @@
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
 "town": "Saint John",
 "types": [
+"family",
 "theatre",
 "markets"
 ],
@@ -1497,12 +1654,28 @@
 },
 {
 "date": "2026-12-06",
+"time": "15:00",
+"title": "KidSing Senior Holiday Showcase 2026",
+"venue": "Kennebecasis Valley High School",
+"address": "398 Hampton Road, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/kidsing-senior-holiday-showcase-2026-tickets-2004096359159",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-06",
 "time": "16:30",
 "title": "Holiday Dreamland Light Display",
 "venue": "Quispamsis Arts & Culture Park",
 "address": "12 Landing Court, Quispamsis, NB",
 "town": "Quispamsis",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
@@ -1517,6 +1690,7 @@
 "address": "2 Charlotte Street, Saint John, NB E2L 2J7",
 "town": "Saint John",
 "types": [
+"music",
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2026-12-06/",
@@ -1531,6 +1705,7 @@
 "address": "625 Main Street, Hampton, NB",
 "town": "Hampton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
