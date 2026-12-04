@@ -536,6 +536,21 @@
 },
 {
 "date": "2026-12-05",
+"time": "12:00",
+"title": "Holiday Tea / Goûter des Fêtes",
+"venue": "Thomas Williams House (Resurgo Place)",
+"address": "20 Mountain Rd, Moncton, NB",
+"town": "Moncton",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1141824988378742/",
+"source": "Resurgo Place (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "13:00",
 "title": "Artist Talk with Stephen Brander: Rigmarole",
 "venue": "Bright & Brine Fine Art Gallery",
@@ -807,6 +822,20 @@
 {
 "date": "2026-12-06",
 "time": "12:00",
+"title": "Digimon BT27: Ignition of X Pre-Release (The Comic Hunter Moncton)",
+"venue": "The Comic Hunter",
+"address": "321 St. George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/28949231214748045/",
+"source": "The Comic Hunter Moncton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "12:00",
 "title": "Pawtraits & Santa Claus",
 "venue": "Happy Craft Brewing",
 "address": "800 Main Street, Moncton, NB",
@@ -833,6 +862,20 @@
 ],
 "url": "https://riverviewartscentre.ca/upcoming-events/",
 "source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "14:00",
+"title": "De Bach à….From Bach to….",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Acadie Ave, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1446013367140636/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -906,6 +949,20 @@
 ],
 "url": "https://k945.ca/event/club-extenso-holiday-production-the-grinch/",
 "source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "18:00",
+"title": "CJSE Radio Bingo at Xeroz",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St. George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/4460168777535068/",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
