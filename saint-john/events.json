@@ -771,6 +771,22 @@
 {
 "date": "2026-12-04",
 "time": "22:00",
+"title": "DJ Santa at The Country Club (Uptown Sparkles)",
+"venue": "The Country Club on the Boardwalk",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife",
+"family",
+"markets"
+],
+"url": "https://www.instagram.com/p/DgiRUZuIR2I/",
+"source": "The Country Club (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "22:00",
 "title": "SUBCONSCIOUS DIVISION PRESENTS: RUSSENDAAL - TECHNO RAVE NIGHT",
 "venue": "Callie’s Pub",
 "address": "2 Princess St, Saint John, NB E2L 5Y1",
