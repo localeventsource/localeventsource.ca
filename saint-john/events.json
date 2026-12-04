@@ -65,21 +65,6 @@
 {
 "date": "2026-12-04",
 "time": "10:00",
-"title": "Emporia Uptown Sparkles",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://uptownsj.com/event/emporia-uptown-sparkles/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "10:00",
 "title": "Sparkles at Hats On The Square",
 "venue": "Market Square",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
@@ -1039,21 +1024,6 @@
 },
 {
 "date": "2026-12-05",
-"time": "10:00",
-"title": "Winter Wonderland Games, Music, and Crafts!",
-"venue": "Hampton Community Library",
-"address": "1075 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/winter-wonderland-games-music-and-crafts",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-05",
 "time": "11:00",
 "title": "Christmas Open Studio (Art of Sheila Howell)",
 "venue": "228 Germain St",
@@ -1274,20 +1244,6 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2026-12-05/",
 "source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "18:00",
-"title": "Grand Bay-Westfield Mayor's Tree Lighting",
-"venue": "Unity Park",
-"address": "Intersection of Nerepis Road and Mullen Lane, Grand Bay-Westfield, NB",
-"town": "Grand Bay-Westfield",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/grand-bay-westfield-mayors-tree-lighting-0",
-"source": "Discover Saint John",
 "multi": false
 },
 {
@@ -1837,6 +1793,20 @@
 {
 "date": "2026-12-07",
 "time": "18:30",
+"title": "Hampton French Club",
+"venue": "Visitor Information Centre",
+"address": "657 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"community"
+],
+"url": "https://hampton.ca/event/hampton-french-club/2026-12-07/",
+"source": "Town of Hampton",
+"multi": false
+},
+{
+"date": "2026-12-07",
+"time": "18:30",
 "title": "The Biblio Cup Book Club",
 "venue": "The Write Cup Bookstore Cafe",
 "address": "1 Market Square, Saint John, NB",
@@ -1875,6 +1845,21 @@
 ],
 "url": "https://uptownsj.com/event/holiday-celebration-with-symphony-nb/",
 "source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-07",
+"time": "19:30",
+"title": "Holiday Celebration with Symphony New Brunswick's Pocket Orchestra",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.showpass.com/holiday-celebration-symphony-new-brunswick/",
+"source": "Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -1936,16 +1921,31 @@
 },
 {
 "date": "2026-12-08",
-"time": "17:30",
-"title": "100 Women Who Care of Greater Saint John - December 8th, 2026 Meeting",
-"venue": "Delta by Marriott Hotel",
-"address": "39 King Street, Saint John, NB",
+"time": "",
+"title": "An Animal's Christmas",
+"venue": "Portland United Church Saint John",
+"address": "50 Newport Cres, Saint John, NB E2K 1Y5, Saint John, NB",
 "town": "Saint John",
 "types": [
-"community"
+"holiday"
 ],
-"url": "https://www.eventbrite.ca/e/100-women-who-care-of-greater-saint-john-december-8th-2026-meeting-registration-2005288732580",
-"source": "Eventbrite",
+"url": "https://allevents.in/saint-john/an-animals-christmas/200030981865848",
+"source": "Portland United Church (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-08",
+"time": "",
+"title": "DEC 8TH - Lino and Lattes: Christmas Cards at The Write Cup Café",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/dec-8th-lino-and-lattes-christmas-cards-at-the-write-cup-café/100002005202989119",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -1961,6 +1961,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-08",
+"time": "",
+"title": "Future Engage Seniors Community Program (2026)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
 },
 {
 "date": "2026-12-08",
@@ -2023,24 +2037,10 @@
 },
 {
 "date": "2026-12-09",
-"time": "13:00",
-"title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
-"venue": "Saint John",
-"address": "Virtual Via Zoom, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/reclaim-your-calm-a-working-moms-guide-to-self-care-saint-john-tickets-2002896986804",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-09",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -2150,6 +2150,20 @@
 {
 "date": "2026-12-09",
 "time": "",
+"title": "Debra Amirault Camelin discusses An Acadian Odyssey",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Unit 132, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://allevents.in/saint-john/debra-amirault-camelin-discusses-an-acadian-odyssey/200031170769509",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
 "address": "625 Main Street, Hampton, NB",
@@ -2195,7 +2209,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -2362,6 +2376,34 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-10",
+"time": "",
+"title": "Fibre Fest 2026 (Fibre-Related Arts Gathering)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"arts"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/fibre-fest-2026-fibre-related-arts-gathering/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "",
+"title": "Fundy Sea Shanty Night for December",
+"venue": "O'Leary's Pub",
+"address": "46 Princess St, Saint John, NB E2L 1K2, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://allevents.in/saint-john/fundy-sea-shanty-night-for-december/200031200178116",
+"source": "O'Leary's Pub (Facebook, via AllEvents)",
+"multi": false
 },
 {
 "date": "2026-12-11",
@@ -2538,6 +2580,20 @@
 {
 "date": "2026-12-12",
 "time": "09:00",
+"title": "An Introduction to Winter Birding and the Christmas Bird Count with Hank Scarth",
+"venue": "Rockwood Park Interpretation Centre",
+"address": "10 Fisher Lakes Dr, Saint John, NB E2K 5S6",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://saintjohnnaturalistsclub.org/event/winter-birding-workshop/",
+"source": "Saint John Naturalists Club",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
 "title": "The Gingerbread Trail",
 "venue": "Uptown Saint John",
 "address": "Saint John, NB",
@@ -2549,6 +2605,21 @@
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-12",
+"time": "10:00",
+"title": "Christmas Watercolor Card Workshop at St. Paul's",
+"venue": "4 Church Ave",
+"address": "4 Church Avenue, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/christmas-watercolor-card-workshop-at-st-pauls-tickets-2004832477910",
+"source": "Eventbrite",
+"multi": false
 },
 {
 "date": "2026-12-12",
@@ -2670,6 +2741,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "13:30",
+"title": "Alison Dawn Voice & Music Riverview Junior Student Recital",
+"venue": "St. John's United Church",
+"address": "75 Alma Street, Moncton, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/alison-dawn-voice-music-riverview-junior-student-recital-tickets-2005914284623",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "14:00",
 "title": "CATAPULT Arts Accelerator Launch Day!",
 "venue": "Saint John Arts Centre",
@@ -2695,6 +2780,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/nutcracker",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "15:00",
+"title": "Alison Dawn Voice & Music Intermediate & Senior Student Recital",
+"venue": "St. John's United Church",
+"address": "75 Alma Street, Moncton, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/alison-dawn-voice-music-intermediate-senior-student-recital-tickets-2005914347812",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2755,21 +2854,6 @@
 },
 {
 "date": "2026-12-12",
-"time": "21:00",
-"title": "Albert Coombes - Live Comedy at Roofhound Brewing Co",
-"venue": "Roof Hound Brewing Co.",
-"address": "573 Main Street, Kingston, NS",
-"town": "Kingston",
-"types": [
-"theatre",
-"food"
-],
-"url": "https://www.eventbrite.ca/e/albert-coombes-live-comedy-at-roofhound-brewing-co-tickets-2004555668967",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-12",
 "time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
@@ -2780,6 +2864,48 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "Musquash MPA 20th Anniversary Celebration",
+"venue": "Lorneville Community Centre",
+"address": "1141 Lorneville Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://allevents.in/saint-john/musquash-mpa-20th-anniversary-celebration/200031150483943",
+"source": "Lorneville Community Centre (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "Ringsmas 2026",
+"venue": "RKYC",
+"address": "1042 Millidge Avenue, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://allevents.in/saint-john/ringsmas-2026/200030895125700",
+"source": "Punch Lines Comedy Club (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "SLEIGHING FOR A GOOD CAUSE",
+"venue": "Callie's Pub",
+"address": "2 Princess Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://allevents.in/saint-john/sleighing-for-a-good-cause/200031134673013",
+"source": "Callie's Pub (Facebook, via AllEvents)",
 "multi": true
 },
 {
@@ -2809,6 +2935,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-writes-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "11:00",
+"title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 11am",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/alison-dawn-voice-music-junior-intermediate-recital-11am-tickets-2005913557448",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2844,6 +2984,20 @@
 {
 "date": "2026-12-13",
 "time": "13:00",
+"title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 1pm",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/alison-dawn-voice-music-junior-intermediate-recital-1pm-tickets-2005914002780",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "13:00",
 "title": "Bluegrass Group with Mike Wetmore and Friends",
 "venue": "Kingston Creek Cider",
 "address": "198 NB-850, Kingston, NB",
@@ -2853,6 +3007,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/bluegrass-group-mike-wetmore-and-friends",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
+"title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 2pm",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/alison-dawn-voice-music-junior-intermediate-recital-2pm-tickets-2005914030864",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2872,6 +3040,20 @@
 {
 "date": "2026-12-13",
 "time": "15:00",
+"title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 3pm",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/alison-dawn-voice-music-junior-intermediate-recital-3pm-tickets-2005914059951",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "15:00",
 "title": "Back In Time Big Band: Swinging Into Christmas",
 "venue": "Westfield United Church",
 "address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
@@ -2882,6 +3064,20 @@
 ],
 "url": "https://grandbaywestfield.ca/eventscalendar/back-in-time-big-band-presents-swinging-into-christmas/",
 "source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "16:00",
+"title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 4pm",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/alison-dawn-voice-music-junior-intermediate-recital-4pm-tickets-2005914114113",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2914,16 +3110,31 @@
 },
 {
 "date": "2026-12-13",
-"time": "17:00",
-"title": "Supper Club: A Festive Feast",
-"venue": "Mahogany Manor Bed & Breakfast",
-"address": "220 Germain Street, Saint John, NB",
+"time": "18:00",
+"title": "Alison Dawn Voice & Music- Senior Recital",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
 "town": "Saint John",
 "types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/alison-dawn-voice-music-senior-recital-tickets-2005914192347",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Back In Time Big Band Presents: Swinging Into Christmas",
+"venue": "Westfield United Church",
+"address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
+"town": "Grand Bay-Westfield",
+"types": [
+"music",
 "holiday"
 ],
-"url": "https://www.eventbrite.ca/e/supper-club-a-festive-feast-tickets-2005106943845",
-"source": "Eventbrite",
+"url": "https://grandbaywestfield.ca/eventscalendar/back-in-time-big-band-presents-swinging-into-christmas/",
+"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -3013,6 +3224,20 @@
 },
 {
 "date": "2026-12-14",
+"time": "19:00",
+"title": "Council Meeting",
+"venue": "Common Room",
+"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/council-meeting-3-2018-02-12/2026-12-14/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-14",
 "time": "19:30",
 "title": "The Debaters Live On Tour: 20th Anniversary Holiday Special",
 "venue": "Imperial Theatre",
@@ -3038,6 +3263,34 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-14",
+"time": "",
+"title": "Memory Café with Alzheimer Society of New Brunswick: December 14, 2026",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/memory-cafe-with-alzheimer-society-of-new-brunswick-december-14-2026/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "",
+"title": "Three Cheers For The Holidays",
+"venue": "Royal Canadian Lancaster Legion Branch 69",
+"address": "714 Wilson St. West, Saint John, NB",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://allevents.in/saint-john/three-cheers-for-the-holidays/200031146899032",
+"source": "Royal Canadian Legion Lancaster Branch 69 (Facebook, via AllEvents)",
+"multi": false
 },
 {
 "date": "2026-12-15",
@@ -3125,6 +3378,20 @@
 "multi": true
 },
 {
+"date": "2026-12-15",
+"time": "",
+"title": "Future Engage Seniors Community Program (2026)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
 "date": "2026-12-16",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -3174,7 +3441,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -3241,6 +3508,48 @@
 },
 {
 "date": "2026-12-16",
+"time": "19:00",
+"title": "12th Annual Mayor's Tree Lighting",
+"venue": "Rothesay Common",
+"address": "24 Gondola Point Road, Rothesay, NB E2E 5J7",
+"town": "Rothesay",
+"types": [
+"holiday"
+],
+"url": "https://www.rothesay.ca/event/12th-annual-mayors-tree-lighting/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "19:00",
+"title": "Heritage Preservation Review Board Meetings",
+"venue": "Common Room",
+"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
+"town": "Rothesay",
+"types": [
+"arts"
+],
+"url": "https://www.rothesay.ca/event/heritage-preservation-review-board-meetings-2-2-2/2026-12-16/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "19:30",
+"title": "Comedy Time at Five & Dime",
+"venue": "Five and Dime",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/comedy-time-at-five-dime/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-16",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -3301,7 +3610,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -3466,6 +3775,20 @@
 "multi": true
 },
 {
+"date": "2026-12-17",
+"time": "",
+"title": "Fibre Fest 2026 (Fibre-Related Arts Gathering)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"arts"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/fibre-fest-2026-fibre-related-arts-gathering/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
 "date": "2026-12-18",
 "time": "09:00",
 "title": "The Gingerbread Trail",
@@ -3497,15 +3820,15 @@
 {
 "date": "2026-12-18",
 "time": "13:00",
-"title": "Zev Bagel & Colin Thornton Author Signing",
+"title": "Zev Bagel & Colin Thornton author signing",
 "venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
+"address": "85 North Market Whrf, Saint John, NB E2L, Saint John, NB",
 "town": "Saint John",
 "types": [
 "arts"
 ],
-"url": "https://www.discoversaintjohn.com/event/zev-bagel-colin-thornton-author-signing",
-"source": "Discover Saint John",
+"url": "https://allevents.in/saint-john/zev-bagel-and-colin-thornton-author-signing/200030913443644",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents) + Discover Saint John",
 "multi": false
 },
 {
@@ -3568,6 +3891,21 @@
 {
 "date": "2026-12-18",
 "time": "19:00",
+"title": "Christmas Jam Open Mic at the Kennebecasis Legion",
+"venue": "Royal Canadian Legion Kennebecasis Branch 58",
+"address": "8 River Road, Rothesay, NB E2E 2C4",
+"town": "Rothesay",
+"types": [
+"nightlife",
+"holiday"
+],
+"url": "https://www.rothesay.ca/event/christmas-jam-open-mic-at-the-kennebecasis-legion/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
 "title": "Christmas with Andrea Paddock & Band",
 "venue": "Trinity Galleries",
 "address": "128 Germain St., Saint John, NB E2L 2E7",
@@ -3597,6 +3935,20 @@
 {
 "date": "2026-12-18",
 "time": "19:30",
+"title": "Does She Know It's Christmas?",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://www.showpass.com/does-she-know-its-christmas-26-12-18-19-2525/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:30",
 "title": "Does She Know It's Christmas? (holiday drag musical)",
 "venue": "BMO Studio Theatre",
 "address": "112 Princess St, Saint John, NB",
@@ -3621,7 +3973,7 @@
 "nightlife"
 ],
 "url": "https://www.eventbrite.ca/e/detty-december-tickets-2005318524689",
-"source": "Eventbrite",
+"source": "Eventbrite + Crave Lounge & Bar (Facebook, via AllEvents)",
 "multi": true
 },
 {
@@ -3770,6 +4122,20 @@
 },
 {
 "date": "2026-12-19",
+"time": "14:00",
+"title": "Does She Know It's Christmas?",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://www.showpass.com/does-she-know-its-christmas-26-12-19-14-8603/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "15:00",
 "title": "Winter Mittens Sewing Sewcial",
 "venue": "The Sewist",
@@ -3870,6 +4236,20 @@
 },
 {
 "date": "2026-12-19",
+"time": "19:30",
+"title": "Does She Know It's Christmas?",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://www.showpass.com/does-she-know-its-christmas-26-12-19-19-5692/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "20:30",
 "title": "Candlelight: Christmas Carols on Strings",
 "venue": "Trinity Anglican Church",
@@ -3886,6 +4266,21 @@
 {
 "date": "2026-12-19",
 "time": "",
+"title": "Cookies with Santa - Martinon Community Centre Free Children's Event",
+"venue": "Martinon Community Centre",
+"address": "3224 Chemin Westfield, Saint John, NB E2M 6V1, Saint John, NB",
+"town": "Saint John",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/cookies-with-santa-martinon-community-centre-free-childrens-event/200031165260311",
+"source": "Martinon Community Centre (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
 "address": "625 Main Street, Hampton, NB",
@@ -3896,6 +4291,36 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-19",
+"time": "",
+"title": "JK Rankin author signing event",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Unit 132, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://allevents.in/saint-john/jk-rankin-author-signing-event/200030895134632",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "",
+"title": "Westfield United Church presents Cool Chicks & Ugly Doclings Christmas Concert 2026",
+"venue": "Westfield United Church",
+"address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
+"town": "Grand Bay-Westfield",
+"types": [
+"music",
+"community",
+"holiday"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/westfield-united-church-presents-cool-chicks-ugly-doclings-christmas-concert-2026/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
 },
 {
 "date": "2026-12-20",
@@ -3983,6 +4408,21 @@
 ],
 "url": "https://uptownsj.com/event/imperial-holiday-sing-along-4/",
 "source": "Uptown Saint John + Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"title": "Catherine Kennedy and friends Christmas Concert",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/catherine-kennedy-and-friends-christmas-concert-tickets-2004011438158",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4088,6 +4528,20 @@
 {
 "date": "2026-12-21",
 "time": "",
+"title": "Caregiver Support Network December 21, 2026",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/caregiver-support-network-december-21-2026/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-21",
+"time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
 "address": "625 Main Street, Hampton, NB",
@@ -4158,6 +4612,20 @@
 },
 {
 "date": "2026-12-22",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2026-12-22/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-22",
 "time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
@@ -4169,6 +4637,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-22",
+"time": "",
+"title": "Future Engage Seniors Community Program (2026)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
 },
 {
 "date": "2026-12-23",
@@ -4204,7 +4686,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -4317,7 +4799,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -4396,6 +4878,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-24",
+"time": "",
+"title": "Fibre Fest 2026 (Fibre-Related Arts Gathering)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"arts"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/fibre-fest-2026-fibre-related-arts-gathering/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
 },
 {
 "date": "2026-12-25",
@@ -4695,6 +5191,20 @@
 },
 {
 "date": "2026-12-29",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2026-12-29/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-29",
 "time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
@@ -4706,6 +5216,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-29",
+"time": "",
+"title": "Future Engage Seniors Community Program (2026)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
 },
 {
 "date": "2026-12-30",
@@ -4726,7 +5250,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -4838,7 +5362,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -5102,6 +5626,20 @@
 "multi": false
 },
 {
+"date": "2027-01-04",
+"time": "17:30",
+"title": "Planning Advisory Committee Meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/planning-advisory-committee-meeting-3-2/2027-01-04/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
 "date": "2027-01-05",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -5113,6 +5651,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-01-05/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -5131,24 +5683,10 @@
 },
 {
 "date": "2027-01-06",
-"time": "12:00",
-"title": "Aligning Passion with Profession: Your Soul's Journey - Saint John",
-"venue": "Saint John, New Brunswick, Canada",
-"address": "Virtual via Zoom, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/aligning-passion-with-profession-your-souls-journey-saint-john-tickets-2002469690750",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-06",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -5173,6 +5711,20 @@
 },
 {
 "date": "2027-01-06",
+"time": "19:00",
+"title": "Nature Book Circle (Members Only)",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "Market Square, Saint John, NB E2L 1A1",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://saintjohnnaturalistsclub.org/event/nature-book-circle-2/",
+"source": "Saint John Naturalists Club",
+"multi": false
+},
+{
+"date": "2027-01-06",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -5190,7 +5742,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -5328,20 +5880,6 @@
 "multi": false
 },
 {
-"date": "2027-01-09",
-"time": "20:00",
-"title": "Next Stop Comedy at Chopshaven! - Saint John, NB",
-"venue": "Chopshaven",
-"address": "535 Westmorland Rd, Saint John, NB",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-chopshaven-saint-john-nb-tickets-2004166307376",
-"source": "Eventbrite",
-"multi": false
-},
-{
 "date": "2027-01-10",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -5367,6 +5905,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-11",
+"time": "19:00",
+"title": "Council Meeting",
+"venue": "Common Room",
+"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/council-meeting-3-2018-02-12/2027-01-11/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -5408,7 +5960,21 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-12/",
-"source": "Uptown Saint John + Discover Saint John",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-01-12/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -5444,7 +6010,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -5478,7 +6044,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-13/",
-"source": "Uptown Saint John + Discover Saint John",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
 "multi": false
 },
 {
@@ -5500,7 +6066,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -5534,7 +6100,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-14/",
-"source": "Uptown Saint John + Discover Saint John",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
 "multi": false
 },
 {
@@ -5634,7 +6200,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-15/",
-"source": "Uptown Saint John + Discover Saint John",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
 "multi": false
 },
 {
@@ -5751,20 +6317,6 @@
 },
 {
 "date": "2027-01-17",
-"time": "12:00",
-"title": "RETURN TO HER - Saint John",
-"venue": "Saint John",
-"address": "Virtual Via Zoom, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/return-to-her-saint-john-tickets-2002894091143",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-17",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
 "venue": "R-Bar",
@@ -5821,6 +6373,20 @@
 },
 {
 "date": "2027-01-19",
+"time": "10:00",
+"title": "Age Friendly Advisory Committee",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/age-friendly-advisory-committee-2-2/2027-01-19/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-01-19",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -5831,6 +6397,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "18:30",
+"title": "Parks and Recreation Committee meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/parks-and-recreation-committee-meeting-2-2/2027-01-19/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-01-19/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -5852,7 +6446,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -5877,6 +6471,34 @@
 },
 {
 "date": "2027-01-20",
+"time": "17:30",
+"title": "Works and Utilities Committee Meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/works-and-utilities-committee-meeting-2-2/2027-01-20/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "19:00",
+"title": "Heritage Preservation Review Board Meetings",
+"venue": "Common Room",
+"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
+"town": "Rothesay",
+"types": [
+"arts"
+],
+"url": "https://www.rothesay.ca/event/heritage-preservation-review-board-meetings-2-2-2/2027-01-20/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-01-20",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -5894,7 +6516,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -5929,6 +6551,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/banff-centre-mountain-film-festival-world-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "19:00",
+"title": "January Meeting: To be announced",
+"venue": "Annex",
+"address": "NB Museum Research and Collections Center, 228 Lancaster Ave, Saint John, NB E2M 2K8",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://saintjohnnaturalistsclub.org/event/january-2026/",
+"source": "Saint John Naturalists Club",
 "multi": false
 },
 {
@@ -6200,6 +6836,20 @@
 "multi": false
 },
 {
+"date": "2027-01-26",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-01-26/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
 "date": "2027-01-27",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -6218,7 +6868,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -6288,7 +6938,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -6525,6 +7175,20 @@
 },
 {
 "date": "2027-02-01",
+"time": "17:30",
+"title": "Planning Advisory Committee Meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/planning-advisory-committee-meeting-3-2/2027-02-01/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-02-01",
 "time": "",
 "title": "Happy Hour @ Britt’s",
 "venue": "",
@@ -6552,6 +7216,20 @@
 "multi": false
 },
 {
+"date": "2027-02-02",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-02-02/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
 "date": "2027-02-03",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -6570,7 +7248,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -6595,6 +7273,20 @@
 },
 {
 "date": "2027-02-03",
+"time": "19:00",
+"title": "Nature Book Circle (Members Only)",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "Market Square, Saint John, NB E2L 1A1",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://saintjohnnaturalistsclub.org/event/nature-book-circle-members-only-2/",
+"source": "Saint John Naturalists Club",
+"multi": false
+},
+{
+"date": "2027-02-03",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -6612,7 +7304,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -6633,6 +7325,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/we-were-here-27-02-04-19-8547/",
+"source": "Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -6750,6 +7456,20 @@
 "multi": false
 },
 {
+"date": "2027-02-05",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/we-were-here-27-02-05-19-3486/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
 "date": "2027-02-06",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -6775,6 +7495,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-02-06/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/we-were-here-27-02-06-19-8110/",
+"source": "Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -6834,6 +7568,20 @@
 "multi": false
 },
 {
+"date": "2027-02-08",
+"time": "19:00",
+"title": "Council Meeting",
+"venue": "Common Room",
+"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/council-meeting-3-2018-02-12/2027-02-08/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
 "date": "2027-02-09",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -6850,6 +7598,20 @@
 {
 "date": "2027-02-09",
 "time": "19:30",
+"title": "National Theatre Live: Hay Fever",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/national-theatre-live-hay-fever/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "19:30",
 "title": "National Theatre Live: Hay Fever (screening)",
 "venue": "BMO Studio Theatre",
 "address": "112 Princess St, Saint John, NB",
@@ -6859,6 +7621,20 @@
 ],
 "url": "https://www.showpass.com/national-theatre-live-hay-fever/",
 "source": "Showpass (Saint John Theatre Company)",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-02-09/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -6880,7 +7656,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -6922,7 +7698,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -6948,6 +7724,21 @@
 {
 "date": "2027-02-11",
 "time": "19:30",
+"title": "BMO Studio Mid-Winter Jazz Fest ticket package",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"music",
+"arts"
+],
+"url": "https://www.showpass.com/bmo-studio-mid-winter-jazz-fest/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": true
+},
+{
+"date": "2027-02-11",
+"time": "19:30",
 "title": "Classic Albums Live: The Cars",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -6957,6 +7748,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/classic-albums-live-cars",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "19:30",
+"title": "Dee Hernandez: Ella Fitzgerald Tribute",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.showpass.com/dee-hernandez-ella/",
+"source": "Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -7091,6 +7896,20 @@
 {
 "date": "2027-02-12",
 "time": "19:30",
+"title": "Karine",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/karine/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "19:30",
 "title": "Mid-Winter Jazz Fest: Karine",
 "venue": "BMO Studio Theatre",
 "address": "112 Princess St, Saint John, NB",
@@ -7145,6 +7964,20 @@
 "multi": false
 },
 {
+"date": "2027-02-13",
+"time": "19:30",
+"title": "Mike Biggar Jazz & Blues Revue",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.showpass.com/mike-biggar-jazz-blues-revue/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
 "date": "2027-02-14",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -7188,6 +8021,20 @@
 },
 {
 "date": "2027-02-16",
+"time": "10:00",
+"title": "Age Friendly Advisory Committee",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/age-friendly-advisory-committee-2-2/2027-02-16/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-02-16",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -7202,6 +8049,20 @@
 },
 {
 "date": "2027-02-16",
+"time": "18:30",
+"title": "Parks and Recreation Committee meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/parks-and-recreation-committee-meeting-2-2/2027-02-16/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-02-16",
 "time": "19:00",
 "title": "TIFF: You Had to Be There",
 "venue": "Imperial Theatre",
@@ -7212,6 +8073,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/tiff-you-had-be-there",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-02-16/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -7247,7 +8122,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -7272,6 +8147,34 @@
 },
 {
 "date": "2027-02-17",
+"time": "17:30",
+"title": "Works and Utilities Committee Meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/works-and-utilities-committee-meeting-2-2/2027-02-17/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-02-17",
+"time": "19:00",
+"title": "Heritage Preservation Review Board Meetings",
+"venue": "Common Room",
+"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
+"town": "Rothesay",
+"types": [
+"arts"
+],
+"url": "https://www.rothesay.ca/event/heritage-preservation-review-board-meetings-2-2-2/2027-02-17/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-02-17",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -7289,7 +8192,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -7310,6 +8213,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "19:00",
+"title": "February Meeting: To be announced",
+"venue": "Annex",
+"address": "NB Museum Research and Collections Center, 228 Lancaster Ave, Saint John, NB E2M 2K8",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://saintjohnnaturalistsclub.org/event/february-2026/",
+"source": "Saint John Naturalists Club",
 "multi": false
 },
 {
@@ -7483,20 +8400,6 @@
 "multi": false
 },
 {
-"date": "2027-02-20",
-"time": "",
-"title": "KV Sip & Savour",
-"venue": "KV Legion Branch 58",
-"address": "8 River Road, Rothesay, NB",
-"town": "Rothesay",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/kv-sip-savour-tickets-1992641607689",
-"source": "Eventbrite",
-"multi": false
-},
-{
 "date": "2027-02-21",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -7569,6 +8472,20 @@
 {
 "date": "2027-02-23",
 "time": "19:30",
+"title": "Lady Day at Emerson's Bar and Grill",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-23-19-1074/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-23",
+"time": "19:30",
 "title": "Lady Day at Emerson's Bar and Grill (Atlantic Repertory Company)",
 "venue": "BMO Studio Theatre",
 "address": "112 Princess St, Saint John, NB",
@@ -7579,6 +8496,20 @@
 "url": "https://www.showpass.com/lady-day-at-emersons-bar-and-grill/",
 "source": "Showpass (Saint John Theatre Company)",
 "multi": true
+},
+{
+"date": "2027-02-23",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-02-23/",
+"source": "Town of Rothesay",
+"multi": false
 },
 {
 "date": "2027-02-24",
@@ -7599,7 +8530,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -7638,6 +8569,20 @@
 },
 {
 "date": "2027-02-24",
+"time": "19:30",
+"title": "Lady Day at Emerson's Bar and Grill",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-24-19-7780/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-24",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -7655,7 +8600,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -7676,6 +8621,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-25",
+"time": "19:30",
+"title": "Lady Day at Emerson's Bar and Grill",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-25-19-3099/",
+"source": "Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -7780,6 +8739,20 @@
 },
 {
 "date": "2027-02-26",
+"time": "19:30",
+"title": "Lady Day at Emerson's Bar and Grill",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-26-19-5435/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-26",
 "time": "",
 "title": "Happy Hour @ Britt’s",
 "venue": "",
@@ -7822,6 +8795,20 @@
 },
 {
 "date": "2027-02-27",
+"time": "14:00",
+"title": "Lady Day at Emerson's Bar and Grill",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-27-14-1540/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-27",
 "time": "16:00",
 "title": "Saint John Sea Dogs vs. Blainville-Boisbriand Armada",
 "venue": "TD Station",
@@ -7860,6 +8847,20 @@
 ],
 "url": "https://feverup.com/m/797141",
 "source": "Fever",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "19:30",
+"title": "Lady Day at Emerson's Bar and Grill",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-27-19-4808/",
+"source": "Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -7919,6 +8920,20 @@
 "multi": false
 },
 {
+"date": "2027-03-01",
+"time": "17:30",
+"title": "Planning Advisory Committee Meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/planning-advisory-committee-meeting-3-2/2027-03-01/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
 "date": "2027-03-02",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -7930,6 +8945,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-02",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-02/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -7951,7 +8980,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -8035,7 +9064,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -8134,14 +9163,14 @@
 "date": "2027-03-05",
 "time": "19:30",
 "title": "Alfie Zappacosta",
-"venue": "BMO Studio Theatre",
-"address": "112 Princess St, Saint John, NB",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
 "url": "https://www.showpass.com/alfie-zappacosta-7/",
-"source": "Showpass (Saint John Theatre Company)",
+"source": "Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -8244,6 +9273,20 @@
 },
 {
 "date": "2027-03-08",
+"time": "19:00",
+"title": "Council Meeting",
+"venue": "Common Room",
+"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/council-meeting-3-2018-02-12/2027-03-08/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-03-08",
 "time": "",
 "title": "Happy Hour @ Britt’s",
 "venue": "",
@@ -8273,6 +9316,20 @@
 {
 "date": "2027-03-09",
 "time": "19:30",
+"title": "National Theatre Live: The Motive and the Cue",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/the-motive-and-the-cue/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "19:30",
 "title": "National Theatre Live: The Motive and the Cue (screening)",
 "venue": "BMO Studio Theatre",
 "address": "112 Princess St, Saint John, NB",
@@ -8282,6 +9339,20 @@
 ],
 "url": "https://www.showpass.com/the-motive-and-the-cue/",
 "source": "Showpass (Saint John Theatre Company)",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-09/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -8317,7 +9388,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -8373,7 +9444,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -8591,7 +9662,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/montreals-derek-seguin-is-coming-to-laughs-at-the-lake-tickets-2003696724842",
-"source": "Eventbrite",
+"source": "Eventbrite + Punch Lines Comedy Club (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -8652,6 +9723,20 @@
 },
 {
 "date": "2027-03-16",
+"time": "10:00",
+"title": "Age Friendly Advisory Committee",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/age-friendly-advisory-committee-2-2/2027-03-16/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-03-16",
 "time": "17:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -8662,6 +9747,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "18:30",
+"title": "Parks and Recreation Committee meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/parks-and-recreation-committee-meeting-2-2/2027-03-16/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-16/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -8683,7 +9796,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -8704,6 +9817,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "17:30",
+"title": "Works and Utilities Committee Meeting",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/works-and-utilities-committee-meeting-2-2/2027-03-17/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "19:00",
+"title": "Heritage Preservation Review Board Meetings",
+"venue": "Common Room",
+"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
+"town": "Rothesay",
+"types": [
+"arts"
+],
+"url": "https://www.rothesay.ca/event/heritage-preservation-review-board-meetings-2-2-2/2027-03-17/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -8739,7 +9880,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -8864,6 +10005,21 @@
 },
 {
 "date": "2027-03-19",
+"time": "19:00",
+"title": "St. Malachy’s Memorial High School presents Grease The Musical Friday 7pm",
+"venue": "St. Malachy's Memorial High School",
+"address": "2-20 Leinster Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.eventbrite.ca/e/st-malachys-memorial-high-school-presents-grease-the-musical-friday-7pm-tickets-2004389028541",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-19",
 "time": "19:30",
 "title": "Campbell & Johnston with the Black Market Band",
 "venue": "Water Street Dinner Theatre",
@@ -8964,21 +10120,6 @@
 },
 {
 "date": "2027-03-20",
-"time": "19:00",
-"title": "St. Malachy’s Memorial High School presents Grease The Musical Saturday 7pm",
-"venue": "St. Malachy's Memorial High School",
-"address": "2-20 Leinster Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"music",
-"theatre"
-],
-"url": "https://www.eventbrite.ca/e/st-malachys-memorial-high-school-presents-grease-the-musical-saturday-7pm-tickets-2004389088721",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-20",
 "time": "19:30",
 "title": "Murder on the Orient Express",
 "venue": "",
@@ -9035,6 +10176,20 @@
 },
 {
 "date": "2027-03-23",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-23/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-03-23",
 "time": "",
 "title": "Happy Hour @ Britt’s",
 "venue": "",
@@ -9066,7 +10221,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -9105,10 +10260,24 @@
 },
 {
 "date": "2027-03-25",
+"time": "08:00",
+"title": "U-15 Rockfest Atlantic",
+"venue": "TSA Curling Club",
+"address": "49 Dufferin Avenue, Saint John, NB E2K 2T7",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://tsacurlingclub.com/event/u-15-rockfest-atlantic/",
+"source": "Thistle-St. Andrews Curling Club",
+"multi": true
+},
+{
+"date": "2027-03-25",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
@@ -9484,6 +10653,20 @@
 "multi": false
 },
 {
+"date": "2027-03-30",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-30/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
 "date": "2027-03-31",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -9530,7 +10713,7 @@
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
+"address": "60 Water Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "nightlife"
