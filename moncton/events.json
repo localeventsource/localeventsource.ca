@@ -434,6 +434,20 @@
 },
 {
 "date": "2026-12-05",
+"time": "09:00",
+"title": "Sackville Farmers Market",
+"venue": "Tantramar Veterans Memorial Civic Centre",
+"address": "182 Main Street, Sackville, NB",
+"town": "",
+"types": [
+"markets"
+],
+"url": "https://www.instagram.com/p/Dgh0R_Ki8TZ/",
+"source": "Sackville Farmers Market (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "10:00",
 "title": "Art Opening: Paul Lang (EN/FR)",
 "venue": "Moncton Public Library",
@@ -1563,6 +1577,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "09:00",
+"title": "Sackville Farmers Market",
+"venue": "Tantramar Veterans Memorial Civic Centre",
+"address": "182 Main Street, Sackville, NB",
+"town": "",
+"types": [
+"markets"
+],
+"url": "https://www.instagram.com/p/DgaboqTys17/",
+"source": "Sackville Farmers Market (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "11:00",
 "title": "Dance Creation Studio's 2026 Christmas Show: A Christmas Wonder",
 "venue": "Tidal Church",
@@ -2255,6 +2283,20 @@
 },
 {
 "date": "2026-12-19",
+"time": "09:00",
+"title": "Sackville Farmers Market",
+"venue": "Tantramar Veterans Memorial Civic Centre",
+"address": "182 Main Street, Sackville, NB",
+"town": "",
+"types": [
+"markets"
+],
+"url": "https://www.instagram.com/p/DgaboqTys17/",
+"source": "Sackville Farmers Market (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "10:00",
 "title": "RESCHEDULED: Book Club: Mystery (EN)",
 "venue": "Moncton Public Library",
@@ -2433,6 +2475,20 @@
 ],
 "url": "https://www.eventbrite.com/e/slowcoaster-xmas-show-at-holy-whale-riverview-nb-with-special-guests-tba-tickets-2004478725828",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "",
+"title": "Iron Giant at Tide & Boar",
+"venue": "Tide & Boar Ballroom",
+"address": "700 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgfVHaSR7xu/",
+"source": "Jon Flanagan (Instagram)",
 "multi": false
 },
 {
@@ -4797,6 +4853,34 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/dwayne-gretzky-does-the-90s",
 "source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-05-30",
+"time": "15:00",
+"title": "Planet KPOP",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgNRqSwl9Dm/",
+"source": "Avenir Centre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-08-06",
+"time": "",
+"title": "The Doobie Brothers: Walk This World Tour",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgP2OcHlJOU/",
+"source": "Avenir Centre (Instagram)",
 "multi": false
 }
 ]

@@ -1334,6 +1334,21 @@
 },
 {
 "date": "2026-12-05",
+"time": "18:00",
+"title": "Holly Campbell with Jeff Scott at Foghorn Brewing (A Holly Foggy Christmas)",
+"venue": "Foghorn Brewing Company",
+"address": "47 Clark Road, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgYAOj_hX5z/",
+"source": "Holly Campbell (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "18:30",
 "title": "Ship Happens! (sold out)",
 "venue": "Water Street Dinner Theatre",
@@ -1443,6 +1458,20 @@
 ],
 "url": "https://www.instagram.com/p/Dgfa6knRD1s/",
 "source": "Instagram (@djnhexie)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "",
+"title": "DJ Delta G at The Country Club",
+"venue": "The Country Club on the Boardwalk",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgcnBphBLOd/",
+"source": "DJ Delta G (Instagram)",
 "multi": false
 },
 {
@@ -2827,6 +2856,21 @@
 },
 {
 "date": "2026-12-12",
+"time": "13:00",
+"title": "Holiday Painting Workshop",
+"venue": "PRUDE Inc. office",
+"address": "1 Market Square, Unit W301, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgXfgR0tfpq/",
+"source": "PRUDE Inc. (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "13:30",
 "title": "Alison Dawn Voice & Music Riverview Junior Student Recital",
 "venue": "St. John's United Church",
@@ -2941,6 +2985,21 @@
 {
 "date": "2026-12-12",
 "time": "",
+"title": "Cake Ornament Workshop with Artisserie (ages 8+, free, register)",
+"venue": "Saint John Free Public Library, Main Branch",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgVKgngoWkt/",
+"source": "Saint John Free Public Library (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
 "address": "625 Main Street, Hampton, NB",
@@ -2978,6 +3037,20 @@
 ],
 "url": "https://allevents.in/saint-john/musquash-mpa-20th-anniversary-celebration/200031150483943",
 "source": "Lorneville Community Centre (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "Naughty List Bingo",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgP1nd-RzyF/",
+"source": "The Write Cup (Instagram)",
 "multi": false
 },
 {
@@ -4565,6 +4638,21 @@
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2026-12-20/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "19:00",
+"title": "Holiday Trivia",
+"venue": "Gahan House Port City",
+"address": "87 Prince William Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgQSXOOOTi1/",
+"source": "Gahan House Port City (Instagram)",
 "multi": false
 },
 {
@@ -10862,6 +10950,20 @@
 ],
 "url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-03-31/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-15",
+"time": "",
+"title": "Harlem Globetrotters: The Rivalry Tour",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DgPoTDpJdkp/",
+"source": "TD Station (Instagram)",
 "multi": false
 }
 ]

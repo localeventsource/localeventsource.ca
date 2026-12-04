@@ -146,6 +146,21 @@
 },
 {
 "date": "2026-12-04",
+"time": "19:30",
+"title": "Two-by-Two: The Musical (new work in progress)",
+"venue": "Ted Daigle Auditorium, Edmund Casey Hall, St. Thomas University",
+"address": "51 Dineen Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.instagram.com/p/DgcxefEm8a0/",
+"source": "Black Box Productions STU (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-04",
 "time": "21:00",
 "title": "Goth Night",
 "venue": "The Cap",
@@ -447,6 +462,21 @@
 ],
 "url": "https://www.facebook.com/events/1776666846724090/",
 "source": "Symphony New Brunswick (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "19:30",
+"title": "Two-by-Two: The Musical (new work in progress)",
+"venue": "Ted Daigle Auditorium, Edmund Casey Hall, St. Thomas University",
+"address": "51 Dineen Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.instagram.com/p/DgNzpVFG2uz/",
+"source": "Black Box Productions STU (Instagram)",
 "multi": false
 },
 {
@@ -1163,6 +1193,20 @@
 },
 {
 "date": "2026-12-14",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art (open art drop-in, free)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DgUzmncGXpp/",
+"source": "Beaverbrook Art Gallery (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-14",
 "time": "19:30",
 "title": "Matt Dusk: A Very Sinatra Christmas",
 "venue": "Fredericton Playhouse",
@@ -1229,6 +1273,21 @@
 ],
 "url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-17/",
 "source": "Kings Landing",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "19:30",
+"title": "Let's Talk Art (free, register)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts",
+"community"
+],
+"url": "https://www.instagram.com/p/DgYUpP_DlwC/",
+"source": "Beaverbrook Art Gallery (Instagram)",
 "multi": false
 },
 {
@@ -1510,6 +1569,21 @@
 ],
 "url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-20/",
 "source": "Kings Landing",
+"multi": false
+},
+{
+"date": "2026-12-21",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art (Christmas cards, free)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgUzmncGXpp/",
+"source": "Beaverbrook Art Gallery (Instagram)",
 "multi": false
 },
 {
@@ -2919,6 +2993,20 @@
 {
 "date": "2027-03-06",
 "time": "19:30",
+"title": "Ariane Racicot Jazz Trio",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgVdCMQNJcz/",
+"source": "Charlotte Street Arts Centre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "19:30",
 "title": "Forever Seger: The Silver Bullet Experience",
 "venue": "Fredericton Playhouse",
 "address": "686 Queen Street, Fredericton, NB",
@@ -2998,6 +3086,20 @@
 ],
 "url": "https://theplayhouse.ca/en/schedule-and-tickets/mermaid-theatre-nova-scotia-billy-goats-gruff-other-tales",
 "source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "19:30",
+"title": "Inn Echo",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DgQz1Skiuq_/",
+"source": "Charlotte Street Arts Centre (Instagram)",
 "multi": false
 },
 {
@@ -3264,6 +3366,34 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/le-gros-orteil-maringouin",
 "source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "",
+"title": "Sami Landri (moved from The CAP)",
+"venue": "The Grand Bella",
+"address": "224 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgYQ5zTCfjo/",
+"source": "The CAP (Instagram)",
+"multi": false
+},
+{
+"date": "2027-05-28",
+"time": "19:30",
+"title": "Leandra Gold",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DgShtPIKled/",
+"source": "Charlotte Street Arts Centre (Instagram)",
 "multi": false
 }
 ]
