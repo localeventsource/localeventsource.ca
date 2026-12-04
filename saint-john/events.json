@@ -641,6 +641,20 @@
 },
 {
 "date": "2026-12-04",
+"time": "18:00",
+"title": "One Piece TCG at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1332914741927822/",
+"source": "Heroes' Beacon (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-04",
 "time": "18:30",
 "title": "Game Night",
 "venue": "Chroma NB",
@@ -920,6 +934,20 @@
 {
 "date": "2026-12-05",
 "time": "10:00",
+"title": "Christmas Craft with HALL, Stories & More",
+"venue": "Lighthouse River Centre",
+"address": "1075 Main St, Hampton, NB",
+"town": "Hampton",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/966334192782849/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
 "title": "Climate Friendly Holiday Market (Harbour View High School)",
 "venue": "Harbour View High School",
 "address": "305 Douglas Ave, Saint John, NB E2K 1E5",
@@ -1086,6 +1114,21 @@
 {
 "date": "2026-12-05",
 "time": "12:00",
+"title": "A Little Festive Jazz with Joe Hooley and Magnus Labillois",
+"venue": "Saint John City Market",
+"address": "47 Charlotte Street, Saint John, NB E2L 2H8",
+"town": "Saint John",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DggDqvpmPrF/",
+"source": "Saint John City Market (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "12:00",
 "title": "Bingo on the Boardwalk",
 "venue": "Grannan's Seafood & Grill",
 "address": "1 Market Square, Saint John, NB",
@@ -1173,6 +1216,35 @@
 },
 {
 "date": "2026-12-05",
+"time": "14:00",
+"title": "Station 33 Letter Writing",
+"venue": "Station 33",
+"address": "33 Railway Cres, Hampton, NB",
+"town": "Hampton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1363854018990019/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "15:00",
+"title": "Festively Yours: A Carolling Concert 2026",
+"venue": "St. Paul's on the Common",
+"address": "6 Church Ave, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/2206095156980967/",
+"source": "St. Paul's on the Common (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "16:00",
 "title": "Saint John Sea Dogs vs. Baie Comeau Drakkar",
 "venue": "TD Station",
@@ -1244,6 +1316,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2026-12-05/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "18:00",
+"title": "Holly Campbell with Jeff Scott (Big Foggin' Tunes)",
+"venue": "Foghorn Brewing Company",
+"address": "47 Clark Rd., Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgXWsGQHO1M/",
+"source": "Foghorn Brewing (Instagram)",
 "multi": false
 },
 {
@@ -1333,7 +1419,7 @@
 },
 {
 "date": "2026-12-05",
-"time": "20:30",
+"time": "21:00",
 "title": "Try It Again Pierce, Bazooka Joel, Fool Animal",
 "venue": "Wasted Day Brewing",
 "address": "36 Water St, Saint John, NB E2L 2A5",
@@ -1342,7 +1428,7 @@
 "music"
 ],
 "url": "https://allevents.in/saint-john/try-it-again-pierce-bazooka-joel-fool-animal-wasted-day/200031135331348",
-"source": "AllEvents",
+"source": "AllEvents + Try It Again Pierce (Instagram)",
 "multi": false
 },
 {
@@ -2869,6 +2955,20 @@
 {
 "date": "2026-12-12",
 "time": "",
+"title": "Live music: Absolute Losers + Nate and the Busy Boys (Another Bloody Tour)",
+"venue": "Wasted Day Brewing",
+"address": "36 Water St, Saint John, NB E2L 2A5",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgN30JaTPKi/",
+"source": "Absolute Losers + Wasted Day (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
 "title": "Musquash MPA 20th Anniversary Celebration",
 "venue": "Lorneville Community Centre",
 "address": "1141 Lorneville Road, Saint John, NB",
@@ -4002,6 +4102,20 @@
 ],
 "url": "https://uptownsj.com/event/happy-hour-britts/2026-12-18/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "",
+"title": "Last Rumble (GDM Entertainment showcase)",
+"venue": "Crave Lounge & Bar",
+"address": "32 Grannan Street, Saint John, NB E2L 1H7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgdovwcETVo/",
+"source": "GDM Entertainment (Instagram)",
 "multi": false
 },
 {
