@@ -1,18 +1,133 @@
 [
 {
+"date": "2026-12-04",
+"time": "10:00",
+"title": "Newcastle Farmers Market",
+"venue": "Newcastle Farmers Market",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi community calendar",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "17:00",
+"title": "Historic Chatham Parade of Lights",
+"venue": "Historic Downtown Chatham",
+"address": "1745 Water Street, Miramichi, NB E1V 3G4",
+"town": "Miramichi",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.discovermiramichi.com/events/historic-chatham-parade-of-lights",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "18:00",
+"title": "Cook n with Ross at Riverside Pub",
+"venue": "Riverside Pub and Coasters Lounge",
+"address": "Douglastown, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi community calendar",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "",
+"title": "2000s Pop Culture Trivia Night",
+"venue": "New Maritime Beer Co.",
+"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
+"town": "Miramichi",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/miramichi/2000s-pop-culture-trivia-night/200031201528831",
+"source": "AllEvents",
+"multi": false
+},
+{
 "date": "2026-12-05",
 "time": "08:00",
-"title": "Breakfast with Santa and Christmas Market",
-"venue": "Millerton",
-"address": "4968 Route 108, Millerton (Miramichi River Valley), NB",
-"town": "Miramichi",
+"title": "Breakfast with Santa & Christmas Market",
+"venue": "Millerton School",
+"address": "4711, NB 108, Derby, NB E1V 5E1",
+"town": "",
 "types": [
 "family",
 "markets",
 "food"
 ],
-"url": "https://allevents.in/miramichi/breakfast-with-santa-and-christmas-market/200031151972341",
-"source": "AllEvents",
+"url": "https://www.discovermiramichi.com/events/breakfast-with-santa-christmas-market-1",
+"source": "Discover Miramichi + AllEvents + Mighty Miramichi community calendar",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "09:00",
+"title": "Water Street Farmers Market (Chatham)",
+"venue": "Water Street Farmers Market",
+"address": "1 Ellis Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi community calendar",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "13:00",
+"title": "Saint Paul's ACW Christmas Tea and Bake Sale",
+"venue": "St. Paul's Anglican Church Hall",
+"address": "750 Water St, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"food",
+"markets",
+"holiday"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi community calendar",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "18:00",
+"title": "Terry Whalen live at Riverside Pub",
+"venue": "Riverside Pub and Coasters Lounge",
+"address": "Douglastown, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi community calendar",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "19:00",
+"title": "Miramichi Timberwolves Junior B Hockey",
+"venue": "Miramichi Civic Centre",
+"address": "Newcastle, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi community calendar",
 "multi": false
 },
 {
@@ -27,22 +142,38 @@
 "holiday"
 ],
 "url": "https://miramichi.tickit.ca/events/35129-the-grand-tour-with-a-dash-of-christmas",
-"source": "Tickit + AllEvents",
+"source": "Tickit + Discover Miramichi + AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "",
+"title": "Breakfast with Santa and Christmas Market",
+"venue": "Millerton, New Brunswick",
+"address": "4968 HWY-108, Miramichi River Valley, NB E1V, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family",
+"markets",
+"food"
+],
+"url": "https://allevents.in/miramichi/breakfast-with-santa-and-christmas-market/200031151972341",
+"source": "AllEvents",
 "multi": false
 },
 {
 "date": "2026-12-06",
 "time": "12:00",
 "title": "Greater Miramichi Community Market - Christmas Markets",
-"venue": "Greater Miramichi Community Market",
-"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
+"venue": "Miramichi Valley High School",
+"address": "345 McKenna Avenue, Miramichi, NB E1V 3S9",
 "town": "Miramichi",
 "types": [
 "markets",
 "holiday"
 ],
-"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-markets/200031035451811",
-"source": "AllEvents",
+"url": "https://www.discovermiramichi.com/events/greater-miramichi-christmas-markets-j6j4t-zg3wz",
+"source": "Discover Miramichi + AllEvents",
 "multi": true
 },
 {
@@ -61,6 +192,35 @@
 "multi": false
 },
 {
+"date": "2026-12-06",
+"time": "19:00",
+"title": "Knight's Auction 45's Sunday Game",
+"venue": "Friendly Neighbour Senior Citizens Hall",
+"address": "Nelson, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community",
+"sports"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi community calendar",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "",
+"title": "Noël par chez-nous",
+"venue": "Salle Lisa LeBlanc",
+"address": "46 Rue de l'École, Rogersville, NB",
+"town": "Rogersville",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.com/e/noel-par-chez-nous-tickets-1991776916374",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2026-12-08",
 "time": "",
 "title": "A Winter Reunion- Sistema NB Miramichi in Concert",
@@ -76,6 +236,20 @@
 },
 {
 "date": "2026-12-10",
+"time": "18:00",
+"title": "KC & Sons Fish n Chips Jam Session",
+"venue": "KC & Sons Fish n Chips",
+"address": "Derby-Millerton, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi community calendar",
+"multi": false
+},
+{
+"date": "2026-12-10",
 "time": "",
 "title": "Christmas show at M Tomate in Rogersville",
 "venue": "Mr. Tomato Market- Marche M. Tomate",
@@ -86,6 +260,20 @@
 ],
 "url": "https://allevents.in/miramichi/christmas-show-at-m-tomate-in-rogersville/200031095154527",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "20:15",
+"title": "Miramichi Northmen vs Dalhousie (BSHL senior hockey)",
+"venue": "Miramichi Civic Centre",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://beausejourseniorhockeyleague.ca/schedule.php",
+"source": "Beausejour Senior Hockey League schedule",
 "multi": false
 },
 {
@@ -158,6 +346,20 @@
 ],
 "url": "https://allevents.in/miramichi/the-great-christmas-cookie-crawl/200031052321540",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-15",
+"time": "",
+"title": "Damien Robitaille",
+"venue": "Carrefour communautaire Beausoleil (Théâtre Gilles-Laplante)",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.carbeau.ca/",
+"source": "Carrefour Beausoleil (own page)",
 "multi": false
 },
 {

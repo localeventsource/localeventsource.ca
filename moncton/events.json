@@ -87,6 +87,35 @@
 },
 {
 "date": "2026-12-04",
+"time": "07:00",
+"title": "Salisbury Lions Club Pancake and Sausage Breakfast",
+"venue": "Salisbury Lions Club",
+"address": "63 Peter Street, Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"food"
+],
+"url": "https://k945.ca/event/salisbury-lions-club-pancake-and-sausage-breakfast/",
+"source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "10:00",
+"title": "Moncton Market Food Court",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"food",
+"markets"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
+"source": "City of Moncton",
+"multi": false
+},
+{
+"date": "2026-12-04",
 "time": "14:00",
 "title": "Collection Grand Opening",
 "venue": "513 Rue Regis",
@@ -102,15 +131,30 @@
 {
 "date": "2026-12-04",
 "time": "14:00",
-"title": "Grande ouverture de Collection",
-"venue": "513 Rue Regis",
-"address": "Dieppe, NB",
+"title": "Dieppe Market",
+"venue": "Dieppe Market",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
-"community"
+"food",
+"markets"
 ],
-"url": "https://www.eventbrite.ca/e/billets-grande-ouverture-de-collection-2002956771622",
-"source": "Eventbrite",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB + Dieppe Market (own page)",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "17:00",
+"title": "Rencontre avec l'artiste Franziska Wadehn",
+"venue": "Atelier d'estampe Imago",
+"address": "140 Botsford St (local 17), Moncton, NB E1C 4X5",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://allevents.in/moncton/rencontre-avec-lartiste-franziska-wadehn/200031190868625",
+"source": "Atelier d'estampe Imago via AllEvents",
 "multi": false
 },
 {
@@ -121,10 +165,84 @@
 "address": "591 Ferdinand Boulevard, Dieppe, NB",
 "town": "Dieppe",
 "types": [
+"nightlife",
 "holiday"
 ],
 "url": "https://www.eventbrite.com/e/ugly-sweater-christmas-party-tickets-1998377583146",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "18:00",
+"title": "MTG: Friday Night Magic (Pioneer)",
+"venue": "The Comic Hunter",
+"address": "321 St. George Street, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community",
+"theatre"
+],
+"url": "https://allevents.in/moncton/mtg-friday-night-magic-pioneer-the-comic-hunter-moncton-weekly/200031048090717",
+"source": "The Comic Hunter via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "18:30",
+"title": "Holiday Hoopla Night at YOUth Drop In",
+"venue": "Riverview Community Hall",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.townofriverview.ca/events",
+"source": "Town of Riverview (own page)",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "19:00",
+"title": "2026 Christmas Parades",
+"venue": "Cap-Acadie, Dieppe, Fundy Albert, Memramcook, Moncton, Riverview, Salisbury, Shediac, Tantramar, Three Rivers, Strait Shores",
+"address": "Southeast, NB",
+"town": "",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://tourism.nbse.ca/2026-christmas-parades",
+"source": "Tourism Southeast NB",
+"multi": true
+},
+{
+"date": "2026-12-04",
+"time": "19:00",
+"title": "Jeannette Arsenault & Aaron Young (free live music)",
+"venue": "Route 6 Spicy Bar & Grill",
+"address": "1905 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://allevents.in/moncton/jeannette-arsenault-and-aaron-young-free-live-music/200031185176648",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "19:00",
+"title": "Moncton Wildcats vs. Baie-Comeau Drakkar",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://tourism.nbse.ca/moncton-wildcats",
+"source": "Tourism Southeast NB + Avenir Centre + Moncton Wildcats (CHL schedule)",
 "multi": false
 },
 {
@@ -157,6 +275,77 @@
 },
 {
 "date": "2026-12-04",
+"time": "19:30",
+"title": "Smokey Mountain Songbird: A Tribute to Dolly Parton",
+"venue": "Capitol Theatre",
+"address": "811 Main Street, Moncton, NB E1C 1G1",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.capitol.nb.ca/en/tickets-events/smokey-mountain-songbird",
+"source": "Capitol Theatre + K94.5 community calendar + City of Moncton",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "19:30",
+"title": "Virtuoso 3: Holiday Celebration / Célébration des fêtes",
+"venue": "Centre culturel Aberdeen",
+"address": "140 Botsford St, Moncton, NB E1C 4X5",
+"town": "Moncton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://allevents.in/moncton/moncton-virtuoso-3-holiday-celebration-célébration-de-fêtes/200031064168349",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "20:00",
+"title": "MiC CLUB Comedy Show 19+",
+"venue": "Kegler's Stage",
+"address": "936 Mountain Rd, Moncton, NB E1C 2S2",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/mic-club-comedy-show-19-2/",
+"source": "Skov & Tay Productions (Showpass) + Kegler's Stage (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "22:00",
+"title": "EMO Night",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar + East Coast Emo Night (Showpass)",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-04",
 "time": "",
 "title": "Holiday Hoopla weekend (free activities)",
 "venue": "Town facilities (various)",
@@ -172,16 +361,74 @@
 {
 "date": "2026-12-04",
 "time": "",
+"title": "Lina Boudreau: Noël Lounge",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://centredesartsdieppe.tuxedobillet.com/",
+"source": "Music NB newsletter",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "",
+"title": "Tim Melanson - Solo at Igloo",
+"venue": "Igloo Beverage Room",
+"address": "300 Elmwood Dr, Moncton, NB E1A 6V2, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://allevents.in/moncton/tim-melanson-solo-at-igloo/200030913255955",
+"source": "Igloo Beverage Room (Facebook, via AllEvents) + Moncton Live Music",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "",
 "title": "WELCOME WINTER",
 "venue": "Kingz Knight Club",
 "address": "841 Main st, Moncton, NB",
 "town": "Moncton",
 "types": [
-"community"
+"nightlife"
 ],
 "url": "https://www.eventbrite.com/e/welcome-winter-tickets-2005320719253",
 "source": "Eventbrite",
 "multi": true
+},
+{
+"date": "2026-12-04",
+"time": "",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "125 Magic Mountain Rd., Moncton, NB E1G 6A9",
+"town": "Moncton",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/wild-lights",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-05",
+"time": "08:00",
+"title": "Dieppe Market",
+"venue": "Dieppe Market",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB + Dieppe Market (own page)",
+"multi": false
 },
 {
 "date": "2026-12-05",
@@ -194,7 +441,138 @@
 "markets"
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/saturday-mornings-at-market",
-"source": "City of Moncton",
+"source": "City of Moncton + Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "08:30",
+"title": "Cornerstone Lodge No. 58 Presents: Helping Hands Community Fair",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community",
+"markets"
+],
+"url": "https://k945.ca/event/cornerstone-lodge-no-58-presents-helping-hands-community-fair/",
+"source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "09:00",
+"title": "Christmas on the Farm Market - Christmas in the Country",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://k945.ca/event/christmas-on-the-farm-market-christmas-in-the-country/",
+"source": "K94.5 community calendar",
+"multi": true
+},
+{
+"date": "2026-12-05",
+"time": "09:00",
+"title": "Hillsborough Christmas Bazaar",
+"venue": "St. Mary's Anglican Church",
+"address": "Mill Street, Hillsborough, NB",
+"town": "Hillsborough",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://tourism.nbse.ca/hillsborough-christmas-bazaar",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "09:00",
+"title": "Marché de Noël",
+"venue": "École Abbey-Landry",
+"address": "432 Centrale St, Memramcook, NB E4K 3S5, Memramcook, NB",
+"town": "Memramcook",
+"types": [
+"markets"
+],
+"url": "https://allevents.in/memramcook/marché-de-noël/200031004598604",
+"source": "Societe culturelle de Memramcook + Village of Memramcook",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
+"title": "Art Opening: Paul Lang (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
+"title": "Crandall U Wooded Trail Hike (Nature Moncton)",
+"venue": "Crandall University",
+"address": "333 Gorge Road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://naturemoncton.com/events/",
+"source": "Nature Moncton (own page)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
+"title": "Good Day Gifts - Winter Market",
+"venue": "Good Day Gifts & Housewares",
+"address": "805 Main Street, Moncton, NB E1C 1G1",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://allevents.in/moncton/good-day-gifts-winter-market/200031002372420",
+"source": "Good Day Gifts via AllEvents + K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
+"title": "Holiday Book Sale - Riverview Public Library",
+"venue": "Riverview Public Library",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"markets",
+"arts",
+"community"
+],
+"url": "https://www.townofriverview.ca/events",
+"source": "Town of Riverview (own page)",
+"multi": true
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
+"title": "One Piece Treasure Cup",
+"venue": "The Comic Hunter",
+"address": "321 St. George Street, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://allevents.in/moncton/one-piece-treasure-cup-comic-hunter-moncton-saturday-dec-5th-2026-see-description/200031018293100",
+"source": "The Comic Hunter via AllEvents",
 "multi": false
 },
 {
@@ -214,16 +592,153 @@
 },
 {
 "date": "2026-12-05",
-"time": "11:00",
-"title": "CTV Christmas Daddies Telethon",
-"venue": "",
-"address": "",
-"town": "",
+"time": "10:00",
+"title": "Sleigh the Holidays: Pop-Up Market",
+"venue": "Canvas Moncton",
+"address": "55 Queen Street, Moncton, NB",
+"town": "Moncton",
 "types": [
+"markets",
 "holiday"
 ],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/ctv-christmas-daddies-telethon",
-"source": "City of Moncton",
+"url": "https://allevents.in/moncton/sleigh-the-holidays-5-year-anniversary-pop-up-market/100002003603650454",
+"source": "Canvas Moncton via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "13:00",
+"title": "Artist Talk with Stephen Brander: Rigmarole",
+"venue": "Bright & Brine Fine Art Gallery",
+"address": "49 Foundry St, Suite 101, Moncton, NB E1C 0W7",
+"town": "Moncton",
+"types": [
+"arts",
+"community"
+],
+"url": "https://allevents.in/moncton/artist-talk-with-stephen-brander/200030981534640",
+"source": "Bright & Brine via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "13:00",
+"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"theatre",
+"arts",
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "14:00",
+"title": "Holiday Hoopla - Free Public Swim",
+"venue": "Pat Crossman Memorial Aquatic Centre",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.townofriverview.ca/events",
+"source": "Town of Riverview (own page)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "14:30",
+"title": "Sistema NB Moncton Holiday Concert",
+"venue": "Bernice MacNaughton High School",
+"address": "999 St. George Blvd, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://allevents.in/moncton/holiday-concert/200031115196227",
+"source": "Sistema NB via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "15:00",
+"title": "Songs for a Winter's Night (Riversong)",
+"venue": "Mount Royal United Church",
+"address": "106 Mt Royal Blvd, Moncton, NB E1E 2V2",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://allevents.in/moncton/songs-for-a-winters-night/200031002371314",
+"source": "Riversong via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "15:45",
+"title": "Holiday Hoopla Family Skate",
+"venue": "Byron Dobson Memorial Arena",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.townofriverview.ca/events",
+"source": "Town of Riverview (own page)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "16:00",
+"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"theatre",
+"arts",
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "19:00",
+"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"theatre",
+"arts",
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "19:00",
+"title": "Moncton Wildcats vs. Gatineau Olympiques",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://tourism.nbse.ca/moncton-wildcats",
+"source": "Tourism Southeast NB + Avenir Centre + Moncton Wildcats (CHL schedule)",
 "multi": false
 },
 {
@@ -248,10 +763,24 @@
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
-"theatre"
+"music"
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/les-gars-du-nord-la-grande-tournee-du-temps-des-fetes",
 "source": "City of Moncton + Capitol Theatre",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "21:00",
+"title": "FRÉQUENCES with DJ Hollywood and Martine",
+"venue": "Laundromat Espresso Bar",
+"address": "382 St George St, Moncton, NB E1C 1X2",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/moncton/frÉquences-with-dj-hollywood-and-martine-hip-hop-house-drum-and-bass/200031183805946",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -271,8 +800,8 @@
 {
 "date": "2026-12-06",
 "time": "09:00",
-"title": "Brunch with Santa at Tait House | Brunch avec le père Noël à la Maison Tait",
-"venue": "Tait House by Bower Boutique Hotels",
+"title": "Brunch with Santa at Tait House",
+"venue": "Tait House by Bower Boutique",
 "address": "293 Main Street, Shediac, NB",
 "town": "Shediac",
 "types": [
@@ -282,6 +811,68 @@
 ],
 "url": "https://www.eventbrite.com/e/brunch-with-santa-at-tait-house-brunch-avec-le-pere-noel-a-la-maison-tait-tickets-2005647821625",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "10:00",
+"title": "Christmas Market (Shediac)",
+"venue": "Shediac Multipurpose Centre",
+"address": "Shediac, NB",
+"town": "Shediac",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://shediac.ca/en/community-life/calendar-of-activities",
+"source": "Town of Shediac (own page)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "10:00",
+"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"theatre",
+"arts",
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "11:00",
+"title": "Christmas Carol Program (New Apostolic Church)",
+"venue": "Crossman Community Centre / Kay Arena",
+"address": "99 Wynwood Dr, Moncton, NB E1A 2M4",
+"town": "Moncton",
+"types": [
+"community",
+"music",
+"holiday"
+],
+"url": "https://allevents.in/moncton/moncton-christmas-carol-program-with-the-nac-tickets/80003798256283",
+"source": "New Apostolic Church via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "11:00",
+"title": "Holiday Hoopla - Free Admission Day at Riverview Indoor Skatepark",
+"venue": "Riverview Indoor Skatepark and Youth Centre",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.townofriverview.ca/events",
+"source": "Town of Riverview (own page)",
 "multi": false
 },
 {
@@ -301,6 +892,36 @@
 },
 {
 "date": "2026-12-06",
+"time": "13:00",
+"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"theatre",
+"arts",
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "14:00",
+"title": "The Kingdom of Sweets",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"theatre"
+],
+"url": "https://k945.ca/event/the-kingdom-of-sweets/",
+"source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-06",
 "time": "15:00",
 "title": "The Price Is Right Live - Stage Show",
 "venue": "Casino New Brunswick - Molson Canadian Centre",
@@ -315,16 +936,118 @@
 },
 {
 "date": "2026-12-06",
+"time": "15:00",
+"title": "The Price Is Right Live – On Stage",
+"venue": "Casino New Brunswick (Molson Canadian Centre)",
+"address": "21 Casino Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://tourism.nbse.ca/price-right-live-stage-0",
+"source": "Tourism Southeast NB + Casino New Brunswick (own page)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "16:00",
+"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"theatre",
+"arts",
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "16:30",
+"title": "Club Extenso Holiday Production - The Grinch",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"theatre",
+"holiday"
+],
+"url": "https://k945.ca/event/club-extenso-holiday-production-the-grinch/",
+"source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "19:00",
+"title": "Livin' Out Loud @ Hub City Pub",
+"venue": "Hub City Pub (Casino New Brunswick)",
+"address": "21 Casino Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://allevents.in/moncton/livinout-loud-hub-city-pub/200031076045051",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-06",
 "time": "20:00",
 "title": "Les Gars du Nord - La grande tournée du temps des fêtes",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
-"theatre"
+"music"
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/les-gars-du-nord-la-grande-tournee-du-temps-des-fetes-0",
 "source": "City of Moncton + Capitol Theatre",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "",
+"title": "Country Boys Noël / Xmas 2026",
+"venue": "Monument-Lefebvre National Historic Site",
+"address": "480 Central Street, Memramcook, NB",
+"town": "Memramcook",
+"types": [
+"music"
+],
+"url": "https://monumentlefebvre.ca/fr/theatre/billets-et-evenements",
+"source": "Monument-Lefebvre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "",
+"title": "KOLIADA 2026: Ukrainian Christmas Fest",
+"venue": "Coverdale Centre",
+"address": "50 Runneymeade Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/koliada-2026-ukrainian-christmas-fest-tickets-2004687591551",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "",
+"title": "Tim's Open Jam",
+"venue": "Moncton Dart Club",
+"address": "28 Eaton Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://monctonlivemusic.ca/post-an-event/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {
@@ -485,6 +1208,22 @@
 {
 "date": "2026-12-11",
 "time": "19:00",
+"title": "A Christmas Carol: The Musical (Atlantic Ballet)",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"theatre",
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "19:00",
 "title": "Nutcracker - Academy of Classical Ballet & Modern Dances",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -500,6 +1239,22 @@
 {
 "date": "2026-12-12",
 "time": "13:00",
+"title": "A Christmas Carol: The Musical (Atlantic Ballet)",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"theatre",
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "13:00",
 "title": "Forum ouvert 2026 : Briser le silence ensemble",
 "venue": "377 High St",
 "address": "377 High Street, Moncton, NB",
@@ -509,6 +1264,20 @@
 ],
 "url": "https://www.eventbrite.com/e/forum-ouvert-2026-briser-le-silence-ensemble-tickets-2005536736366",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
+"title": "Art Richard: Spectacle de Noël",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"arts"
+],
+"url": "https://centredesartsdieppe.ca/",
+"source": "Centre des arts et de la culture de Dieppe (own page)",
 "multi": false
 },
 {
@@ -552,6 +1321,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/noel-reverie-tickets-2004849620183",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:30",
+"title": "Scooptopia Christmas Parade",
+"venue": "Main Street, Salisbury",
+"address": "Main Street, Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"holiday"
+],
+"url": "https://salisburynb.ca/events/",
+"source": "Village of Salisbury (own page)",
 "multi": false
 },
 {
@@ -626,6 +1409,20 @@
 },
 {
 "date": "2026-12-13",
+"time": "15:00",
+"title": "Dance Envy Presents: The Grinch",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
 "time": "19:00",
 "title": "Nutcracker",
 "venue": "Capitol Theatre",
@@ -636,6 +1433,20 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/nutcracker-2026",
 "source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Noël par chez nous (Mainlanders et Réveil)",
+"venue": "Monument-Lefebvre National Historic Site",
+"address": "480 Central Street, Memramcook, NB",
+"town": "Memramcook",
+"types": [
+"community"
+],
+"url": "https://monumentlefebvre.ca/fr/theatre/billets-et-evenements",
+"source": "Monument-Lefebvre (own page)",
 "multi": false
 },
 {
@@ -735,6 +1546,21 @@
 ],
 "url": "https://www.eventbrite.com/e/mcsweeney-dinner-theatre-tickets-2005783378078",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "18:30",
+"title": "Gingerbread and Christmas Craft Night",
+"venue": "Salisbury Fire Rescue, Multipurpose Room",
+"address": "3105 Main St., Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://salisburynb.ca/events/",
+"source": "Village of Salisbury (own page)",
 "multi": false
 },
 {

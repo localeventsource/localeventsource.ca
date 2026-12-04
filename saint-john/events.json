@@ -251,11 +251,10 @@
 "date": "2026-12-04",
 "time": "10:00",
 "title": "Emporia Uptown Sparkles",
-"venue": "Emporia",
-"address": "116 Prince William Street, Saint John, NB",
-"town": "Saint John",
+"venue": "",
+"address": "",
+"town": "",
 "types": [
-"community",
 "markets",
 "holiday"
 ],
@@ -324,6 +323,35 @@
 ],
 "url": "https://uptownsj.com/event/uptown-sparkles-at-memory-made-gifts/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "11:00",
+"title": "Women Breaking Barriers and Shaping the Future of Construction in NB",
+"venue": "Grandview Avenue",
+"address": "Grandview Avenue, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://allevents.in/saint-john/women-breaking-barriers-and-shaping-the-future-of-construction-in-nb/200031012575818",
+"source": "APEGNB Saint John Branch via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "12:00",
+"title": "Christmas Open Studio (Art of Sheila Howell)",
+"venue": "228 Germain St",
+"address": "228 Germain St, Saint John, NB E2L 2G4",
+"town": "Saint John",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/christmas-open-studio/200031192158135",
+"source": "Art of Sheila Howell (own page) via AllEvents",
 "multi": false
 },
 {
@@ -657,7 +685,7 @@
 "holiday"
 ],
 "url": "https://uptownsj.com/event/rebecca-aldernet-art-studio-at-uptown-sparkles/",
-"source": "Uptown Saint John",
+"source": "Uptown Saint John + AllEvents (Sparkles party)",
 "multi": false
 },
 {
@@ -799,6 +827,20 @@
 },
 {
 "date": "2026-12-04",
+"time": "18:00",
+"title": "Gundam TCG at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://allevents.in/saint-john/gundam-tcg-at-heroes-beacon/200030903157528",
+"source": "Heroes' Beacon via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-04",
 "time": "18:30",
 "title": "Game Night",
 "venue": "Chroma NB",
@@ -826,6 +868,21 @@
 "url": "https://www.discoversaintjohn.com/event/hamptons-winter-wonderland",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-04",
+"time": "18:30",
+"title": "Immersive Polar Express Movie Night",
+"venue": "Visitor Information Centre",
+"address": "657 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"family",
+"theatre"
+],
+"url": "https://hampton.ca/event/immersive-polar-express-movie-night/",
+"source": "Town of Hampton",
+"multi": false
 },
 {
 "date": "2026-12-04",
@@ -943,6 +1000,34 @@
 {
 "date": "2026-12-04",
 "time": "",
+"title": "Live Music and Auction",
+"venue": "O'Malley's Irish Pub",
+"address": "621 Rothesay Avenue, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://allevents.in/saint-john/live-music-and-auction/200031176759928",
+"source": "O'Malley's Irish Pub (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "",
+"title": "Lorcana Azurite Sea Release Day Draft",
+"venue": "Heroes' Beacon",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/disney-lorcana-879/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-04",
+"time": "",
 "title": "The Sewist's Uptown Sparkles Embroidery Pop-In",
 "venue": "62 Water St",
 "address": "62 Water Street, Saint John, NB E2L 5G1",
@@ -968,6 +1053,21 @@
 ],
 "url": "https://uptownsj.com/event/warm-up-at-glass-roots/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "09:00",
+"title": "Bayside Middle School Holiday Market",
+"venue": "Bayside Middle School",
+"address": "75 Bayside Dr, Saint John, NB E2J 1A1",
+"town": "Saint John",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/bayside-middle-school-holiday-market/200031150487149",
+"source": "Bayside Middle School via AllEvents",
 "multi": false
 },
 {
@@ -1020,6 +1120,21 @@
 {
 "date": "2026-12-05",
 "time": "10:00",
+"title": "Climate Friendly Holiday Market (Harbour View High School)",
+"venue": "Harbour View High School",
+"address": "305 Douglas Ave, Saint John, NB E2K 1E5",
+"town": "Saint John",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/climate-friendly-holiday-market/200031166730706",
+"source": "Harbour View High School via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
 "title": "Fort La Tour Parkrun Post-Run Meet-Up",
 "venue": "The Write Cup Bookstore Cafe",
 "address": "1 Market Square, Saint John, NB",
@@ -1046,6 +1161,21 @@
 "url": "https://www.discoversaintjohn.com/event/hamptons-winter-wonderland",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
+"title": "Lorneville Christmas Craft Fair",
+"venue": "Lorneville Community Centre",
+"address": "1141 Lorneville Rd, Saint John, NB E2M 7G6",
+"town": "Saint John",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/lorneville-christmas-craft-fair/200031039648753",
+"source": "AllEvents",
+"multi": false
 },
 {
 "date": "2026-12-05",
@@ -1079,12 +1209,27 @@
 {
 "date": "2026-12-05",
 "time": "10:00",
+"title": "Winter Wonderland - Games, Music & Crafts",
+"venue": "Hampton Community Library",
+"address": "1075 Main Street, Hampton, NB E5N 6G1",
+"town": "Hampton",
+"types": [
+"family",
+"music",
+"holiday"
+],
+"url": "https://hampton.ca/event/winter-wonderland-games-music-crafts/",
+"source": "Town of Hampton + Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
 "title": "Winter Wonderland Games, Music, and Crafts!",
 "venue": "Hampton Community Library",
 "address": "1075 Main Street, Hampton, NB",
 "town": "Hampton",
 "types": [
-"family",
 "music",
 "holiday"
 ],
@@ -1095,17 +1240,32 @@
 {
 "date": "2026-12-05",
 "time": "11:00",
+"title": "Christmas Open Studio (Art of Sheila Howell)",
+"venue": "228 Germain St",
+"address": "228 Germain St, Saint John, NB E2L 2G4",
+"town": "Saint John",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/christmas-open-studio/200031192158135",
+"source": "Art of Sheila Howell (own page) via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "11:00",
 "title": "Ornament Mandala Art Workshop",
 "venue": "La Belle Cabane",
-"address": "1013 Route 845, Kingston, NB",
+"address": "1013 Route 845, Kingston, NB E5N 1K3",
 "town": "Kingston",
 "types": [
 "community",
 "arts",
 "holiday"
 ],
-"url": "https://www.discoversaintjohn.com/event/ornament-mandala-art-workshop-0",
-"source": "Discover Saint John",
+"url": "https://hampton.ca/event/ornament-mandala-art-workshop/",
+"source": "Town of Hampton + Discover Saint John",
 "multi": false
 },
 {
@@ -1141,17 +1301,31 @@
 {
 "date": "2026-12-05",
 "time": "12:00",
+"title": "Bingo on the Boardwalk",
+"venue": "Grannan's Seafood & Grill",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/saint-john/bingo-on-the-boardwalk/200031067287650",
+"source": "Grannan's Seafood & Grill via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "12:00",
 "title": "Kings County Museum Annual Christmas Tea",
 "venue": "Kings County Museum",
-"address": "27 Centennial Road, Hampton, NB",
+"address": "27 Centennial Rd, Hampton, NB, Hampton, NB E5N 6N3",
 "town": "Hampton",
 "types": [
 "food",
 "arts",
 "holiday"
 ],
-"url": "https://www.discoversaintjohn.com/event/kings-county-museum-annual-christmas-tea",
-"source": "Discover Saint John",
+"url": "https://hampton.ca/event/kings-county-museum-annual-christmas-tea/2026-12-05/",
+"source": "Town of Hampton + Discover Saint John",
 "multi": false
 },
 {
@@ -1181,6 +1355,21 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/yip-cider-public-tours",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "14:00",
+"title": "Board Game Afternoon",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2H4",
+"town": "Saint John",
+"types": [
+"community",
+"sports"
+],
+"url": "https://allevents.in/saint-john/board-game-afternoon-play-with-me/200031081640130",
+"source": "AllEvents (meetup group)",
 "multi": false
 },
 {
@@ -1228,6 +1417,21 @@
 },
 {
 "date": "2026-12-05",
+"time": "16:30",
+"title": "Santa in the Square",
+"venue": "Hampton Town Square",
+"address": "625 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://hampton.ca/event/santa-in-the-square/",
+"source": "Town of Hampton",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "17:00",
 "title": "Acadian Christmas with Moyenne Rig and the LeBlanc Family",
 "venue": "Louis-Vermeersch Theatre - Centre Samuel-de-Champlain",
@@ -1239,7 +1443,7 @@
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/acadian-christmas-moyenne-rig-and-leblanc-family",
-"source": "Discover Saint John",
+"source": "Discover Saint John + AllEvents",
 "multi": false
 },
 {
@@ -1265,7 +1469,6 @@
 "address": "Intersection of Nerepis Road and Mullen Lane, Grand Bay-Westfield, NB",
 "town": "Grand Bay-Westfield",
 "types": [
-"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/grand-bay-westfield-mayors-tree-lighting-0",
@@ -1302,6 +1505,35 @@
 },
 {
 "date": "2026-12-05",
+"time": "19:00",
+"title": "Taproom Tunes: Tyler Jordan",
+"venue": "Hampton Brewing Co.",
+"address": "64 Robertson Road, Hampton, NB E5N 6N8",
+"town": "Hampton",
+"types": [
+"music"
+],
+"url": "https://www.hamptonbrewingco.ca/events",
+"source": "Hampton Brewing Co. (own page)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "19:00",
+"title": "Waiting for the Light: Christmas concert (Cantores Celestes & Saint John Men's Chorus)",
+"venue": "St. Mark's United Church",
+"address": "50 Dexter Drive, Saint John, NB E2M 4M4",
+"town": "Saint John",
+"types": [
+"music",
+"holiday"
+],
+"url": "http://www.cantorescelestes.com/concerts.html",
+"source": "Cantores Celestes (own page)",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "19:30",
 "title": "Smokey Mountain Songbird: Tribute to Dolly Parton",
 "venue": "Imperial Theatre",
@@ -1312,6 +1544,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/smokey-mountain-songbird-tribute-dolly-parton",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "20:00",
+"title": "LIVE MUSIC - SideKick Live at the Kennebecasis Legion",
+"venue": "Royal Canadian Legion Kennebecasis Branch 58",
+"address": "8 River Road, Rothesay, NB E2E 2C4",
+"town": "Rothesay",
+"types": [
+"music"
+],
+"url": "https://www.rothesay.ca/event/live-music-sidekick-live-at-the-kennebecasis-legion/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "20:30",
+"title": "Try It Again Pierce, Bazooka Joel, Fool Animal",
+"venue": "Wasted Day Brewing",
+"address": "36 Water St, Saint John, NB E2L 2A5",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://allevents.in/saint-john/try-it-again-pierce-bazooka-joel-fool-animal-wasted-day/200031135331348",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1342,6 +1602,36 @@
 ],
 "url": "https://www.eventbrite.ca/e/st-nicholas-eve-tickets-2005591585421",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "",
+"title": "Stuff The Cruisers: Food Drive (2026)",
+"venue": "Foodland Grand Bay-Westfield",
+"address": "",
+"town": "Grand Bay-Westfield",
+"types": [
+"community",
+"food"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/stuff-the-cruisers-food-drive-2026/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "",
+"title": "Westfield United Church Annual UCW Bake Sale (2026)",
+"venue": "Westfield United Church",
+"address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
+"town": "Grand Bay-Westfield",
+"types": [
+"markets",
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/westfield-united-church-annual-ucw-bake-sale-2026/",
+"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -1403,7 +1693,7 @@
 "holiday"
 ],
 "url": "https://uptownsj.com/event/holiday-cheer-market-dec-6th/",
-"source": "Uptown Saint John + Discover Saint John",
+"source": "Uptown Saint John + Discover Saint John + Saint John Arts Centre newsletter",
 "multi": false
 },
 {
@@ -1535,7 +1825,7 @@
 "holiday"
 ],
 "url": "https://uptownsj.com/event/christmas-from-the-heart-concert/",
-"source": "Uptown Saint John + Discover Saint John",
+"source": "Uptown Saint John + Discover Saint John + City of Saint John (Music from the Heart)",
 "multi": false
 },
 {
@@ -1581,6 +1871,65 @@
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2026-12-06/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "18:00",
+"title": "Grand Bay-Westfield Mayor's Tree Lighting",
+"venue": "Unity Park",
+"address": "Intersection of Nerepis Road and Mullen Lane, Grand Bay-Westfield, NB",
+"town": "Grand Bay-Westfield",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/grand-bay-westfield-mayors-tree-lighting-0",
+"source": "Discover Saint John + Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "18:00",
+"title": "Trivia Night at Cask & Kettle - Westfield",
+"venue": "Cask & Kettle Irish Gastropub (Westfield)",
+"address": "8 Golf Club Road, Grand Bay-Westfield, NB",
+"town": "Grand Bay-Westfield",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/saint-john/trivia-night-at-cask-and-kettle-westfield/200031057298425",
+"source": "Social Spark Entertainment via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "19:00",
+"title": "31st Annual Christmas Gala (Saint John Chorale)",
+"venue": "St. Mark's United Church",
+"address": "50 Dexter Drive, Saint John, NB E2M 4M4",
+"town": "Saint John",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/31st-annual-christmas-gala/200031042867911",
+"source": "Saint John Chorale via AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "",
+"title": "Dirt Road Christmas Party at 4 Corners",
+"venue": "4 Corners (Intersection of Brittain Road and Campbell Road, Grand Bay-Westfield)",
+"address": "",
+"town": "Grand Bay-Westfield",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1131528959737289",
+"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -2549,6 +2898,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "19:00",
+"title": "Taproom Tunes: Connor Fox",
+"venue": "Hampton Brewing Co.",
+"address": "64 Robertson Road, Hampton, NB E5N 6N8",
+"town": "Hampton",
+"types": [
+"food"
+],
+"url": "https://www.hamptonbrewingco.ca/events",
+"source": "Hampton Brewing Co. (own page)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "20:15",
 "title": "Saint John Flames Vs Fredricton Express",
 "venue": "Lord Beaverbrook Rink",
@@ -2889,6 +3252,20 @@
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-15",
+"time": "19:30",
+"title": "James Mullinger at Hampton Brewing",
+"venue": "Hampton Brewing Co.",
+"address": "64 Robertson Road, Hampton, NB E5N 6N8",
+"town": "Hampton",
+"types": [
+"food"
+],
+"url": "https://www.hamptonbrewingco.ca/events",
+"source": "Hampton Brewing Co. (own page)",
+"multi": false
 },
 {
 "date": "2026-12-15",
@@ -3646,6 +4023,20 @@
 ],
 "url": "https://grandbaywestfield.ca/eventscalendar/westfield-united-church-presents-cool-chicks-ugly-doclings-christmas-concert-2026/",
 "source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
+"title": "Taproom Tunes: Paul Evans",
+"venue": "Hampton Brewing Co.",
+"address": "64 Robertson Road, Hampton, NB E5N 6N8",
+"town": "Hampton",
+"types": [
+"food"
+],
+"url": "https://www.hamptonbrewingco.ca/events",
+"source": "Hampton Brewing Co. (own page)",
 "multi": false
 },
 {
