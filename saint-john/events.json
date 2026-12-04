@@ -1,190 +1,5 @@
 [
 {
-"date": "2026-12-03",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-03",
-"time": "12:00",
-"title": "Yip Cider - Public Tours",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K3",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-public-tours",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "16:00",
-"title": "After School Special",
-"venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB E2L 5G1",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/after-school-special/2026-12-03/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "17:00",
-"title": "Market Mingle",
-"venue": "Saint John City Market",
-"address": "49 Charlotte Street (North Market Street side), Saint John, NB",
-"town": "Saint John",
-"types": [
-"markets"
-],
-"url": "https://uptownsj.com/event/market-mingle-2/",
-"source": "Uptown Saint John + Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "18:00",
-"title": "Weekly Trivia",
-"venue": "Kingston Creek Cider Orchard and Taproom",
-"address": "198 NB-850, Kingston, NB",
-"town": "Kingston",
-"types": [
-"nightlife"
-],
-"url": "https://www.discoversaintjohn.com/event/weekly-trivia",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "18:30",
-"title": "Chapter by Chapter",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"arts"
-],
-"url": "https://www.discoversaintjohn.com/event/chapter-chapter",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "19:00",
-"title": "2026 Memorial Christmas Tree Lighting Service",
-"venue": "Saint John High School Auditorium",
-"address": "34 Duke Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/2026-memorial-christmas-tree-lighting-service-tickets-2004770454396",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "19:30",
-"title": "Lennie Gallant's Innkeeepers Christmas",
-"venue": "Imperial Theatre",
-"address": "12 King Square South, Saint John, NB E2L 5B8",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://uptownsj.com/event/lennie-gallants-innkeeepers-christmas/",
-"source": "Uptown Saint John + Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "21:00",
-"title": "Sarahtonein at O’Leary’s Pub",
-"venue": "O’Leary’s Pub",
-"address": "46 Princess Street, Saint John, NB E2L 1K2",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2026-12-03/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "",
-"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
-"venue": "Beer Bread",
-"address": "7 Market Square, Saint John, NB E2l 1e8",
-"town": "Saint John",
-"types": [
-"music",
-"food"
-],
-"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2026-12-03/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-03",
-"time": "",
-"title": "Gingerbread Trail 2026",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://uptownsj.com/event/gingerbread-trail-2026/",
-"source": "Uptown Saint John",
-"multi": true
-},
-{
-"date": "2026-12-03",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-03/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2026-12-04",
 "time": "08:00",
 "title": "Dr. Brown - Uptown Sparkles",
@@ -1572,6 +1387,20 @@
 ],
 "url": "https://allevents.in/saint-john/try-it-again-pierce-bazooka-joel-fool-animal-wasted-day/200031135331348",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "22:00",
+"title": "DJ Nhexie at Five and Dime (10 pm to close)",
+"venue": "Five and Dime",
+"address": "40 Grannan St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dgfa6knRD1s/",
+"source": "Instagram (@djnhexie)",
 "multi": false
 },
 {
