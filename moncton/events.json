@@ -1,348 +1,16 @@
 [
 {
-"date": "2026-12-04",
+"date": "2026-12-05",
 "time": "07:00",
 "title": "Salisbury Lions Club Pancake and Sausage Breakfast",
-"venue": "Salisbury Lions Club",
-"address": "63 Peter Street, Salisbury, NB",
+"venue": "Salisbury Lions Club 63 Peter Street Salisbury New Brunswick",
+"address": "Salisbury Lions Club 63 Peter Street Salisbury, NB",
 "town": "Salisbury",
 "types": [
 "food"
 ],
 "url": "https://k945.ca/event/salisbury-lions-club-pancake-and-sausage-breakfast/",
 "source": "K94.5 community calendar",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "10:00",
-"title": "Moncton Market Food Court",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"food",
-"markets"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "14:00",
-"title": "Collection Grand Opening",
-"venue": "513 Rue Regis",
-"address": "Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/collection-grand-opening-tickets-2001635418419",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "14:00",
-"title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"food",
-"markets"
-],
-"url": "https://tourism.nbse.ca/dieppe-market",
-"source": "Tourism Southeast NB + Dieppe Market (own page)",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "17:00",
-"title": "Rencontre avec l'artiste Franziska Wadehn",
-"venue": "Atelier d'estampe Imago",
-"address": "140 Botsford St (local 17), Moncton, NB E1C 4X5",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://allevents.in/moncton/rencontre-avec-lartiste-franziska-wadehn/200031190868625",
-"source": "Atelier d'estampe Imago via AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "17:00",
-"title": "Ugly Sweater Christmas Party",
-"venue": "Exclusivo Car Club",
-"address": "591 Ferdinand Boulevard, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"nightlife",
-"holiday"
-],
-"url": "https://www.eventbrite.com/e/ugly-sweater-christmas-party-tickets-1998377583146",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "18:00",
-"title": "MTG: Friday Night Magic (Pioneer)",
-"venue": "The Comic Hunter",
-"address": "321 St. George Street, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community",
-"theatre"
-],
-"url": "https://allevents.in/moncton/mtg-friday-night-magic-pioneer-the-comic-hunter-moncton-weekly/200031048090717",
-"source": "The Comic Hunter via AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "18:00",
-"title": "Murder Mystery Game & Dinner Package",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"sports",
-"food"
-],
-"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492611931",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "18:30",
-"title": "Holiday Hoopla Night at YOUth Drop In",
-"venue": "Riverview Community Hall",
-"address": "Riverview, NB",
-"town": "Riverview",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events",
-"source": "Town of Riverview (own page)",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "19:00",
-"title": "2026 Christmas Parades",
-"venue": "Cap-Acadie, Dieppe, Fundy Albert, Memramcook, Moncton, Riverview, Salisbury, Shediac, Tantramar, Three Rivers, Strait Shores",
-"address": "Southeast, NB",
-"town": "",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://tourism.nbse.ca/2026-christmas-parades",
-"source": "Tourism Southeast NB",
-"multi": true
-},
-{
-"date": "2026-12-04",
-"time": "19:00",
-"title": "Foodies + New Friends: Moncton: | Dinner Benefits for The Water Project",
-"venue": "Restaurant of the Week",
-"address": "Moncton, Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.com/e/foodies-new-friends-moncton-dinner-benefits-for-the-water-project-tickets-1816547886629",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "19:00",
-"title": "Jeannette Arsenault & Aaron Young (free live music)",
-"venue": "Route 6 Spicy Bar & Grill",
-"address": "1905 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://allevents.in/moncton/jeannette-arsenault-and-aaron-young-free-live-music/200031185176648",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "19:00",
-"title": "Moncton Wildcats vs. Baie-Comeau Drakkar",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB + Avenir Centre + Moncton Wildcats (CHL schedule)",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "19:00",
-"title": "Moncton Wildcats vs. Drakkar De Baie Comeau",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "",
-"source": "Ticketmaster",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "19:30",
-"title": "Smokey Mountain Songbird: A Tribute to Dolly Parton",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.capitol.nb.ca/en/tickets-events/smokey-mountain-songbird",
-"source": "Capitol Theatre + K94.5 community calendar + City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "19:30",
-"title": "Virtuoso 3: Holiday Celebration / Célébration des fêtes",
-"venue": "Centre culturel Aberdeen",
-"address": "140 Botsford St, Moncton, NB E1C 4X5",
-"town": "Moncton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://allevents.in/moncton/moncton-virtuoso-3-holiday-celebration-célébration-de-fêtes/200031064168349",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "20:00",
-"title": "MiC CLUB Comedy Show 19+",
-"venue": "Kegler's Stage",
-"address": "936 Mountain Rd, Moncton, NB E1C 2S2",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.showpass.com/mic-club-comedy-show-19-2/",
-"source": "Skov & Tay Productions (Showpass) + Kegler's Stage (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "22:00",
-"title": "EMO Night",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "",
-"source": "Xeroz Arcade Bar + East Coast Emo Night (Showpass)",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-04",
-"time": "",
-"title": "Holiday Hoopla weekend (free activities)",
-"venue": "Town facilities (various)",
-"address": "",
-"town": "",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/holidayhoopla",
-"source": "Town of Riverview events",
-"multi": true
-},
-{
-"date": "2026-12-04",
-"time": "",
-"title": "Lina Boudreau: Noël Lounge",
-"venue": "Centre des arts et de la culture de Dieppe",
-"address": "Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://centredesartsdieppe.tuxedobillet.com/",
-"source": "Music NB newsletter",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "",
-"title": "Tim Melanson - Solo at Igloo",
-"venue": "Igloo Beverage Room",
-"address": "300 Elmwood Dr, Moncton, NB E1A 6V2, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://allevents.in/moncton/tim-melanson-solo-at-igloo/200030913255955",
-"source": "Igloo Beverage Room (Facebook, via AllEvents) + Moncton Live Music",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "",
-"title": "WELCOME WINTER",
-"venue": "Kingz Knight Club",
-"address": "841 Main st, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/welcome-winter-tickets-2005320719253",
-"source": "Eventbrite",
-"multi": true
-},
-{
-"date": "2026-12-04",
-"time": "",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd., Moncton, NB E1G 6A9",
-"town": "Moncton",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/wild-lights",
-"source": "City of Moncton",
 "multi": true
 },
 {
@@ -463,6 +131,20 @@
 {
 "date": "2026-12-05",
 "time": "10:00",
+"title": "Crandall U Wooded Trail Hike",
+"venue": "Nature Moncton",
+"address": "365 Gorge Rd, Moncton, NB E1G 3H9",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1136120679394642/",
+"source": "Nature Moncton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
 "title": "Crandall U Wooded Trail Hike (Nature Moncton)",
 "venue": "Crandall University",
 "address": "333 Gorge Road, Moncton, NB",
@@ -521,6 +203,20 @@
 {
 "date": "2026-12-05",
 "time": "10:00",
+"title": "One Piece Treasure Cup @ Comic Hunter MONCTON - Saturday Dec 5th 2026 **SEE DESCRIPTION**",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1632799978299491/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "10:00",
 "title": "Sleigh the Holidays: 5-Year Anniversary Pop-Up Market ✨",
 "venue": "Canvas Moncton, Tapestry Collection by Hilton",
 "address": "55 Queen Street, Moncton, NB",
@@ -530,7 +226,7 @@
 "holiday"
 ],
 "url": "https://www.eventbrite.com/e/sleigh-the-holidays-5-year-anniversary-pop-up-market-tickets-2003603650454",
-"source": "Eventbrite",
+"source": "Eventbrite + Canvas Moncton (Tapestry Collection by Hilton) (Facebook)",
 "multi": false
 },
 {
@@ -552,8 +248,8 @@
 "date": "2026-12-05",
 "time": "12:00",
 "title": "Holiday Tea / Goûter des Fêtes",
-"venue": "Thomas Williams House (Resurgo Place)",
-"address": "20 Mountain Rd, Moncton, NB",
+"venue": "Resurgo Place",
+"address": "20 Chemin Mountain, Moncton, NB E1C",
 "town": "Moncton",
 "types": [
 "food",
@@ -612,6 +308,21 @@
 {
 "date": "2026-12-05",
 "time": "14:30",
+"title": "Holiday Tea / Goûter des Fêtes",
+"venue": "Thomas Williams House (Resurgo Place)",
+"address": "20 Mountain Rd, Moncton, NB",
+"town": "Moncton",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1141824995045408/",
+"source": "Resurgo Place (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "14:30",
 "title": "Sistema NB Moncton Holiday Concert",
 "venue": "Bernice MacNaughton High School",
 "address": "999 St. George Blvd, Moncton, NB",
@@ -655,6 +366,20 @@
 },
 {
 "date": "2026-12-05",
+"time": "15:45",
+"title": "Holiday Hoopla Public Skate",
+"venue": "Byron Dobsom Arena",
+"address": "90 Biggs Dr, Riverview, NB E1B",
+"town": "Riverview",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/1005784575910182/",
+"source": "Town of Riverview (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "16:00",
 "title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
 "venue": "Riverview Arts Centre",
@@ -668,6 +393,35 @@
 "url": "https://riverviewartscentre.ca/upcoming-events/",
 "source": "Riverview Arts Centre (own page)",
 "multi": false
+},
+{
+"date": "2026-12-05",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492612934",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-05",
+"time": "19:00",
+"title": "2026 Christmas Parades",
+"venue": "Cap-Acadie, Dieppe, Fundy Albert, Memramcook, Moncton, Riverview, Salisbury, Shediac, Tantramar, Three Rivers, Strait Shores",
+"address": "Southeast, NB",
+"town": "",
+"types": [
+"holiday"
+],
+"url": "https://tourism.nbse.ca/2026-christmas-parades",
+"source": "Tourism Southeast NB",
+"multi": true
 },
 {
 "date": "2026-12-05",
@@ -744,6 +498,20 @@
 {
 "date": "2026-12-05",
 "time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-05",
+"time": "",
 "title": "Salisbury Farmers & Artisan Market",
 "venue": "3134 Main St",
 "address": "3134 Main Street, Salisbury, NB",
@@ -754,6 +522,20 @@
 "url": "https://www.eventbrite.com/e/salisbury-farmers-artisan-market-tickets-1989770907347",
 "source": "Eventbrite",
 "multi": false
+},
+{
+"date": "2026-12-05",
+"time": "",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "125 Magic Mountain Rd., Moncton, NB E1G 6A9",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/wild-lights",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-06",
@@ -804,6 +586,21 @@
 },
 {
 "date": "2026-12-06",
+"time": "10:00",
+"title": "Marché traditionnel des fêtes / Traditional Holiday Market",
+"venue": "City of Dieppe",
+"address": "1150 Rue Amirault, Dieppe, NB E1A 1E2",
+"town": "Dieppe",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/events/29177343091928102/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-06",
 "time": "11:00",
 "title": "Christmas Carol Program (New Apostolic Church)",
 "venue": "Crossman Community Centre / Kay Arena",
@@ -850,6 +647,49 @@
 {
 "date": "2026-12-06",
 "time": "12:00",
+"title": "Digimon BT27: Ignition of X Pre-Release - Sunday, December 6th, 2026 **PAY IN STORE $34.95**",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/28949231214748045/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "12:00",
+"title": "Digimon TCG Locals @ Comic Hunter MONCTON - Bi-weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2732433847155310/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "12:00",
+"title": "Holiday Tea / Goûter des Fêtes",
+"venue": "Thomas Williams House (Resurgo Place)",
+"address": "20 Mountain Rd, Moncton, NB",
+"town": "Moncton",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1141825008378740/",
+"source": "Resurgo Place (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "12:00",
 "title": "Pawtraits & Santa Claus",
 "venue": "Happy Craft Brewing",
 "address": "800 Main Street, Moncton, NB",
@@ -883,7 +723,7 @@
 "time": "14:00",
 "title": "De Bach à….From Bach to….",
 "venue": "Centre des arts et de la culture de Dieppe",
-"address": "331 Acadie Ave, Dieppe, NB",
+"address": "331, avenue Acadie, Dieppe, NB, Canada E1A 0G3",
 "town": "Dieppe",
 "types": [
 "community"
@@ -904,6 +744,21 @@
 ],
 "url": "https://k945.ca/event/the-kingdom-of-sweets/",
 "source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "14:30",
+"title": "Holiday Tea / Goûter des Fêtes",
+"venue": "Thomas Williams House (Resurgo Place)",
+"address": "20 Mountain Rd, Moncton, NB",
+"town": "Moncton",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1141825011712073/",
+"source": "Resurgo Place (Facebook)",
 "multi": false
 },
 {
@@ -968,6 +823,20 @@
 {
 "date": "2026-12-06",
 "time": "18:00",
+"title": "CJSE RADIO BINGO",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/4460168777535068/",
+"source": "Xeroz Arcade Bar (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "18:00",
 "title": "CJSE Radio Bingo at Xeroz",
 "venue": "Xeroz Arcade Bar",
 "address": "234 St. George St, Moncton, NB",
@@ -977,6 +846,21 @@
 ],
 "url": "https://www.facebook.com/events/4460168777535068/",
 "source": "Xeroz Arcade Bar (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "18:00",
+"title": "Défilé du Père Noël 2026 Santa Claus Parade",
+"venue": "Ville regionale de Cap-Acadie",
+"address": "6 Gaudet St, Cap-Pele, NB E4N",
+"town": "",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1846415699841161/",
+"source": "Ville regionale de Cap-Acadie (Facebook)",
 "multi": false
 },
 {
@@ -1052,6 +936,64 @@
 },
 {
 "date": "2026-12-07",
+"time": "08:00",
+"title": "Collecte de nourriture de Noël • Christmas Food Drive",
+"venue": "École Abbey-Landry",
+"address": "432 Centrale St, Memramcook, NB E4K 3S5",
+"town": "Memramcook",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1168283682557575/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-07",
+"time": "10:00",
+"title": "Moncton Market Food Court",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"markets",
+"food"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
+"source": "City of Moncton",
+"multi": false
+},
+{
+"date": "2026-12-07",
+"time": "18:00",
+"title": "Flesh and Blood Armory @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/894483363360417/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-07",
+"time": "18:00",
+"title": "Star Wars Unlimited Weekly Play @ The Comic Hunter",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/3161719670687321/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-07",
 "time": "19:30",
 "title": "The Price Is Right Live - Stage Show",
 "venue": "Casino New Brunswick - Molson Canadian Centre",
@@ -1108,6 +1050,62 @@
 },
 {
 "date": "2026-12-08",
+"time": "18:00",
+"title": "MTG: Standard Showdown @ The Comic Hunter (MONCTON) - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/3719771488186667/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-08",
+"time": "18:00",
+"title": "Tabletop Tuesdays @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/26046634571661715/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-08",
+"time": "18:30",
+"title": "Mardi actif: Pilates / Active Tuesday: Pilates",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2086909028609539/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-08",
+"time": "19:00",
+"title": "December Meeting Presentation & AGM",
+"venue": "Mapleton Lodge",
+"address": "600 Mapleton Road, Moncton, NB, Canada E1G 0N3",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1056431604115229/",
+"source": "Nature Moncton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-08",
 "time": "",
 "title": "Moncton Kennel Club",
 "venue": "Lutz Mountain Heritage Museum",
@@ -1122,6 +1120,20 @@
 },
 {
 "date": "2026-12-09",
+"time": "08:00",
+"title": "Illuminez le Noël d’un aîné • Light up a Seniors Christmas",
+"venue": "Village de Memramcook",
+"address": "540 Centrale St, Memramcook, NB E4K 3S6",
+"town": "Memramcook",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/1852261845691468/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-09",
 "time": "13:00",
 "title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Moncton",
 "venue": "Moncton",
@@ -1131,20 +1143,6 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/reclaim-your-calm-a-working-moms-guide-to-self-care-moncton-tickets-2002896960726",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "15:00",
-"title": "LinkedIn for Business Owners, Professionals, and Referral Partners",
-"venue": "Loft 331 Office Space & Coworking",
-"address": "331 Elmwood Drive, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/linkedin-for-business-owners-professionals-and-referral-partners-tickets-1991311776127",
 "source": "Eventbrite",
 "multi": false
 },
@@ -1193,6 +1191,48 @@
 {
 "date": "2026-12-09",
 "time": "18:00",
+"title": "Danse en ligne • Line Dancing",
+"venue": "Club d'âge d'or de Pré d'en Haut",
+"address": "1027 Rue Principale, Memramcook, NB E4K 2S3",
+"town": "Memramcook",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1400669562029023/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "18:00",
+"title": "Dragon Ball Super Masters Locals @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1819133026169528/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "18:00",
+"title": "One Piece TCG Locals @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/25865194313146973/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "18:00",
 "title": "Pipe Cleaner Christmas Trees (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -1216,6 +1256,20 @@
 ],
 "url": "https://escaouette.com/21-novembre/",
 "source": "Théâtre l'Escaouette",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "20:00",
+"title": "ALL YOU CAN PLAY $10",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1199274772760141/",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -1264,6 +1318,34 @@
 {
 "date": "2026-12-10",
 "time": "17:00",
+"title": "Aura : A Moncton Holiday Experience",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/aura-a-moncton-holiday-experience",
+"source": "City of Moncton",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "17:00",
+"title": "Aura ✨",
+"venue": "Marché Moncton Market",
+"address": "120 Westmorland St, Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1687402632747158/",
+"source": "City of Moncton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "17:00",
 "title": "Aura: A Moncton Holiday Experience",
 "venue": "Moncton Market",
 "address": "120 Westmorland St., Moncton, NB E1C 0R9",
@@ -1291,15 +1373,43 @@
 },
 {
 "date": "2026-12-10",
-"time": "18:00",
-"title": "Dining in the Dark in Shediac",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
+"time": "17:00",
+"title": "Vernissage - FORMISSE",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
 "types": [
 "community"
 ],
-"url": "https://www.eventbrite.com/e/dining-in-the-dark-in-shediac-tickets-1998500800693",
+"url": "https://www.facebook.com/events/1619058016103892/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "18:00",
+"title": "MTG Commander Night @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2299429420542318/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "19:00",
+"title": "Holiday Cake Canvas December 10th",
+"venue": "83 Botsford St",
+"address": "83 Botsford Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/holiday-cake-canvas-december-10th-tickets-2005310682232",
 "source": "Eventbrite",
 "multi": false
 },
@@ -1315,7 +1425,21 @@
 "arts"
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/nutcracker-academy-classical-ballet-modern-dances",
-"source": "City of Moncton + Capitol Theatre",
+"source": "City of Moncton",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "19:00",
+"title": "The Nutcracker/Le Casse-Noisette",
+"venue": "Capitol Theatre",
+"address": "811 Main Street, Moncton, NB E1C 1G1",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1059224890004086/",
+"source": "Capitol Theatre (Facebook)",
 "multi": false
 },
 {
@@ -1386,6 +1510,20 @@
 ],
 "url": "https://k945.ca/event/police-vs-fire-hockey-game/",
 "source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "20:00",
+"title": "Adult Cartoon Trivia",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/1017812331367429/",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -2218,6 +2356,20 @@
 },
 {
 "date": "2026-12-14",
+"time": "18:30",
+"title": "SENB Youth Group",
+"venue": "St. Paul's United Church (Riverview)",
+"address": "404 Cleveland Ave, Riverview, NB E1B 1Y2",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1408978371135297/",
+"source": "St. Paul's United Church (Riverview) (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-14",
 "time": "",
 "title": "Card Club",
 "venue": "Lutz Mountain Heritage Museum",
@@ -2261,15 +2413,15 @@
 {
 "date": "2026-12-15",
 "time": "19:30",
-"title": "Noël avec Les Muses, les frères Belivo & Roland Gauvin",
+"title": "Noël avec Les Muses, les frères Belivo et Roland Gauvin",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/noel-avec-les-muses-les-freres-belivo-roland-gauvin",
-"source": "City of Moncton + Capitol Theatre",
+"url": "https://www.facebook.com/events/1007317108765714/",
+"source": "Capitol Theatre (Facebook) + City of Moncton",
 "multi": false
 },
 {
@@ -2298,6 +2450,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "18:00",
+"title": "Artwork unveiling: Surviving Together / Dévoilement d'oeuvre: Survivre ensemble",
+"venue": "Resurgo Place",
+"address": "20 Chemin Mountain, Moncton, NB E1C",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1094337243643438/",
+"source": "Resurgo Place (Facebook)",
 "multi": false
 },
 {
@@ -2354,6 +2520,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/tech-the-halls-tech-en-fete-tickets-2004909177320",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "08:00",
+"title": "Recensement des oiseaux de Noël • Christmas Bird Count",
+"venue": "Village de Memramcook",
+"address": "540 Centrale St, Memramcook, NB E4K 3S6",
+"town": "Memramcook",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/1106260835372370/",
+"source": "Village of Memramcook (Facebook)",
 "multi": false
 },
 {
@@ -2431,15 +2611,15 @@
 {
 "date": "2026-12-17",
 "time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"title": "Holiday Cake Canvas December 17th",
+"venue": "83 Botsford St",
+"address": "83 Botsford Street, Moncton, NB",
 "town": "Moncton",
 "types": [
-"community"
+"holiday"
 ],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
+"url": "https://www.eventbrite.ca/e/holiday-cake-canvas-december-17th-tickets-2005309652151",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2452,8 +2632,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1678723083195002/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -2482,20 +2662,6 @@
 ],
 "url": "https://lutzmtnheritage.ca/events/fibre-arts-4/",
 "source": "Lutz Mountain Heritage Museum",
-"multi": false
-},
-{
-"date": "2026-12-17",
-"time": "",
-"title": "Moncton Wildcats vs. Halifax Mooseheads",
-"venue": "--TBD--",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.avenircentre.com/event/moncton-wildcats-vs-halifax-mooseheads/tm_17g8v0g6uamqepc/",
-"source": "Avenir Centre",
 "multi": false
 },
 {
@@ -2542,16 +2708,16 @@
 },
 {
 "date": "2026-12-18",
-"time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
+"url": "https://www.facebook.com/events/2205452587076246/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -2564,8 +2730,23 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1407138334937779/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:30",
+"title": "Codiac Concert Band 2026 Holiday Concert",
+"venue": "Codiac Concert Band",
+"address": "511 Rue Champlain, Dieppe, NB E1A 1P2",
+"town": "Dieppe",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1467742048104816/",
+"source": "Codiac Concert Band (Facebook)",
 "multi": false
 },
 {
@@ -2585,6 +2766,20 @@
 {
 "date": "2026-12-18",
 "time": "19:30",
+"title": "Lennie Gallant – The Innkeeper’s Christmas",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Rd, Riverview, NB E1B 4H8",
+"town": "Riverview",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/28812085328473491/",
+"source": "Riverview Arts Centre (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:30",
 "title": "Noël avec Les Muses, les frères Belivo & Roland Gauvin",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -2598,16 +2793,16 @@
 },
 {
 "date": "2026-12-18",
-"time": "",
-"title": "Moncton Wildcats vs. Charlottetown Islanders",
-"venue": "--TBD--",
-"address": "Moncton",
+"time": "20:00",
+"title": "Botfly live @ Xeroz Arcade Bar W/ Lebaron & Give Freely",
+"venue": "Xeroz Arcade/Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
 "town": "Moncton",
 "types": [
-"sports"
+"nightlife"
 ],
-"url": "https://www.avenircentre.com/event/moncton-wildcats-vs-charlottetown-islanders/tm_17g8v0g6uamrepv/",
-"source": "Avenir Centre",
+"url": "https://www.facebook.com/events/2367219674026779/",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -2641,6 +2836,20 @@
 {
 "date": "2026-12-19",
 "time": "09:00",
+"title": "Matinée active de Noël • Christmas Active Morning",
+"venue": "École Abbey-Landry",
+"address": "432 Centrale St, Memramcook, NB E4K 3S5",
+"town": "Memramcook",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/1099937689708751/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "09:00",
 "title": "Sackville Farmers Market",
 "venue": "Tantramar Veterans Memorial Civic Centre",
 "address": "182 Main Street, Sackville, NB",
@@ -2668,6 +2877,20 @@
 },
 {
 "date": "2026-12-19",
+"time": "10:00",
+"title": "Warhammer @ Comic Hunter MONCTON - Monthly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1425675302403249/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "12:00",
 "title": "Gift Wrapping Drop-in (EN/FR)",
 "venue": "Moncton Public Library",
@@ -2678,6 +2901,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "12:00",
+"title": "Hub City Flip Out #9",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/1402229405324063/",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -2710,6 +2947,20 @@
 },
 {
 "date": "2026-12-19",
+"time": "13:30",
+"title": "Tri-City Tide x Tri-State Admirals 2027 Joint Tryout",
+"venue": "TH Sports Group & 506 Elite Basketball",
+"address": "2603, NB 115, Irishtown, NB",
+"town": "Irishtown",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/tri-city-tide-x-tri-state-admirals-2027-joint-tryout-tickets-2005102473474",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "14:00",
 "title": "Noël avec Les Muses, les frères Belivo & Roland Gauvin",
 "venue": "Capitol Theatre",
@@ -2724,6 +2975,21 @@
 },
 {
 "date": "2026-12-19",
+"time": "15:45",
+"title": "Skate with Santa / Patinez avec le père Noël",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr, Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1031724916610352/",
+"source": "City of Moncton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "16:00",
 "title": "NEW YEAR MASQUERADE",
 "venue": "The Furnace Room",
@@ -2732,8 +2998,8 @@
 "types": [
 "community"
 ],
-"url": "https://www.eventbrite.com/e/new-year-masquerade-tickets-2004018383933",
-"source": "Eventbrite + The Furnace Room (Facebook, via AllEvents)",
+"url": "https://allevents.in/moncton/new-year-masquerade/100002004018383933",
+"source": "The Furnace Room (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -2752,17 +3018,17 @@
 },
 {
 "date": "2026-12-19",
-"time": "18:00",
-"title": "Різдвяні вечорниці | Ukrainian Christmas Vechornytsi",
-"venue": "O'Creek Brewing Company",
-"address": "175 Barker Street, Moncton, NB",
+"time": "19:00",
+"title": "Iron Giant - The Motorleague - Gallactus - Tide & Boar Ballroom",
+"venue": "Tide & Boar Gastropub and Ballroom",
+"address": "700 Rue Main, Moncton, NB E1C 1E4",
 "town": "Moncton",
 "types": [
-"holiday"
+"food"
 ],
-"url": "https://www.eventbrite.ca/e/ukrainian-christmas-vechornytsi-tickets-2004096232781",
-"source": "Eventbrite",
-"multi": true
+"url": "https://www.facebook.com/events/1158920313254787/",
+"source": "Tide & Boar Gastropub and Ballroom (Facebook)",
+"multi": false
 },
 {
 "date": "2026-12-19",
@@ -2775,7 +3041,7 @@
 "community"
 ],
 "url": "https://www.greatermonctonchorale.ca/events/the-man-with-the-bag",
-"source": "Greater Moncton Chorale",
+"source": "Greater Moncton Chorale + Greater Moncton Chorale (Facebook)",
 "multi": false
 },
 {
@@ -2797,14 +3063,14 @@
 "time": "20:00",
 "title": "Absolute Losers - Another Bloody Tour with SEND",
 "venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
+"address": "234 St George St, Moncton, NB E1C 1V9",
 "town": "Moncton",
 "types": [
 "nightlife"
 ],
-"url": "https://www.showpass.com/absolute-losers-another-bloody-tour-with-send/",
-"source": "Xeroz Arcade/Bar (Showpass)",
-"multi": true
+"url": "https://www.facebook.com/events/2380346686069677/",
+"source": "Xeroz Arcade Bar (Facebook) + Xeroz Arcade/Bar (Showpass)",
+"multi": false
 },
 {
 "date": "2026-12-19",
@@ -2822,20 +3088,6 @@
 },
 {
 "date": "2026-12-19",
-"time": "21:00",
-"title": "Slowcoaster Xmas Show at Holy Whale Riverview NB with Special guests TBA",
-"venue": "Holy Whale Beer Hall",
-"address": "391 Coverdale Road, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/slowcoaster-xmas-show-at-holy-whale-riverview-nb-with-special-guests-tba-tickets-2004478725828",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-19",
 "time": "",
 "title": "Iron Giant at Tide & Boar",
 "venue": "Tide & Boar Ballroom",
@@ -2846,20 +3098,6 @@
 ],
 "url": "https://www.instagram.com/p/DgfVHaSR7xu/",
 "source": "Jon Flanagan (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "",
-"title": "Tri-City Tide December Youth Basketball Camp",
-"venue": "Crandall University",
-"address": "333 Gorge Road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.eventbrite.ca/e/tri-city-tide-december-youth-basketball-camp-tickets-2005103561729",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2901,7 +3139,7 @@
 "community"
 ],
 "url": "https://www.greatermonctonchorale.ca/events/the-man-with-the-bag-r6rxd",
-"source": "Greater Moncton Chorale",
+"source": "Greater Moncton Chorale + Greater Moncton Chorale (Facebook)",
 "multi": false
 },
 {
@@ -2929,7 +3167,7 @@
 "music"
 ],
 "url": "https://k945.ca/event/the-princess-proms-concert/",
-"source": "K94.5 community calendar + Tourism Southeast NB + Avenir Centre",
+"source": "K94.5 community calendar + Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -2975,6 +3213,34 @@
 "multi": false
 },
 {
+"date": "2026-12-20",
+"time": "21:00",
+"title": "Winter Food Drive Cover Show",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1154882500593067/",
+"source": "Xeroz Arcade Bar (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "",
+"title": "Tri-City Tide VS Tri-State Admirals on December 20th, 2026",
+"venue": "CEPS Louis-J.-Robichaud",
+"address": "40 Antonine-Maillet Avenue, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.eventbrite.ca/e/tri-city-tide-vs-tri-state-admirals-on-december-20th-2026-tickets-2005726030550",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2026-12-21",
 "time": "10:00",
 "title": "Paper Snowflakes Drop-in (EN/FR)",
@@ -3014,6 +3280,20 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/noel-avec-les-muses-les-freres-belivo-roland-gauvin-2026",
 "source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2026-12-21",
+"time": "23:59",
+"title": "Appel de dossiers - Mois de l'histoire des noirs",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/962286916577439/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -3074,6 +3354,20 @@
 },
 {
 "date": "2026-12-23",
+"time": "13:00",
+"title": "Free Oyster Day",
+"venue": "Tide & Boar Gastropub and Ballroom",
+"address": "700 Rue Main, Moncton, NB E1C 1E4",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1706056671036657/",
+"source": "Tide & Boar Gastropub and Ballroom (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-23",
 "time": "14:30",
 "title": "CANCELLED - Tech & Connect (EN/FR)",
 "venue": "Moncton Public Library",
@@ -3084,6 +3378,35 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-24",
+"time": "08:00",
+"title": "Patinage public de Noël • Christmas Public Skate",
+"venue": "Eugene Leblanc Arena",
+"address": "450 Centrale St, Memramcook, NB E4K 3S5",
+"town": "Memramcook",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/2047742689259338/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-25",
+"time": "",
+"title": "Muriel's Christmas Tea",
+"venue": "Lutz Mountain Heritage Museum",
+"address": "3143 Mountain Rd, Moncton, NB E1G 2X1",
+"town": "Moncton",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1128589129776310/",
+"source": "Lutz Mountain Heritage Museum (Facebook)",
 "multi": false
 },
 {
@@ -3116,6 +3439,20 @@
 },
 {
 "date": "2026-12-26",
+"time": "12:00",
+"title": "Christmas Letter from Six Saints",
+"venue": "St. George's Anglican Church (Parish of Six Saints)",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/1022519673553094/",
+"source": "St. George's Anglican Church (Parish of Six Saints) (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-26",
 "time": "20:00",
 "title": "2026 Grand Year-End Gala – Caribbean Glow Night-Grand Gala De Fin D’année 2026 – Nuit Éclat Caribéen",
 "venue": "Crowne Plaza Downtown Moncton",
@@ -3143,17 +3480,17 @@
 "multi": true
 },
 {
-"date": "2026-12-27",
-"time": "19:00",
-"title": "Table 27: Moncton | Dinner with New Friends",
-"venue": "Restaurant of the Week",
-"address": "Wyse Street, Moncton, NB",
+"date": "2026-12-26",
+"time": "20:00",
+"title": "🥊Boxing Day Show🥊Diner Drugs / Johnny Deathwish / Free Dopamine",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
 "town": "Moncton",
 "types": [
-"food"
+"nightlife"
 ],
-"url": "https://www.eventbrite.com/e/table-27-moncton-dinner-with-new-friends-tickets-1985666296345",
-"source": "Eventbrite",
+"url": "https://www.facebook.com/events/3820941544711919/",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -3186,16 +3523,16 @@
 },
 {
 "date": "2026-12-28",
-"time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"time": "15:00",
+"title": "Dufflebag Theatre : The Three Musketeers",
+"venue": "Capitol Theatre",
+"address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
-"community"
+"theatre"
 ],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
+"url": "https://www.facebook.com/events/1035477782261670/",
+"source": "Capitol Theatre (Facebook)",
 "multi": false
 },
 {
@@ -3208,8 +3545,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1603408784531782/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -3224,20 +3561,6 @@
 ],
 "url": "https://lutzmtnheritage.ca/events/card-club/",
 "source": "Lutz Mountain Heritage Museum",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "",
-"title": "Moncton Wildcats vs. Newfoundland Regiment",
-"venue": "--TBD--",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.avenircentre.com/event/moncton-wildcats-vs-newfoundland-regiment/tm_17g8v0g6uamlepd/",
-"source": "Avenir Centre",
 "multi": false
 },
 {
@@ -3270,6 +3593,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "14:30",
+"title": "🎉 New Year’s Eve Family Fun Fest | Fête familiale de la veille du Nouvel An 🎉",
+"venue": "City of Moncton",
+"address": "150 Canada St, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/1788118046067519/",
+"source": "City of Moncton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "16:00",
 "title": "Moncton Wildcats vs. Charlottetown Islanders",
 "venue": "Avenir Centre",
@@ -3278,24 +3615,23 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1832721457914575/",
+"source": "Avenir Centre (Facebook)",
 "multi": false
 },
 {
 "date": "2026-12-31",
-"time": "17:30",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
+"time": "17:00",
+"title": "New Year's Eve 2027 at Tait House",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
 "types": [
-"theatre",
-"nightlife"
+"community"
 ],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-1993752723065",
+"url": "https://www.eventbrite.com/e/new-years-eve-2027-at-tait-house-tickets-2005095763404",
 "source": "Eventbrite",
-"multi": false
+"multi": true
 },
 {
 "date": "2026-12-31",
@@ -3310,6 +3646,20 @@
 "url": "https://www.eventbrite.ca/e/sunday-sermon-new-years-eve-party-tickets-2002818986503",
 "source": "Eventbrite",
 "multi": true
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
+"title": "GOTH NIGHT 💀 NEW YEAR'S EVE 💀 XEROZ ARCADE/BAR",
+"venue": "Xeroz Arcade/Bar",
+"address": "234 St. George St, Moncton, NB, Canada E1C 1V9",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/1647070853042613/",
+"source": "Xeroz Arcade Bar (Facebook)",
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -3354,20 +3704,6 @@
 "multi": true
 },
 {
-"date": "2026-12-31",
-"time": "",
-"title": "Moncton Wildcats vs. Charlottetown Islanders",
-"venue": "--TBD--",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.avenircentre.com/event/moncton-wildcats-vs-charlottetown-islanders/tm_17g8v0g6uamo39k/",
-"source": "Avenir Centre",
-"multi": false
-},
-{
 "date": "2027-01-01",
 "time": "13:00",
 "title": "New Year's Day in Moncton!",
@@ -3379,6 +3715,20 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/new-years-day-moncton",
 "source": "City of Moncton",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "13:00",
+"title": "Ring in 2027 : A Family Fun Day! / Saluez 2027 : Une journée de plaisir en famille!",
+"venue": "City of Moncton",
+"address": "99 Wynwood Dr, Moncton, NB E1A 2M4",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/1672853367631376/",
+"source": "City of Moncton (Facebook)",
 "multi": false
 },
 {
@@ -3426,20 +3776,6 @@
 {
 "date": "2027-01-02",
 "time": "16:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-01-02",
-"time": "16:00",
 "title": "Moncton Wildcats vs. Cape Breton Eagles",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -3447,22 +3783,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
-"multi": false
-},
-{
-"date": "2027-01-02",
-"time": "",
-"title": "Moncton Wildcats vs. Cape Breton Eagles",
-"venue": "--TBD--",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.avenircentre.com/event/moncton-wildcats-vs-cape-breton-eagles/tm_17g8v0g6uautw24/",
-"source": "Avenir Centre",
+"url": "https://www.facebook.com/events/942965912186676/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -3536,6 +3858,34 @@
 "multi": false
 },
 {
+"date": "2027-01-08",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/4523656061230359/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
+"title": "Flesh and Blood Road To Nationals - Saturday, January 9th @ 10am **PAY IN STORE AT $29.95**",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1128604503323633/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
 "date": "2027-01-09",
 "time": "19:00",
 "title": "Moncton | New Brunswick Youth Orchestra- Excellence Ignited",
@@ -3546,7 +3896,7 @@
 "music"
 ],
 "url": "https://www.eventbrite.ca/e/moncton-new-brunswick-youth-orchestra-excellence-ignited-tickets-2001011145201",
-"source": "Eventbrite",
+"source": "Eventbrite + New Brunswick Youth Orchestra (and Sistema NB) (Facebook)",
 "multi": false
 },
 {
@@ -3578,6 +3928,20 @@
 "multi": false
 },
 {
+"date": "2027-01-12",
+"time": "17:00",
+"title": "Femmes fortes Memramcook : Atelier de création d'un tableau de visualisation • Vision Board Workshop",
+"venue": "Biblio Memramcook Library",
+"address": "540 Centrale St, Memramcook, NB E4K 3S6",
+"town": "Memramcook",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1440097814778298/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
 "date": "2027-01-14",
 "time": "14:00",
 "title": "Thursday Afternoon Book Club (FR)",
@@ -3589,6 +3953,34 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "18:00",
+"title": "NORTH PRO presents Absolute Zero",
+"venue": "Tide & Boar Gastropub",
+"address": "700 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.ca/e/north-pro-presents-absolute-zero-tickets-2005938235260",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1418273393444962/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -3608,20 +4000,6 @@
 {
 "date": "2027-01-16",
 "time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-01-16",
-"time": "19:00",
 "title": "Moncton Wildcats vs. Charlottetown Islanders",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -3629,8 +4007,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1648562286992606/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -3646,34 +4024,6 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/universite-de-moncton-opera-workshop-2027",
 "source": "Capitol Theatre",
-"multi": false
-},
-{
-"date": "2027-01-16",
-"time": "20:00",
-"title": "Dave Matthew’s & Tim Reynolds Tribute - Bobby Mahar & Stephen Lewis",
-"venue": "Holy Whale Beer Hall",
-"address": "391 Coverdale Road, Riverview, NB",
-"town": "Riverview",
-"types": [
-"music"
-],
-"url": "https://www.eventbrite.com/e/dave-matthews-tim-reynolds-tribute-bobby-mahar-stephen-lewis-tickets-2004402012376",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-16",
-"time": "",
-"title": "Moncton Wildcats vs. Charlottetown Islanders",
-"venue": "--TBD--",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.avenircentre.com/event/moncton-wildcats-vs-charlottetown-islanders/tm_17g8v0g6uamve2-/",
-"source": "Avenir Centre",
 "multi": false
 },
 {
@@ -3736,15 +4086,15 @@
 {
 "date": "2027-01-20",
 "time": "19:30",
-"title": "Savage Society - Little Red Warrior & His Lawyer",
+"title": "Savage Society : Little Red Warrior & His Lawyer",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/savage-society-little-red-warrior-his-lawyer",
-"source": "City of Moncton + Capitol Theatre",
+"url": "https://www.facebook.com/events/2270862416998379/",
+"source": "Capitol Theatre (Facebook) + City of Moncton",
 "multi": false
 },
 {
@@ -3774,6 +4124,34 @@
 "url": "https://downtownmoncton.com/event/hubcap-comedy-festival-2027/",
 "source": "Downtown Moncton",
 "multi": true
+},
+{
+"date": "2027-01-22",
+"time": "18:00",
+"title": "Sip & Sculpte",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/989164780282574/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/4724459694547818/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
 },
 {
 "date": "2027-01-22",
@@ -3834,6 +4212,20 @@
 {
 "date": "2027-01-23",
 "time": "19:30",
+"title": "Mathias Goguen",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1329919455347284/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "19:30",
 "title": "Thane Dunn's New Elvis in Concert",
 "venue": "Casino New Brunswick - Molson Canadian Centre",
 "address": "21 Casino Dr., Moncton, NB E1G 0R7",
@@ -3871,6 +4263,20 @@
 ],
 "url": "https://tourism.nbse.ca/2nd-annual-elvis-birthday-experience-feed-nb-fundraiser-0",
 "source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "20:00",
+"title": "The Mellotones",
+"venue": "Tide & Boar Gastropub and Ballroom",
+"address": "700 Rue Main, Moncton, NB E1C 1E4",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1978654440166300/",
+"source": "Tide & Boar Gastropub and Ballroom (Facebook)",
 "multi": false
 },
 {
@@ -3916,6 +4322,20 @@
 "multi": false
 },
 {
+"date": "2027-01-25",
+"time": "18:30",
+"title": "SENB Youth Group",
+"venue": "St. Paul's United Church (Riverview)",
+"address": "404 Cleveland Ave, Riverview, NB E1B 1Y2",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2178177202737802/",
+"source": "St. Paul's United Church (Riverview) (Facebook)",
+"multi": false
+},
+{
 "date": "2027-01-26",
 "time": "18:00",
 "title": "Zine Workshop (EN)",
@@ -3932,15 +4352,15 @@
 {
 "date": "2027-01-26",
 "time": "19:00",
-"title": "YAMATO - The Drummers of Japan - Tamayura: Echoes of the Soul",
+"title": "Yamato - The Drummers of Japan",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/yamato-drummers-japan-tamayura-echoes-soul",
-"source": "City of Moncton + Capitol Theatre",
+"url": "https://www.facebook.com/events/2581144715676474/",
+"source": "Capitol Theatre (Facebook) + City of Moncton",
 "multi": false
 },
 {
@@ -3953,8 +4373,8 @@
 "types": [
 "arts"
 ],
-"url": "https://tourism.nbse.ca/riverdance",
-"source": "Tourism Southeast NB + Avenir Centre",
+"url": "https://www.facebook.com/events/2182305859027199/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -3981,22 +4401,8 @@
 "types": [
 "arts"
 ],
-"url": "https://tourism.nbse.ca/riverdance",
-"source": "Tourism Southeast NB + Avenir Centre",
-"multi": false
-},
-{
-"date": "2027-01-28",
-"time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
+"url": "https://www.facebook.com/events/4179148612383646/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -4009,8 +4415,22 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1696278354774000/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "19:30",
+"title": "Sur scène avec | On stage with Jonathan Sonier",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1520175408970248/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -4025,6 +4445,34 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/thursday-night-for-laughs-hosted-by-derek-seguin",
 "source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "18:00",
+"title": "MTG: Nauctis Pre-Release MONCTON - Friday, Jan 29th @ 6:00pm **PAY IN STORE $49.95**",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1685993229775219/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1173461965440324/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -4057,16 +4505,16 @@
 },
 {
 "date": "2027-01-30",
-"time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"time": "10:00",
+"title": "MTG: Nauctis Pre-Release MONCTON - Saturday, Jan 30th @ 10:00am **PAY IN STORE $49.95**",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
+"url": "https://www.facebook.com/events/1873020467052213/",
+"source": "The Comic Hunter (Facebook)",
 "multi": false
 },
 {
@@ -4081,6 +4529,20 @@
 ],
 "url": "",
 "source": "Ticketmaster",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "19:00",
+"title": "Moncton Wildcats vs. Le Phoénix de Sherbrooke",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/1457696023072897/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -4100,20 +4562,6 @@
 {
 "date": "2027-01-31",
 "time": "16:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-01-31",
-"time": "16:00",
 "title": "Moncton Wildcats vs. Cape Breton Eagles",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -4121,22 +4569,22 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1762606685063668/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
 "date": "2027-01-31",
 "time": "19:30",
-"title": "Damien Robitaille - Ultraviolet",
+"title": "Damien Robitaille : Ultraviolet",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/damien-robitaille-ultraviolet",
-"source": "City of Moncton + Capitol Theatre",
+"url": "https://www.facebook.com/events/1310662247893963/",
+"source": "Capitol Theatre (Facebook) + City of Moncton",
 "multi": false
 },
 {
@@ -4168,6 +4616,34 @@
 "multi": true
 },
 {
+"date": "2027-02-05",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/3051264805209826/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "20:00",
+"title": "RIVERVIEW, Yuk Yuks On Tour at the Holy Whale",
+"venue": "Holy Whale Beer Garden",
+"address": "391 Coverdale Rd., Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/riverview-yuk-yuks-on-tour-at-the-holy-whale-tickets-2005043432882",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2027-02-07",
 "time": "19:00",
 "title": "Tom Cochrane",
@@ -4182,6 +4658,20 @@
 "multi": false
 },
 {
+"date": "2027-02-07",
+"time": "19:30",
+"title": "HIGHWAYMEN SHOW - GREAT OUTLAWS TRIBUTE",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB, Canada E1B 4H8",
+"town": "Riverview",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/943516175166796/",
+"source": "Riverview Arts Centre (Facebook)",
+"multi": false
+},
+{
 "date": "2027-02-08",
 "time": "10:00",
 "title": "BOUNCE BACK BLONDE - BLONDING ON ALL TEXTURES",
@@ -4192,6 +4682,20 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/bounce-back-blonde-blonding-on-all-textures-tickets-2004618118756",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "",
+"title": "Soupfest 2027",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/soupfest-2027-tickets-2005635117627",
 "source": "Eventbrite",
 "multi": false
 },
@@ -4225,16 +4729,30 @@
 },
 {
 "date": "2027-02-12",
-"time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"time": "12:00",
+"title": "❄️ PolarFest x Barbegazi I Festipolaire x Barbegazi 🔥",
+"venue": "City of Moncton",
+"address": "150 Canada St, Moncton, NB E1C 0V2",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
+"url": "https://www.facebook.com/events/1948799586099538/",
+"source": "City of Moncton (Facebook)",
+"multi": true
+},
+{
+"date": "2027-02-12",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1175132795051891/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -4247,8 +4765,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1782283242810270/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -4277,6 +4795,20 @@
 ],
 "url": "https://greatcanadian.com/event/sinatra-friends/",
 "source": "Casino New Brunswick + Live Nation venue page",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "20:00",
+"title": "Big Bang presents - The Ultimate 80's!",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/big-bang-presents-the-ultimate-80s-tickets-2002460354826",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4317,8 +4849,78 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/simple-plan-bigger-you-think-canada-tour",
-"source": "Tourism Southeast NB",
+"url": "",
+"source": "Ticketmaster",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "19:00",
+"title": "Simple Plan: Bigger Than You Think! Canada Tour | Centre Avenir",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1811306623326893/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "19:00",
+"title": "Ashwyn Singh in Moncton: The Imperfect Ally Tour",
+"venue": "Xeroz Arcade Bar",
+"address": "234 Saint George Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/ashwyn-singh-in-moncton-the-imperfect-ally-tour-tickets-1999628158651",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "19:00",
+"title": "NEW DATE Wharf Rats - A Grateful Dead Tribute Band live Tide & Boar Ballroom",
+"venue": "Tide & Boar Gastropub and Ballroom",
+"address": "700 Rue Main, Moncton, NB E1C 1E4",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/1639118414409258/",
+"source": "Tide & Boar Gastropub and Ballroom (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "20:00",
+"title": "J'ai fait deux humains | Gabrielle Caron",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2074185906820432/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "11:00",
+"title": "Flesh and Blood Pro Quest Copenhagen - Saturday, February 20th @ 11am",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1038188135971229/",
+"source": "The Comic Hunter (Facebook)",
 "multi": false
 },
 {
@@ -4353,6 +4955,20 @@
 {
 "date": "2027-02-20",
 "time": "19:00",
+"title": "Ella Fitzgerald Tribute by Dee Hernandez Live at The Tide & Boar Ballroom",
+"venue": "Tide & Boar Gastropub and Ballroom",
+"address": "700 Rue Main, Moncton, NB E1C 1E4",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/2024042784955242/",
+"source": "Tide & Boar Gastropub and Ballroom (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "19:00",
 "title": "Fight League Atlantic 28",
 "venue": "377 Killam Drive",
 "address": "377 Killam Dr, Moncton, NB E1C 3T1",
@@ -4382,20 +4998,6 @@
 {
 "date": "2027-02-20",
 "time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-02-20",
-"time": "19:00",
 "title": "Moncton Wildcats vs. Saint John Sea Dogs",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -4403,8 +5005,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1720038882614122/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -4466,6 +5068,20 @@
 "multi": false
 },
 {
+"date": "2027-02-22",
+"time": "18:30",
+"title": "SENB Youth Group",
+"venue": "St. Paul's United Church (Riverview)",
+"address": "404 Cleveland Ave, Riverview, NB E1B 1Y2",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/988630250923844/",
+"source": "St. Paul's United Church (Riverview) (Facebook)",
+"multi": false
+},
+{
 "date": "2027-02-24",
 "time": "11:00",
 "title": "CCNB : Emplois en vue « Réservation des kiosques exposants »",
@@ -4492,6 +5108,34 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/matilda-the-musical",
 "source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-02-25",
+"time": "19:30",
+"title": "Sur scène avec | On stage with Sylvie Boulianne",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1047526411565307/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2619910845192915/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -4542,20 +5186,6 @@
 {
 "date": "2027-02-27",
 "time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-02-27",
-"time": "19:00",
 "title": "Moncton Wildcats vs. Newfoundland Regiment",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -4563,8 +5193,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/3536346736513738/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -4613,20 +5243,6 @@
 {
 "date": "2027-02-28",
 "time": "16:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-02-28",
-"time": "16:00",
 "title": "Moncton Wildcats vs. Armada Blainville-Boisbriand",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -4634,22 +5250,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
-"multi": false
-},
-{
-"date": "2027-03-03",
-"time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
+"url": "https://www.facebook.com/events/1877104216585052/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -4662,8 +5264,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/2188737518651316/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -4683,20 +5285,6 @@
 {
 "date": "2027-03-05",
 "time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-03-05",
-"time": "19:00",
 "title": "Moncton Wildcats vs. Tigres De Victoriaville",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -4704,8 +5292,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1551757902861120/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -4720,20 +5308,6 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/forever-seger-2027",
 "source": "Capitol Theatre",
-"multi": false
-},
-{
-"date": "2027-03-06",
-"time": "19:00",
-"title": "SUGAR SAMMY - MONCTON",
-"venue": "Aberdeen Cultural Centre",
-"address": "140 Botsford Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/sugar-sammy-moncton-tickets-2003559457271",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4780,6 +5354,20 @@
 },
 {
 "date": "2027-03-07",
+"time": "10:00",
+"title": "She Cares 2027",
+"venue": "Moncton Cares",
+"address": "607 St George Blvd, Moncton, NB E1E 2C2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1172331328708619/",
+"source": "Moncton Cares (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-07",
 "time": "16:00",
 "title": "Moncton Wildcats vs. Halifax Mooseheads",
 "venue": "Avenir Centre",
@@ -4788,8 +5376,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1614418800467763/",
+"source": "Avenir Centre (Facebook)",
 "multi": false
 },
 {
@@ -4809,6 +5397,21 @@
 {
 "date": "2027-03-08",
 "time": "19:30",
+"title": "Le Téton Tardif | Caroline Raynaud",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/876214931838117/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-08",
+"time": "19:30",
 "title": "Verdi Requiem",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -4823,15 +5426,15 @@
 {
 "date": "2027-03-09",
 "time": "19:00",
-"title": "One Fell Swoop Circus",
+"title": "One Fell Swoop Circus : By A Thread",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/one-fell-swoop-circus",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/3272020593007132/",
+"source": "Capitol Theatre (Facebook)",
 "multi": false
 },
 {
@@ -4893,15 +5496,29 @@
 {
 "date": "2027-03-12",
 "time": "19:30",
-"title": "The Espionage Orchestra",
+"title": "The Espionage Orchestra : The Music of James Bond",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "music"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/the-espionage-orchestra",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/1377245857280325/",
+"source": "Capitol Theatre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "19:00",
+"title": "Maritime Spirits Festival 2027 - Grand Testing Gala",
+"venue": "Delta Hotels Beausejour",
+"address": "750 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/maritime-spirits-festival-2027-grand-testing-gala-tickets-2004047840037",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4928,8 +5545,22 @@
 "types": [
 "theatre"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/duo-homard",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/1722093068808936/",
+"source": "Capitol Theatre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "19:00",
+"title": "March Meeting Presentation",
+"venue": "Mapleton Lodge",
+"address": "600 Mapleton Rd, Moncton, NB E1G",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1445687711010606/",
+"source": "Nature Moncton (Facebook)",
 "multi": false
 },
 {
@@ -4963,15 +5594,29 @@
 {
 "date": "2027-03-18",
 "time": "19:30",
-"title": "Maude Landry",
+"title": "Les Forlaqueries...30 ans! | Pays de la Sagouine",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1314716497409866/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "19:30",
+"title": "Maude Landry : Trop cool",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/maude-landry",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/3615806238582560/",
+"source": "Capitol Theatre (Facebook)",
 "multi": false
 },
 {
@@ -4991,20 +5636,6 @@
 {
 "date": "2027-03-19",
 "time": "19:00",
-"title": "Moncton WILDCATS",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-03-19",
-"time": "19:00",
 "title": "Moncton Wildcats vs. Saint John Sea Dogs",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -5012,8 +5643,8 @@
 "types": [
 "sports"
 ],
-"url": "",
-"source": "Ticketmaster",
+"url": "https://www.facebook.com/events/1375349071379087/",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -5032,16 +5663,30 @@
 },
 {
 "date": "2027-03-20",
+"time": "14:00",
+"title": "Nounours | Pays de la Sagouine",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1589375729421671/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-20",
 "time": "19:30",
-"title": "Beauxmont",
+"title": "Beauxmont : 100 milles à l'heure",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/beauxmont",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/3072718593066725/",
+"source": "Capitol Theatre (Facebook)",
 "multi": false
 },
 {
@@ -5068,9 +5713,37 @@
 "types": [
 "theatre"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/steven-page-with-elm-city-string-quartet",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/1377435977590583/",
+"source": "Capitol Theatre (Facebook)",
 "multi": false
+},
+{
+"date": "2027-03-22",
+"time": "18:30",
+"title": "SENB Youth Group",
+"venue": "St. Paul's United Church (Riverview)",
+"address": "404 Cleveland Ave, Riverview, NB E1B 1Y2",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1460092136217694/",
+"source": "St. Paul's United Church (Riverview) (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-23",
+"time": "11:00",
+"title": "Dairy Focus Atlantic 2027",
+"venue": "Delta Hotels Beausejour",
+"address": "750 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/dairy-focus-atlantic-2027-tickets-1998906978582",
+"source": "Eventbrite",
+"multi": true
 },
 {
 "date": "2027-03-24",

@@ -1,62 +1,5 @@
 [
 {
-"date": "2026-12-04",
-"time": "10:00",
-"title": "Newcastle Farmers Market",
-"venue": "Newcastle Farmers Market",
-"address": "21 Cove Rd, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi community calendar",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "17:00",
-"title": "Historic Chatham Parade of Lights",
-"venue": "Historic Downtown Chatham",
-"address": "1745 Water Street, Miramichi, NB E1V 3G4",
-"town": "Miramichi",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discovermiramichi.com/events/historic-chatham-parade-of-lights",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "18:00",
-"title": "Cook n with Ross at Riverside Pub",
-"venue": "Riverside Pub and Coasters Lounge",
-"address": "Douglastown, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi community calendar",
-"multi": false
-},
-{
-"date": "2026-12-04",
-"time": "",
-"title": "2000s Pop Culture Trivia Night",
-"venue": "New Maritime Beer Co.",
-"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
-"town": "Miramichi",
-"types": [
-"nightlife"
-],
-"url": "https://allevents.in/miramichi/2000s-pop-culture-trivia-night/200031201528831",
-"source": "AllEvents",
-"multi": false
-},
-{
 "date": "2026-12-05",
 "time": "08:00",
 "title": "Breakfast with Santa & Christmas Market",
@@ -146,21 +89,6 @@
 "multi": false
 },
 {
-"date": "2026-12-05",
-"time": "",
-"title": "Santa Claus Parade of Lights",
-"venue": "Blackville Fire Department",
-"address": "54 Main Street, Blackville, NB E9B 1N4",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://miramichirivervalley.com/events/santa-claus-parade-of-lights/?occurrence=2026-12-05",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
 "date": "2026-12-06",
 "time": "12:00",
 "title": "Greater Miramichi Community Market - Christmas Markets",
@@ -220,76 +148,6 @@
 "multi": false
 },
 {
-"date": "2026-12-07",
-"time": "",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-07",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "",
-"title": "A Winter Reunion- Sistema NB Miramichi in Concert",
-"venue": "101 King St, Miramichi, NB, Canada, New Brunswick E1N 2N1",
-"address": "101 King St, Miramichi, NB E1N 2N5, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://allevents.in/miramichi/a-winter-reunion-sistema-nb-miramichi-in-concert/200031131032613",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "",
-"title": "Adult Influenza Clinic",
-"venue": "Blackville Health Centre",
-"address": "2 Shaffer Lane, Blackville, NB E9B 1P4",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/adult-influenza-clinic/?occurrence=2026-12-08&#038;time=1796734800",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "",
-"title": "Cribbage – Sunny Corner",
-"venue": "Sunny Corner Legion",
-"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-09",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-09",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
 "date": "2026-12-10",
 "time": "18:00",
 "title": "KC & Sons Fish n Chips Jam Session",
@@ -301,48 +159,6 @@
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
 "source": "Mighty Miramichi community calendar",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:00",
-"title": "Thursday Night Kitchen Party",
-"venue": "Miramichi Folklore Park",
-"address": "46 Memory Lane, Renous, NB E9E 2E3",
-"town": "Renous",
-"types": [
-"community"
-],
-"url": "https://www.discovermiramichi.com/events/thursday-night-kitchen-party-dhf9c",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "",
-"title": "Cribbage – Quarryville",
-"venue": "Knights of Columbus Hall",
-"address": "3677 Route 108, Quarryville",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2026-12-10",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "",
-"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
-"venue": "Miramichi Folklore Park",
-"address": "46 Memory Lane, Renous, NB",
-"town": "Renous",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2026-12-10",
-"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -505,31 +321,17 @@
 "multi": false
 },
 {
-"date": "2026-12-14",
-"time": "",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-14",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
 "date": "2026-12-15",
 "time": "19:30",
-"title": "Les Gars du Nord: La grande tournée du temps des Fêtes",
-"venue": "Théâtre Gilles-Laplante, Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Road, Miramichi, NB E1V 4Z6",
+"title": "Les Gars du Nord : La grande tournée du temps des fêtes",
+"venue": "Carrefour communautaire Beausoleil",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.discovermiramichi.com/events/les-gars-du-nord-la-grande-tourne-du-temps-des-ftes",
-"source": "Discover Miramichi + AllEvents",
+"url": "https://www.facebook.com/events/1028869276208076/",
+"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
 "multi": false
 },
 {
@@ -547,327 +349,46 @@
 "multi": false
 },
 {
-"date": "2026-12-16",
-"time": "",
-"title": "Blackville Music Jam",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/blackville-music-jam/?occurrence=2026-12-16",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "",
-"title": "Cribbage – Sunny Corner",
-"venue": "Sunny Corner Legion",
-"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-16",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-16",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-17",
-"time": "19:00",
-"title": "Thursday Night Kitchen Party",
-"venue": "Miramichi Folklore Park",
-"address": "46 Memory Lane, Renous, NB E9E 2E3",
-"town": "Renous",
-"types": [
-"community"
-],
-"url": "https://www.discovermiramichi.com/events/thursday-night-kitchen-party-dhf9c-6wjjs",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-17",
-"time": "",
-"title": "Cribbage – Quarryville",
-"venue": "Knights of Columbus Hall",
-"address": "3677 Route 108, Quarryville",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2026-12-17",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-17",
-"time": "",
-"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
-"venue": "Miramichi Folklore Park",
-"address": "46 Memory Lane, Renous, NB",
-"town": "Renous",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2026-12-17",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "",
-"title": "Songs and Rhymes",
-"venue": "Blackville Community Centre",
-"address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/songs-and-rhymes/?occurrence=2026-12-18",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "",
-"title": "Victory Baptist Gospel Jam",
-"venue": "Victory Baptist Fellowship",
-"address": "55 Route 420, South Esk, NB",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2026-12-18",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
 "date": "2026-12-19",
 "time": "20:00",
 "title": "Dave Matthews and Tim Reynolds tribute By Stephen Lewis and Bobby Mahar",
-"venue": "New Maritime Beer Company",
-"address": "55 Newcastle Boulevard, Miramichi, NB",
+"venue": "New Maritime Beer Co.",
+"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
 "town": "Miramichi",
 "types": [
 "music"
 ],
-"url": "https://www.eventbrite.ca/e/dave-matthews-and-tim-reynolds-tribute-by-stephen-lewis-and-bobby-mahar-tickets-2003710679581",
-"source": "Eventbrite + New Maritime Beer Co. (Facebook) + Discover Miramichi + AllEvents",
+"url": "https://www.facebook.com/events/1168243419101475/",
+"source": "New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {
-"date": "2026-12-19",
-"time": "",
-"title": "🐾Christmas for the Critters🐾",
-"venue": "The Q",
-"address": "131 Duke st, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://allevents.in/miramichi/christmas-for-the-critters/200031100259334",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "",
-"title": "Art Richard - Spectacle de Noël",
-"venue": "46 rue de l'école, Rogersville, NB, Canada",
-"address": "46 Ecole St, Rogersville, NB E4Y 1V7, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"arts"
-],
-"url": "https://allevents.in/miramichi/art-richard-spectacle-de-noël/200030953391721",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-21",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-23",
+"date": "2026-12-31",
 "time": "19:00",
-"title": "Christmas Eve at James M. Hill",
-"venue": "James M Hill High School Theater",
-"address": "128 Henderson Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387306390",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "",
-"title": "Cribbage – Sunny Corner",
-"venue": "Sunny Corner Legion",
-"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-23",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-23",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "20:00",
-"title": "Laugh Your Family Away at Apero Lounge",
-"venue": "APÉRO",
-"address": "122 Newcastle Boulevard, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"nightlife",
-"family"
-],
-"url": "https://www.eventbrite.com/e/laugh-your-family-away-at-apero-lounge-tickets-2005518725495",
-"source": "Eventbrite + AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-28",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "",
-"title": "Blackville Music Jam",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/blackville-music-jam/?occurrence=2026-12-30",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "",
-"title": "Cribbage – Sunny Corner",
-"venue": "Sunny Corner Legion",
-"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-30",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-30",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "09:00",
-"title": "New Years Eve Rager",
-"venue": "The Kinsmen Club of the Miramichi",
-"address": "100 Newcastle Boulevard, Miramichi, NB",
+"title": "Rodd Miramichi New Year’s Party",
+"venue": "Rodd Miramichi River",
+"address": "9 Loggie Dr, Miramichi, NB E1N",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://miramichi.tickit.ca/events/38262-new-years-eve-rager",
-"source": "Tickit",
+"url": "https://www.facebook.com/events/1020769877089116/",
+"source": "Rodd Miramichi River (Facebook)",
 "multi": false
-},
-{
-"date": "2026-12-31",
-"time": "20:00",
-"title": "NEW YEAR'S EVE AT RODD MIRAMICHI",
-"venue": "Rodd Miramichi River Hotel",
-"address": "1809 Water Street, Miramichi, NB E1N 1B2",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.discovermiramichi.com/events/new-years-eve-at-rodd-miramichi",
-"source": "Discover Miramichi",
-"multi": true
 },
 {
 "date": "2026-12-31",
 "time": "21:00",
 "title": "New Year's Eve Rager",
-"venue": "Kinsmen Club of the Miramichi",
-"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
+"venue": "New Maritime Beer Co.",
+"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.discovermiramichi.com/events/new-years-eve-ranger",
-"source": "Discover Miramichi",
-"multi": true
+"url": "https://www.facebook.com/events/1710400663914269/",
+"source": "New Maritime Beer Co. (Facebook)",
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -885,185 +406,45 @@
 "multi": false
 },
 {
-"date": "2026-12-31",
-"time": "",
-"title": "New Years Eve with Jeff Hogan",
-"venue": "Chatham Head Rec",
-"address": "181 McFarlane Ave., Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://allevents.in/miramichi/new-years-eve-with-jeff-hogan/200031074706406",
-"source": "AllEvents",
-"multi": true
-},
-{
-"date": "2026-12-31",
-"time": "",
-"title": "Rodd Miramichi New Year’s Party",
-"venue": "1809 Water St., Miramichi, NB, Canada",
-"address": "9 Loggie Dr, Miramichi, NB E1N, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://allevents.in/miramichi/rodd-miramichi-new-years-party/200031191983237",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2027-01-08",
-"time": "19:00",
-"title": "Next Stop Comedy at Flo's Hideaway! - Miramichi, NB",
-"venue": "Flo's Hideaway",
-"address": "8 Enclosure Rd Derby Junction, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"theatre"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-flos-hideaway-miramichi-nb-tickets-2004076312198",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-24",
-"time": "14:00",
-"title": "Mathias Goguen - Mes rêves ont des oreilles",
-"venue": "Salle Lisa LeBlanc",
-"address": "46 Rue de l'École, Rogersville, NB",
-"town": "Rogersville",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/mathias-goguen-mes-reves-ont-des-oreilles-tickets-1991786666537",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-28",
-"time": "19:00",
-"title": "Ben Caplan Live at New Maritime",
-"venue": "New Maritime Beer Company",
-"address": "55 Newcastle Boulevard, Miramichi, NB E1V 2B2",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.discovermiramichi.com/events/ben-caplan-live-at-new-maritime",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2027-01-28",
-"time": "20:00",
-"title": "Ben Caplan live at New Maritime",
-"venue": "New Maritime Beer Company",
-"address": "55 Newcastle Boulevard, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/ben-caplan-live-at-new-maritime-tickets-2003912409962",
-"source": "Eventbrite + AllEvents",
-"multi": false
-},
-{
 "date": "2027-01-30",
 "time": "19:30",
-"title": "Damien Robitaille: Ultraviolet",
+"title": "Damien Robitaille : Ultraviolet",
 "venue": "Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Road, Miramichi, NB E1V 4Z6",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.discovermiramichi.com/events/damien-robitaille-ultraviolet",
-"source": "Discover Miramichi",
+"url": "https://www.facebook.com/events/1021568120463371/",
+"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
 "multi": false
 },
 {
-"date": "2027-02-10",
-"time": "19:30",
-"title": "Highwaymen Show: Great Outlaws Tribute",
-"venue": "Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Road, Miramichi, NB E1V 4Z6",
+"date": "2027-02-06",
+"time": "21:00",
+"title": "Guns N' Roses Tribute - Nice Boys",
+"venue": "New Maritime Beer Co.",
+"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
 "town": "Miramichi",
 "types": [
 "music"
 ],
-"url": "https://www.discovermiramichi.com/events/highwaymen-show-great-outlaws-tribute",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2027-02-13",
-"time": "19:00",
-"title": "Hert et Rhéal LeBlanc",
-"venue": "Salle Lisa LeBlanc",
-"address": "46 Rue de l'École, Rogersville, NB",
-"town": "Rogersville",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/hert-et-rheal-leblanc-tickets-1993776353745",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-02-17",
-"time": "19:00",
-"title": "Ashwyn Singh in Miramichi: The Imperfect Ally Tour",
-"venue": "The Q",
-"address": "131 Duke Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/ashwyn-singh-in-miramichi-the-imperfect-ally-tour-tickets-2004408365378",
-"source": "Eventbrite",
+"url": "https://www.facebook.com/events/1860717208410568/",
+"source": "New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {
 "date": "2027-02-20",
 "time": "19:30",
-"title": "Gabrielle Caron: J’ai fait deux humains",
+"title": "Gabrielle Caron : J'ai fait deux humains",
 "venue": "Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Road, Miramichi, NB E1V 1A1",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.discovermiramichi.com/events/gabrielle-caron-jai-fait-deux-humains",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2027-02-20",
-"time": "20:00",
-"title": "Jeff Martin (of The Tea Party) – Canadian Solo Tour 2027 | Miramichi",
-"venue": "100 Newcastle Blvd",
-"address": "100 Newcastle Boulevard, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.ca/e/jeff-martin-of-the-tea-party-canadian-solo-tour-2027-miramichi-tickets-2004139647636",
-"source": "Eventbrite + AllEvents",
-"multi": false
-},
-{
-"date": "2027-02-20",
-"time": "20:00",
-"title": "Jeff Martin of The Tea Party",
-"venue": "Miramichi Kinsmen Centre",
-"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
-"town": "Miramichi",
-"types": [
-"food"
-],
-"url": "https://www.discovermiramichi.com/events/jeff-martin-of-the-tea-party",
-"source": "Discover Miramichi",
+"url": "https://www.facebook.com/events/2533284120441625/",
+"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
 "multi": false
 },
 {
@@ -1081,129 +462,31 @@
 "multi": false
 },
 {
-"date": "2027-02-23",
-"time": "08:00",
-"title": "Greater Miramichi Regional Housing and Construction Forum 2027",
-"venue": "NBCC Miramichi Campus",
-"address": "80 University Avenue, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/greater-miramichi-regional-housing-and-construction-forum-2027-tickets-2003914848255",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-12",
-"time": "19:00",
-"title": "The Grand Tour",
-"venue": "James M Hill High School Theatre",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"theatre"
-],
-"url": "https://miramichi.tickit.ca/events/37702-the-grand-tour",
-"source": "Tickit",
-"multi": false
-},
-{
-"date": "2027-03-12",
-"time": "",
-"title": "The Grand Tour - Miramichi, NB",
-"venue": "James M Hill Memorial High School",
-"address": "128 Henderson St., Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://allevents.in/miramichi/the-grand-tour-miramichi-nb/200031114347920",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2027-03-13",
-"time": "21:00",
-"title": "Bobcaygeon: Tragically Hip Tribute",
-"venue": "Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Road, Miramichi, NB E1V 1A1",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.discovermiramichi.com/events/bobcaygeon-tragically-hip-tribute",
-"source": "Discover Miramichi",
-"multi": true
-},
-{
-"date": "2027-03-14",
-"time": "11:00",
-"title": "WED East 2027 – Wedding & Event Discovery | Miramichi Wedding Show",
-"venue": "Miramichi Agricultural Exhibition Association - Pavilion",
-"address": "24 Church Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/wed-east-2027-wedding-event-discovery-miramichi-wedding-show-tickets-2003552594745",
-"source": "Eventbrite",
-"multi": false
-},
-{
 "date": "2027-03-18",
 "time": "19:30",
 "title": "Thomé Young : Dans la vallée",
-"venue": "Théâtre Gilles-Laplante, Carrefour communautaire Beausoleil",
+"venue": "Carrefour communautaire Beausoleil",
 "address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://allevents.in/miramichi/thomé-young-dans-la-vallée/200030882412800",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2027-03-18",
-"time": "19:30",
-"title": "Thomé Young: Dans la vallée",
-"venue": "Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Road, Miramichi, NB E1V 1A1",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.discovermiramichi.com/events/thom-young-dans-la-valle",
-"source": "Discover Miramichi",
+"url": "https://www.facebook.com/events/4564069787213202/",
+"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
 "multi": false
 },
 {
 "date": "2027-03-20",
 "time": "19:30",
 "title": "Le Pays de la Sagouine : Les Forlaqueries... 30 ans!",
-"venue": "Théâtre Gilles-Laplante, Carrefour communautaire Beausoleil",
+"venue": "Carrefour communautaire Beausoleil",
 "address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://allevents.in/miramichi/le-pays-de-la-sagouine-les-forlaqueries-30-ans/200030455815734",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2027-03-20",
-"time": "19:30",
-"title": "Les Forlaqueries… 30 ans: Le Pays de la Sagouine",
-"venue": "Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Road, Miramichi, NB E1V 1A1",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.discovermiramichi.com/events/les-forlaqueries-30-ans-le-pays-de-la-sagouine",
-"source": "Discover Miramichi",
+"url": "https://www.facebook.com/events/4291711411043378/",
+"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
 "multi": false
 }
 ]
