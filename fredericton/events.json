@@ -391,6 +391,20 @@
 },
 {
 "date": "2026-12-05",
+"time": "22:00",
+"title": "DJ Macky at The Hideout",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgktrZcETNB/",
+"source": "The Hideout (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-05",
 "time": "22:15",
 "title": "Certified Live (2nd night)",
 "venue": "Dolan's Pub",
