@@ -347,6 +347,34 @@
 },
 {
 "date": "2026-12-11",
+"time": "10:00",
+"title": "Newcastle Farmers Market",
+"venue": "Newcastle Farmers Market",
+"address": "21 Cove Road, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "Crossover live at Riverside Pub",
+"venue": "Riverside Pub",
+"address": "Douglastown, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "20:15",
 "title": "Miramichi Northmen vs Dalhousie (BSHL senior hockey)",
 "venue": "Miramichi Civic Centre",
@@ -361,63 +389,21 @@
 },
 {
 "date": "2026-12-11",
-"time": "",
-"title": "Songs and Rhymes",
-"venue": "Blackville Community Centre",
-"address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/songs-and-rhymes/?occurrence=2026-12-11",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "Victory Baptist Gospel Jam",
-"venue": "Victory Baptist Fellowship",
-"address": "55 Route 420, South Esk, NB",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2026-12-11",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"title": "Swift Kick: Taylor Swift Tribute (All Ages)",
-"venue": "The Kinsmen Club of Miramichi",
-"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
+"time": "22:00",
+"title": "SOG Live! at Mike's Bar & Grill",
+"venue": "Mikes Bar and Grill",
+"address": "484 King George Hwy, Miramichi, NB, Miramichi, NB",
 "town": "Miramichi",
 "types": [
 "music"
 ],
-"url": "https://www.discovermiramichi.com/events/swift-kick-taylor-swift-tribute-all-ages",
-"source": "Discover Miramichi",
+"url": "https://allevents.in/miramichi/sog-live-at-mikes-bar-and-grill/200031201530635",
+"source": "AllEvents",
 "multi": false
 },
 {
 "date": "2026-12-12",
-"time": "21:00",
-"title": "Swift Kick: Taylor Swift Tribute (19+)",
-"venue": "The Kinsmen Club of Miramichi",
-"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.discovermiramichi.com/events/https/wwweventbriteca/e/swift-kick-a-taylor-swift-tribute-night-show-19-tickets-1999228252521affoddtdtcreator",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "",
+"time": "08:30",
 "title": "Breakfast with Santa",
 "venue": "North & South Esk Regional High School",
 "address": "40 Northwest Road, Sunny Corner, NB",
@@ -433,7 +419,21 @@
 },
 {
 "date": "2026-12-12",
-"time": "",
+"time": "09:00",
+"title": "Chatham Farmers Market",
+"venue": "Chatham Farmers Market",
+"address": "Chatham, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "11:00",
 "title": "RENOUS REC CHRISTMAS MARKET",
 "venue": "Renous, New Brunswick",
 "address": "Blackville, NB, Miramichi, NB",
@@ -448,30 +448,30 @@
 },
 {
 "date": "2026-12-12",
-"time": "",
-"title": "Swift Kick - A Taylor Swift Tribute ( Afternoon - All Ages)",
-"venue": "100 Newcastle Blvd",
-"address": "100 Newcastle Boulevard, Miramichi, NB",
+"time": "14:00",
+"title": "Swift Kick: Taylor Swift Tribute (All Ages)",
+"venue": "The Kinsmen Club of Miramichi",
+"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
 "town": "Miramichi",
 "types": [
 "music"
 ],
-"url": "https://allevents.in/miramichi/swift-kick-a-taylor-swift-tribute-afternoon-all-ages/100001999228211398",
-"source": "AllEvents",
+"url": "https://www.discovermiramichi.com/events/swift-kick-taylor-swift-tribute-all-ages",
+"source": "Discover Miramichi + AllEvents (New Maritime Beer Co.)",
 "multi": false
 },
 {
 "date": "2026-12-12",
-"time": "",
-"title": "Swift Kick - A Taylor Swift Tribute ( Night show - 19+)",
-"venue": "100 Newcastle Blvd",
-"address": "100 Newcastle Boulevard, Miramichi, NB",
+"time": "21:00",
+"title": "Swift Kick: Taylor Swift Tribute (19+)",
+"venue": "The Kinsmen Club of Miramichi",
+"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
 "town": "Miramichi",
 "types": [
 "music"
 ],
-"url": "https://allevents.in/miramichi/swift-kick-a-taylor-swift-tribute-night-show-19/100001999228252521",
-"source": "AllEvents",
+"url": "https://www.discovermiramichi.com/events/https/wwweventbriteca/e/swift-kick-a-taylor-swift-tribute-night-show-19-tickets-1999228252521affoddtdtcreator",
+"source": "Discover Miramichi + AllEvents (New Maritime Beer Co.)",
 "multi": false
 },
 {
@@ -491,12 +491,13 @@
 },
 {
 "date": "2026-12-13",
-"time": "",
+"time": "12:00",
 "title": "THE GREAT CHRISTMAS COOKIE CRAWL 🍪",
 "venue": "Miramichi, New Brunswick",
 "address": "Miramichi, NB",
 "town": "Miramichi",
 "types": [
+"food",
 "holiday"
 ],
 "url": "https://allevents.in/miramichi/the-great-christmas-cookie-crawl/200031052321540",

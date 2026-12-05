@@ -1418,12 +1418,27 @@
 },
 {
 "date": "2026-12-11",
+"time": "07:00",
+"title": "Salisbury Lions Club Pancake and Sausage Breakfast",
+"venue": "Salisbury Lions Club 63 Peter Street Salisbury New Brunswick",
+"address": "Salisbury Lions Club 63 Peter Street Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"food"
+],
+"url": "https://k945.ca/event/salisbury-lions-club-pancake-and-sausage-breakfast/",
+"source": "K94.5 community calendar",
+"multi": true
+},
+{
+"date": "2026-12-11",
 "time": "10:00",
 "title": "Book Club: Friday Morning (EN)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "arts"
 ],
 "url": "",
@@ -1438,6 +1453,7 @@
 "address": "1896, NB 134, Lakeville, NB",
 "town": "Lakeville",
 "types": [
+"food",
 "holiday"
 ],
 "url": "https://www.eventbrite.ca/e/2026-transportation-club-of-moncton-christmas-luncheon-tickets-2002713543119",
@@ -1462,14 +1478,30 @@
 "date": "2026-12-11",
 "time": "16:00",
 "title": "Dieppe Market",
-"venue": "",
+"venue": "Dieppe Market",
 "address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
 "url": "https://tourism.nbse.ca/dieppe-market",
-"source": "Tourism Southeast NB",
+"source": "Tourism Southeast NB + Dieppe Market",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "16:00",
+"title": "Marché des fêtes | Holiday Market: Livres · Art · Books",
+"venue": "Centre Culturel Aberdeen Cultural Centre",
+"address": "140 Botsford St, Moncton, NB E1C 4X5, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets",
+"arts",
+"holiday"
+],
+"url": "https://allevents.in/moncton/marché-des-fêtes-holiday-market-livres-·-art-·-books/200031114313923",
+"source": "Aberdeen Cultural Centre (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -1480,11 +1512,98 @@
 "address": "28 Eaton Street, Moncton, NB",
 "town": "Moncton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.eventbrite.ca/e/jollof-jamz-vol-2-tickets-2003072494753",
 "source": "Eventbrite",
 "multi": true
+},
+{
+"date": "2026-12-11",
+"time": "17:00",
+"title": "Trouvailles des fêtes / Festive Finds",
+"venue": "Place 1604 (333 av. Acadie Ave)",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/events/912268248639318/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "Dining in the Dark in Shediac",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.com/e/dining-in-the-dark-in-shediac-tickets-1998500802699",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "Gundam TCG @ The Comic Hunter MONCTON - Bi-weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/1596120095030593/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"theatre",
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492615943",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:30",
+"title": "Fun Friday!",
+"venue": "Curl Moncton",
+"address": "80 Lockhart Avenue, Moncton, NB, Canada E1C 3B8",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/1019637487250864/",
+"source": "Curl Moncton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:30",
+"title": "Plaisirs sur glace / Fun on Ice",
+"venue": "City of Dieppe",
+"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/1384669591403771/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
 },
 {
 "date": "2026-12-11",
@@ -1494,12 +1613,40 @@
 "address": "400 Whitepine Road, Riverview, NB",
 "town": "Riverview",
 "types": [
-"music",
 "theatre",
+"music",
 "holiday"
 ],
 "url": "https://riverviewartscentre.ca/upcoming-events/",
 "source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "19:00",
+"title": "Après-Ski Throwback Night",
+"venue": "LoLi Café & Lounge",
+"address": "6 Gordon Street, Moncton, NB E1C 1L7",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/moncton/après-ski-throwback-night-loli-café-and-lounge/200031209944744",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "19:00",
+"title": "Foodies + New Friends: Moncton: | Dinner Benefits for The Water Project",
+"venue": "Restaurant of the Week",
+"address": "Moncton, Moncton, NB",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.com/e/foodies-new-friends-moncton-dinner-benefits-for-the-water-project-tickets-1816547896659",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1534,38 +1681,52 @@
 {
 "date": "2026-12-11",
 "time": "",
-"title": "Marché des fêtes | Holiday Market: Livres · Art · Books",
-"venue": "Centre Culturel Aberdeen Cultural Centre",
-"address": "140 Botsford St, Moncton, NB E1C 4X5, Moncton, NB",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
 "town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-11",
+"time": "",
+"title": "Holiday Book Sale - Riverview Public Library",
+"venue": "Riverview Public Library",
+"address": "Riverview, NB",
+"town": "Riverview",
 "types": [
 "markets",
 "arts",
-"holiday"
+"community"
 ],
-"url": "https://allevents.in/moncton/marché-des-fêtes-holiday-market-livres-·-art-·-books/200031114313923",
-"source": "Aberdeen Cultural Centre (Facebook, via AllEvents)",
-"multi": false
+"url": "https://www.townofriverview.ca/events",
+"source": "Town of Riverview (own page)",
+"multi": true
 },
 {
 "date": "2026-12-12",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "",
+"venue": "Dieppe Market",
 "address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
 "url": "https://tourism.nbse.ca/dieppe-market",
-"source": "Tourism Southeast NB",
+"source": "Tourism Southeast NB + Dieppe Market",
 "multi": false
 },
 {
 "date": "2026-12-12",
 "time": "08:00",
 "title": "The Moncton Market",
-"venue": "",
+"venue": "Moncton Market",
 "address": "120 Westmorland Street, Moncton, NB",
 "town": "Moncton",
 "types": [
@@ -1573,6 +1734,20 @@
 ],
 "url": "https://tourism.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
+"title": "Marché de Noël",
+"venue": "Memramcook",
+"address": "Memramcook, NB",
+"town": "Memramcook",
+"types": [
+"markets"
+],
+"url": "https://memramcook.com/fr/culture-et-loisir/communaute/calendrier-d-evenements",
+"source": "Village of Memramcook (own page)",
 "multi": false
 },
 {
@@ -1591,12 +1766,42 @@
 },
 {
 "date": "2026-12-12",
+"time": "10:00",
+"title": "Femmes fortes Memramcook : Emballez vos cadeaux de Noël • Christmas Wrapping Party",
+"venue": "Monument-Lefebvre",
+"address": "491 Centrale St, Memramcook, NB E4K 3R3",
+"town": "Memramcook",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1307624774837334/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "10:00",
+"title": "SWU Homeworlds Store Showdown @ Comic Hunter (MONCTON) - Sat Dec 12th, 2026 **PAY IN STORE $19.95**",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/1158182403325098/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "11:00",
 "title": "Dance Creation Studio's 2026 Christmas Show: A Christmas Wonder",
 "venue": "Tidal Church",
 "address": "945 Saint George Boulevard, Moncton, NB",
 "town": "Moncton",
 "types": [
+"theatre",
 "arts",
 "holiday"
 ],
@@ -1612,8 +1817,8 @@
 "address": "400 Whitepine Road, Riverview, NB",
 "town": "Riverview",
 "types": [
-"music",
 "theatre",
+"music",
 "holiday"
 ],
 "url": "https://riverviewartscentre.ca/upcoming-events/",
@@ -1651,15 +1856,15 @@
 {
 "date": "2026-12-12",
 "time": "14:00",
-"title": "Art Richard: Spectacle de Noël",
+"title": "Art Richard",
 "venue": "Centre des arts et de la culture de Dieppe",
-"address": "Dieppe, NB",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
 "town": "Dieppe",
 "types": [
 "arts"
 ],
-"url": "https://centredesartsdieppe.ca/",
-"source": "Centre des arts et de la culture de Dieppe (own page)",
+"url": "https://www.facebook.com/events/1581758776987778/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -1693,15 +1898,60 @@
 },
 {
 "date": "2026-12-12",
-"time": "16:00",
-"title": "Comptes de placements enregistrés et Non enregistrés: lequel choisir?",
-"venue": "1620 Champlain St",
-"address": "1620 Champlain Street, Dieppe, NB",
-"town": "Dieppe",
+"time": "18:00",
+"title": "Candlelight: A Tribute to Adele",
+"venue": "Cathédrale Notre-Dame-de-l'Assomption",
+"address": "226 St George Street, Moncton, NB E1C 5G5",
+"town": "Moncton",
 "types": [
-"community"
+"music"
 ],
-"url": "https://www.eventbrite.ca/e/comptes-de-placements-enregistres-et-non-enregistres-lequel-choisir-tickets-2005299923051",
+"url": "https://allevents.in/moncton/candlelight-a-tribute-to-adele-in-moncton-tickets/200031183808856",
+"source": "AllEvents (Fever)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:00",
+"title": "R in R: Night at the Lights (Riverfront Lights Walk)",
+"venue": "Riverfront Trail",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.townofriverview.ca/events",
+"source": "Town of Riverview (own page)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:30",
+"title": "Forever Christmas- An Original Musical by Alison Dawn Voice & Music",
+"venue": "St. John's United Church",
+"address": "75 Alma Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"music",
+"holiday"
+],
+"url": "https://www.eventbrite.com/e/forever-christmas-an-original-musical-by-alison-dawn-voice-music-tickets-2005971549905",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:30",
+"title": "NOËL REVERIE",
+"venue": "Brix Experience Moncton",
+"address": "245 Saint George Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.ca/e/noel-reverie-tickets-2004849620183",
 "source": "Eventbrite",
 "multi": false
 },
@@ -1713,6 +1963,7 @@
 "address": "Main Street, Salisbury, NB",
 "town": "Salisbury",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://salisburynb.ca/events/",
@@ -1741,24 +1992,11 @@
 "address": "21 Casino Dr., Moncton, NB E1G 0R7",
 "town": "Moncton",
 "types": [
+"theatre",
 "holiday"
 ],
 "url": "https://greatcanadian.com/event/the-debaters/",
 "source": "Casino New Brunswick + Live Nation venue page",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "19:30",
-"title": "The Debaters Live On Tour 20th Anniversary Holiday Special",
-"venue": "",
-"address": "Casino, NB, 21 Casino Drive, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://tourism.nbse.ca/debaters-live-tour-20th-anniversary-holiday-special",
-"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -1769,6 +2007,7 @@
 "address": "391 Coverdale Road, Riverview, NB",
 "town": "Riverview",
 "types": [
+"theatre",
 "holiday"
 ],
 "url": "https://www.eventbrite.ca/e/a-spoiled-rotten-christmas-tickets-2005881898756",
@@ -1783,11 +2022,55 @@
 "address": "700 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
-"community"
+"nightlife"
 ],
 "url": "https://www.eventbrite.ca/e/adventure-club-moncton-tickets-2003208681090",
 "source": "Eventbrite",
 "multi": true
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "Cookie Crawl",
+"venue": "Salisbury",
+"address": "Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"food"
+],
+"url": "https://salisburynb.ca/events/",
+"source": "Village of Salisbury (own page)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "Holiday Book Sale - Riverview Public Library",
+"venue": "Riverview Public Library",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"markets",
+"arts",
+"community"
+],
+"url": "https://www.townofriverview.ca/events",
+"source": "Town of Riverview (own page)",
+"multi": true
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "Salisbury Farmers & Artisan Market",
+"venue": "3134 Main St",
+"address": "3134 Main Street, Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"markets"
+],
+"url": "https://www.eventbrite.com/e/salisbury-farmers-artisan-market-tickets-1989770908350",
+"source": "Eventbrite",
+"multi": false
 },
 {
 "date": "2026-12-13",
@@ -1797,6 +2080,7 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "arts"
 ],
 "url": "",
@@ -1839,10 +2123,27 @@
 "address": "400 Whitepine Road, Riverview, NB",
 "town": "Riverview",
 "types": [
+"theatre",
 "arts"
 ],
 "url": "https://riverviewartscentre.ca/upcoming-events/",
 "source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "18:30",
+"title": "Sunday Evening Social Dance with DJ Ron Gallant",
+"venue": "5 Keillor Street",
+"address": "5 Keillor St, Moncton, NB E1C 9N6",
+"town": "Moncton",
+"types": [
+"music",
+"nightlife",
+"arts"
+],
+"url": "https://allevents.in/moncton/sunday-evening-social-dance-with-dj-ron-gallant-5-keillor-street-moncton/200031191821634",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1861,13 +2162,41 @@
 },
 {
 "date": "2026-12-13",
+"time": "19:00",
+"title": "Pixel.wav II: Chronos Stasis Aeon",
+"venue": "Aberdeen Cultural Centre",
+"address": "140 Botsford Street, Moncton, NB E1C 4X5",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://allevents.in/moncton/pixelwav-ii-chronos-stasis-aeon/200030954652750",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Festival à haute voix",
+"venue": "Théâtre l'Escaouette",
+"address": "170 rue Botsford, Moncton, NB E1C 4X6",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://escaouette.com/tous-les-shows-upcoming-show/",
+"source": "Théâtre l'Escaouette (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
 "time": "",
 "title": "Noël par chez nous (Mainlanders et Réveil)",
 "venue": "Monument-Lefebvre National Historic Site",
 "address": "480 Central Street, Memramcook, NB",
 "town": "Memramcook",
 "types": [
-"community"
+"music"
 ],
 "url": "https://monumentlefebvre.ca/fr/theatre/billets-et-evenements",
 "source": "Monument-Lefebvre (own page)",
@@ -2058,6 +2387,20 @@
 },
 {
 "date": "2026-12-17",
+"time": "18:00",
+"title": "AMP IT UP - Winter Recital 2026",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-17",
 "time": "18:30",
 "title": "Gingerbread and Christmas Craft Night",
 "venue": "Salisbury Fire Rescue, Multipurpose Room",
@@ -2223,6 +2566,20 @@
 ],
 "url": "",
 "source": "Ticketmaster",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:30",
+"title": "Lennie Gallant - The Innkeeper's Christmas",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"holiday"
+],
+"url": "https://riverviewartscentre.ca/upcoming-events/",
+"source": "Riverview Arts Centre (own page)",
 "multi": false
 },
 {
