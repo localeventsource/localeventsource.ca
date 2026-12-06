@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-05",
+"date": "2026-12-06",
 "time": "07:00",
 "title": "Salisbury Lions Club Pancake and Sausage Breakfast",
 "venue": "Salisbury Lions Club 63 Peter Street Salisbury New Brunswick",
@@ -11,530 +11,6 @@
 ],
 "url": "https://k945.ca/event/salisbury-lions-club-pancake-and-sausage-breakfast/",
 "source": "K94.5 community calendar",
-"multi": true
-},
-{
-"date": "2026-12-05",
-"time": "08:00",
-"title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"markets"
-],
-"url": "https://tourism.nbse.ca/dieppe-market",
-"source": "Tourism Southeast NB + Dieppe Market (own page)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "08:00",
-"title": "Saturday Mornings at the Market",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"markets"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/saturday-mornings-at-market",
-"source": "City of Moncton + Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "08:30",
-"title": "Cornerstone Lodge No. 58 Presents: Helping Hands Community Fair",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community",
-"markets"
-],
-"url": "https://k945.ca/event/cornerstone-lodge-no-58-presents-helping-hands-community-fair/",
-"source": "K94.5 community calendar",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "09:00",
-"title": "Christmas on the Farm Market - Christmas in the Country",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://k945.ca/event/christmas-on-the-farm-market-christmas-in-the-country/",
-"source": "K94.5 community calendar",
-"multi": true
-},
-{
-"date": "2026-12-05",
-"time": "09:00",
-"title": "Hillsborough Christmas Bazaar",
-"venue": "St. Mary's Anglican Church",
-"address": "Mill Street, Hillsborough, NB",
-"town": "Hillsborough",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://tourism.nbse.ca/hillsborough-christmas-bazaar",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "09:00",
-"title": "Marché de Noël",
-"venue": "École Abbey-Landry",
-"address": "432 Centrale St, Memramcook, NB E4K 3S5, Memramcook, NB",
-"town": "Memramcook",
-"types": [
-"markets"
-],
-"url": "https://allevents.in/memramcook/marché-de-noël/200031004598604",
-"source": "Societe culturelle de Memramcook + Village of Memramcook",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "09:00",
-"title": "Sackville Farmers Market",
-"venue": "Tantramar Veterans Memorial Civic Centre",
-"address": "182 Main Street, Sackville, NB",
-"town": "",
-"types": [
-"markets"
-],
-"url": "https://www.instagram.com/p/Dgh0R_Ki8TZ/",
-"source": "Sackville Farmers Market (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "Art Opening: Paul Lang (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "Crandall U Wooded Trail Hike",
-"venue": "Nature Moncton",
-"address": "365 Gorge Rd, Moncton, NB E1G 3H9",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1136120679394642/",
-"source": "Nature Moncton (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "Crandall U Wooded Trail Hike (Nature Moncton)",
-"venue": "Crandall University",
-"address": "333 Gorge Road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://naturemoncton.com/events/",
-"source": "Nature Moncton (own page)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "Good Day Gifts - Winter Market",
-"venue": "Good Day Gifts & Housewares",
-"address": "805 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"markets"
-],
-"url": "https://allevents.in/moncton/good-day-gifts-winter-market/200031002372420",
-"source": "Good Day Gifts via AllEvents + K94.5 community calendar",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "Holiday Book Sale - Riverview Public Library",
-"venue": "Riverview Public Library",
-"address": "Riverview, NB",
-"town": "Riverview",
-"types": [
-"markets",
-"arts",
-"community"
-],
-"url": "https://www.townofriverview.ca/events",
-"source": "Town of Riverview (own page)",
-"multi": true
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "One Piece Treasure Cup",
-"venue": "The Comic Hunter",
-"address": "321 St. George Street, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://allevents.in/moncton/one-piece-treasure-cup-comic-hunter-moncton-saturday-dec-5th-2026-see-description/200031018293100",
-"source": "The Comic Hunter via AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "One Piece Treasure Cup @ Comic Hunter MONCTON - Saturday Dec 5th 2026 **SEE DESCRIPTION**",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1632799978299491/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "Sleigh the Holidays: 5-Year Anniversary Pop-Up Market ✨",
-"venue": "Canvas Moncton, Tapestry Collection by Hilton",
-"address": "55 Queen Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.eventbrite.com/e/sleigh-the-holidays-5-year-anniversary-pop-up-market-tickets-2003603650454",
-"source": "Eventbrite + Canvas Moncton (Tapestry Collection by Hilton) (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "10:00",
-"title": "Sleigh the Holidays: Pop-Up Market",
-"venue": "Canvas Moncton",
-"address": "55 Queen Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://allevents.in/moncton/sleigh-the-holidays-5-year-anniversary-pop-up-market/100002003603650454",
-"source": "Canvas Moncton via AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "12:00",
-"title": "Holiday Tea / Goûter des Fêtes",
-"venue": "Resurgo Place",
-"address": "20 Chemin Mountain, Moncton, NB E1C",
-"town": "Moncton",
-"types": [
-"food",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1141824988378742/",
-"source": "Resurgo Place (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "13:00",
-"title": "Artist Talk with Stephen Brander: Rigmarole",
-"venue": "Bright & Brine Fine Art Gallery",
-"address": "49 Foundry St, Suite 101, Moncton, NB E1C 0W7",
-"town": "Moncton",
-"types": [
-"arts",
-"community"
-],
-"url": "https://allevents.in/moncton/artist-talk-with-stephen-brander/200030981534640",
-"source": "Bright & Brine via AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "13:00",
-"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
-"venue": "Riverview Arts Centre",
-"address": "400 Whitepine Road, Riverview, NB",
-"town": "Riverview",
-"types": [
-"theatre",
-"arts",
-"holiday"
-],
-"url": "https://riverviewartscentre.ca/upcoming-events/",
-"source": "Riverview Arts Centre (own page)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "14:00",
-"title": "Holiday Hoopla - Free Public Swim",
-"venue": "Pat Crossman Memorial Aquatic Centre",
-"address": "Riverview, NB",
-"town": "Riverview",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events",
-"source": "Town of Riverview (own page)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "14:30",
-"title": "Holiday Tea / Goûter des Fêtes",
-"venue": "Thomas Williams House (Resurgo Place)",
-"address": "20 Mountain Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"food",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1141824995045408/",
-"source": "Resurgo Place (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "14:30",
-"title": "Sistema NB Moncton Holiday Concert",
-"venue": "Bernice MacNaughton High School",
-"address": "999 St. George Blvd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://allevents.in/moncton/holiday-concert/200031115196227",
-"source": "Sistema NB via AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "15:00",
-"title": "Songs for a Winter's Night (Riversong)",
-"venue": "Mount Royal United Church",
-"address": "106 Mt Royal Blvd, Moncton, NB E1E 2V2",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://allevents.in/moncton/songs-for-a-winters-night/200031002371314",
-"source": "Riversong via AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "15:45",
-"title": "Holiday Hoopla Family Skate",
-"venue": "Byron Dobson Memorial Arena",
-"address": "Riverview, NB",
-"town": "Riverview",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events",
-"source": "Town of Riverview (own page)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "15:45",
-"title": "Holiday Hoopla Public Skate",
-"venue": "Byron Dobsom Arena",
-"address": "90 Biggs Dr, Riverview, NB E1B",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/1005784575910182/",
-"source": "Town of Riverview (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "16:00",
-"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
-"venue": "Riverview Arts Centre",
-"address": "400 Whitepine Road, Riverview, NB",
-"town": "Riverview",
-"types": [
-"theatre",
-"arts",
-"holiday"
-],
-"url": "https://riverviewartscentre.ca/upcoming-events/",
-"source": "Riverview Arts Centre (own page)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "18:00",
-"title": "Murder Mystery Game & Dinner Package",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"sports",
-"food"
-],
-"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492612934",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "19:00",
-"title": "2026 Christmas Parades",
-"venue": "Cap-Acadie, Dieppe, Fundy Albert, Memramcook, Moncton, Riverview, Salisbury, Shediac, Tantramar, Three Rivers, Strait Shores",
-"address": "Southeast, NB",
-"town": "",
-"types": [
-"holiday"
-],
-"url": "https://tourism.nbse.ca/2026-christmas-parades",
-"source": "Tourism Southeast NB",
-"multi": true
-},
-{
-"date": "2026-12-05",
-"time": "19:00",
-"title": "Danse Chaos Dance: Spectacle de Noël / Christmas Show",
-"venue": "Riverview Arts Centre",
-"address": "400 Whitepine Road, Riverview, NB",
-"town": "Riverview",
-"types": [
-"theatre",
-"arts",
-"holiday"
-],
-"url": "https://riverviewartscentre.ca/upcoming-events/",
-"source": "Riverview Arts Centre (own page)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "19:00",
-"title": "Moncton Wildcats vs. Gatineau Olympiques",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
-"source": "Tourism Southeast NB + Avenir Centre + Moncton Wildcats (CHL schedule)",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "19:00",
-"title": "Moncton Wildcats vs. Les Olympiques de Gatineau",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "",
-"source": "Ticketmaster",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "20:00",
-"title": "Les Gars du Nord - La grande tournée du temps des fêtes",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/les-gars-du-nord-la-grande-tournee-du-temps-des-fetes",
-"source": "City of Moncton + Capitol Theatre",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "21:00",
-"title": "FRÉQUENCES with DJ Hollywood and Martine",
-"venue": "Laundromat Espresso Bar",
-"address": "382 St George St, Moncton, NB E1C 1X2",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://allevents.in/moncton/frÉquences-with-dj-hollywood-and-martine-hip-hop-house-drum-and-bass/200031183805946",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-05",
-"time": "",
-"title": "Salisbury Farmers & Artisan Market",
-"venue": "3134 Main St",
-"address": "3134 Main Street, Salisbury, NB",
-"town": "Salisbury",
-"types": [
-"markets"
-],
-"url": "https://www.eventbrite.com/e/salisbury-farmers-artisan-market-tickets-1989770907347",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-05",
-"time": "",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd., Moncton, NB E1G 6A9",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/wild-lights",
-"source": "City of Moncton",
 "multi": true
 },
 {
@@ -552,6 +28,21 @@
 "url": "https://www.eventbrite.com/e/brunch-with-santa-at-tait-house-brunch-avec-le-pere-noel-a-la-maison-tait-tickets-2005647821625",
 "source": "Eventbrite",
 "multi": false
+},
+{
+"date": "2026-12-06",
+"time": "09:00",
+"title": "Christmas on the Farm Market - Christmas in the Country",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://k945.ca/event/christmas-on-the-farm-market-christmas-in-the-country/",
+"source": "K94.5 community calendar",
+"multi": true
 },
 {
 "date": "2026-12-06",
@@ -676,8 +167,8 @@
 "date": "2026-12-06",
 "time": "12:00",
 "title": "Holiday Tea / Goûter des Fêtes",
-"venue": "Thomas Williams House (Resurgo Place)",
-"address": "20 Mountain Rd, Moncton, NB",
+"venue": "Resurgo Place",
+"address": "20 Chemin Mountain, Moncton, NB E1C",
 "town": "Moncton",
 "types": [
 "food",
@@ -685,21 +176,6 @@
 ],
 "url": "https://www.facebook.com/events/1141825008378740/",
 "source": "Resurgo Place (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-06",
-"time": "12:00",
-"title": "Pawtraits & Santa Claus",
-"venue": "Happy Craft Brewing",
-"address": "800 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/pawtraits-santa-claus-tickets-2004865548826",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -865,6 +341,35 @@
 },
 {
 "date": "2026-12-06",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492613937",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "19:00",
+"title": "CJSE Radio Bingo",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
+"date": "2026-12-06",
 "time": "19:00",
 "title": "Livin' Out Loud @ Hub City Pub",
 "venue": "Hub City Pub (Casino New Brunswick)",
@@ -875,6 +380,20 @@
 ],
 "url": "https://allevents.in/moncton/livinout-loud-hub-city-pub/200031076045051",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-06",
+"time": "20:00",
+"title": "anomaliæ (DADUM theatre, U de Moncton)",
+"venue": "Studio-théâtre La Grange, Université de Moncton",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/DglDiVVDpHK/",
+"source": "DADUM (Instagram)",
 "multi": false
 },
 {
@@ -908,6 +427,20 @@
 {
 "date": "2026-12-06",
 "time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-06",
+"time": "",
 "title": "KOLIADA 2026: Ukrainian Christmas Fest",
 "venue": "Coverdale Centre",
 "address": "50 Runneymeade Road, Riverview, NB",
@@ -933,6 +466,20 @@
 "url": "https://monctonlivemusic.ca/post-an-event/",
 "source": "Moncton Live Music (listing)",
 "multi": false
+},
+{
+"date": "2026-12-06",
+"time": "",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "125 Magic Mountain Rd., Moncton, NB E1G 6A9",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/wild-lights",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-07",
@@ -1148,6 +695,20 @@
 },
 {
 "date": "2026-12-09",
+"time": "15:00",
+"title": "LinkedIn for Business Owners, Professionals, and Referral Partners",
+"venue": "Loft 331 Office Space & Coworking",
+"address": "331 Elmwood Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/linkedin-for-business-owners-professionals-and-referral-partners-tickets-1991311776127",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-09",
 "time": "16:30",
 "title": "Teen After School Drop-ins: Study Night (EN/FR)",
 "venue": "Moncton Public Library",
@@ -1246,6 +807,20 @@
 },
 {
 "date": "2026-12-09",
+"time": "18:30",
+"title": "Bingo Night & Happy Hour at Tait House – Every Wednesday",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/bingo-night-happy-hour-at-tait-house-every-wednesday-tickets-1985955571575",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-09",
 "time": "19:30",
 "title": "21 novembre (theatre, French)",
 "venue": "Théâtre l'Escaouette",
@@ -1261,15 +836,15 @@
 {
 "date": "2026-12-09",
 "time": "20:00",
-"title": "ALL YOU CAN PLAY $10",
+"title": "All You Can Play",
 "venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB E1C 1V9",
+"address": "234 St George St, Moncton, NB",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.facebook.com/events/1199274772760141/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"url": "",
+"source": "Xeroz Arcade Bar + Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -1538,6 +1113,20 @@
 ],
 "url": "https://canvasmoncton.com/happenings/live-at-palette-amine-saasaai/",
 "source": "Canvas Moncton (Tapestry Collection by Hilton)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "20:30",
+"title": "Trivia Night with Van Waylon (Adult Cartoon)",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -3027,8 +2616,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/moncton/new-year-masquerade/100002004018383933",
-"source": "The Furnace Room (Facebook, via AllEvents)",
+"url": "https://www.eventbrite.com/e/new-year-masquerade-tickets-2004018383933",
+"source": "Eventbrite + The Furnace Room (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -3043,6 +2632,21 @@
 ],
 "url": "https://www.eventbrite.com/e/crbc-presents-1st-annual-ugly-christmas-sweater-dive-bar-pub-crawl-monct-tickets-2005597433914",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "18:00",
+"title": "R in R: Holiday Music Walk",
+"venue": "Riverview Riverfront Trail",
+"address": "350 Coverdale Rd, Riverview, NB E1B 3J4",
+"town": "Riverview",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1824942072049366/",
+"source": "Town of Riverview (Facebook)",
 "multi": false
 },
 {
@@ -3216,6 +2820,20 @@
 {
 "date": "2026-12-20",
 "time": "19:00",
+"title": "CJSE Radio Bingo",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "19:00",
 "title": "NOËL ENSEMBLE",
 "venue": "The Grand Ivory Event Space",
 "address": "2814, NB 490, Moncton, NB",
@@ -3244,15 +2862,15 @@
 {
 "date": "2026-12-20",
 "time": "21:00",
-"title": "Winter Food Drive Cover Show",
+"title": "WINTER FOOD DRIVE COVER SHOW",
 "venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB E1C 1V9",
+"address": "234 St George St, Moncton, NB",
 "town": "Moncton",
 "types": [
 "food"
 ],
-"url": "https://www.facebook.com/events/1154882500593067/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"url": "",
+"source": "Xeroz Arcade Bar + Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -3903,6 +3521,20 @@
 {
 "date": "2027-01-09",
 "time": "10:00",
+"title": "CANCELLED - Creative Writer's Circle (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
 "title": "Flesh and Blood Road To Nationals - Saturday, January 9th @ 10am **PAY IN STORE AT $29.95**",
 "venue": "The Comic Hunter",
 "address": "321 St George St, Moncton, NB E1C 1W8",
@@ -3912,6 +3544,20 @@
 ],
 "url": "https://www.facebook.com/events/1128604503323633/",
 "source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
+"title": "RESCHEDULED - Book Club: Historical Fiction (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -5337,6 +4983,20 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/forever-seger-2027",
 "source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "19:00",
+"title": "SUGAR SAMMY - MONCTON",
+"venue": "Aberdeen Cultural Centre",
+"address": "140 Botsford Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/sugar-sammy-moncton-tickets-2003559457271",
+"source": "Eventbrite",
 "multi": false
 },
 {
