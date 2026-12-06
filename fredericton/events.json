@@ -1063,6 +1063,20 @@
 },
 {
 "date": "2026-12-11",
+"time": "18:00",
+"title": "Neurodivergent Night (quiet evening at the cat cafe)",
+"venue": "580 Two Nations Crossing",
+"address": "580 Two Nations Crossing, Fredericton, NB E3A 0X9",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://allevents.in/fredericton/neurodivergent-night/200031165420553",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "19:00",
 "title": "Fredericton Express vs Saint John Flames (BSHL senior hockey)",
 "venue": "Grant-Harvey Centre",
@@ -1120,21 +1134,6 @@
 {
 "date": "2026-12-11",
 "time": "",
-"title": "Friday Evening Art Classes for Children",
-"venue": "571 Queen St",
-"address": "571 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"family",
-"arts"
-],
-"url": "https://www.eventbrite.com/e/friday-evening-art-classes-for-children-tickets-2002151098833",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "",
 "title": "Kiwanis Christmas Tree Sale",
 "venue": "Fredericton Exhibition Grounds",
 "address": "",
@@ -1186,7 +1185,7 @@
 "markets"
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/fredericton-boyce-farmers-market-158",
-"source": "Tourism Fredericton + Fredericton Boyce Farmers Market",
+"source": "Tourism Fredericton + Fredericton Boyce Farmers Market + Boyce Saturday Market listing",
 "multi": false
 },
 {
@@ -1203,6 +1202,20 @@
 ],
 "url": "https://www.facebook.com/events/1077259788543284/",
 "source": "Branch Out Productions (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
+"title": "Open Studio: Saturday All Ages | L’Atelier : samedi pour tous les âges",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen St, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/921736121010031/",
+"source": "Beaverbrook Art Gallery (Facebook)",
 "multi": false
 },
 {
@@ -1476,8 +1489,8 @@
 "family",
 "sports"
 ],
-"url": "https://allevents.in/fredericton/toy-story-on-ice/100002004929896291",
-"source": "AllEvents",
+"url": "https://www.eventbrite.ca/e/toy-story-on-ice-tickets-2004929907324",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -1536,20 +1549,6 @@
 ],
 "url": "https://centre-sainte-anne.nb.ca/",
 "source": "Centre communautaire Sainte-Anne (own page)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Toy Story on Ice",
-"venue": "Grant-Harvey Centre",
-"address": "600 Knowledge Park Drive, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/toy-story-on-ice-tickets-2004929907324",
-"source": "Eventbrite",
 "multi": false
 },
 {

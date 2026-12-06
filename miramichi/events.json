@@ -163,6 +163,22 @@
 },
 {
 "date": "2026-12-11",
+"time": "09:00",
+"title": "Metepenagiag Breakfast with Santa",
+"venue": "Metepenagiag School",
+"address": "Metepenagiag School, 1926 Micmac Rd, Miramichi River Valley, NB E9E 1B3, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family",
+"food",
+"holiday"
+],
+"url": "https://allevents.in/miramichi/metepenagiag-breakfast-with-santa/200031157843940",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "10:00",
 "title": "Newcastle Farmers Market",
 "venue": "Newcastle Farmers Market",
@@ -173,6 +189,21 @@
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
 "source": "Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "17:00",
+"title": "Christmas in the Pines at Black River Bridge",
+"venue": "Black River Bridge campground",
+"address": "116 North Black River Road, Black River Bridge, NB E1N 5S5",
+"town": "",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.discovermiramichi.com/events/christmas-in-the-pines-at-black-river-bridge-heyc3-g5z5s-pfdwy-2ah92",
+"source": "Discover Miramichi",
 "multi": false
 },
 {
@@ -274,6 +305,49 @@
 ],
 "url": "https://www.discovermiramichi.com/events/swift-kick-taylor-swift-tribute-all-ages",
 "source": "Discover Miramichi + AllEvents (New Maritime Beer Co.)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "17:00",
+"title": "Christmas in the Pines at Black River Bridge",
+"venue": "Black River Bridge campground",
+"address": "116 North Black River Road, Black River Bridge, NB E1N 5S5",
+"town": "",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.discovermiramichi.com/events/christmas-in-the-pines-at-black-river-bridge-heyc3-g5z5s-pfdwy-2fexc",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:00",
+"title": "Norm & Jean Marc live at Riverside Pub",
+"venue": "Riverside Pub",
+"address": "Douglastown, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "19:00",
+"title": "Miramichi Timberwolves Junior B Hockey",
+"venue": "Miramichi Civic Centre",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi calendar",
 "multi": false
 },
 {

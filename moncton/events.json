@@ -1702,6 +1702,21 @@
 {
 "date": "2026-12-11",
 "time": "18:00",
+"title": "MTG: Friday Night Magic (Pioneer) @ The Comic Hunter (MONCTON) - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"family",
+"theatre"
+],
+"url": "https://www.facebook.com/events/1076177174794737/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
 "title": "Murder Mystery Game & Dinner Package",
 "venue": "Tait House by Bower Boutique Hotels",
 "address": "293 Main Street, Shediac, NB",
@@ -1756,7 +1771,7 @@
 "holiday"
 ],
 "url": "https://riverviewartscentre.ca/upcoming-events/",
-"source": "Riverview Arts Centre (own page)",
+"source": "Riverview Arts Centre (own page) + Riverview Arts Centre (Facebook)",
 "multi": false
 },
 {
@@ -1871,7 +1886,7 @@
 "markets"
 ],
 "url": "https://tourism.nbse.ca/moncton-market",
-"source": "Tourism Southeast NB",
+"source": "Tourism Southeast NB + City of Moncton",
 "multi": false
 },
 {
@@ -2134,7 +2149,7 @@
 "holiday"
 ],
 "url": "https://greatcanadian.com/event/the-debaters/",
-"source": "Casino New Brunswick + Live Nation venue page",
+"source": "Casino New Brunswick + Live Nation venue page + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -2338,6 +2353,20 @@
 ],
 "url": "https://monumentlefebvre.ca/fr/theatre/billets-et-evenements",
 "source": "Monument-Lefebvre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Tim's Open Jam",
+"venue": "Moncton Dart Club",
+"address": "28 Eaton Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://monctonlivemusic.ca/post-an-event/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {

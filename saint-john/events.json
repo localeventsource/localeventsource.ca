@@ -2255,6 +2255,20 @@
 "multi": true
 },
 {
+"date": "2026-12-11",
+"time": "",
+"title": "Lorcana Azurite Sea Release Day Draft",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/disney-lorcana-879/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
 "date": "2026-12-12",
 "time": "09:00",
 "title": "An Introduction to Winter Birding and the Christmas Bird Count with Hank Scarth",
@@ -2460,8 +2474,22 @@
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1531870728764205/",
+"url": "https://allevents.in/saint-john/musquash-mpa-20th-anniversary-celebration/200031150483943",
 "source": "ACAP Saint John (Facebook) + Lorneville Community Centre (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "13:00",
+"title": "Winter Reading Session (stories, crafts, photo booth)",
+"venue": "Wee Wild Ones Saint John",
+"address": "621 Fairville Boulevard, Saint John, NB E2M 4X5",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://allevents.in/saint-john/winter-reading-session/200031089071507",
+"source": "Wee Wild Ones (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -2606,21 +2634,6 @@
 ],
 "url": "https://www.eventbrite.ca/e/saint-john-flames-vs-fredricton-express-tickets-1997567763955",
 "source": "Eventbrite + Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "21:00",
-"title": "Albert Coombes - Live Comedy at Roofhound Brewing Co",
-"venue": "Roof Hound Brewing Co.",
-"address": "573 Main Street, Kingston, NS",
-"town": "Kingston",
-"types": [
-"theatre",
-"food"
-],
-"url": "https://www.eventbrite.ca/e/albert-coombes-live-comedy-at-roofhound-brewing-co-tickets-2004555668967",
-"source": "Eventbrite",
 "multi": false
 },
 {
