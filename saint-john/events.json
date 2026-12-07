@@ -1459,7 +1459,7 @@
 {
 "date": "2026-12-11",
 "time": "18:30",
-"title": "Ship Happens!",
+"title": "Ship Happens! (sold out)",
 "venue": "Water Street Dinner Theater",
 "address": "110 Water Street, Saint John, NB",
 "town": "Saint John",
@@ -1591,7 +1591,7 @@
 {
 "date": "2026-12-12",
 "time": "10:00",
-"title": "Christmas Watercolor Card Workshop at St. Paul's",
+"title": "Christmas Watercolor Card Workshop at St. Paul's (sold out)",
 "venue": "4 Church Ave",
 "address": "4 Church Avenue, Rothesay, NB",
 "town": "Rothesay",
@@ -1837,6 +1837,22 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/nutcracker",
 "source": "Discover Saint John + Imperial Theatre",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
+"title": "Uptown Sparkles at Stone Church (hot chocolate, cookie decorating, carol sing, mini craft fair)",
+"venue": "Stone Church",
+"address": "87 Carleton St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"music",
+"markets"
+],
+"url": "https://saintjohn.ca/en/event-calendar-list",
+"source": "City of Saint John (posted by Stone Church)",
 "multi": false
 },
 {
