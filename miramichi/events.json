@@ -233,10 +233,52 @@
 "address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
 "town": "Blackville",
 "types": [
-"community"
+"family"
 ],
 "url": "https://miramichirivervalley.com/events/songs-and-rhymes/",
 "source": "Blackville Community Centre (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "12:00",
+"title": "Public/Preschool Skating",
+"venue": "Lord Beaverbrook Arena",
+"address": "101 University Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Lord Beaverbrook Arena (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "12:10",
+"title": "Public/Preschool Skating",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Miramichi Civic Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "13:10",
+"title": "Senior/Adult Skating",
+"venue": "Lord Beaverbrook Arena",
+"address": "101 University Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Lord Beaverbrook Arena (own page, weekly)",
 "multi": false
 },
 {
@@ -270,6 +312,20 @@
 },
 {
 "date": "2026-12-11",
+"time": "18:05",
+"title": "Public Swim",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "19:00",
 "title": "Cornhole Night",
 "venue": "Loggieville Community Center",
@@ -293,7 +349,7 @@
 "music"
 ],
 "url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2026-12-11",
-"source": "Municipality of Miramichi River Valley",
+"source": "Municipality of Miramichi River Valley (T825 miss check)",
 "multi": false
 },
 {
@@ -380,7 +436,7 @@
 "holiday"
 ],
 "url": "https://allevents.in/miramichi/country-christmas-craft-and-bake-sale/200031122175431",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -411,6 +467,20 @@
 ],
 "url": "https://allevents.in/miramichi/renous-rec-christmas-market/200030952781320",
 "source": "AllEvents + Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "12:05",
+"title": "Public Swim",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -516,12 +586,41 @@
 },
 {
 "date": "2026-12-13",
+"time": "12:30",
+"title": "Public/Preschool Skating",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Miramichi Civic Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
+"title": "Public Swim",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-13",
 "time": "19:00",
 "title": "Knights of Columbus (Nelson) Auction 45's card game",
 "venue": "Friendly Neighbour Senior Citizens Hall",
 "address": "26 Sutton Road, Miramichi (Nelson), NB",
 "town": "Miramichi",
 "types": [
+"community",
 "sports"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/event.aspx?i=19367",
@@ -540,21 +639,6 @@
 ],
 "url": "https://miramichirivervalley.com/events/community-card-party/",
 "source": "Father AA McKinnon Memorial Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Greater Miramichi Community Market CHRISTMAS MARKETS",
-"venue": "345 McKenna Ave., Miramichi, NB, Canada",
-"address": "345 McKenna Ave, Miramichi, NB E1V 3S9, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-markets/200031035451811",
-"source": "AllEvents",
 "multi": false
 },
 {

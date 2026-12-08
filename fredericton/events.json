@@ -835,25 +835,12 @@
 {
 "date": "2026-12-11",
 "time": "10:00",
-"title": "Heure du conte",
-"venue": "Bibliothèque Dre-Marguerite-Michaud",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/heure-du-conte-11-decembre-2026",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "10:00",
 "title": "Heure du conte des Fêtes / Holiday Story Time",
 "venue": "Bibliothèque Dre-Marguerite-Michaud",
 "address": "715 Priestman St, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"community",
 "family",
 "holiday"
 ],
@@ -892,12 +879,41 @@
 },
 {
 "date": "2026-12-11",
+"time": "12:00",
+"title": "Firelight Metaphysical Mini Pop-up",
+"venue": "Firelight Metaphysical",
+"address": "92 Wesbett St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://allevents.in/fredericton/firelight-metaphysical-mini-popup/200031150821005",
+"source": "AllEvents",
+"multi": true
+},
+{
+"date": "2026-12-11",
+"time": "12:00",
+"title": "Free Adult Skate (18+)",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://picaroons.ca/tours/",
@@ -921,16 +937,60 @@
 },
 {
 "date": "2026-12-11",
+"time": "16:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "17:00",
+"title": "Friday Evening Art Classes for Children",
+"venue": "571 Queen St",
+"address": "571 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://www.eventbrite.com/e/friday-evening-art-classes-for-children-tickets-2002151098833",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "17:00",
 "title": "Grimross Ugly Christmas Sweater Party",
 "venue": "Grimross Brewing Co.",
 "address": "600 Bishop Dr, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.instagram.com/p/DgQfPwoBlX2/",
 "source": "@grimrosscraftbrewing (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "17:15",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (own page, weekly)",
 "multi": false
 },
 {
@@ -946,7 +1006,7 @@
 "holiday"
 ],
 "url": "https://kingslanding.nb.ca/calendar/",
-"source": "King's Head Inn (own page)",
+"source": "King's Head Inn (own page) (T825 miss check)",
 "multi": false
 },
 {
@@ -994,6 +1054,20 @@
 },
 {
 "date": "2026-12-11",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "19:00",
 "title": "Fredericton Express vs Saint John Flames (BSHL senior hockey)",
 "venue": "Grant-Harvey Centre",
@@ -1018,20 +1092,6 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Récital de Noël de l’Académie Marie-Sol",
-"venue": "Galerie des Bâtisseurs",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/recital-de-noel-de-l-academie-marie-sol",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -1073,7 +1133,7 @@
 "sports"
 ],
 "url": "https://allevents.in/oromocto/2026-tom-hasson-memorial-tournament/200031165884330",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": true
 },
 {
@@ -1155,6 +1215,7 @@
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "sports"
 ],
 "url": "https://www.parkrun.ca/billthorpewalkingbridge/",
@@ -1234,7 +1295,7 @@
 "holiday"
 ],
 "url": "https://allevents.in/fredericton/holiday-pop-up-shop/200031150828954",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1248,7 +1309,7 @@
 "markets"
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/keswick-community-market-2026-9",
-"source": "Tourism Fredericton",
+"source": "Tourism Fredericton (T825 miss check)",
 "multi": false
 },
 {
@@ -1263,7 +1324,7 @@
 "family"
 ],
 "url": "https://allevents.in/fredericton/paws-pose-and-ho-ho-ho/200031003130801",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1299,26 +1360,12 @@
 "time": "11:00",
 "title": "La magie des couleurs à Fredericton !",
 "venue": "Bibliothèque publique de Fredericton",
-"address": "12, rue Carleton, Fredericton, NB",
+"address": "12 rue Carleton, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"family"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/la-magie-des-couleurs-a-fredericton",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"title": "Visites Libres | Visite guidée du Musée des beaux Arts Beaverbrook",
-"venue": "703, rue Queen Fredericton, N.-B.",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/visites-libres-visite-guidee-du-musee-des-beaux-arts-beaverbrook-12-decembre-2026",
+"url": "",
 "source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
@@ -1347,8 +1394,22 @@
 "arts"
 ],
 "url": "https://allevents.in/oromocto/book-signing-suzanne-casey/200031090150249",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
+},
+{
+"date": "2026-12-12",
+"time": "12:00",
+"title": "Firelight Metaphysical Mini Pop-up",
+"venue": "Firelight Metaphysical",
+"address": "92 Wesbett St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://allevents.in/fredericton/firelight-metaphysical-mini-popup/200031150821005",
+"source": "AllEvents",
+"multi": true
 },
 {
 "date": "2026-12-12",
@@ -1361,7 +1422,21 @@
 "community"
 ],
 "url": "https://nbmediacoop.org/events/winter-2026-free-store/",
-"source": "NB Media Co-op",
+"source": "NB Media Co-op (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "13:00",
+"title": "Free Public Skate",
+"venue": "York Arena",
+"address": "891 Barker Street, Fredericton, NB E3A 3K4",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "York Arena (own page, weekly)",
 "multi": false
 },
 {
@@ -1376,7 +1451,7 @@
 "arts"
 ],
 "url": "https://allevents.in/oromocto/line-dancing-in-the-greenhouse/200031130625904",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1387,6 +1462,7 @@
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://picaroons.ca/tours/",
@@ -1436,7 +1512,7 @@
 "holiday"
 ],
 "url": "https://allevents.in/fredericton/pipe-cleaner-christmas-tree-workshop/200031211036425",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1447,6 +1523,7 @@
 "address": "UNB Student Union Building, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"music",
 "arts"
 ],
 "url": "https://www.instagram.com/p/DgYg_gXh4xb/",
@@ -1465,7 +1542,7 @@
 "holiday"
 ],
 "url": "https://allevents.in/fredericton/kids-yoga-christmas-edition/200031227308531",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1479,7 +1556,7 @@
 "family"
 ],
 "url": "https://allevents.in/fredericton/80s-roller-night-saturday-december-12th-2026/200030894341939",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1495,6 +1572,20 @@
 ],
 "url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-12/",
 "source": "Kings Landing",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "16:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (own page, weekly)",
 "multi": false
 },
 {
@@ -1540,7 +1631,21 @@
 "holiday"
 ],
 "url": "https://kingslanding.nb.ca/calendar/",
-"source": "King's Head Inn (own page)",
+"source": "King's Head Inn (own page) (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "17:45",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (own page, weekly)",
 "multi": false
 },
 {
@@ -1554,7 +1659,7 @@
 "community"
 ],
 "url": "https://allevents.in/new-maryland/festivities-galore-at-sts-john-and-paul-church/200031150821506",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1575,15 +1680,15 @@
 {
 "date": "2026-12-12",
 "time": "18:30",
-"title": "First Meet & Greet + Games Night!",
-"venue": "Odell Lodge",
-"address": "Fredericton, NB, Fredericton, NB",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
 "town": "Fredericton",
 "types": [
 "community"
 ],
-"url": "https://allevents.in/fredericton/first-meet-and-greet-games-night/200031012760510",
-"source": "Odell Lodge (Facebook, via AllEvents)",
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -1622,10 +1727,24 @@
 "address": "362 Queen Street, Fredericton, NB E3B 1B2",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "19:30",
+"title": "Brian Godsoe @ Comic Sutra",
+"venue": "Comic Sutra Comedy Club",
+"address": "182 Main Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://allevents.in/fredericton/brian-godsoe-comic-sutra/200031240561724",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1723,7 +1842,7 @@
 "music"
 ],
 "url": "https://www.dolanspubfredericton.ca/dolanspub-live-events/stunt-rock-live-j4j54",
-"source": "Dolan's Pub",
+"source": "Dolan's Pub + AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1737,7 +1856,7 @@
 "sports"
 ],
 "url": "https://allevents.in/oromocto/2026-tom-hasson-memorial-tournament/200031165884330",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": true
 },
 {
@@ -1752,7 +1871,7 @@
 "markets"
 ],
 "url": "https://allevents.in/fredericton/feedsn-needs-fredericton-cat-kitten-adoption-and-bake-sale/200031130626208",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1781,6 +1900,20 @@
 ],
 "url": "https://www.instagram.com/p/DgTziX2IklC/",
 "source": "@capitalcityroadrunners (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675057060",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1838,7 +1971,7 @@
 "holiday"
 ],
 "url": "https://kingslanding.nb.ca/calendar/",
-"source": "King's Head Inn (own page)",
+"source": "King's Head Inn (own page) (T825 miss check)",
 "multi": false
 },
 {
@@ -1857,16 +1990,44 @@
 },
 {
 "date": "2026-12-13",
-"time": "11:00",
-"title": "Visites Libres | Visite guidée du Musée des beaux Arts Beaverbrook",
-"venue": "703, rue Queen Fredericton, N.-B.",
-"address": "Fredericton, NB",
+"time": "12:00",
+"title": "Firelight Metaphysical Mini Pop-up",
+"venue": "Firelight Metaphysical",
+"address": "92 Wesbett St, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"arts"
+"markets"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/visites-libres-visite-guidee-du-musee-des-beaux-arts-beaverbrook-13-decembre-2026",
-"source": "Centre communautaire Sainte-Anne",
+"url": "https://allevents.in/fredericton/firelight-metaphysical-mini-popup/200031150821005",
+"source": "AllEvents",
+"multi": true
+},
+{
+"date": "2026-12-13",
+"time": "12:00",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "13:00",
+"title": "Free Public Skate",
+"venue": "York Arena",
+"address": "891 Barker Street, Fredericton, NB E3A 3K4",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "York Arena (own page, weekly)",
 "multi": false
 },
 {
@@ -1892,6 +2053,7 @@
 "address": "Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"community",
 "arts"
 ],
 "url": "https://www.instagram.com/p/Dgd0qp2xT-X/",
@@ -1914,6 +2076,20 @@
 },
 {
 "date": "2026-12-13",
+"time": "15:45",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-13",
 "time": "16:00",
 "title": "Christmas Village Aglow",
 "venue": "Kings Landing",
@@ -1929,20 +2105,6 @@
 },
 {
 "date": "2026-12-13",
-"time": "16:00",
-"title": "Sunday Supper",
-"venue": "Lunar Rogue Pub",
-"address": "625 King Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"food"
-],
-"url": "https://www.lunarrogue.com/calendar/oldest-distillers-whisky-tasting-mt9dr-98j48-3nxjb-c6d9x",
-"source": "Lunar Rogue Pub",
-"multi": false
-},
-{
-"date": "2026-12-13",
 "time": "17:00",
 "title": "Beyblade X Weekly Tournament",
 "venue": "Flippins Bar/Arcade, 375 King St",
@@ -1952,7 +2114,21 @@
 "community"
 ],
 "url": "https://allevents.in/fredericton/beyblade-x-weekly-tournaments-flippins/200030991329903",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -1981,7 +2157,7 @@
 "sports"
 ],
 "url": "https://allevents.in/oromocto/2026-tom-hasson-memorial-tournament/200031165884330",
-"source": "AllEvents",
+"source": "AllEvents (T825 miss check)",
 "multi": true
 },
 {

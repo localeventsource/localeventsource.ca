@@ -1307,10 +1307,24 @@
 "address": "Saint John",
 "town": "Saint John",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.instagram.com/p/DgfqOLYh_Ed/",
 "source": "@thehilary.ladd (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "21:00",
+"title": "Project Runway Canada Watch Party (Episode 4)",
+"venue": "Cask & Kettle Irish Gastropub (Westfield)",
+"address": "8 Golf Club Road, Grand Bay-Westfield, NB",
+"town": "Grand Bay-Westfield",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/saint-john/project-runway-canada-watch-party-at-cask-and-kettle-episode-4/200031241549332",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1321,9 +1335,9 @@
 "address": "Saint John",
 "town": "Saint John",
 "types": [
+"music",
 "nightlife",
-"family",
-"holiday"
+"family"
 ],
 "url": "https://www.instagram.com/p/Dgaout4mzFQ/",
 "source": "@thecountryclubsj (Instagram, T825 deep read)",
@@ -1352,6 +1366,7 @@
 "address": "Kingston, NB (Kingston Peninsula)",
 "town": "Kingston",
 "types": [
+"community",
 "food"
 ],
 "url": "https://www.instagram.com/p/DfpQR-Lir7v/",
@@ -1366,7 +1381,7 @@
 "address": "Uptown Saint John",
 "town": "Saint John",
 "types": [
-"community"
+"nightlife"
 ],
 "url": "https://www.instagram.com/p/DgqCfMBlWDd/",
 "source": "@heroesbeaconsj (Instagram, T825 deep read)",
@@ -1500,6 +1515,20 @@
 "address": "99 Station Street, Saint John, NB E2L 4X4",
 "town": "Saint John",
 "types": [
+"sports"
+],
+"url": "https://www.universe.com/events/believe-in-wishes-train-ride-tickets-QZ936K",
+"source": "Ticketmaster",
+"multi": true
+},
+{
+"date": "2026-12-12",
+"time": "11:00",
+"title": "Believe in Wishes Train Ride (sold out)",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
 "family"
 ],
 "url": "https://www.universe.com/events/believe-in-wishes-train-ride-tickets-QZ936K",
@@ -1536,6 +1565,21 @@
 "url": "https://www.discoversaintjohn.com/event/5th-annual-outdoor-european-christmas-market",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-12",
+"time": "12:00",
+"title": "Exploring the Shaman's Path (workshop)",
+"venue": "The Crone on the Crescent",
+"address": "30 O'Brien St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"arts"
+],
+"url": "https://allevents.in/saint-john/exploring-the-shamans-path/200030774767012",
+"source": "AllEvents",
+"multi": false
 },
 {
 "date": "2026-12-12",
@@ -1599,6 +1643,21 @@
 {
 "date": "2026-12-12",
 "time": "13:00",
+"title": "Picture with Santa",
+"venue": "Maple Lane Barn",
+"address": "7515 Route 102, Browns Flat, NB",
+"town": "",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://allevents.in/rothesay/picture-with-santa/200030996237338",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "13:00",
 "title": "Winter Reading Session (stories, crafts, photo booth)",
 "venue": "Wee Wild Ones Saint John",
 "address": "621 Fairville Boulevard, Saint John, NB E2M 4X5",
@@ -1608,6 +1667,20 @@
 ],
 "url": "https://allevents.in/saint-john/winter-reading-session/200031089071507",
 "source": "Wee Wild Ones (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "13:00",
+"title": "Yule Festivities",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://allevents.in/saint-john/yule-festivities/200031122265136",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1657,6 +1730,21 @@
 {
 "date": "2026-12-12",
 "time": "14:00",
+"title": "Holiday Party and Red Gobbo Gift Exchange (Warhammer Saint John)",
+"venue": "20 Plaza Avenue, Unit 11",
+"address": "20 Plaza Ave, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/holiday-party-and-red-gobbo-gift-exchange/200030991178635",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
 "title": "The Nutcracker",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -1692,6 +1780,7 @@
 "address": "1 Market Square, Unit W301, Saint John",
 "town": "Saint John",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.instagram.com/p/DgfRs8whRQs/",
@@ -1724,7 +1813,7 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2026-12-12/",
-"source": "Uptown Saint John",
+"source": "Uptown Saint John + @vitossjnb (Instagram, T825 deep read)",
 "multi": false
 },
 {
@@ -1750,10 +1839,25 @@
 "address": "47 Clark Rd, Rothesay",
 "town": "Rothesay",
 "types": [
+"music",
 "food"
 ],
 "url": "https://www.instagram.com/p/DgpYQaRGbl-/",
 "source": "@drinkfoghorn (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:00",
+"title": "Winter Celebration Spell Jar Class",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://allevents.in/saint-john/winter-celebration-spell-jar-class/200030973901502",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -2119,6 +2223,21 @@
 },
 {
 "date": "2026-12-13",
+"time": "15:00",
+"title": "Make a Kiss Ball (workshop)",
+"venue": "Cumberland Corner Design",
+"address": "82 Germain St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"arts"
+],
+"url": "https://allevents.in/saint-john/make-a-kiss-ball/200031210629806",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-13",
 "time": "16:00",
 "title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 4pm",
 "venue": "Saint John Arts Centre",
@@ -2129,6 +2248,21 @@
 ],
 "url": "https://www.eventbrite.com/e/alison-dawn-voice-music-junior-intermediate-recital-4pm-tickets-2005914114113",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "16:00",
+"title": "Needle Felted Mouse Workshop",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"arts"
+],
+"url": "https://allevents.in/saint-john/needle-felted-mouse-workshop/200031150484244",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -2264,7 +2398,7 @@
 {
 "date": "2026-12-13",
 "time": "",
-"title": "Believe in Wishes Train Ride",
+"title": "Believe in Wishes Train Ride (sold out)",
 "venue": "TD Station",
 "address": "99 Station Street, Saint John, NB E2L 4X4",
 "town": "Saint John",
@@ -2313,7 +2447,7 @@
 "address": "Uptown Saint John",
 "town": "Saint John",
 "types": [
-"community"
+"nightlife"
 ],
 "url": "https://www.instagram.com/p/DgqCfMBlWDd/",
 "source": "@heroesbeaconsj (Instagram, T825 deep read)",
