@@ -2016,6 +2016,21 @@
 {
 "date": "2026-12-12",
 "time": "09:00",
+"title": "Holiday Market at The Arches of St. George",
+"venue": "The Arches of St. George",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.moncton.ca/sites/default/files/document/decembre-2026-calendrier-d-activites-pour-les-aines-2.pdf",
+"source": "City of Moncton (Seniors in the City calendar)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
 "title": "Sackville Farmers Market",
 "venue": "Tantramar Veterans Memorial Civic Centre",
 "address": "182 Main Street, Sackville, NB",
@@ -2513,6 +2528,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "19:00",
+"title": "Saturdays Swing! (Moncton Swing Co-Hop monthly social)",
+"venue": "St. James Anglican Church",
+"address": "101 Fairview Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.moncton.ca/sites/default/files/document/decembre-2026-calendrier-d-activites-pour-les-aines-2.pdf",
+"source": "City of Moncton (Seniors in the City calendar)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "19:30",
 "title": "The Debaters Live On Tour - 20th Anniversary Holiday Special",
 "venue": "Casino New Brunswick - Molson Canadian Centre",
@@ -2583,6 +2612,20 @@
 ],
 "url": "https://allevents.in/moncton/candlelight-a-tribute-to-adele-in-moncton-tickets/200031183808856",
 "source": "AllEvents (Fever) (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "20:45",
+"title": "Adult Skating - Arthur-J.-LeBlanc Centre",
+"venue": "Arthur-J.-LeBlanc Centre (Olympic surface)",
+"address": "Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"sports"
+],
+"url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
+"source": "City of Dieppe (own page, weekly)",
 "multi": false
 },
 {
@@ -2818,6 +2861,20 @@
 ],
 "url": "https://allevents.in/riverview/christmas-open-house/200031237977410",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "13:00",
+"title": "Drop-in Drawing Session",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.moncton.ca/sites/default/files/document/decembre-2026-calendrier-d-activites-pour-les-aines-2.pdf",
+"source": "City of Moncton (Seniors in the City calendar)",
 "multi": false
 },
 {

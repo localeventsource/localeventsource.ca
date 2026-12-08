@@ -227,6 +227,20 @@
 },
 {
 "date": "2026-12-11",
+"time": "10:00",
+"title": "Parent & Littles Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "10:30",
 "title": "Songs and Rhymes (parents/caregivers with babies 0-16 months; also 1:00-1:45 pm)",
 "venue": "Blackville Community Centre",
@@ -308,6 +322,20 @@
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
 "source": "Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "Public & Youth Night Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -528,6 +556,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "19:00",
 "title": "Miramichi Timberwolves Junior B Hockey",
 "venue": "Miramichi Civic Centre",
@@ -587,12 +629,14 @@
 {
 "date": "2026-12-13",
 "time": "12:30",
-"title": "Public/Preschool Skating",
+"title": "Holiday Skating Party (free public skate; food bank donations welcome)",
 "venue": "Miramichi Civic Centre",
 "address": "487 King George Hwy, Miramichi, NB",
 "town": "Miramichi",
 "types": [
-"sports"
+"family",
+"sports",
+"food"
 ],
 "url": "https://www.miramichi.org/public-skating-schedule",
 "source": "Miramichi Civic Centre (own page, weekly)",
