@@ -1,89 +1,30 @@
 [
 {
-"date": "2026-12-06",
-"time": "12:00",
-"title": "Greater Miramichi Community Market - Christmas Markets",
-"venue": "Miramichi Valley High School",
-"address": "345 McKenna Avenue, Miramichi, NB E1V 3S9",
-"town": "Miramichi",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.discovermiramichi.com/events/greater-miramichi-christmas-markets-j6j4t-zg3wz",
-"source": "Discover Miramichi + AllEvents",
-"multi": true
-},
-{
-"date": "2026-12-06",
+"date": "2026-12-08",
 "time": "13:00",
-"title": "Community Christmas Tree Event",
-"venue": "224 South Napan Road",
-"address": "224 South Napan Road, Napan, NB",
-"town": "Napan",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/community-christmas-tree-event/200031131617926",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-06",
-"time": "15:00",
-"title": "[!#LIVE#] 2026 Paryse Richard Tournament Hockey",
-"venue": "Rogersville, New Brunswick",
-"address": "Miramichi, NB",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
 "town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://allevents.in/miramichi/live-2026-paryse-richard-tournament-hockey-livestream/200031194549103",
-"source": "AllEvents",
-"multi": true
-},
-{
-"date": "2026-12-06",
-"time": "19:00",
-"title": "Knight's Auction 45's Sunday Game",
-"venue": "Friendly Neighbour Senior Citizens Hall",
-"address": "Nelson, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community",
-"sports"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi community calendar",
-"multi": false
-},
-{
-"date": "2026-12-06",
-"time": "",
-"title": "Noël par chez-nous",
-"venue": "Salle Lisa LeBlanc",
-"address": "46 Rue de l'École, Rogersville, NB",
-"town": "Rogersville",
-"types": [
-"music"
-],
-"url": "https://www.eventbrite.com/e/noel-par-chez-nous-tickets-1991776916374",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-07",
-"time": "",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-07",
-"source": "Municipality of Miramichi River Valley",
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-08",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
 "multi": false
 },
 {
@@ -92,12 +33,40 @@
 "title": "Adult Influenza Clinic",
 "venue": "Blackville Health Centre",
 "address": "2 Shaffer Lane, Blackville, NB E9B 1P4",
-"town": "",
+"town": "Blackville",
 "types": [
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/adult-influenza-clinic/?occurrence=2026-12-08&#038;time=1796734800",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "11:30",
+"title": "Dîner des Fêtes au CCB",
+"venue": "Carrefour communautaire Beausoleil (gymnase)",
+"address": "300 ch. Beaverbrook, Miramichi",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgJMUVtkZc4/",
+"source": "@carrefour_beausoleil (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
 "multi": false
 },
 {
@@ -120,7 +89,7 @@
 "title": "Do Drop In Weekly Community Social",
 "venue": "United Church Centre",
 "address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
+"town": "Blackville",
 "types": [
 "community"
 ],
@@ -144,6 +113,48 @@
 },
 {
 "date": "2026-12-10",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "18:00",
+"title": "SideQuest After Hours Free Drop-in Night",
+"venue": "SideQuest",
+"address": "130 Newcastle Blvd (upstairs), Miramichi",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgoTlJsDb8X/",
+"source": "@sidequestmiramichi (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2026-12-10",
 "time": "19:00",
 "title": "Thursday Night Kitchen Party",
 "venue": "Miramichi Folklore Park",
@@ -162,7 +173,7 @@
 "title": "Cribbage – Quarryville",
 "venue": "Knights of Columbus Hall",
 "address": "3677 Route 108, Quarryville",
-"town": "",
+"town": "Quarryville",
 "types": [
 "community"
 ],
@@ -216,6 +227,20 @@
 },
 {
 "date": "2026-12-11",
+"time": "10:30",
+"title": "Songs and Rhymes (parents/caregivers with babies 0-16 months; also 1:00-1:45 pm)",
+"venue": "Blackville Community Centre",
+"address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/songs-and-rhymes/",
+"source": "Blackville Community Centre (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "17:00",
 "title": "Christmas in the Pines at Black River Bridge",
 "venue": "Black River Bridge campground",
@@ -241,6 +266,34 @@
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
 "source": "Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2026-12-11",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -299,6 +352,50 @@
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
 "source": "Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
+"title": "Water Street Farmers Market",
+"venue": "Water Street Farmers Market",
+"address": "1 Ellis Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets"
+],
+"url": "https://www.facebook.com/WaterStreetFarmersMarket",
+"source": "Water Street Farmers Market (Facebook posts)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "10:00",
+"title": "Country Christmas Craft & Bake Sale",
+"venue": "Country Christmas Craft & Bake Sale (186 Barnettville Rd)",
+"address": "186 Barnettville Rd, Barnettville, NB",
+"town": "Barnettville",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://allevents.in/miramichi/country-christmas-craft-and-bake-sale/200031122175431",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "10:00",
+"title": "Newcastle Farmers Market: extra Christmas market",
+"venue": "Newcastle Farmers Market (Curling Club / Eco Centre)",
+"address": "21 Cove Road, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/miramichifarmersmarket",
+"source": "Newcastle Farmers Market (Facebook posts)",
 "multi": false
 },
 {
@@ -418,6 +515,63 @@
 "multi": false
 },
 {
+"date": "2026-12-13",
+"time": "19:00",
+"title": "Knights of Columbus (Nelson) Auction 45's card game",
+"venue": "Friendly Neighbour Senior Citizens Hall",
+"address": "26 Sutton Road, Miramichi (Nelson), NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/event.aspx?i=19367",
+"source": "Friendly Neighbour Senior Citizens Hall (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Greater Miramichi Community Market CHRISTMAS MARKETS",
+"venue": "345 McKenna Ave., Miramichi, NB, Canada",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-markets/200031035451811",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
 "date": "2026-12-14",
 "time": "",
 "title": "North & South Esk Lions Club Bingo",
@@ -429,6 +583,34 @@
 ],
 "url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-14",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-15",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-15",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
 "multi": false
 },
 {
@@ -461,11 +643,25 @@
 },
 {
 "date": "2026-12-16",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-16",
 "time": "",
 "title": "Blackville Music Jam",
 "venue": "United Church Centre",
 "address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
+"town": "Blackville",
 "types": [
 "music"
 ],
@@ -493,7 +689,7 @@
 "title": "Do Drop In Weekly Community Social",
 "venue": "United Church Centre",
 "address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
+"town": "Blackville",
 "types": [
 "community"
 ],
@@ -517,6 +713,48 @@
 },
 {
 "date": "2026-12-17",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "18:00",
+"title": "SideQuest After Hours Free Drop-in Night",
+"venue": "SideQuest",
+"address": "130 Newcastle Blvd (upstairs), Miramichi",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgoTlJsDb8X/",
+"source": "@sidequestmiramichi (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2026-12-17",
 "time": "19:00",
 "title": "Thursday Night Kitchen Party",
 "venue": "Miramichi Folklore Park",
@@ -535,7 +773,7 @@
 "title": "Cribbage – Quarryville",
 "venue": "Knights of Columbus Hall",
 "address": "3677 Route 108, Quarryville",
-"town": "",
+"town": "Quarryville",
 "types": [
 "community"
 ],
@@ -559,6 +797,34 @@
 },
 {
 "date": "2026-12-18",
+"time": "10:00",
+"title": "Newcastle Farmers Market",
+"venue": "Newcastle Farmers Market (Curling Club / Eco Centre)",
+"address": "21 Cove Road, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets"
+],
+"url": "https://www.facebook.com/miramichifarmersmarket",
+"source": "Newcastle Farmers Market (Facebook posts)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "10:30",
+"title": "Songs and Rhymes (parents/caregivers with babies 0-16 months; also 1:00-1:45 pm)",
+"venue": "Blackville Community Centre",
+"address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/songs-and-rhymes/",
+"source": "Blackville Community Centre (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "14:00",
 "title": "Carol Singing beside the Diddle Brook",
 "venue": "Mill Lane, SY7 9DH",
@@ -574,11 +840,39 @@
 },
 {
 "date": "2026-12-18",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "",
 "title": "Songs and Rhymes",
 "venue": "Blackville Community Centre",
 "address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
-"town": "",
+"town": "Blackville",
 "types": [
 "community"
 ],
@@ -592,12 +886,54 @@
 "title": "Victory Baptist Gospel Jam",
 "venue": "Victory Baptist Fellowship",
 "address": "55 Route 420, South Esk, NB",
-"town": "",
+"town": "South Esk",
 "types": [
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2026-12-18",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "08:00",
+"title": "Renous-Quarryville Fire Department Monthly Community Breakfast (3rd Saturday)",
+"venue": "Renous Quarryville Fire Hall",
+"address": "35 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"food"
+],
+"url": "https://miramichirivervalley.com/events/rqfd-monthly-community-breakfast/",
+"source": "Renous Quarryville Fire Hall (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "09:00",
+"title": "Water Street Farmers Market",
+"venue": "Water Street Farmers Market",
+"address": "1 Ellis Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets"
+],
+"url": "https://www.facebook.com/WaterStreetFarmersMarket",
+"source": "Water Street Farmers Market (Facebook posts)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
 "multi": false
 },
 {
@@ -625,7 +961,49 @@
 "music"
 ],
 "url": "https://www.eventbrite.ca/e/dave-matthews-and-tim-reynolds-tribute-by-stephen-lewis-and-bobby-mahar-tickets-2003710679581",
-"source": "Eventbrite + New Maritime Beer Co. (Facebook) + Discover Miramichi",
+"source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook) + Discover Miramichi",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "",
+"title": "Ugly Christmas Sweater Party at O'Donaghue's",
+"venue": "O'Donaghue's Irish Pub",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgQmGZODH7q/",
+"source": "@odonaghues (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "19:00",
+"title": "Knights of Columbus (Nelson) Auction 45's card game",
+"venue": "Friendly Neighbour Senior Citizens Hall",
+"address": "26 Sutton Road, Miramichi (Nelson), NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/event.aspx?i=19367",
+"source": "Friendly Neighbour Senior Citizens Hall (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
 "multi": false
 },
 {
@@ -644,6 +1022,20 @@
 },
 {
 "date": "2026-12-21",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-21",
 "time": "",
 "title": "North & South Esk Lions Club Bingo",
 "venue": "North & South Esk Lions Club",
@@ -657,6 +1049,48 @@
 "multi": false
 },
 {
+"date": "2026-12-22",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-22",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
 "date": "2026-12-23",
 "time": "19:00",
 "title": "Christmas Eve at James M. Hill",
@@ -667,7 +1101,7 @@
 "holiday"
 ],
 "url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387306390",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -690,12 +1124,27 @@
 "title": "Do Drop In Weekly Community Social",
 "venue": "United Church Centre",
 "address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
+"town": "Blackville",
 "types": [
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-23",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-24",
+"time": "16:30",
+"title": "A Community Christmas Eve (The Point Church)",
+"venue": "The Point Church",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.instagram.com/p/Df7g3Q3pV9b/",
+"source": "@thepointchurchca (Instagram, T825 deep read)",
 "multi": false
 },
 {
@@ -714,6 +1163,34 @@
 "multi": false
 },
 {
+"date": "2026-12-25",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
 "date": "2026-12-26",
 "time": "20:00",
 "title": "Laugh Your Family Away at Apero Lounge",
@@ -725,7 +1202,35 @@
 "family"
 ],
 "url": "https://www.eventbrite.com/e/laugh-your-family-away-at-apero-lounge-tickets-2005518725495",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-28",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
 "multi": false
 },
 {
@@ -743,12 +1248,54 @@
 "multi": false
 },
 {
+"date": "2026-12-29",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "15:00",
+"title": "Plan your year in advance",
+"venue": "3 Renaud St",
+"address": "3 Renaud Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/plan-your-year-in-advance-tickets-2006034445026",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2026-12-30",
 "time": "",
 "title": "Blackville Music Jam",
 "venue": "United Church Centre",
 "address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
+"town": "Blackville",
 "types": [
 "music"
 ],
@@ -776,7 +1323,7 @@
 "title": "Do Drop In Weekly Community Social",
 "venue": "United Church Centre",
 "address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "",
+"town": "Blackville",
 "types": [
 "community"
 ],
@@ -796,6 +1343,20 @@
 ],
 "url": "https://miramichi.tickit.ca/events/38262-new-years-eve-rager",
 "source": "Tickit",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
 "multi": false
 },
 {
@@ -870,6 +1431,188 @@
 "multi": true
 },
 {
+"date": "2026-12-31",
+"time": "",
+"title": "New Year's Eve at The Classic Bar",
+"venue": "The Classic Bar",
+"address": "Downtown Newcastle, Miramichi",
+"town": "Miramichi",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgabJ9HRsF5/",
+"source": "@theclassicbar.miramichi (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "18:00",
+"title": "Live music at Riverside Pub (performer varies)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"title": "Miramichi Timberwolves vs. Campbellton Tigers",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-04",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "19:00",
+"title": "Nature Miramichi monthly meeting (open to non-members)",
+"venue": "Senior Citizens' Centre (Nelson)",
+"address": "26 Sutton Road, Miramichi (Nelson), NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://miramichinaturalistclub.com/events/",
+"source": "Senior Citizens' Centre (Nelson) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "18:00",
+"title": "SideQuest After Hours Free Drop-in Night",
+"venue": "SideQuest",
+"address": "130 Newcastle Blvd (upstairs), Miramichi",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgoTlJsDb8X/",
+"source": "@sidequestmiramichi (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. Grand Falls Rapids",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
 "date": "2027-01-08",
 "time": "19:00",
 "title": "Next Stop Comedy at Flo's Hideaway! - Miramichi, NB",
@@ -884,6 +1627,286 @@
 "multi": false
 },
 {
+"date": "2027-01-08",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-11",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "18:00",
+"title": "SideQuest After Hours Free Drop-in Night",
+"venue": "SideQuest",
+"address": "130 Newcastle Blvd (upstairs), Miramichi",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgoTlJsDb8X/",
+"source": "@sidequestmiramichi (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "08:00",
+"title": "Renous-Quarryville Fire Department Monthly Community Breakfast (3rd Saturday)",
+"venue": "Renous Quarryville Fire Hall",
+"address": "35 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"food"
+],
+"url": "https://miramichirivervalley.com/events/rqfd-monthly-community-breakfast/",
+"source": "Renous Quarryville Fire Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. Pictou County Weeks Crushers",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-18",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "18:00",
+"title": "SideQuest After Hours Free Drop-in Night",
+"venue": "SideQuest",
+"address": "130 Newcastle Blvd (upstairs), Miramichi",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgoTlJsDb8X/",
+"source": "@sidequestmiramichi (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. Grand Falls Rapids",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
 "date": "2027-01-24",
 "time": "14:00",
 "title": "Mathias Goguen - Mes rêves ont des oreilles",
@@ -895,6 +1918,90 @@
 ],
 "url": "https://www.eventbrite.com/e/mathias-goguen-mes-reves-ont-des-oreilles-tickets-1991786666537",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "14:00",
+"title": "Miramichi Timberwolves vs. Chaleur Lightning",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-25",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-26",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-26",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "18:00",
+"title": "SideQuest After Hours Free Drop-in Night",
+"venue": "SideQuest",
+"address": "130 Newcastle Blvd (upstairs), Miramichi",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgoTlJsDb8X/",
+"source": "@sidequestmiramichi (Instagram, T825 deep read)",
 "multi": false
 },
 {
@@ -913,6 +2020,20 @@
 },
 {
 "date": "2027-01-28",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-28",
 "time": "20:00",
 "title": "Ben Caplan live at New Maritime",
 "venue": "New Maritime Beer Company",
@@ -923,6 +2044,48 @@
 ],
 "url": "https://www.eventbrite.ca/e/ben-caplan-live-at-new-maritime-tickets-2003912409962",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. West Kent Steamers",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
 "multi": false
 },
 {
@@ -940,6 +2103,132 @@
 "multi": false
 },
 {
+"date": "2027-01-31",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-01",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-02",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-02",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-02",
+"time": "19:00",
+"title": "Nature Miramichi monthly meeting (open to non-members)",
+"venue": "Senior Citizens' Centre (Nelson)",
+"address": "26 Sutton Road, Miramichi (Nelson), NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://miramichinaturalistclub.com/events/",
+"source": "Senior Citizens' Centre (Nelson) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. Edmundston Blizzard",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
 "date": "2027-02-06",
 "time": "21:00",
 "title": "Guns N' Roses Tribute - Nice Boys",
@@ -951,6 +2240,62 @@
 ],
 "url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
 "source": "Eventbrite + New Maritime Beer Co. (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-07",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-08",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
 "multi": false
 },
 {
@@ -968,6 +2313,48 @@
 "multi": false
 },
 {
+"date": "2027-02-11",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
 "date": "2027-02-13",
 "time": "19:00",
 "title": "Hert et Rhéal LeBlanc",
@@ -982,6 +2369,76 @@
 "multi": false
 },
 {
+"date": "2027-02-13",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. Truro Bearcats",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-15",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
 "date": "2027-02-17",
 "time": "19:00",
 "title": "Ashwyn Singh in Miramichi: The Imperfect Ally Tour",
@@ -993,6 +2450,76 @@
 ],
 "url": "https://www.eventbrite.ca/e/ashwyn-singh-in-miramichi-the-imperfect-ally-tour-tickets-2004408365378",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-18",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "08:00",
+"title": "Renous-Quarryville Fire Department Monthly Community Breakfast (3rd Saturday)",
+"venue": "Renous Quarryville Fire Hall",
+"address": "35 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"food"
+],
+"url": "https://miramichirivervalley.com/events/rqfd-monthly-community-breakfast/",
+"source": "Renous Quarryville Fire Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. Edmundston Blizzard",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
 "multi": false
 },
 {
@@ -1052,6 +2579,48 @@
 "multi": false
 },
 {
+"date": "2027-02-21",
+"time": "14:00",
+"title": "Miramichi Timberwolves vs. Amherst Ramblers",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-02-21",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-22",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-02-23",
 "time": "08:00",
 "title": "Greater Miramichi Regional Housing and Construction Forum 2027",
@@ -1063,6 +2632,300 @@
 ],
 "url": "https://www.eventbrite.ca/e/greater-miramichi-regional-housing-and-construction-forum-2027-tickets-2003914848255",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-23",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-23",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-25",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. Chaleur Lightning",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-02-28",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-01",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-02",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-02",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-03-02",
+"time": "19:00",
+"title": "Nature Miramichi monthly meeting (open to non-members)",
+"venue": "Senior Citizens' Centre (Nelson)",
+"address": "26 Sutton Road, Miramichi (Nelson), NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://miramichinaturalistclub.com/events/",
+"source": "Senior Citizens' Centre (Nelson) (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-04",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-03-05",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-05",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "19:00",
+"title": "Miramichi Timberwolves vs. Campbellton Tigers",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
+"source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-03-07",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-08",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-03-12",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
 "multi": false
 },
 {
@@ -1094,6 +2957,20 @@
 "multi": false
 },
 {
+"date": "2027-03-12",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
 "date": "2027-03-13",
 "time": "21:00",
 "title": "Bobcaygeon: Tragically Hip Tribute",
@@ -1122,6 +2999,76 @@
 "multi": false
 },
 {
+"date": "2027-03-14",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-15",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
 "date": "2027-03-18",
 "time": "19:30",
 "title": "Thomé Young : Dans la vallée",
@@ -1133,6 +3080,48 @@
 ],
 "url": "https://www.facebook.com/events/4564069787213202/",
 "source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook) + Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "08:00",
+"title": "Renous-Quarryville Fire Department Monthly Community Breakfast (3rd Saturday)",
+"venue": "Renous Quarryville Fire Hall",
+"address": "35 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"food"
+],
+"url": "https://miramichirivervalley.com/events/rqfd-monthly-community-breakfast/",
+"source": "Renous Quarryville Fire Hall (weekly)",
 "multi": false
 },
 {
@@ -1161,6 +3150,160 @@
 ],
 "url": "https://www.discovermiramichi.com/events/les-forlaqueries-30-ans-le-pays-de-la-sagouine",
 "source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-03-21",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-22",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-23",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-23",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-03-26",
+"time": "19:00",
+"title": "Cornhole Night",
+"venue": "Loggieville Community Center",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-26",
+"time": "19:00",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "19:00",
+"title": "St. Raphael's Parish Community Card Party",
+"venue": "Father AA McKinnon Memorial Hall",
+"address": "105 Main Street, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/community-card-party/",
+"source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-29",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-30",
+"time": "13:00",
+"title": "Senior Carpet Bowling",
+"venue": "French Fort Cove Eco Centre (main lobby)",
+"address": "21 Cove Rd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-30",
+"time": "19:00",
+"title": "Bingo at Royal Canadian Legion Branch 3",
+"venue": "Royal Canadian Legion Branch 3",
+"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "http://chathamnblegion3.com/",
+"source": "Royal Canadian Legion Branch 3 (own page)",
 "multi": false
 }
 ]
