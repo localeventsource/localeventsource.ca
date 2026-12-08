@@ -43,6 +43,20 @@
 },
 {
 "date": "2026-12-09",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-09",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-09",
 "time": "11:30",
 "title": "Dîner des Fêtes au CCB",
 "venue": "Carrefour communautaire Beausoleil (gymnase)",
@@ -53,6 +67,20 @@
 ],
 "url": "https://www.instagram.com/p/DgJMUVtkZc4/",
 "source": "@carrefour_beausoleil (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "14:00",
+"title": "Danse et souper",
+"venue": "Club d'âge d'or de Neguac",
+"address": "135 rue Fair Isle, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -71,7 +99,21 @@
 },
 {
 "date": "2026-12-09",
-"time": "",
+"time": "19:00",
+"title": "Crib",
+"venue": "Club d'âge d'or de Neguac",
+"address": "135 rue Fair Isle, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "19:30",
 "title": "Cribbage – Sunny Corner",
 "venue": "Sunny Corner Legion",
 "address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
@@ -80,20 +122,6 @@
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-09",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-09",
 "source": "Municipality of Miramichi River Valley",
 "multi": false
 },
@@ -156,6 +184,20 @@
 {
 "date": "2026-12-10",
 "time": "19:00",
+"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
+"venue": "Miramichi Folklore Park",
+"address": "46 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2026-12-10",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "19:00",
 "title": "Thursday Night Kitchen Party",
 "venue": "Miramichi Folklore Park",
 "address": "46 Memory Lane, Renous, NB E9E 2E3",
@@ -169,7 +211,7 @@
 },
 {
 "date": "2026-12-10",
-"time": "",
+"time": "19:30",
 "title": "Cribbage – Quarryville",
 "venue": "Knights of Columbus Hall",
 "address": "3677 Route 108, Quarryville",
@@ -178,20 +220,6 @@
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2026-12-10",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "",
-"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
-"venue": "Miramichi Folklore Park",
-"address": "46 Memory Lane, Renous, NB",
-"town": "Renous",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2026-12-10",
 "source": "Municipality of Miramichi River Valley",
 "multi": false
 },
@@ -542,6 +570,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "17:00",
+"title": "STORMS",
+"venue": "Aréna Sportplex",
+"address": "22 rue Sportplex, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "18:00",
 "title": "Norm & Jean Marc live at Riverside Pub",
 "venue": "Riverside Pub",
@@ -609,6 +651,20 @@
 ],
 "url": "https://www.discovermiramichi.com/events/greater-miramichi-christmas-markets-j6j4t-zg3wz-mnnsm",
 "source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "12:00",
+"title": "STORMS",
+"venue": "Aréna Sportplex",
+"address": "22 rue Sportplex, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -688,6 +744,20 @@
 {
 "date": "2026-12-14",
 "time": "19:00",
+"title": "North & South Esk Lions Club Bingo",
+"venue": "North & South Esk Lions Club",
+"address": "1762 Hwy 425, Sunny Corner, NB",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-14",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "19:00",
 "title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
 "venue": "White Rapids CWL Hall",
 "address": "1481 Route 118, White Rapids, NB",
@@ -700,17 +770,17 @@
 "multi": false
 },
 {
-"date": "2026-12-14",
-"time": "",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
+"date": "2026-12-15",
+"time": "13:00",
+"title": "Chasse à l'As de pique",
+"venue": "Royal Canadian Legion Branch 61 Neguac",
+"address": "916 rue Principale, Neguac, NB",
+"town": "Neguac",
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-14",
-"source": "Municipality of Miramichi River Valley",
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -771,6 +841,20 @@
 },
 {
 "date": "2026-12-16",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-16",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-16",
 "time": "18:00",
 "title": "Live music at Riverside Pub (performer varies)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -785,7 +869,7 @@
 },
 {
 "date": "2026-12-16",
-"time": "",
+"time": "18:30",
 "title": "Blackville Music Jam",
 "venue": "United Church Centre",
 "address": "143 Main Street, Blackville, NB E9B 1N9",
@@ -799,7 +883,21 @@
 },
 {
 "date": "2026-12-16",
-"time": "",
+"time": "19:00",
+"title": "Crib",
+"venue": "Club d'âge d'or de Neguac",
+"address": "135 rue Fair Isle, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "19:30",
 "title": "Cribbage – Sunny Corner",
 "venue": "Sunny Corner Legion",
 "address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
@@ -808,20 +906,6 @@
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-16",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-16",
 "source": "Municipality of Miramichi River Valley",
 "multi": false
 },
@@ -884,6 +968,20 @@
 {
 "date": "2026-12-17",
 "time": "19:00",
+"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
+"venue": "Miramichi Folklore Park",
+"address": "46 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2026-12-17",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "19:00",
 "title": "Thursday Night Kitchen Party",
 "venue": "Miramichi Folklore Park",
 "address": "46 Memory Lane, Renous, NB E9E 2E3",
@@ -897,7 +995,7 @@
 },
 {
 "date": "2026-12-17",
-"time": "",
+"time": "19:30",
 "title": "Cribbage – Quarryville",
 "venue": "Knights of Columbus Hall",
 "address": "3677 Route 108, Quarryville",
@@ -906,20 +1004,6 @@
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2026-12-17",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-17",
-"time": "",
-"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
-"venue": "Miramichi Folklore Park",
-"address": "46 Memory Lane, Renous, NB",
-"town": "Renous",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2026-12-17",
 "source": "Municipality of Miramichi River Valley",
 "multi": false
 },
@@ -935,6 +1019,20 @@
 ],
 "url": "https://www.facebook.com/miramichifarmersmarket",
 "source": "Newcastle Farmers Market (Facebook posts)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "10:30",
+"title": "Songs and Rhymes",
+"venue": "Blackville Community Centre",
+"address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/songs-and-rhymes/?occurrence=2026-12-18",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -996,21 +1094,7 @@
 },
 {
 "date": "2026-12-18",
-"time": "",
-"title": "Songs and Rhymes",
-"venue": "Blackville Community Centre",
-"address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/songs-and-rhymes/?occurrence=2026-12-18",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "",
+"time": "19:00",
 "title": "Victory Baptist Gospel Jam",
 "venue": "Victory Baptist Fellowship",
 "address": "55 Route 420, South Esk, NB",
@@ -1048,6 +1132,20 @@
 ],
 "url": "https://www.facebook.com/WaterStreetFarmersMarket",
 "source": "Water Street Farmers Market (Facebook posts)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "17:15",
+"title": "STORMS",
+"venue": "Aréna Sportplex",
+"address": "22 rue Sportplex, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -1108,6 +1206,34 @@
 },
 {
 "date": "2026-12-20",
+"time": "08:00",
+"title": "Déjeuner",
+"venue": "Club d'âge d'or de Neguac",
+"address": "135 rue Fair Isle, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "11:00",
+"title": "STORMS",
+"venue": "Aréna Sportplex",
+"address": "22 rue Sportplex, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-20",
 "time": "19:00",
 "title": "Knights of Columbus (Nelson) Auction 45's card game",
 "venue": "Friendly Neighbour Senior Citizens Hall",
@@ -1151,6 +1277,20 @@
 {
 "date": "2026-12-21",
 "time": "19:00",
+"title": "North & South Esk Lions Club Bingo",
+"venue": "North & South Esk Lions Club",
+"address": "1762 Hwy 425, Sunny Corner, NB",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-21",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-21",
+"time": "19:00",
 "title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
 "venue": "White Rapids CWL Hall",
 "address": "1481 Route 118, White Rapids, NB",
@@ -1163,17 +1303,17 @@
 "multi": false
 },
 {
-"date": "2026-12-21",
-"time": "",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
+"date": "2026-12-22",
+"time": "13:00",
+"title": "Chasse à l'As de pique",
+"venue": "Royal Canadian Legion Branch 61 Neguac",
+"address": "916 rue Principale, Neguac, NB",
+"town": "Neguac",
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-21",
-"source": "Municipality of Miramichi River Valley",
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -1206,6 +1346,20 @@
 },
 {
 "date": "2026-12-23",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-23",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-23",
 "time": "18:00",
 "title": "Live music at Riverside Pub (performer varies)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -1234,7 +1388,21 @@
 },
 {
 "date": "2026-12-23",
-"time": "",
+"time": "19:00",
+"title": "Crib",
+"venue": "Club d'âge d'or de Neguac",
+"address": "135 rue Fair Isle, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "19:30",
 "title": "Cribbage – Sunny Corner",
 "venue": "Sunny Corner Legion",
 "address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
@@ -1243,20 +1411,6 @@
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-23",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-23",
 "source": "Municipality of Miramichi River Valley",
 "multi": false
 },
@@ -1273,6 +1427,34 @@
 ],
 "url": "https://www.instagram.com/p/Df7g3Q3pV9b/",
 "source": "@thepointchurchca (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-24",
+"time": "16:30",
+"title": "Christmas Eve at James M. Hill",
+"venue": "James M Hill High School Theater",
+"address": "128 Henderson Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"holiday"
+],
+"url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387316420",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-24",
+"time": "18:00",
+"title": "Christmas Eve at James M. Hill",
+"venue": "James M Hill High School Theater",
+"address": "128 Henderson Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"holiday"
+],
+"url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387317423",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1350,6 +1532,20 @@
 {
 "date": "2026-12-28",
 "time": "19:00",
+"title": "North & South Esk Lions Club Bingo",
+"venue": "North & South Esk Lions Club",
+"address": "1762 Hwy 425, Sunny Corner, NB",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-28",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-28",
+"time": "19:00",
 "title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
 "venue": "White Rapids CWL Hall",
 "address": "1481 Route 118, White Rapids, NB",
@@ -1362,17 +1558,17 @@
 "multi": false
 },
 {
-"date": "2026-12-28",
-"time": "",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
+"date": "2026-12-29",
+"time": "13:00",
+"title": "Chasse à l'As de pique",
+"venue": "Royal Canadian Legion Branch 61 Neguac",
+"address": "916 rue Principale, Neguac, NB",
+"town": "Neguac",
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-28",
-"source": "Municipality of Miramichi River Valley",
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -1405,6 +1601,20 @@
 },
 {
 "date": "2026-12-30",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-30",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-30",
 "time": "15:00",
 "title": "Plan your year in advance",
 "venue": "3 Renaud St",
@@ -1419,7 +1629,7 @@
 },
 {
 "date": "2026-12-30",
-"time": "",
+"time": "18:30",
 "title": "Blackville Music Jam",
 "venue": "United Church Centre",
 "address": "143 Main Street, Blackville, NB E9B 1N9",
@@ -1433,7 +1643,21 @@
 },
 {
 "date": "2026-12-30",
-"time": "",
+"time": "19:00",
+"title": "Crib",
+"venue": "Club d'âge d'or de Neguac",
+"address": "135 rue Fair Isle, Neguac, NB",
+"town": "Neguac",
+"types": [
+"community"
+],
+"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
+"source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "19:30",
 "title": "Cribbage – Sunny Corner",
 "venue": "Sunny Corner Legion",
 "address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
@@ -1442,20 +1666,6 @@
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-30",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-30",
 "source": "Municipality of Miramichi River Valley",
 "multi": false
 },
@@ -2788,6 +2998,20 @@
 ],
 "url": "http://chathamnblegion3.com/",
 "source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-24",
+"time": "08:00",
+"title": "Greater Miramichi Regional Housing and Construction Forum 2027",
+"venue": "NBCC Miramichi Campus",
+"address": "80 University Avenue, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/greater-miramichi-regional-housing-and-construction-forum-2027-tickets-2003914856279",
+"source": "Eventbrite",
 "multi": false
 },
 {

@@ -1114,6 +1114,20 @@
 },
 {
 "date": "2026-12-11",
+"time": "10:30",
+"title": "Toddler Time",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Toddler_time_banner_(1).png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "13:00",
 "title": "Yip Cider - Private Tours",
 "venue": "Yip Cider",
@@ -1553,6 +1567,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "12:00",
 "title": "5th Annual Outdoor European Christmas Market",
 "venue": "Belding Hill Farms",
@@ -1565,6 +1593,20 @@
 "url": "https://www.discoversaintjohn.com/event/5th-annual-outdoor-european-christmas-market",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-12",
+"time": "12:00",
+"title": "Chess Club (ages 13+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_ENGLISH.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
 },
 {
 "date": "2026-12-12",
@@ -1858,6 +1900,20 @@
 ],
 "url": "https://allevents.in/saint-john/winter-celebration-spell-jar-class/200030973901502",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601756655",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2181,6 +2237,20 @@
 {
 "date": "2026-12-13",
 "time": "14:00",
+"title": "Book Club: Before the Coffee Gets Cold (ages 16+)",
+"venue": "Saint John Free Public Library - Main Branch",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_ENGLISH.png",
+"source": "Saint John Free Public Library newsletter (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
 "title": "The Nutcracker",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -2248,6 +2318,20 @@
 ],
 "url": "https://www.eventbrite.com/e/alison-dawn-voice-music-junior-intermediate-recital-4pm-tickets-2005914114113",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "16:00",
+"title": "HRAA's Christmas Potluck",
+"venue": "Hammond River Conservation Centre",
+"address": "10 Porter Rd, Nauwigewauk, NB E5N 6X1",
+"town": "Nauwigewauk",
+"types": [
+"holiday"
+],
+"url": "https://allevents.in/quispamsis/hraas-christmas-potluck/200031115345918",
+"source": "AllEvents (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -2382,6 +2466,20 @@
 },
 {
 "date": "2026-12-13",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601758661",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-13",
 "time": "19:00",
 "title": "Comedy Forge Open Mic",
 "venue": "Grove Lounge",
@@ -2480,6 +2578,20 @@
 ],
 "url": "https://www.instagram.com/p/Dgav_wpNd2z/",
 "source": "@prudeincsj (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "14:00",
+"title": "Cribbage Club",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/07_06-Cribbage2025.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -2621,6 +2733,20 @@
 ],
 "url": "https://www.rothesay.ca/event/age-friendly-advisory-committee-2-2/2026-12-15/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-15",
+"time": "10:30",
+"title": "Pre-K Storytime",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -3151,6 +3277,20 @@
 {
 "date": "2026-12-17",
 "time": "18:00",
+"title": "DIY Christmas Party / DIY Holiday Cards",
+"venue": "Saint John Free Public Library - Main Branch",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/17_DIYXmasParty.png",
+"source": "Saint John Free Public Library newsletter (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "18:00",
 "title": "Weekly Trivia",
 "venue": "Kingston Creek Cider Orchard and Taproom",
 "address": "198 NB-850, Kingston, NB",
@@ -3188,6 +3328,20 @@
 ],
 "url": "https://www.rothesay.ca/event/caregiver-support-group-a-safe-place-to-share/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601764679",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -3423,6 +3577,20 @@
 },
 {
 "date": "2026-12-18",
+"time": "10:30",
+"title": "Toddler Time",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Toddler_time_banner_(1).png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "13:00",
 "title": "Yip Cider - Private Tours",
 "venue": "Yip Cider",
@@ -3504,6 +3672,20 @@
 ],
 "url": "https://uptownsj.com/event/youth-holiday-party/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601766685",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -3740,6 +3922,20 @@
 },
 {
 "date": "2026-12-19",
+"time": "10:00",
+"title": "Ukrainian Storytime",
+"venue": "Saint John Free Public Library - Main Branch",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"source": "Saint John Free Public Library newsletter (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "11:00",
 "title": "FREE Santa Photos This Holiday Season at Market Square!",
 "venue": "Market Square",
@@ -3752,6 +3948,34 @@
 ],
 "url": "https://marketsquaresj.com/event/free-santa-photos-this-holiday-season-at-market-square/2026-12-19/",
 "source": "Market Square",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "12:00",
+"title": "Chess Club (ages 13+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_ENGLISH.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -3795,6 +4019,37 @@
 ],
 "url": "https://www.showpass.com/does-she-know-its-christmas-26-12-19-14-8603/",
 "source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "14:00",
+"title": "Film Screening: The Muppet Christmas Carol",
+"venue": "Saint John Free Public Library - Main Branch",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"music",
+"theatre",
+"holiday"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/19_muppets.png",
+"source": "Saint John Free Public Library newsletter (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "14:00",
+"title": "Mandala Ornament Workshop (ages 13+)",
+"venue": "Saint John Free Public Library - Main Branch",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_ENGLISH.png",
+"source": "Saint John Free Public Library newsletter (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -3880,6 +4135,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/candlelight-christmas-carols-strings",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601767688",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4045,6 +4314,20 @@
 },
 {
 "date": "2026-12-20",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-20",
 "time": "12:00",
 "title": "Deeply Rooted: A Winter Solstice Gathering",
 "venue": "La Belle Cabane",
@@ -4174,6 +4457,20 @@
 },
 {
 "date": "2026-12-20",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601868991",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-20",
 "time": "19:00",
 "title": "Holiday Trivia",
 "venue": "Gahan House Port City",
@@ -4215,6 +4512,20 @@
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-21",
+"time": "14:00",
+"title": "Cribbage Club",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/07_06-Cribbage2025.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
 },
 {
 "date": "2026-12-21",
@@ -4301,6 +4612,20 @@
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-22",
+"time": "10:30",
+"title": "Pre-K Storytime",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
 },
 {
 "date": "2026-12-22",
@@ -4927,6 +5252,20 @@
 },
 {
 "date": "2026-12-26",
+"time": "22:00",
+"title": "Bollywood New Year Party 2026",
+"venue": "Callie's Pub",
+"address": "2 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/DgmPnLGxnt9/",
+"source": "@bollywoodnightsj (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-26",
 "time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
@@ -5025,6 +5364,20 @@
 },
 {
 "date": "2026-12-28",
+"time": "14:00",
+"title": "Cribbage Club",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/07_06-Cribbage2025.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-28",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -5077,6 +5430,20 @@
 ],
 "url": "https://uptownsj.com/event/happy-hour-britts/2026-12-28/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "10:30",
+"title": "Pre-K Storytime",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -5320,6 +5687,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "11:00",
+"title": "Happy \"Noon\" Year! countdown for kids",
+"venue": "Saint John Free Public Library - Main Branch",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/31_Happy_Noon_Year.png",
+"source": "Saint John Free Public Library newsletter (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "14:00",
 "title": "Saint John Sea Dogs vs. Newfoundland Regiment",
 "venue": "TD Station",
@@ -5373,6 +5754,20 @@
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-31",
+"time": "17:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2002952810775",
+"source": "Eventbrite",
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -5500,6 +5895,20 @@
 ],
 "url": "https://uptownsj.com/event/the-saturday-bakery/2027-01-02/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -6014,6 +6423,20 @@
 },
 {
 "date": "2027-01-09",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818251358",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "20:00",
 "title": "Next Stop Comedy at Chopshaven! - Saint John, NB",
 "venue": "Chopshaven",
@@ -6235,6 +6658,20 @@
 ],
 "url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-13/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "13:00",
+"title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
+"venue": "Saint John",
+"address": "Virtual Via Zoom, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/reclaim-your-calm-a-working-moms-guide-to-self-care-saint-john-tickets-2002896987807",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -6548,6 +6985,20 @@
 ],
 "url": "https://feverup.com/m/701375",
 "source": "Fever",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818261388",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -7202,20 +7653,6 @@
 },
 {
 "date": "2027-01-23",
-"time": "17:30",
-"title": "A Light In the Winter",
-"venue": "87 Carleton St",
-"address": "87 Carleton Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/a-light-in-the-winter-tickets-2002965246972",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-23",
 "time": "19:30",
 "title": "Puuluup",
 "venue": "Imperial Theatre",
@@ -7254,6 +7691,20 @@
 ],
 "url": "https://uptownsj.com/event/007-from-russia-with-love-the-spy-who-loved-me/",
 "source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "14:00",
+"title": "Main Branch Book Club: Once Upon a Wardrobe (ages 16+)",
+"venue": "Saint John Free Public Library - Main Branch",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/32_January_Book_Club_Insta.png",
+"source": "Saint John Free Public Library newsletter (T825 newsletter/lead)",
 "multi": false
 },
 {
@@ -7894,6 +8345,20 @@
 },
 {
 "date": "2027-02-03",
+"time": "12:00",
+"title": "Aligning Passion with Profession: Your Soul's Journey - Saint John",
+"venue": "Saint John, New Brunswick, Canada",
+"address": "Virtual via Zoom, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/aligning-passion-with-profession-your-souls-journey-saint-john-tickets-2002469691753",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-03",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
@@ -8162,6 +8627,20 @@
 },
 {
 "date": "2027-02-06",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818272421",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-06",
 "time": "19:30",
 "title": "We Were Here",
 "venue": "Saint John Theatre Company",
@@ -8340,6 +8819,20 @@
 ],
 "url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-10/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "13:00",
+"title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
+"venue": "Saint John",
+"address": "Virtual Via Zoom, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/reclaim-your-calm-a-working-moms-guide-to-self-care-saint-john-tickets-2002896988810",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -8558,6 +9051,20 @@
 },
 {
 "date": "2027-02-12",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818276433",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-12",
 "time": "19:00",
 "title": "LIVE JAZZ FRIDAY'S",
 "venue": "Trinity Galleries",
@@ -8639,6 +9146,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-02-13/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818280445",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -9075,6 +9596,20 @@
 ],
 "url": "https://feverup.com/m/701374",
 "source": "Fever",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818283454",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -9711,6 +10246,20 @@
 },
 {
 "date": "2027-03-03",
+"time": "12:00",
+"title": "Aligning Passion with Profession: Your Soul's Journey - Saint John",
+"venue": "Saint John, New Brunswick, Canada",
+"address": "Virtual via Zoom, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/aligning-passion-with-profession-your-souls-journey-saint-john-tickets-2002469692756",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-03",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
@@ -10119,6 +10668,20 @@
 },
 {
 "date": "2027-03-10",
+"time": "13:00",
+"title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
+"venue": "Saint John",
+"address": "Virtual Via Zoom, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/reclaim-your-calm-a-working-moms-guide-to-self-care-saint-john-tickets-2002896989813",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-10",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
@@ -10395,8 +10958,8 @@
 "types": [
 "community"
 ],
-"url": "https://www.eventbrite.ca/e/montreals-derek-seguin-is-coming-to-laughs-at-the-lake-tickets-2003696724842",
-"source": "Eventbrite",
+"url": "https://allevents.in/saint-john/montreals-derek-seguin-is-coming-to-laughs-at-the-lake/100002003696724842",
+"source": "Punch Lines Comedy Club (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -10868,6 +11431,20 @@
 },
 {
 "date": "2027-03-20",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818292481",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-20",
 "time": "19:30",
 "title": "Murder on the Orient Express",
 "venue": "",
@@ -11202,6 +11779,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-03-27/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "18:30",
+"title": "Ship Happens!",
+"venue": "Water Street Dinner Theater",
+"address": "110 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818294487",
+"source": "Eventbrite",
 "multi": false
 },
 {

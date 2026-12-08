@@ -71,20 +71,6 @@
 },
 {
 "date": "2026-12-08",
-"time": "13:30",
-"title": "Club de bridge de l'AACAME",
-"venue": "Salle Oasis du CCSA",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-de-laacame-08-december-2026",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-08",
 "time": "14:00",
 "title": "The Creative Club (50+) / Club d’âge d’ART (50+)",
 "venue": "Beaverbrook Art Gallery",
@@ -355,20 +341,6 @@
 },
 {
 "date": "2026-12-09",
-"time": "14:00",
-"title": "Programmes pour personnes âgées via Service Canada",
-"venue": "Salle Oasis du CCSA",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/programmes-pour-personnes-agees-via-service-canada",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-09",
 "time": "14:45",
 "title": "Club d'échecs",
 "venue": "Bibliothèque Dre-Marguerite-Michaud",
@@ -567,20 +539,6 @@
 },
 {
 "date": "2026-12-10",
-"time": "10:00",
-"title": "Grouille ou rouille (AACAME)",
-"venue": "Salle Richard-Hatfield du CCSA",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-aacame-10-december-2026",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-10",
 "time": "11:00",
 "title": "Premier's Holiday Open House",
 "venue": "Fredericton Convention Centre",
@@ -605,20 +563,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "13:30",
-"title": "Club social de l'AACAME",
-"venue": "Salle Oasis du CCSA",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-de-laacame-10-december-2026",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -750,20 +694,6 @@
 },
 {
 "date": "2026-12-10",
-"time": "19:00",
-"title": "Ligue de quilles Sainte-Anne",
-"venue": "Kingswood Lanes",
-"address": "31, Kingswood Park, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/ligue-de-quilles-sainte-anne-10-december-2026",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-10",
 "time": "19:30",
 "title": "Les Gars du nord",
 "venue": "Théâtre Bernard-Poirier",
@@ -816,20 +746,6 @@
 ],
 "url": "https://allevents.in/fredericton/december-11-make-the-season-kind-fpccbc/200031028471411",
 "source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "10:00",
-"title": "Conditionnement physique (AACAME)",
-"venue": "Salle Beausoleil du CCSA",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/conditionnement-physique-aacame-11-december-2026",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -1437,6 +1353,20 @@
 ],
 "url": "https://allevents.in/oromocto/line-dancing-in-the-greenhouse/200031130625904",
 "source": "AllEvents (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "13:00",
+"title": "Non-Monogamy for Beginners",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2026/12/12/non-monogamy-for-beginners",
+"source": "Charlotte Street Arts Centre",
 "multi": false
 },
 {
@@ -2175,6 +2105,20 @@
 },
 {
 "date": "2026-12-14",
+"time": "11:00",
+"title": "Bread Mondays - Bake Bread for the Food Bank",
+"venue": "Fredericton Food Bank",
+"address": "686 Riverside Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.ca/e/bread-mondays-bake-bread-for-the-food-bank-tickets-2005136401955",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-14",
 "time": "13:00",
 "title": "Mental Health Mondays: Mindful Art (open art drop-in, free)",
 "venue": "Beaverbrook Art Gallery",
@@ -2199,20 +2143,6 @@
 ],
 "url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005098527672",
 "source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-14",
-"time": "13:00",
-"title": "Peinture et dessin (AACAME)",
-"venue": "Salle Beausoleil du CCSA",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-aacame-14-december-2026",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -2313,20 +2243,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "13:30",
-"title": "Club de bridge de l'AACAME",
-"venue": "Salle Oasis du CCSA",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-de-laacame-15-december-2026",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -2682,20 +2598,6 @@
 {
 "date": "2026-12-17",
 "time": "19:00",
-"title": "Ligue de quilles Sainte-Anne",
-"venue": "Kingswood Lanes",
-"address": "31, Kingswood Park, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/ligue-de-quilles-sainte-anne-17-december-2026",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-17",
-"time": "19:00",
 "title": "York-Sunbury Historical Society Lecture Series (free)",
 "venue": "Fredericton Region Museum",
 "address": "571 Queen Street, Fredericton, NB",
@@ -2810,6 +2712,21 @@
 },
 {
 "date": "2026-12-18",
+"time": "17:00",
+"title": "Friday Evening Art Classes for Children",
+"venue": "571 Queen St",
+"address": "571 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://www.eventbrite.com/e/friday-evening-art-classes-for-children-tickets-2002151099836",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "18:00",
 "title": "Spoiled Rotten DUO (FREE SHOW)",
 "venue": "",
@@ -2834,6 +2751,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864955675",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -3162,6 +3093,20 @@
 },
 {
 "date": "2026-12-20",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675058063",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-20",
 "time": "11:00",
 "title": "Beaverbrook Highlights Drop-in Tour (English)",
 "venue": "Beaverbrook Art Gallery",
@@ -3301,6 +3246,20 @@
 ],
 "url": "https://www.instagram.com/p/DgUzmncGXpp/",
 "source": "Beaverbrook Art Gallery (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-21",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art - Fredericton",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005098537702",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -3782,6 +3741,20 @@
 },
 {
 "date": "2026-12-27",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675059066",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-27",
 "time": "11:00",
 "title": "Beaverbrook Highlights Drop-in Tour (English)",
 "venue": "Beaverbrook Art Gallery",
@@ -4216,6 +4189,20 @@
 "multi": false
 },
 {
+"date": "2027-01-01",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864957681",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2027-01-02",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -4287,6 +4274,20 @@
 },
 {
 "date": "2027-01-03",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675060069",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-03",
 "time": "11:00",
 "title": "Les évasions littéraires (club de lecture)",
 "venue": "Salle l'Oasis",
@@ -4314,34 +4315,6 @@
 "multi": false
 },
 {
-"date": "2027-01-04",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-avec-laurent-mclaughlin",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-01-05",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-avec-monique-senechal-et-serge-michaud",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-01-05",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -4353,20 +4326,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-05",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-avec-yvon-leger",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -4511,20 +4470,6 @@
 },
 {
 "date": "2027-01-07",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-avec-agathe-laliberte",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-01-07",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -4535,20 +4480,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-07",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-avec-carolle-foulem",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -4591,6 +4522,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864958684",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4665,6 +4610,20 @@
 },
 {
 "date": "2027-01-10",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675061072",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-10",
 "time": "13:00",
 "title": "La fabrique à histoires",
 "venue": "Salle du patrimoine",
@@ -4692,17 +4651,17 @@
 "multi": false
 },
 {
-"date": "2027-01-10",
-"time": "14:00",
-"title": "Tricot et bricolage (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
+"date": "2027-01-11",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art - Fredericton",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"arts"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/tricot-et-bricolage-offert-par-laacame-avec-line-michaud",
-"source": "Centre communautaire Sainte-Anne",
+"url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005098963977",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4720,34 +4679,6 @@
 "multi": false
 },
 {
-"date": "2027-01-11",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-11-january-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-01-12",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-12-january-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-01-12",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -4759,20 +4690,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-12",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-12-january-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -4917,20 +4834,6 @@
 },
 {
 "date": "2027-01-14",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-14-january-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-01-14",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -4941,20 +4844,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-14",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-14-january-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -5017,6 +4906,20 @@
 {
 "date": "2027-01-15",
 "time": "19:00",
+"title": "An Orchid Paint & Sip",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/1/15/an-orchid-paint-amp-sip",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "19:00",
 "title": "Friday Live Music ($10 cover)",
 "venue": "York County Cider - Ed's Garage & Tap Room",
 "address": "38 Main Street, Fredericton, NB E3A 1B8",
@@ -5026,6 +4929,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864959687",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -5100,6 +5017,20 @@
 },
 {
 "date": "2027-01-17",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675062075",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-17",
 "time": "14:00",
 "title": "Open Mic with Derek Gullison (alternate Sundays)",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -5110,34 +5041,6 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-18",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-18-january-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-01-19",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-19-january-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -5152,20 +5055,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-19",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-19-january-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -5296,20 +5185,6 @@
 },
 {
 "date": "2027-01-21",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-21-january-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-01-21",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -5320,20 +5195,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-21",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-21-january-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -5544,6 +5405,20 @@
 ],
 "url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/la-maison-des-jeunes-passe-en-mode-party-22-janvier-2027",
 "source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864960690",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -5913,6 +5788,20 @@
 },
 {
 "date": "2027-01-24",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675063078",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-24",
 "time": "10:00",
 "title": "Alan Jeffries Bluegrass Brunch",
 "venue": "Fredericton Boyce Farmers' Market",
@@ -5998,17 +5887,17 @@
 "multi": false
 },
 {
-"date": "2027-01-24",
-"time": "",
-"title": "Tricot et bricolage (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
+"date": "2027-01-25",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art - Fredericton",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"arts"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/tricot-et-bricolage-offert-par-laacame-avec-line-michaud-24-janvier-2027",
-"source": "Centre communautaire Sainte-Anne",
+"url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005098980025",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -6026,34 +5915,6 @@
 "multi": false
 },
 {
-"date": "2027-01-25",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-25-january-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-01-26",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-26-january-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-01-26",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -6065,20 +5926,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-26",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-26-january-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -6148,6 +5995,76 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/planet-hatch-office-hours-tickets-1984641618506",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "09:30",
+"title": "Planet Hatch Office Hours",
+"venue": "Planet Hatch",
+"address": "Crowther Lane, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/planet-hatch-office-hours-tickets-1984641619509",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "10:00",
+"title": "Planet Hatch Office Hours",
+"venue": "Planet Hatch",
+"address": "Crowther Lane, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/planet-hatch-office-hours-tickets-1984641620512",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "10:30",
+"title": "Planet Hatch Office Hours",
+"venue": "Planet Hatch",
+"address": "Crowther Lane, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/planet-hatch-office-hours-tickets-1984641621515",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "11:00",
+"title": "Planet Hatch Office Hours",
+"venue": "Planet Hatch",
+"address": "Crowther Lane, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/planet-hatch-office-hours-tickets-1984641622518",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "11:30",
+"title": "Planet Hatch Office Hours",
+"venue": "Planet Hatch",
+"address": "Crowther Lane, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/planet-hatch-office-hours-tickets-1984641623521",
 "source": "Eventbrite",
 "multi": false
 },
@@ -6237,20 +6154,6 @@
 },
 {
 "date": "2027-01-28",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-28-january-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-01-28",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -6261,20 +6164,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-28",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-28-january-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -6402,6 +6291,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864961693",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -6632,6 +6535,20 @@
 },
 {
 "date": "2027-01-31",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675064081",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-31",
 "time": "13:00",
 "title": "Dog Man Party at the Library",
 "venue": "Fredericton Public Library",
@@ -6688,20 +6605,6 @@
 },
 {
 "date": "2027-02-01",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-01-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-01",
 "time": "14:00",
 "title": "Education Career Fair-FR",
 "venue": "Fredericton",
@@ -6716,20 +6619,6 @@
 },
 {
 "date": "2027-02-02",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-02-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-02",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -6740,20 +6629,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-02",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-02-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -6884,20 +6759,6 @@
 },
 {
 "date": "2027-02-04",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-04-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-04",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -6908,20 +6769,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-04",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-04-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -7024,6 +6871,20 @@
 },
 {
 "date": "2027-02-05",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864962696",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-05",
 "time": "19:30",
 "title": "The ECSQ Plays Mendelssohn, Jurecka & Prokofiev",
 "venue": "Wilmot United Church",
@@ -7076,6 +6937,20 @@
 ],
 "url": "https://www.parkrun.ca/billthorpewalkingbridge/",
 "source": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "10:00",
+"title": "The Art of Traditional Persian Design: An Introduction to Patterns and Motifs",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/2/6/the-art-of-traditional-persian-design-an-introduction-to-patterns-and-motifs",
+"source": "Charlotte Street Arts Centre",
 "multi": false
 },
 {
@@ -7307,6 +7182,20 @@
 },
 {
 "date": "2027-02-07",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675065084",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-07",
 "time": "11:00",
 "title": "Les évasions littéraires (club de lecture)",
 "venue": "Salle l'Oasis",
@@ -7363,17 +7252,17 @@
 "multi": false
 },
 {
-"date": "2027-02-07",
-"time": "",
-"title": "Tricot et bricolage (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
+"date": "2027-02-08",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art - Fredericton",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"arts"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/tricot-et-bricolage-offert-par-laacame-avec-line-michaud-07-fevrier-2027",
-"source": "Centre communautaire Sainte-Anne",
+"url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005098991058",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -7388,34 +7277,6 @@
 ],
 "url": "https://www.instagram.com/p/DgUzmncGXpp/",
 "source": "@beaverbrook_ag (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2027-02-08",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-08-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-09",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-09-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -7444,20 +7305,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-09",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-09-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -7616,20 +7463,6 @@
 },
 {
 "date": "2027-02-11",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-11-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-11",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -7640,20 +7473,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-11",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-11-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -7741,6 +7560,20 @@
 "multi": false
 },
 {
+"date": "2027-02-12",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864963699",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2027-02-13",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -7766,6 +7599,20 @@
 ],
 "url": "https://www.parkrun.ca/billthorpewalkingbridge/",
 "source": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "10:00",
+"title": "Beginner Rug Hooking",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/2/13/beginner-rug-hooking",
+"source": "Charlotte Street Arts Centre",
 "multi": false
 },
 {
@@ -7840,6 +7687,20 @@
 },
 {
 "date": "2027-02-14",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675066087",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-14",
 "time": "14:00",
 "title": "Open Mic with Derek Gullison (alternate Sundays)",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -7867,34 +7728,6 @@
 "multi": false
 },
 {
-"date": "2027-02-15",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-15-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-16",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-16-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-02-16",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -7906,20 +7739,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-16",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-16-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -8064,20 +7883,6 @@
 },
 {
 "date": "2027-02-18",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-18-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-18",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -8088,20 +7893,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-18",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-18-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -8176,6 +7967,20 @@
 },
 {
 "date": "2027-02-19",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864964702",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-19",
 "time": "19:30",
 "title": "FLIP Fabrique - Catch Me... Again!",
 "venue": "Fredericton Playhouse",
@@ -8232,6 +8037,20 @@
 },
 {
 "date": "2027-02-20",
+"time": "10:00",
+"title": "Discovery Day - 12 Neighbours",
+"venue": "12 Neighbours",
+"address": "12 Neighbourly Way, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/discovery-day-12-neighbours-tickets-2005909750060",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-20",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -8270,6 +8089,20 @@
 ],
 "url": "https://www.facebook.com/events/1010882131948141/",
 "source": "Centre communautaire Sainte-Anne (Facebook) + Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-02-21",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675067090",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -8315,17 +8148,17 @@
 "multi": false
 },
 {
-"date": "2027-02-21",
-"time": "",
-"title": "Tricot et bricolage (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
+"date": "2027-02-22",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art - Fredericton",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"arts"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/tricot-et-bricolage-offert-par-laacame-avec-line-michaud-21-fevrier-2027",
-"source": "Centre communautaire Sainte-Anne",
+"url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005099000085",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -8343,34 +8176,6 @@
 "multi": false
 },
 {
-"date": "2027-02-22",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-22-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-23",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-23-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-02-23",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -8382,20 +8187,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-23",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-23-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -8512,20 +8303,6 @@
 },
 {
 "date": "2027-02-25",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-25-february-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-02-25",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -8536,20 +8313,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-25",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-25-february-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -8609,6 +8372,20 @@
 "multi": false
 },
 {
+"date": "2027-02-26",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864965705",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2027-02-27",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -8634,6 +8411,20 @@
 ],
 "url": "https://www.parkrun.ca/billthorpewalkingbridge/",
 "source": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "10:00",
+"title": "Wet on Wet Oil Painting",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/2/27/wet-on-wet-oil-painting",
+"source": "Charlotte Street Arts Centre",
 "multi": false
 },
 {
@@ -8694,6 +8485,20 @@
 },
 {
 "date": "2027-02-28",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675068093",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-28",
 "time": "14:00",
 "title": "Open Mic with Derek Gullison (alternate Sundays)",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -8749,34 +8554,6 @@
 "multi": false
 },
 {
-"date": "2027-03-01",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-01-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-02",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-02-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-03-02",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -8788,20 +8565,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-02",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-02-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -8918,20 +8681,6 @@
 },
 {
 "date": "2027-03-04",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-04-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-04",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -8942,20 +8691,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-04",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-04-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -9040,6 +8775,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-05",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864966708",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -9129,6 +8878,20 @@
 {
 "date": "2027-03-06",
 "time": "19:30",
+"title": "Concert: Ariane Racicot Trio",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/3/6/concert-ariane-racicot-trio",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "19:30",
 "title": "Forever Seger: The Silver Bullet Experience",
 "venue": "Fredericton Playhouse",
 "address": "686 Queen Street, Fredericton, NB",
@@ -9138,6 +8901,20 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/forever-seger-silver-bullet-experience",
 "source": "Tourism Fredericton + Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-03-07",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675069096",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -9169,17 +8946,17 @@
 "multi": false
 },
 {
-"date": "2027-03-07",
-"time": "",
-"title": "Tricot et bricolage (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
+"date": "2027-03-08",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art - Fredericton",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"arts"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/tricot-et-bricolage-offert-par-laacame-avec-line-michaud-07-mars-2027",
-"source": "Centre communautaire Sainte-Anne",
+"url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005099013124",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -9198,20 +8975,6 @@
 },
 {
 "date": "2027-03-08",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-08-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-08",
 "time": "19:00",
 "title": "Megastars of Country 2",
 "venue": "Fredericton Playhouse",
@@ -9226,20 +8989,6 @@
 },
 {
 "date": "2027-03-09",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-09-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-09",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -9250,20 +8999,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-09",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-09-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -9436,20 +9171,6 @@
 },
 {
 "date": "2027-03-11",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-11-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-11",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -9460,20 +9181,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-11",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-11-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -9516,6 +9223,20 @@
 ],
 "url": "https://www.facebook.com/events/1549829290146493/",
 "source": "Fredericton Playhouse (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "19:30",
+"title": "Concert: Inn Echo",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/3/11/concert-inn-echo",
+"source": "Charlotte Street Arts Centre",
 "multi": false
 },
 {
@@ -9589,6 +9310,36 @@
 "multi": false
 },
 {
+"date": "2027-03-12",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864967711",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-12",
+"time": "20:00",
+"title": "Next Stop Comedy at First Light Distillery! - Hanwell, NB",
+"venue": "First Light Distillery",
+"address": "73 Fairway Drive, Hanwell, NB",
+"town": "Hanwell",
+"types": [
+"theatre",
+"food",
+"holiday"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-first-light-distillery-hanwell-nb-tickets-2001651803427",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2027-03-13",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -9628,6 +9379,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/girls-stem-up-2027-conference-branch-and-bloom-tickets-2003557585673",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "10:00",
+"title": "An Introduction to Creative Sketchbooking",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/3/13/an-introduction-to-creative-sketchbooking",
+"source": "Charlotte Street Arts Centre",
 "multi": false
 },
 {
@@ -9689,6 +9454,20 @@
 {
 "date": "2027-03-14",
 "time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675070099",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-14",
+"time": "09:00",
 "title": "Cours de secourisme de base + RCR",
 "venue": "Centre communautaire Sainte-Anne",
 "address": "Fredericton, NB",
@@ -9729,34 +9508,6 @@
 "multi": false
 },
 {
-"date": "2027-03-15",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-15-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-16",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-16-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-03-16",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9768,20 +9519,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-16",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-16-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -9996,20 +9733,6 @@
 },
 {
 "date": "2027-03-18",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-18-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-18",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -10020,20 +9743,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-18",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-18-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -10118,6 +9827,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864968714",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -10235,6 +9958,20 @@
 {
 "date": "2027-03-21",
 "time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675071102",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-21",
+"time": "09:00",
 "title": "Opportunity Bridal - Wedding Dress Sale - Fredericton",
 "venue": "Fredericton Inn",
 "address": "1315 Regent Street, Fredericton, NB",
@@ -10261,17 +9998,17 @@
 "multi": false
 },
 {
-"date": "2027-03-21",
-"time": "",
-"title": "Tricot et bricolage (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
+"date": "2027-03-22",
+"time": "13:00",
+"title": "Mental Health Mondays: Mindful Art - Fredericton",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"arts"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/tricot-et-bricolage-offert-par-laacame-avec-line-michaud-21-mars-2027",
-"source": "Centre communautaire Sainte-Anne",
+"url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005099021148",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -10289,34 +10026,6 @@
 "multi": false
 },
 {
-"date": "2027-03-22",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-22-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-23",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-23-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-03-23",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -10328,20 +10037,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-23",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-23-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -10458,20 +10153,6 @@
 },
 {
 "date": "2027-03-25",
-"time": "10:00",
-"title": "Grouille ou rouille (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/grouille-ou-rouille-offert-par-laacame-25-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-25",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -10482,20 +10163,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-25",
-"time": "13:30",
-"title": "Club social (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-social-offert-par-laacame-25-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -10566,6 +10233,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-26",
+"time": "19:00",
+"title": "Muffins for The Street Ministry",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864969717",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -10668,6 +10349,20 @@
 },
 {
 "date": "2027-03-28",
+"time": "09:00",
+"title": "Connections Time Treat Donation",
+"venue": "Brunswick Street Baptist Church",
+"address": "161 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675072105",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-28",
 "time": "14:00",
 "title": "Open Mic with Derek Gullison (alternate Sundays)",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -10695,34 +10390,6 @@
 "multi": false
 },
 {
-"date": "2027-03-29",
-"time": "13:00",
-"title": "Peinture et dessin (offert par l'AACAME)",
-"venue": "Salle Beausoleil",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/peinture-et-dessin-offert-par-laacame-29-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2027-03-30",
-"time": "09:30",
-"title": "Danse en ligne (offert par l'AACAME)",
-"venue": "Salle Richard-Hatfield",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/danse-en-ligne-offert-par-laacame-30-march-2027",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
 "date": "2027-03-30",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -10734,20 +10401,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-30",
-"time": "13:30",
-"title": "Club de bridge (offert par l'AACAME)",
-"venue": "Salle Oasis",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/club-de-bridge-offert-par-laacame-30-march-2027",
-"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
