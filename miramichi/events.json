@@ -1,47 +1,5 @@
 [
 {
-"date": "2026-12-08",
-"time": "13:00",
-"title": "Senior Carpet Bowling",
-"venue": "French Fort Cove Eco Centre (main lobby)",
-"address": "21 Cove Rd, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "19:00",
-"title": "Bingo at Royal Canadian Legion Branch 3",
-"venue": "Royal Canadian Legion Branch 3",
-"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "http://chathamnblegion3.com/",
-"source": "Royal Canadian Legion Branch 3 (own page)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "",
-"title": "Adult Influenza Clinic",
-"venue": "Blackville Health Centre",
-"address": "2 Shaffer Lane, Blackville, NB E9B 1P4",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/adult-influenza-clinic/?occurrence=2026-12-08&#038;time=1796734800",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
 "date": "2026-12-09",
 "time": "10:00",
 "title": "Do Drop In Weekly Community Social",
@@ -277,7 +235,7 @@
 "types": [
 "family"
 ],
-"url": "https://miramichirivervalley.com/events/songs-and-rhymes/",
+"url": "https://miramichirivervalley.com/events/songs-and-rhymes/?occurrence=2026-12-11",
 "source": "Blackville Community Centre (weekly)",
 "multi": false
 },
@@ -336,6 +294,21 @@
 ],
 "url": "https://www.discovermiramichi.com/events/christmas-in-the-pines-at-black-river-bridge-heyc3-g5z5s-pfdwy-2ah92",
 "source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "Club KidsPoint: Jingle Jam (kids Christmas party; cookies, ornaments, games)",
+"venue": "The Point Church",
+"address": "582 King George Highway, Miramichi, NB E1V 1N5",
+"town": "Miramichi",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.thepointchurch.ca/events",
+"source": "The Point Church (own page)",
 "multi": false
 },
 {
@@ -549,7 +522,7 @@
 "types": [
 "music"
 ],
-"url": "https://www.discovermiramichi.com/events/swift-kick-taylor-swift-tribute-all-ages",
+"url": "https://allevents.in/miramichi/swift-kick-a-taylor-swift-tribute-afternoon-all-ages/100001999228211398",
 "source": "Discover Miramichi + AllEvents (New Maritime Beer Co.)",
 "multi": false
 },
@@ -634,7 +607,7 @@
 "types": [
 "music"
 ],
-"url": "https://www.discovermiramichi.com/events/https/wwweventbriteca/e/swift-kick-a-taylor-swift-tribute-night-show-19-tickets-1999228252521affoddtdtcreator",
+"url": "https://allevents.in/miramichi/swift-kick-a-taylor-swift-tribute-night-show-19/100001999228252521",
 "source": "Discover Miramichi + AllEvents (New Maritime Beer Co.)",
 "multi": false
 },
@@ -649,7 +622,7 @@
 "markets",
 "holiday"
 ],
-"url": "https://www.discovermiramichi.com/events/greater-miramichi-christmas-markets-j6j4t-zg3wz-mnnsm",
+"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-market/200031243977313",
 "source": "Discover Miramichi",
 "multi": false
 },
@@ -739,6 +712,21 @@
 ],
 "url": "https://miramichirivervalley.com/events/community-card-party/",
 "source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Greater Miramichi Community Market CHRISTMAS MARKETS",
+"venue": "345 McKenna Ave., Miramichi, NB, Canada",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-markets/200031035451811",
+"source": "AllEvents",
 "multi": false
 },
 {

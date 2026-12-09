@@ -1,290 +1,5 @@
 [
 {
-"date": "2026-12-08",
-"time": "06:30",
-"title": "Saint John Morning Run Club Tuesday Run",
-"venue": "Irving Oil Field House",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"sports"
-],
-"url": "https://www.instagram.com/p/Dfj2LWGhQqU/",
-"source": "@saintjohnmorningrunclub (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-08",
-"time": "12:00",
-"title": "Senior Hockey (55+)",
-"venue": "Summit Centre",
-"address": "300 William Bell Drive, Hampton, NB E5N 5S9",
-"town": "Hampton",
-"types": [
-"sports"
-],
-"url": "https://hampton.ca/event/senior-hockey-55-5/2026-12-08/",
-"source": "Town of Hampton",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "17:30",
-"title": "100 Women Who Care of Greater Saint John - December 8th, 2026 Meeting",
-"venue": "Delta by Marriott Hotel",
-"address": "39 King Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/100-women-who-care-of-greater-saint-john-december-8th-2026-meeting-registration-2005288732580",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "18:00",
-"title": "2026 Cupcakes Christmas Tour",
-"venue": "BGC Greater Saint John",
-"address": "1 Paul Harris St, Saint John, NB E2L",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/4466384183635432/",
-"source": "BGC Greater Saint John (Facebook)",
-"multi": true
-},
-{
-"date": "2026-12-08",
-"time": "18:00",
-"title": "Battletech at Heroes' Beacon",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1593104238774552/",
-"source": "Heroes' Beacon (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "18:00",
-"title": "Bingo at Exhibition Park",
-"venue": "Exhibition Park",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"arts"
-],
-"url": "https://www.instagram.com/p/Df98te6BzEk/",
-"source": "@area506fest (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "18:00",
-"title": "KV Chess Club at Foghorn Brewing",
-"venue": "Foghorn Brewing Company",
-"address": "47 Clark Rd, Rothesay",
-"town": "Rothesay",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DgIAy7oiRvF/",
-"source": "@drinkfoghorn (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "18:00",
-"title": "SJ Reversal (Guilty Gear Strive + Street Figher 6)",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/938901302644545/",
-"source": "Heroes' Beacon (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "18:30",
-"title": "DEC 8th: Lino and Lattes at The Write Cup Café",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Unit 132, Saint John, NB, Canada E2L 4Z6",
-"town": "Saint John",
-"types": [
-"arts"
-],
-"url": "https://www.facebook.com/events/2192948084940645/",
-"source": "The Write Cup Bookstore Cafe (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "19:00",
-"title": "Hampton Council Meeting",
-"venue": "Town Hall",
-"address": "648 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"community"
-],
-"url": "https://hampton.ca/event/hampton-council-meeting-8/",
-"source": "Town of Hampton",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "19:00",
-"title": "Social Spark Trivia at Market Square",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John",
-"town": "Saint John",
-"types": [
-"nightlife",
-"markets"
-],
-"url": "https://www.instagram.com/p/Df4eC5eByeS/",
-"source": "@socialsparkentertainment (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "19:30",
-"title": "An Animal's Christmas",
-"venue": "Portland United Church Saint John",
-"address": "50 Newport Cres, Saint John, NB E2K 1Y5, Saint John, NB",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://allevents.in/saint-john/an-animals-christmas/200030981865848",
-"source": "Portland United Church (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2026-12-08/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "20:00",
-"title": "Open Mic Night at Wasted Day Brewing",
-"venue": "Wasted Day Brewing",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"nightlife",
-"food"
-],
-"url": "https://www.instagram.com/p/DgFl3szBdFf/",
-"source": "@area506fest (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "",
-"title": "DEC 8TH - Lino and Lattes: Christmas Cards at The Write Cup Café",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"arts",
-"holiday"
-],
-"url": "https://allevents.in/saint-john/dec-8th-lino-and-lattes-christmas-cards-at-the-write-cup-café/100002005202989119",
-"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "",
-"title": "Future Engage Seniors Community Program (2026)",
-"venue": "Community Centrum (rear entrance)",
-"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
-"town": "Grand Bay-Westfield",
-"types": [
-"community"
-],
-"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program/",
-"source": "Town of Grand Bay-Westfield",
-"multi": false
-},
-{
-"date": "2026-12-08",
-"time": "",
-"title": "Gingerbread Trail 2026",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://uptownsj.com/event/gingerbread-trail-2026/",
-"source": "Uptown Saint John",
-"multi": true
-},
-{
-"date": "2026-12-08",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-08/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2026-12-09",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -1142,6 +857,34 @@
 },
 {
 "date": "2026-12-11",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB E5S 2K3",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "13:30",
+"title": "Wingin’ It Ukulele Group",
+"venue": "Visitor Information Centre",
+"address": "657 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"music"
+],
+"url": "https://hampton.ca/event/wingin-it-ukulele-group/2026-12-11/",
+"source": "Town of Hampton",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "16:00",
 "title": "5th Annual Outdoor European Christmas Market",
 "venue": "Belding Hill Farms",
@@ -1428,6 +1171,22 @@
 ],
 "url": "https://saintjohnnaturalistsclub.org/event/winter-birding-workshop/",
 "source": "Saint John Naturalists Club",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
+"title": "Last Minute Holiday Bazaar (with basketball invitational)",
+"venue": "Saint John High School",
+"address": "200 Prince William Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"markets",
+"sports",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/last-minute-holiday-bazaar/200031240481542",
+"source": "SJHS Holiday Bazaar (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -1946,6 +1705,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "19:30",
+"title": "Naughty List Bingo",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://allevents.in/saint-john/naughty-list-bingo/200031237723441",
+"source": "The Write Cup (Instagram) + The Write Cup Bookstore Cafe (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "20:15",
 "title": "Saint John Flames Vs Fredricton Express",
 "venue": "Lord Beaverbrook Rink",
@@ -2068,7 +1841,7 @@
 "address": "1 Market Square, Saint John, NB",
 "town": "Saint John",
 "types": [
-"family"
+"community"
 ],
 "url": "https://www.instagram.com/p/DgP1nd-RzyF/",
 "source": "The Write Cup (Instagram)",
@@ -2103,6 +1876,21 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-writes-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "10:30",
+"title": "Festival of Nine Lessons & Carols",
+"venue": "668 Manawagonish Road",
+"address": "668 Manawagonish Road, Saint John, NB E2M 3W5",
+"town": "Saint John",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://allevents.in/saint-john/festival-of-nine-lessons-and-carols/200031184232545",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -2367,20 +2155,6 @@
 },
 {
 "date": "2026-12-13",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-13",
 "time": "17:00",
 "title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 5pm",
 "venue": "Saint John Arts Centre",
@@ -2525,16 +2299,15 @@
 {
 "date": "2026-12-13",
 "time": "",
-"title": "Festival of Nine Lessons & Carols",
-"venue": "668 Manawagonish Road",
-"address": "668 Manawagonish Road, Saint John, NB E2M 3W5",
-"town": "Saint John",
+"title": "Happy Hour @ Britt’s",
+"venue": "",
+"address": "",
+"town": "",
 "types": [
-"music",
-"holiday"
+"nightlife"
 ],
-"url": "https://allevents.in/saint-john/festival-of-nine-lessons-and-carols/200031184232545",
-"source": "AllEvents",
+"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-13/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
