@@ -424,6 +424,20 @@
 {
 "date": "2026-12-09",
 "time": "",
+"title": "Phil Black at Gallagher's Irish Pub",
+"venue": "Gallagher's Irish Pub",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/DguxOniBxoA",
+"source": "gallaghersirishpubmoncton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-09",
+"time": "",
 "title": "WHS – Westmorland Horticultural Society Christmas Potluck",
 "venue": "Lutz Mountain Heritage Museum",
 "address": "3143 Mountain Road, Moncton, NB E1G 2X1",
@@ -799,6 +813,20 @@
 ],
 "url": "https://k945.ca/event/amanda-marshall-dirty-30-tour/",
 "source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "19:30",
+"title": "Battle of the Badges",
+"venue": "Greenfoot Energy 4plex (Rink A)",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DgqIkgAEStJ",
+"source": "Moncton Wildcats (monctonwildcats) (Instagram)",
 "multi": false
 },
 {
@@ -1437,6 +1465,22 @@
 {
 "date": "2026-12-11",
 "time": "",
+"title": "A Christmas Carol: The Musical",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Rd, Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"theatre",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DggC8r_DS6e",
+"source": "Atlantic Ballet Atlantique (atlanticballetatlantique) (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "",
 "title": "eat make share: a taste of immigration",
 "venue": "Resurgo Place",
 "address": "20 Mountain Rd., Moncton, NB E1C 2J8",
@@ -1844,6 +1888,21 @@
 ],
 "url": "https://www.facebook.com/events/1581758776987778/",
 "source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
+"title": "Art Richard holiday show",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgsbdnIF8Do",
+"source": "centredesartsdieppe (Instagram)",
 "multi": false
 },
 {
@@ -2315,6 +2374,22 @@
 {
 "date": "2026-12-12",
 "time": "",
+"title": "A Christmas Carol: The Musical",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Rd, Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"theatre",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DggC8r_DS6e",
+"source": "Atlantic Ballet Atlantique (atlanticballetatlantique) (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
 "title": "Cookie Crawl",
 "venue": "Salisbury",
 "address": "Salisbury, NB",
@@ -2382,6 +2457,20 @@
 ],
 "url": "https://www.eventbrite.com/e/salisbury-farmers-artisan-market-tickets-1989770908350",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "The Debaters Live at Casino New Brunswick",
+"venue": "Casino New Brunswick",
+"address": "21 Casino Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgkrOQUP_3R",
+"source": "The Debaters (debaterslive) (Instagram)",
 "multi": false
 },
 {
@@ -5270,6 +5359,20 @@
 },
 {
 "date": "2026-12-21",
+"time": "19:00",
+"title": "Last Bingo Night of 2026",
+"venue": "Tide & Boar Brewing",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/DgsgQhrmx7F",
+"source": "tideandboarbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-21",
 "time": "19:30",
 "title": "Noël avec Les Muses, les frères Belivo & Roland Gauvin",
 "venue": "Capitol Theatre",
@@ -6718,6 +6821,20 @@
 {
 "date": "2026-12-31",
 "time": "20:00",
+"title": "Midnight Fever NYE with DRIPSTATE at The Furnace Room",
+"venue": "The Furnace Room",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgsV2gJBF7a",
+"source": "thefurnaceroommoncton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "20:00",
 "title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
 "venue": "Antlers Lounge",
 "address": "706 Main Street, Moncton, NB",
@@ -6868,6 +6985,20 @@
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
 "source": "Riverfront Trail (gazebo) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
+"title": "New Year's Eve Family Fun Fest",
+"venue": "Avenir Centre",
+"address": "150 Canada St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "https://www.instagram.com/p/DgptG9mh3Rf",
+"source": "City of Moncton (moncton) (Instagram)",
 "multi": false
 },
 {
@@ -19224,6 +19355,94 @@
 "multi": false
 },
 {
+"date": "2027-04-15",
+"time": "19:00",
+"title": "Disney's Frozen: The Musical",
+"venue": "Riverview Arts Centre",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dgif08uN8Xu",
+"source": "riverviewartscentre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-16",
+"time": "19:00",
+"title": "Disney's Frozen: The Musical",
+"venue": "Riverview Arts Centre",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dgif08uN8Xu",
+"source": "riverviewartscentre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-17",
+"time": "19:00",
+"title": "Disney's Frozen: The Musical",
+"venue": "Riverview Arts Centre",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dgif08uN8Xu",
+"source": "riverviewartscentre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-18",
+"time": "13:00",
+"title": "Disney's Frozen: The Musical",
+"venue": "Riverview Arts Centre",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dgif08uN8Xu",
+"source": "riverviewartscentre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-28",
+"time": "20:00",
+"title": "Hippocampe at La Grange",
+"venue": "Studio-théâtre La Grange",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgfuXJcpWj4",
+"source": "satellite_theatre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-05-01",
+"time": "",
+"title": "Country Boys Tribute Show at Casino New Brunswick",
+"venue": "Casino New Brunswick",
+"address": "21 Casino Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgfxB9PjZo8",
+"source": "Casino NB (casino_nb) (Instagram)",
+"multi": false
+},
+{
 "date": "2027-05-30",
 "time": "15:00",
 "title": "Planet KPOP",
@@ -19238,6 +19457,34 @@
 "multi": false
 },
 {
+"date": "2027-07-03",
+"time": "",
+"title": "Festival du homard de Shediac 2027 (Shediac Lobster Festival, Jul 3-11)",
+"venue": "Shediac",
+"address": "Shediac, NB",
+"town": "Shediac",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dgpl_MIH60-",
+"source": "Festival du homard de Shediac (festival.homardlobster.shediac) (Instagram)",
+"multi": false
+},
+{
+"date": "2027-07-22",
+"time": "",
+"title": "Foo Fighters in Moncton",
+"venue": "Moncton (venue TBA)",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgfoaLKlqNS",
+"source": "pump_house_brewery (Instagram)",
+"multi": false
+},
+{
 "date": "2027-08-06",
 "time": "",
 "title": "The Doobie Brothers: Walk This World Tour",
@@ -19249,6 +19496,20 @@
 ],
 "url": "https://www.instagram.com/p/DgP2OcHlJOU/",
 "source": "Avenir Centre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-10-12",
+"time": "",
+"title": "Matchbox Twenty with Sam Roberts Band at Avenir Centre",
+"venue": "Avenir Centre",
+"address": "150 Canada St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgfS6aFjYs-",
+"source": "centreavenircentre (Instagram)",
 "multi": false
 }
 ]

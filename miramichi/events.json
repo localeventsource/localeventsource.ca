@@ -1673,6 +1673,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "16:00",
+"title": "New Year's Eve Dinner at 1809 Restaurant & Bar",
+"venue": "1809 Restaurant & Bar (Rodd Miramichi River)",
+"address": "1809 Water St, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/DglTl8CjZQv",
+"source": "1809restaurant (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "18:00",
 "title": "Live music at Riverside Pub (performer varies)",
 "venue": "Riverside Pub & Coasters Lounge",

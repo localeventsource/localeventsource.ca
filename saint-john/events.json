@@ -325,6 +325,35 @@
 "multi": true
 },
 {
+"date": "2026-12-09",
+"time": "",
+"title": "Foggin' Good Trivia at Foghorn Brewing",
+"venue": "Foghorn Brewing",
+"address": "Kennebecasis Valley, NB",
+"town": "",
+"types": [
+"nightlife",
+"food"
+],
+"url": "https://www.instagram.com/p/Dgua_amDO5v",
+"source": "drinkfoghorn (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "06:30",
+"title": "Harbour Lights Road Show at Meg's Café",
+"venue": "Meg's Café",
+"address": "37 Main Street, St. George, NB",
+"town": "",
+"types": [
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgqBcrBDWTC",
+"source": "Harbour Lights SJ (harbourlightssj) (Instagram)",
+"multi": false
+},
+{
 "date": "2026-12-10",
 "time": "09:00",
 "title": "The Gingerbread Trail",
@@ -1103,6 +1132,34 @@
 {
 "date": "2026-12-11",
 "time": "",
+"title": "Dillon Ryan at Saint Andrews Brewing Co",
+"venue": "Saint Andrews Brewing Co",
+"address": "Saint Andrews, NB",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dgqc_0Mtg06",
+"source": "Dillon Ryan (dillonryanmusic) (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "",
+"title": "DJ J Demi at Five & Dime",
+"venue": "Five & Dime",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgtUZWsFIme",
+"source": "fiveanddimesj (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
 "address": "625 Main Street, Hampton, NB",
@@ -1380,6 +1437,21 @@
 ],
 "url": "https://allevents.in/saint-john/exploring-the-shamans-path/200030774767012",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "12:00",
+"title": "Indigenous Christmas Market",
+"venue": "Market Square Atrium",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgqZQGNmf8Q",
+"source": "marketsquaresj (Instagram)",
 "multi": false
 },
 {
@@ -1678,6 +1750,20 @@
 {
 "date": "2026-12-12",
 "time": "19:00",
+"title": "Hilary Ladd at Sussex Ale Works",
+"venue": "Sussex Ale Works",
+"address": "Sussex, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dgs-RnYFEo6",
+"source": "Hilary Ladd (thehilary.ladd) (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "19:00",
 "title": "Ringsmas 2026",
 "venue": "RKYC",
 "address": "1042 Millidge Avenue, Saint John, NB",
@@ -1831,6 +1917,20 @@
 ],
 "url": "https://www.instagram.com/p/DgN30JaTPKi/",
 "source": "Absolute Losers + Wasted Day (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "Mike Redblue at Five & Dime",
+"venue": "Five & Dime",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgtUZWsFIme",
+"source": "fiveanddimesj (Instagram)",
 "multi": false
 },
 {
@@ -2034,6 +2134,20 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_ENGLISH.png",
 "source": "Saint John Free Public Library newsletter (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
+"title": "Saint John Sea Dogs Watch Party",
+"venue": "Market Square Atrium",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DguwY1-DV1S",
+"source": "sjseadogs (Instagram)",
 "multi": false
 },
 {
@@ -3622,6 +3736,20 @@
 "multi": false
 },
 {
+"date": "2026-12-18",
+"time": "",
+"title": "Winter is Coming (AREA 506)",
+"venue": "Quispamsis Arts and Culture Park",
+"address": "Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dga29MzzLzO",
+"source": "townofquispamsis (Instagram)",
+"multi": false
+},
+{
 "date": "2026-12-19",
 "time": "09:00",
 "title": "The Gingerbread Trail",
@@ -4041,6 +4169,20 @@
 "multi": false
 },
 {
+"date": "2026-12-19",
+"time": "",
+"title": "Winter is Coming (AREA 506)",
+"venue": "Quispamsis Arts and Culture Park",
+"address": "Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dga29MzzLzO",
+"source": "townofquispamsis (Instagram)",
+"multi": false
+},
+{
 "date": "2026-12-20",
 "time": "09:00",
 "title": "The Gingerbread Trail",
@@ -4270,6 +4412,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-20",
+"time": "",
+"title": "Winter is Coming (AREA 506)",
+"venue": "Quispamsis Arts and Culture Park",
+"address": "Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dga29MzzLzO",
+"source": "townofquispamsis (Instagram)",
+"multi": false
 },
 {
 "date": "2026-12-21",
@@ -5893,6 +6049,20 @@
 ],
 "url": "https://www.instagram.com/p/DgFl3szBdFf/",
 "source": "@area506fest (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "",
+"title": "KV Chess Club at Foghorn Brewing",
+"venue": "Foghorn Brewing",
+"address": "Kennebecasis Valley, NB",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dgr9C5ZjM-n",
+"source": "drinkfoghorn (Instagram)",
 "multi": false
 },
 {
@@ -9017,6 +9187,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-15",
+"time": "",
+"title": "Elite Provincial Flag Football Championship",
+"venue": "Saint John (venue TBA)",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dgko2ONERUW",
+"source": "thegmfa (Instagram)",
 "multi": false
 },
 {

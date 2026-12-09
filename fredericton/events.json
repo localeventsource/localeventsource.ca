@@ -411,6 +411,20 @@
 },
 {
 "date": "2026-12-10",
+"time": "19:00",
+"title": "CHSR's Annual Holiday Party",
+"venue": "Wilser's Room (The CAP)",
+"address": "362 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgsSVSJAG3E",
+"source": "chsrfanclub (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-10",
 "time": "19:30",
 "title": "Les Gars du nord",
 "venue": "Théâtre Bernard-Poirier",
@@ -508,6 +522,20 @@
 ],
 "url": "https://www.facebook.com/events/1063402856509560/",
 "source": "Beaverbrook Art Gallery (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "11:00",
+"title": "Christmas Time at Under One Sky",
+"venue": "Under One Sky",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgsavosNMMA",
+"source": "uosfriendship (Instagram)",
 "multi": false
 },
 {
@@ -625,6 +653,20 @@
 ],
 "url": "https://kingslanding.nb.ca/calendar/",
 "source": "King's Head Inn (own page) (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "Acoustic Rewind at Dolan's Pub",
+"venue": "Dolan's Pub",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dgs4X-KpUC5",
+"source": "dolanspubfreddy (Instagram)",
 "multi": false
 },
 {
@@ -756,6 +798,20 @@
 },
 {
 "date": "2026-12-11",
+"time": "22:30",
+"title": "Mr. Jack, Candy Heart & Greg J Perry at Monarch Nightclub",
+"venue": "Monarch Nightclub",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgsEJmjxkjZ",
+"source": "Monarch Live Music Booking (monarchlivemusicbooking) (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "",
 "title": "2026 Tom Hasson Memorial Tournament (minor hockey, Dec 10-13)",
 "venue": "Oromocto arenas",
@@ -781,6 +837,34 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
 "source": "Tourism Fredericton",
 "multi": true
+},
+{
+"date": "2026-12-11",
+"time": "",
+"title": "DJ Jaytee Cruz at The Hideout",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgtEgNqkWyk",
+"source": "thehideout.fredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "",
+"title": "Fredericton Snowmobile Club Ski-Doo Draw Night (Club 5)",
+"venue": "Torque Motorsports",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/FrederictonSnowmobileClubInc/posts/pfbid0vByhWPyvMxxDCFD8vifgpRB13TLWLC4gFUYWmP3rxFzrnDgmHuBcpv1YoCLKJeACl",
+"source": "Fredericton Snowmobile Club (Facebook posts)",
+"multi": false
 },
 {
 "date": "2026-12-11",
@@ -1425,6 +1509,20 @@
 {
 "date": "2026-12-12",
 "time": "21:00",
+"title": "Bourbon N Boots at Speedbumps",
+"venue": "Speedbumps Sports Bar",
+"address": "102 Main St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgsYFzZD_6J",
+"source": "Speedbumps Sports Bar (speedbumpssportsbar) (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "21:00",
 "title": "Dec 12 Karaoke Night",
 "venue": "1198 Onondaga St",
 "address": "1198 Onondaga St, Oromocto, NB",
@@ -1509,6 +1607,20 @@
 {
 "date": "2026-12-12",
 "time": "",
+"title": "DJ Magnetic at The Hideout (Twisted in Denim)",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgtEgNqkWyk",
+"source": "thehideout.fredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
 "title": "Feeds'n Needs Fredericton Cat & Kitten Adoption and Bake Sale",
 "venue": "50 Saunders St",
 "address": "50 Saunders St, Fredericton, NB",
@@ -1547,6 +1659,20 @@
 ],
 "url": "https://www.instagram.com/p/DgTziX2IklC/",
 "source": "@capitalcityroadrunners (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "",
+"title": "Roast Beef N Rails",
+"venue": "Crabbe Mountain",
+"address": "Central Hainesville, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgbFsgDNFL3",
+"source": "crabbesnowboard (Instagram)",
 "multi": false
 },
 {
@@ -2599,6 +2725,20 @@
 "url": "https://www.showpass.com/annual-christmas-cover-shows-friday-2/",
 "source": "The Cap (Showpass)",
 "multi": true
+},
+{
+"date": "2026-12-18",
+"time": "",
+"title": "Dee Hernandez: Ella Fitzgerald Holiday Classics at Delta Fredericton",
+"venue": "Delta Hotels Fredericton",
+"address": "225 Woodstock Rd, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgcqsrxBDAr",
+"source": "deltafre (Instagram)",
+"multi": false
 },
 {
 "date": "2026-12-19",
@@ -3812,6 +3952,20 @@
 {
 "date": "2026-12-31",
 "time": "21:00",
+"title": "New Year's Eve 2027 at Klub Khrome",
+"venue": "Klub Khrome",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgqbserhyDf",
+"source": "Klub Khrome (klubkhromeofficial) (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
 "title": "New Year's Eve at The Cap",
 "venue": "The Cap",
 "address": "362 Queen St, Fredericton, NB",
@@ -4368,6 +4522,20 @@
 ],
 "url": "https://www.eventbrite.com/e/charlotte-invasion-tickets-2005981926943",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "",
+"title": "Night-Shifts Local DJs (pay what you can)",
+"venue": "The CAP",
+"address": "362 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DguxBFRB2vE",
+"source": "thecaplive (Instagram)",
 "multi": false
 },
 {
@@ -10292,6 +10460,34 @@
 "multi": false
 },
 {
+"date": "2027-04-11",
+"time": "",
+"title": "John Muirhead at The CAP",
+"venue": "The CAP",
+"address": "362 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgsYg1XKKrb",
+"source": "thecaplive (Instagram)",
+"multi": false
+},
+{
+"date": "2027-05-07",
+"time": "",
+"title": "Stewart McKelvey Fredericton Marathon 2027 (race weekend May 7-9)",
+"venue": "Fredericton (race weekend)",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgbUvufiAxn",
+"source": "ftonmarathon (Instagram)",
+"multi": false
+},
+{
 "date": "2027-05-28",
 "time": "19:30",
 "title": "Leandra Gold",
@@ -10303,6 +10499,20 @@
 ],
 "url": "https://www.instagram.com/p/DgShtPIKled/",
 "source": "Charlotte Street Arts Centre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-09-15",
+"time": "",
+"title": "Harvest Music Festival 2027 (Sept 15-18)",
+"venue": "Downtown Fredericton",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgiFX7Cu8fH",
+"source": "harvest_music_fest (Instagram)",
 "multi": false
 }
 ]
