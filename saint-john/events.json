@@ -901,6 +901,20 @@
 {
 "date": "2026-12-11",
 "time": "13:30",
+"title": "Beyond the Flu Shot (free vaccine info session for older adults)",
+"venue": "Rothesay Hive",
+"address": "70 Hampton Rd, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/beyond-the-flu-shot/",
+"source": "Your Saint John calendar (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "13:30",
 "title": "Wingin’ It Ukulele Group",
 "venue": "Visitor Information Centre",
 "address": "657 Main Street, Hampton, NB",
@@ -1015,6 +1029,21 @@
 },
 {
 "date": "2026-12-11",
+"time": "18:00",
+"title": "MTG: Friday Night Magic",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"theatre"
+],
+"url": "https://heroesbeacon.com/calendar/",
+"source": "Heroes' Beacon (own page) (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "18:30",
 "title": "Ship Happens! (sold out)",
 "venue": "Water Street Dinner Theater",
@@ -1067,8 +1096,8 @@
 "music",
 "holiday"
 ],
-"url": "https://allevents.in/saint-john/the-sunnyside-uppers-holiday-social/200031210630809",
-"source": "Callie's Pub (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/2240801616852770/",
+"source": "The Sunnyside Uppers (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1109,8 +1138,8 @@
 "types": [
 "nightlife"
 ],
-"url": "https://allevents.in/saint-john/project-runway-canada-watch-party-at-cask-and-kettle-episode-4/200031241549332",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/2253602935541259/",
+"source": "CHAVAH LINDSAY (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1233,6 +1262,36 @@
 {
 "date": "2026-12-12",
 "time": "09:00",
+"title": "Craft & Bake Sale",
+"venue": "Stella Maris Church",
+"address": "201 Bayside Drive, Saint John, NB",
+"town": "Saint John",
+"types": [
+"markets"
+],
+"url": "https://yoursaintjohn.ca/events/craft-bake-sale/",
+"source": "Your Saint John calendar (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
+"title": "Holiday Market (Hampton United Church)",
+"venue": "Hampton United Church",
+"address": "24 Robb Court, Hampton, NB",
+"town": "Hampton",
+"types": [
+"markets",
+"community",
+"holiday"
+],
+"url": "https://allevents.in/hampton/holiday-market/200031077256025",
+"source": "AllEvents + Your Saint John calendar (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
 "title": "Last Minute Holiday Bazaar (with basketball invitational)",
 "venue": "Saint John High School",
 "address": "200 Prince William Street, Saint John, NB",
@@ -1242,8 +1301,8 @@
 "sports",
 "holiday"
 ],
-"url": "https://allevents.in/saint-john/last-minute-holiday-bazaar/200031240481542",
-"source": "SJHS Holiday Bazaar (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/2186413695602343/",
+"source": "SJHS Holiday Bazaar (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1276,6 +1335,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/christmas-watercolor-card-workshop-at-st-pauls-tickets-2004832477910",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "10:00",
+"title": "Dungeons and Dragons (Adventures League)",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/calendar/",
+"source": "Heroes' Beacon (own page) (T825 miss check)",
 "multi": false
 },
 {
@@ -1435,8 +1508,8 @@
 "community",
 "arts"
 ],
-"url": "https://allevents.in/saint-john/exploring-the-shamans-path/200030774767012",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1072910421947251/",
+"source": "The Crone on the Crescent (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1524,8 +1597,8 @@
 "family",
 "holiday"
 ],
-"url": "https://allevents.in/rothesay/picture-with-santa/200030996237338",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1681428073611786/",
+"source": "Maple Lane Barn (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1538,8 +1611,8 @@
 "types": [
 "family"
 ],
-"url": "https://allevents.in/saint-john/winter-reading-session/200031089071507",
-"source": "Wee Wild Ones (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/1871686553835592/",
+"source": "WWO Saint John (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1552,8 +1625,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/saint-john/yule-festivities/200031122265136",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1133755679577779/",
+"source": "Forget Me Not Oddities  (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1588,6 +1661,21 @@
 {
 "date": "2026-12-12",
 "time": "14:00",
+"title": "Carols of Hope (Ukrainian carols)",
+"venue": "90 Mount Pleasant Avenue",
+"address": "90 Mount Pleasant Ave, Saint John, NB E2K 3T7",
+"town": "Saint John",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1133027366186381/",
+"source": "Living Stones Church (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
 "title": "CATAPULT Arts Accelerator Launch Day!",
 "venue": "Saint John Arts Centre",
 "address": "20 Peel Plaza, Saint John, NB E2L 3G6",
@@ -1611,8 +1699,8 @@
 "community",
 "holiday"
 ],
-"url": "https://allevents.in/saint-john/holiday-party-and-red-gobbo-gift-exchange/200030991178635",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1447303454279653/",
+"source": "Warhammer Saint John (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1662,6 +1750,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "16:00",
+"title": "Bark & Brew",
+"venue": "Wasted Day Brewing",
+"address": "36 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/bark-brew/",
+"source": "Uptown Saint John (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "16:30",
 "title": "Holiday Dreamland Light Display",
 "venue": "Quispamsis Arts & Culture Park",
@@ -1674,6 +1776,21 @@
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-12",
+"time": "17:00",
+"title": "Christmas on The Lane",
+"venue": "15 Woodhaven Drive",
+"address": "15 Woodhaven Dr, Kingston, NB",
+"town": "Kingston",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://allevents.in/hampton/christmas-on-the-lane/200031049194740",
+"source": "AllEvents (T825 miss check)",
+"multi": false
 },
 {
 "date": "2026-12-12",
@@ -1700,8 +1817,8 @@
 "community",
 "holiday"
 ],
-"url": "https://allevents.in/saint-john/2nd-christmas-for-a-cause-holiday-hearts-fundraising-gala/200031179183026",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1157131407249477/",
+"source": "Bobbie Craft (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1729,8 +1846,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/saint-john/winter-celebration-spell-jar-class/200030973901502",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1802797367711975/",
+"source": "Emerald Stag Hand Made Goods (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1864,21 +1981,6 @@
 {
 "date": "2026-12-12",
 "time": "",
-"title": "Carols of Hope (Ukrainian carols)",
-"venue": "90 Mount Pleasant Avenue",
-"address": "90 Mount Pleasant Ave, Saint John, NB E2K 3T7",
-"town": "Saint John",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://allevents.in/saint-john/carols-of-hope-Колядки-надії/200031023914024",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "",
 "title": "Dillon Ryan at Saint John City Market",
 "venue": "Saint John City Market",
 "address": "47 Charlotte St, Saint John",
@@ -1989,8 +2091,8 @@
 "music",
 "holiday"
 ],
-"url": "https://allevents.in/saint-john/festival-of-nine-lessons-and-carols/200031184232545",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1154157613987826/",
+"source": "Church of the Good Shepherd, Saint John NB (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2204,8 +2306,8 @@
 "community",
 "arts"
 ],
-"url": "https://allevents.in/saint-john/make-a-kiss-ball/200031210629806",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1811021786673759/",
+"source": "Cumberland Corner Designs (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2247,8 +2349,8 @@
 "community",
 "arts"
 ],
-"url": "https://allevents.in/saint-john/needle-felted-mouse-workshop/200031150484244",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1082650961548700/",
+"source": "Fairy by the sea Art (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2377,8 +2479,8 @@
 "theatre",
 "nightlife"
 ],
-"url": "https://allevents.in/saint-john/comedy-forge-open-mics-grove-lounge/200031156584729",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1026380357185732/",
+"source": "Comedy Forge Comedy (own Facebook event, via Apify)",
 "multi": false
 },
 {
