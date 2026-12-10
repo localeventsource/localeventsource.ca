@@ -1,86 +1,18 @@
 [
 {
-"date": "2026-12-09",
-"time": "10:00",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-09",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "11:30",
-"title": "Dîner des Fêtes au CCB",
-"venue": "Carrefour communautaire Beausoleil (gymnase)",
-"address": "300 ch. Beaverbrook, Miramichi",
+"date": "2026-12-10",
+"time": "17:00",
+"title": "Night Market w/ Santa",
+"venue": "11021 Rue Principale, Rogersville, NB, Canada",
+"address": "11029 Principale St, Rogersville, NB E4Y 2L7, Miramichi, NB",
 "town": "Miramichi",
 "types": [
-"community"
+"family",
+"markets",
+"holiday"
 ],
-"url": "https://www.instagram.com/p/DgJMUVtkZc4/",
-"source": "@carrefour_beausoleil (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "14:00",
-"title": "Danse et souper",
-"venue": "Club d'âge d'or de Neguac",
-"address": "135 rue Fair Isle, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:00",
-"title": "Crib",
-"venue": "Club d'âge d'or de Neguac",
-"address": "135 rue Fair Isle, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:30",
-"title": "Cribbage – Sunny Corner",
-"venue": "Sunny Corner Legion",
-"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-09",
-"source": "Municipality of Miramichi River Valley",
+"url": "https://allevents.in/miramichi/night-market-w-santa/200031247176729",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1053,21 +985,6 @@
 },
 {
 "date": "2026-12-18",
-"time": "14:00",
-"title": "Carol Singing beside the Diddle Brook",
-"venue": "Mill Lane, SY7 9DH",
-"address": "9 Mill Ln, Doaktown, NB E9C, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/carol-singing-beside-the-diddle-brook/200031210361547",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-18",
 "time": "18:00",
 "title": "Live music at Riverside Pub (performer varies)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -1134,6 +1051,35 @@
 ],
 "url": "https://www.facebook.com/WaterStreetFarmersMarket",
 "source": "Water Street Farmers Market (Facebook posts)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "10:00",
+"title": "Grade 8 Christmas Market",
+"venue": "Esgenoopetitj School",
+"address": "603 Bayview Drive, NB E9G 2A5",
+"town": "",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.discovermiramichi.com/events/grade-8-christmas-market",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "17:00",
+"title": "FREE COMMUNITY SLEIGH RIDES",
+"venue": "Downtown Newcastle",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.discovermiramichi.com/events/free-community-sleigh-rides-djms6",
+"source": "Discover Miramichi",
 "multi": false
 },
 {
@@ -1514,7 +1460,7 @@
 "family"
 ],
 "url": "https://www.eventbrite.com/e/laugh-your-family-away-at-apero-lounge-tickets-2005518725495",
-"source": "Eventbrite + AllEvents",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1745,14 +1691,14 @@
 "date": "2026-12-31",
 "time": "21:00",
 "title": "New Year's Eve Rager",
-"venue": "New Maritime Beer Co.",
-"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
+"venue": "55 Newcastle Blvd, Miramichi, NB, Canada, New Brunswick E1V 2B2",
+"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2, Miramichi, NB",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1710400663914269/",
-"source": "New Maritime Beer Co. (Facebook) + Discover Miramichi",
+"url": "https://allevents.in/miramichi/new-years-eve-rager/200031212739106",
+"source": "AllEvents + New Maritime Beer Co. (Facebook) + Discover Miramichi",
 "multi": false
 },
 {
@@ -1769,20 +1715,6 @@
 "url": "https://miramichi.tickit.ca/events/38262-new-years-eve-rager",
 "source": "Tickit",
 "multi": false
-},
-{
-"date": "2026-12-31",
-"time": "21:00",
-"title": "New Years Eve with Jeff Hogan",
-"venue": "Chatham Head Rec",
-"address": "181 McFarlane Ave., Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://allevents.in/miramichi/new-years-eve-with-jeff-hogan/200031074706406",
-"source": "AllEvents",
-"multi": true
 },
 {
 "date": "2026-12-31",
@@ -1977,7 +1909,7 @@
 "theatre"
 ],
 "url": "https://www.eventbrite.com/e/next-stop-comedy-at-flos-hideaway-miramichi-nb-tickets-2004076312198",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -2345,6 +2277,20 @@
 "multi": false
 },
 {
+"date": "2027-01-26",
+"time": "19:00",
+"title": "Celebrity Hockey Game",
+"venue": "Prospect Place",
+"address": "22 Prospect Street, Doaktown, NB, Canada E9C 1C5",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/3789041581247304/",
+"source": "Village of Doaktown (Facebook)",
+"multi": false
+},
+{
 "date": "2027-01-28",
 "time": "18:00",
 "title": "SideQuest After Hours Free Drop-in Night",
@@ -2580,6 +2526,20 @@
 ],
 "url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
 "source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "19:30",
+"title": "Luc LeBlanc: À Moitié Fou",
+"venue": "Carrefour Communautaire Beausoleil",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V 4Z8",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.showpass.com/luc-leblanc-a-moitie-fou-miramichi/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -2901,7 +2861,7 @@
 "food"
 ],
 "url": "https://www.eventbrite.ca/e/jeff-martin-of-the-tea-party-canadian-solo-tour-2027-miramichi-tickets-2004139647636",
-"source": "Eventbrite + AllEvents",
+"source": "Eventbrite",
 "multi": false
 },
 {

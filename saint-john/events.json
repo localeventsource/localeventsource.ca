@@ -1,345 +1,5 @@
 [
 {
-"date": "2026-12-09",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2026-12-09/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-09",
-"time": "10:00",
-"title": "Vaccine Information Session for Seniors 65+",
-"venue": "Saint John Newcomers Centre",
-"address": "75 Prince William St, Suite 100, Saint John",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/DgaOalnDZq5/",
-"source": "@sjnewcomerscentre (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "11:30",
-"title": "North of Union Christmas Series: talk + candlelight carol concert",
-"venue": "Saint John Arts Centre",
-"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
-"town": "Saint John",
-"types": [
-"music",
-"community",
-"holiday"
-],
-"url": "https://sjartscentre.ca/north-of-union-christmas-series-dec-2-9-16th-2026/",
-"source": "Saint John Arts Centre",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "12:00",
-"title": "ADVENT Book Study",
-"venue": "Trinity Anglican Church",
-"address": "115 Charlotte Street, Saint John, NB E2L 2J2",
-"town": "Saint John",
-"types": [
-"arts"
-],
-"url": "https://www.facebook.com/events/1550883520095728/",
-"source": "Trinity Anglican Church (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "13:00",
-"title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
-"venue": "Saint John",
-"address": "Virtual Via Zoom, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/reclaim-your-calm-a-working-moms-guide-to-self-care-saint-john-tickets-2002896986804",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "16:00",
-"title": "After School Special",
-"venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/after-school-special/2026-12-09/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-09",
-"time": "16:30",
-"title": "Sea Dogs Pre-Game Fan Fest",
-"venue": "Market Square Atrium",
-"address": "1 Market Square, Saint John",
-"town": "Saint John",
-"types": [
-"sports"
-],
-"url": "https://www.instagram.com/p/Dgp5J6fjVjL/",
-"source": "@sjseadogs (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "18:00",
-"title": "MTG: Commander at Heroes' Beacon",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1877388149559452/",
-"source": "Heroes' Beacon (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "18:00",
-"title": "Open Mic Night",
-"venue": "Kingston Creek Cider Orchard and Taproom",
-"address": "198 NB-850, Kingston, NB",
-"town": "Kingston",
-"types": [
-"nightlife"
-],
-"url": "https://www.discoversaintjohn.com/event/open-mic-night",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "18:00",
-"title": "Origami Club (winter theme)",
-"venue": "Saint John Free Public Library - Main Branch",
-"address": "1 Market Square, Saint John",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/Dgc6nWqDQW2/",
-"source": "@bibliowestbranchlibrary (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:00",
-"title": "12th Annual Mayor's Tree Lighting (storm date Dec 16)",
-"venue": "Rothesay Common",
-"address": "24 Gondola Point Road, Rothesay, NB E2E 5J7",
-"town": "Rothesay",
-"types": [
-"holiday"
-],
-"url": "https://www.rothesay.ca/event/12th-annual-mayors-tree-lighting/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:00",
-"title": "Kayla Fancy, Magnus Labillois & Joe Hooley at Wasted Day Brewing",
-"venue": "Wasted Day Brewing",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DgjAGqkpd7v/",
-"source": "@__jhools__ (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:00",
-"title": "Saint John Sea Dogs vs. Newfoundland Regiment",
-"venue": "TD Station",
-"address": "99 Station Street, Saint John, NB E2L 4X4",
-"town": "Saint John",
-"types": [
-"sports"
-],
-"url": "https://www.ticketmaster.ca/saint-john-sea-dogs-vs-newfoundland-saint-john-new-brunswick-12-09-2026/event/31006529CEBE753C",
-"source": "Ticketmaster",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:00",
-"title": "Social Spark Trivia at Union House",
-"venue": "Union House",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/Df4eC5eByeS/",
-"source": "@socialsparkentertainment (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:00",
-"title": "The Holiday Season",
-"venue": "St. Mark's United Church",
-"address": "50 Dexter Drive, Saint John, NB, Canada E2M 4M4",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/1955859002490367/",
-"source": "Lift Community Choir (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:30",
-"title": "Debra Amirault Camelin Author Discussion and Signing",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"arts"
-],
-"url": "https://www.discoversaintjohn.com/event/debra-amirault-camelin-author-discussion-and-signing",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "19:30",
-"title": "Debra Amirault Camelin discusses An Acadian Odyssey",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Unit 132, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://allevents.in/saint-john/debra-amirault-camelin-discusses-an-acadian-odyssey/200031170769509",
-"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents) + The Write Cup Bookstore Cafe (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "20:00",
-"title": "Five & Dime 10-Year Anniversary Party",
-"venue": "Five & Dime",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/Dgks0jgFsYy/",
-"source": "@fiveanddimesj (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "20:00",
-"title": "Open Mic Night at O’Leary’s Pub",
-"venue": "O’Leary’s Pub",
-"address": "46 Princess Street, Saint John, NB E2L 1K2",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2026-12-09/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-09",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-09",
-"time": "",
-"title": "Foggin' Good Trivia at Foghorn Brewing",
-"venue": "Foghorn Brewing",
-"address": "Kennebecasis Valley, NB",
-"town": "",
-"types": [
-"nightlife",
-"food"
-],
-"url": "https://www.instagram.com/p/Dgua_amDO5v",
-"source": "drinkfoghorn (Instagram)",
-"multi": false
-},
-{
 "date": "2026-12-10",
 "time": "06:30",
 "title": "Harbour Lights Road Show at Meg's Café",
@@ -398,20 +58,6 @@
 },
 {
 "date": "2026-12-10",
-"time": "12:00",
-"title": "Yip Cider - Public Tours",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K3",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-public-tours",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-10",
 "time": "12:30",
 "title": "Community Lunch",
 "venue": "St. Paul's Anglican Church (St. Paul's on the Common)",
@@ -422,6 +68,34 @@
 ],
 "url": "https://www.facebook.com/events/2045640552788228/",
 "source": "St. Paul's Anglican Church (St. Paul's on the Common) (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "14:00",
+"title": "Financial Literacy Workshop",
+"venue": "SJNC Community Hub",
+"address": "75 Prince William, Saint John, NB E2E 1B1",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://yoursaintjohn.ca/events/financial-literacy-workshop/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -441,6 +115,22 @@
 {
 "date": "2026-12-10",
 "time": "16:00",
+"title": "Invisible Books' Holiday Book Market",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"markets",
+"arts",
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/invisible-books-holiday-book-market-2/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
 "address": "89 Main Street West, Saint John, NB",
@@ -450,6 +140,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "16:00",
+"title": "NB Medical Education Foundation Open House",
+"venue": "Bill McGuire Memorial Centre",
+"address": "95 James Renforth Drive, Rothesay, NB E2H 1K7",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/nb-medical-education-foundation-open-house/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -484,20 +188,6 @@
 },
 {
 "date": "2026-12-10",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-10",
 "time": "17:00",
 "title": "Invisible Books' Holiday Book Market",
 "venue": "Imperial Theatre",
@@ -515,29 +205,43 @@
 {
 "date": "2026-12-10",
 "time": "18:00",
-"title": "Board Game Night at Heroes' Beacon",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://www.facebook.com/events/3405084012977005/",
-"source": "Heroes' Beacon (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "18:00",
-"title": "Disney Lorcana at Heroes' Beacon",
+"title": "Between the Panels",
 "venue": "Heroes' Beacon",
 "address": "25 Charlotte Street, Saint John, NB E2L 2H3",
 "town": "Saint John",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1591761631841791/",
-"source": "Heroes' Beacon (Facebook) + Discover Saint John",
+"url": "https://www.facebook.com/events/491477354833005/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "18:00",
+"title": "Board Game Night",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://heroesbeacon.com/events/board-game-night/",
+"source": "Heroes' Beacon + Heroes' Beacon (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "18:00",
+"title": "Disney Lorcana",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/disney-lorcana/",
+"source": "Heroes' Beacon + Heroes' Beacon (Facebook)",
 "multi": false
 },
 {
@@ -552,6 +256,34 @@
 ],
 "url": "https://www.instagram.com/p/DgnCgihhOa0/",
 "source": "@area506fest (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "18:00",
+"title": "Family Cookie Night",
+"venue": "The One Change Inc",
+"address": "85 Durham, Saint John, NB",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://yoursaintjohn.ca/events/family-cookie-night/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "18:00",
+"title": "One Change: Family Cookie Night",
+"venue": "The One Change Inc",
+"address": "85 Durham, Saint John, NB",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://yoursaintjohn.ca/events/one-change-family-cookie-night/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -741,6 +473,20 @@
 },
 {
 "date": "2026-12-10",
+"time": "20:00",
+"title": "Chase the Ace",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/chase-the-ace/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-10",
 "time": "21:00",
 "title": "Sarahtonein at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -771,34 +517,6 @@
 {
 "date": "2026-12-10",
 "time": "",
-"title": "Disney Lorcana",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://heroesbeacon.com/events/disney-lorcana/",
-"source": "Heroes' Beacon",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-10",
-"time": "",
 "title": "Fibre Fest 2026 (Fibre-Related Arts Gathering)",
 "venue": "Community Centrum (rear entrance)",
 "address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
@@ -807,6 +525,20 @@
 "arts"
 ],
 "url": "https://grandbaywestfield.ca/eventscalendar/fibre-fest-2026-fibre-related-arts-gathering/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-10",
+"time": "",
+"title": "River Valley Community Centre 2026 Annual General Meeting",
+"venue": "River Valley Community Centre",
+"address": "749 River Valley Drive, Grand Bay-Westfield, NB E5K 1B6",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/river-valley-community-centre-2026-annual-general-meeting/",
 "source": "Town of Grand Bay-Westfield",
 "multi": false
 },
@@ -868,20 +600,6 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Toddler_time_banner_(1).png",
 "source": "Saint John Free Public Library (Market Square) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "13:00",
-"title": "Yip Cider - Private Tours",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K3",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-private-tours",
-"source": "Discover Saint John",
 "multi": false
 },
 {
@@ -1573,20 +1291,6 @@
 },
 {
 "date": "2026-12-12",
-"time": "12:00",
-"title": "Yip Cider - Public Tours",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K3",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-public-tours",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
 "time": "13:00",
 "title": "Holiday Painting Workshop",
 "venue": "PRUDE Inc. office",
@@ -2214,20 +1918,6 @@
 },
 {
 "date": "2026-12-13",
-"time": "12:00",
-"title": "Yip Cider - Public Tours",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K3",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-public-tours",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-13",
 "time": "13:00",
 "title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 1pm",
 "venue": "Saint John Arts Centre",
@@ -2603,6 +2293,34 @@
 },
 {
 "date": "2026-12-14",
+"time": "06:00",
+"title": "Magic the Gathering: Commander",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/groups/HeroesBeaconMTG/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "06:00",
+"title": "Magic the Gathering: Modern",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/groups/HeroesBeaconMTG/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-14",
 "time": "09:00",
 "title": "The Gingerbread Trail",
 "venue": "Uptown Saint John",
@@ -2632,6 +2350,34 @@
 },
 {
 "date": "2026-12-14",
+"time": "10:00",
+"title": "Cookie Decorating and Holiday Cheer",
+"venue": "PRUDE Inc",
+"address": "1 Market Square Unit W301 (3rd floor), Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/cookie-decorating-and-holiday-cheer/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "11:30",
+"title": "The Premier's Annual Address",
+"venue": "Delta Marriott Saint John",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/the-premiers-annual-address/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-14",
 "time": "14:00",
 "title": "Cribbage Club",
 "venue": "Saint John Free Public Library (Market Square)",
@@ -2642,6 +2388,20 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/07_06-Cribbage2025.png",
 "source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "14:00",
+"title": "Saint John Grief Cafe",
+"venue": "Compassionate Grief Centre",
+"address": "55 Drury Cove Rd, Suite 100, Saint John, NB E2H 2Z8",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/saint-john-grief-cafe/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -2688,6 +2448,35 @@
 },
 {
 "date": "2026-12-14",
+"time": "18:00",
+"title": "Smash Bros Melee",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://smash.gg/tournament/port-city-smash-heroes-beacon-1/details",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "18:30",
+"title": "Sistema NB Holiday Concert",
+"venue": "Saint John High School",
+"address": "Uptown, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/sistema-nb-holiday-concert/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-14",
 "time": "19:00",
 "title": "Council Meeting",
 "venue": "Common Room",
@@ -2725,7 +2514,7 @@
 "holiday"
 ],
 "url": "https://uptownsj.com/event/the-debaters-live-on-tour-20th-anniversary-holiday-special/",
-"source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Imperial Theatre (Facebook) + Discover Saint John",
 "multi": false
 },
 {
@@ -2858,6 +2647,20 @@
 {
 "date": "2026-12-15",
 "time": "18:00",
+"title": "Battletech",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/856765956362409/856765969695741/",
+"source": "Heroes' Beacon + Heroes' Beacon (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-15",
+"time": "18:00",
 "title": "Bingo at Exhibition Park",
 "venue": "Exhibition Park",
 "address": "Saint John",
@@ -2881,6 +2684,20 @@
 ],
 "url": "https://www.instagram.com/p/DgIAy7oiRvF/",
 "source": "@drinkfoghorn (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-15",
+"time": "18:00",
+"title": "SJ Reversal (Guilty Gear Strive + Street Figher 6)",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/938901329311209/",
+"source": "Heroes' Beacon (Facebook)",
 "multi": false
 },
 {
@@ -3115,6 +2932,21 @@
 {
 "date": "2026-12-16",
 "time": "18:00",
+"title": "Christmas Mini Cake Decorating at Market Square",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://marketsquaresj.com/event/christmas-mini-cake-decorating-at-market-square/",
+"source": "Market Square + Market Square (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "18:00",
 "title": "Crafted Evening: Cardboard Gingerbread Houses",
 "venue": "Saint John Free Public Library, Main Branch",
 "address": "1 Market Square, Saint John",
@@ -3270,15 +3102,15 @@
 },
 {
 "date": "2026-12-17",
-"time": "12:00",
-"title": "Yip Cider - Public Tours",
+"time": "13:00",
+"title": "Yip Cider Tour",
 "venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K3",
+"address": "3015 Route 845, Long Reach, NB",
 "town": "Long Reach",
 "types": [
 "food"
 ],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-public-tours",
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
 "source": "Discover Saint John",
 "multi": false
 },
@@ -3584,6 +3416,21 @@
 {
 "date": "2026-12-18",
 "time": "06:00",
+"title": "Harbour Lights Mayor and Council’s Breakfast",
+"venue": "Saint John City Market",
+"address": "47 Charlotte St, Saint John, NB E2L 2H7",
+"town": "Saint John",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1684598246372323/",
+"source": "Saint John City Market (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "06:00",
 "title": "Harbour Lights Mayor's Breakfast",
 "venue": "Saint John City Market",
 "address": "47 Charlotte Street, Saint John",
@@ -3642,14 +3489,14 @@
 {
 "date": "2026-12-18",
 "time": "13:00",
-"title": "Yip Cider - Private Tours",
+"title": "Yip Cider Tour",
 "venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K3",
+"address": "3015 Route 845, Long Reach, NB",
 "town": "Long Reach",
 "types": [
 "food"
 ],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-private-tours",
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
 "source": "Discover Saint John",
 "multi": false
 },
@@ -3780,6 +3627,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-cape-breton-screaming-eagles-6",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
+"title": "Teddy Bear Toss: Saint John Sea Dogs vs Cape Breton Eagles",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/1651513565900378/",
+"source": "Saint John Sea Dogs (Facebook)",
 "multi": false
 },
 {
@@ -3973,6 +3834,20 @@
 {
 "date": "2026-12-19",
 "time": "10:00",
+"title": "Oh, Christmas Crafts!",
+"venue": "The Sewist",
+"address": "228 Germain Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/oh-christmas-crafts",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "10:00",
 "title": "The Saturday Bakery",
 "venue": "East Coast Bistro",
 "address": "60 Prince William Street, Saint John, NB E2L 2B1",
@@ -4069,20 +3944,6 @@
 ],
 "url": "https://allevents.in/saint-john/cookies-with-santa-martinon-community-centre-free-childrens-event/200031165260311",
 "source": "Martinon Community Centre (Facebook, via AllEvents) + Martinon Community Centre (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "14:00",
-"title": "Does She Know It's Christmas?",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://www.showpass.com/does-she-know-its-christmas-26-12-19-14-8603/",
-"source": "Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -4286,6 +4147,20 @@
 "url": "https://www.instagram.com/p/Dgk-9PWDb2R/",
 "source": "@vitossjnb (Instagram, T825 deep read)",
 "multi": false
+},
+{
+"date": "2026-12-19",
+"time": "22:00",
+"title": "The Final Drop",
+"venue": "Crave Lounge",
+"address": "32 Grannan Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/the-final-drop-tickets-2006351802250",
+"source": "Eventbrite",
+"multi": true
 },
 {
 "date": "2026-12-19",
@@ -4861,20 +4736,6 @@
 "multi": true
 },
 {
-"date": "2026-12-22",
-"time": "",
-"title": "Future Engage Seniors Community Program (2026)",
-"venue": "Community Centrum (rear entrance)",
-"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
-"town": "Grand Bay-Westfield",
-"types": [
-"community"
-],
-"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program/",
-"source": "Town of Grand Bay-Westfield",
-"multi": false
-},
-{
 "date": "2026-12-23",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -5046,6 +4907,20 @@
 },
 {
 "date": "2026-12-24",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-24",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
@@ -5184,6 +5059,20 @@
 ],
 "url": "https://www.facebook.com/events/1673512770932854/",
 "source": "Trinity Anglican Church (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-25",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John",
 "multi": false
 },
 {
@@ -5638,20 +5527,6 @@
 "multi": true
 },
 {
-"date": "2026-12-29",
-"time": "",
-"title": "Future Engage Seniors Community Program (2026)",
-"venue": "Community Centrum (rear entrance)",
-"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
-"town": "Grand Bay-Westfield",
-"types": [
-"community"
-],
-"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program/",
-"source": "Town of Grand Bay-Westfield",
-"multi": false
-},
-{
 "date": "2026-12-30",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -5793,6 +5668,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "14:00",
 "title": "Saint John Sea Dogs vs. Newfoundland Regiment",
 "venue": "TD Station",
@@ -5903,6 +5792,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2027-01-01",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John",
+"multi": false
 },
 {
 "date": "2027-01-01",
@@ -6043,6 +5946,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-01-02/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "19:30",
+"title": "Pull-Ups & Punchlines",
+"venue": "Five and Dime",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://uptownsj.com/event/pull-ups-punchlines/",
+"source": "Uptown Saint John + Discover Saint John",
 "multi": false
 },
 {
@@ -6328,6 +6245,20 @@
 },
 {
 "date": "2027-01-07",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-07",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
@@ -6444,6 +6375,20 @@
 },
 {
 "date": "2027-01-08",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-08",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -6469,6 +6414,20 @@
 ],
 "url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-01-08/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:30",
+"title": "Game Night",
+"venue": "Chroma NB",
+"address": "200 Carmarthen Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/game-night-tickets-2006209348166",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -7131,7 +7090,7 @@
 "types": [
 "food"
 ],
-"url": "https://uptownsj.com/event/bad-words-for-sistema-nb-saint-john/",
+"url": "https://uptownsj.com/event/bad-words-for-sistema-nb-saint-john-2/",
 "source": "Uptown Saint John + Discover Saint John",
 "multi": false
 },
@@ -7488,6 +7447,20 @@
 },
 {
 "date": "2027-01-21",
+"time": "18:30",
+"title": "Creative Night at Chroma",
+"venue": "Chroma NB",
+"address": "200 Carmarthen Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/creative-night-at-chroma-tickets-2006213000089",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-21",
 "time": "19:00",
 "title": "Banff Centre Mountain Film Festival World Tour",
 "venue": "Imperial Theatre",
@@ -7759,6 +7732,20 @@
 },
 {
 "date": "2027-01-23",
+"time": "17:30",
+"title": "A Light In the Winter",
+"venue": "87 Carleton St",
+"address": "87 Carleton Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/a-light-in-the-winter-tickets-2002965246972",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "19:30",
 "title": "Puuluup",
 "venue": "Imperial Theatre",
@@ -7839,6 +7826,20 @@
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2027-01-24/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "17:00",
+"title": "January Supper Club: Pierogies",
+"venue": "200 Carmarthen St",
+"address": "200 Carmarthen Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/january-supper-club-pierogies-tickets-2006171041590",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -7966,6 +7967,20 @@
 ],
 "url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-27/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "13:30",
+"title": "Tai Chi with Andre",
+"venue": "200 Carmarthen St",
+"address": "200 Carmarthen Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/tai-chi-with-andre-tickets-2006135698879",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -11078,8 +11093,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/saint-john/montreals-derek-seguin-is-coming-to-laughs-at-the-lake/100002003696724842",
-"source": "Punch Lines Comedy Club (Facebook, via AllEvents)",
+"url": "https://www.eventbrite.ca/e/montreals-derek-seguin-is-coming-to-laughs-at-the-lake-tickets-2003696724842",
+"source": "Eventbrite",
 "multi": false
 },
 {
