@@ -475,8 +475,8 @@
 "types": [
 "music"
 ],
-"url": "https://allevents.in/fredericton/december-11-make-the-season-kind-fpccbc/200031028471411",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/2314523955993926/",
+"source": "Fredericton Pub Choir (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -548,8 +548,8 @@
 "types": [
 "markets"
 ],
-"url": "https://allevents.in/fredericton/firelight-metaphysical-mini-popup/200031150821005",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1027874310362995/",
+"source": "Firelight Metaphysical (own Facebook event, via Apify)",
 "multi": true
 },
 {
@@ -694,8 +694,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/fredericton/neurodivergent-night/200031165420553",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/999871759859315/",
+"source": "The Purrfect Cup - A Cat Cafe (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -787,8 +787,8 @@
 "time": "22:15",
 "title": "Stunt Rock Live",
 "venue": "Dolan's Pub",
-"address": "",
-"town": "",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
 "types": [
 "music"
 ],
@@ -820,8 +820,8 @@
 "types": [
 "sports"
 ],
-"url": "https://allevents.in/oromocto/2026-tom-hasson-memorial-tournament/200031165884330",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/2670486946748081/",
+"source": "OMHA-Oromocto Minor Hockey (own Facebook event, via Apify)",
 "multi": true
 },
 {
@@ -1060,6 +1060,21 @@
 {
 "date": "2026-12-12",
 "time": "11:00",
+"title": "Feeds'n Needs Fredericton Cat & Kitten Adoption and Bake Sale",
+"venue": "50 Saunders St",
+"address": "50 Saunders St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"markets"
+],
+"url": "https://www.facebook.com/events/1192101036586353/",
+"source": "Shur-Gain Feeds'n Needs (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "11:00",
 "title": "La magie des couleurs à Fredericton !",
 "venue": "Bibliothèque publique de Fredericton",
 "address": "12 rue Carleton, Fredericton, NB",
@@ -1081,8 +1096,8 @@
 "types": [
 "markets"
 ],
-"url": "https://allevents.in/fredericton/atlantic-plant-expo-12/200030867625001",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1102611988982714/",
+"source": "Atlantic Plant Expo  (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1095,8 +1110,8 @@
 "types": [
 "arts"
 ],
-"url": "https://allevents.in/oromocto/book-signing-suzanne-casey/200031090150249",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1958657092159843/",
+"source": "Dog Eared Books (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1109,8 +1124,8 @@
 "types": [
 "markets"
 ],
-"url": "https://allevents.in/fredericton/firelight-metaphysical-mini-popup/200031150821005",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1027874310362995/",
+"source": "Firelight Metaphysical (own Facebook event, via Apify)",
 "multi": true
 },
 {
@@ -1152,8 +1167,8 @@
 "community",
 "arts"
 ],
-"url": "https://allevents.in/oromocto/line-dancing-in-the-greenhouse/200031130625904",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1762030558677814/",
+"source": "Scott's Nursery (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1213,8 +1228,8 @@
 "arts",
 "holiday"
 ],
-"url": "https://allevents.in/fredericton/pipe-cleaner-christmas-tree-workshop/200031211036425",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1905154553986978/",
+"source": "The Crafty Raccoon (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1243,8 +1258,8 @@
 "family",
 "holiday"
 ],
-"url": "https://allevents.in/fredericton/kids-yoga-christmas-edition/200031227308531",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/2096554491063968/",
+"source": "Zenful Counselling and Yoga (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1257,8 +1272,8 @@
 "types": [
 "family"
 ],
-"url": "https://allevents.in/fredericton/80s-roller-night-saturday-december-12th-2026/200030894341939",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/2233358844122598/",
+"source": "Sunshine Rollers (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1311,7 +1326,7 @@
 "time": "17:00",
 "title": "Dolan's free afternoon show (Stunt Rock)",
 "venue": "Dolan's Pub",
-"address": "Fredericton, NB",
+"address": "349 King Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "music"
@@ -1361,8 +1376,8 @@
 "family",
 "holiday"
 ],
-"url": "https://allevents.in/oromocto/christmas-open-house-lights-tour/200031248318733",
-"source": "Oromocto and Area SPCA (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/1718188640012860/",
+"source": "Oromocto and Area SPCA (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1375,8 +1390,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/new-maryland/festivities-galore-at-sts-john-and-paul-church/200031150821506",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1455172259446584/",
+"source": "St. Mary Magdalene Parish - Fredericton (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1404,8 +1419,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/fredericton/first-meet-and-greet-games-night/200031012760510",
-"source": "Odell Lodge (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/1875714097194258/",
+"source": "Garvi Gujarat Fredericton Association Inc. (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1446,8 +1461,8 @@
 "types": [
 "nightlife"
 ],
-"url": "https://allevents.in/oromocto/karaoke-night-at-the-grape/200031171579222",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1651469643384074/",
+"source": "Sour Grape (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1474,8 +1489,8 @@
 "types": [
 "theatre"
 ],
-"url": "https://allevents.in/fredericton/brian-godsoe-comic-sutra/200031240561724",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1710750040582547/",
+"source": "Jon Forward Comedy (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1530,8 +1545,8 @@
 "types": [
 "nightlife"
 ],
-"url": "https://allevents.in/oromocto/dec-12-karaoke-night/200031171579120",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1820089972589240/",
+"source": "Karaoke night Oromocto Dooly’s (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1558,8 +1573,8 @@
 "types": [
 "nightlife"
 ],
-"url": "https://allevents.in/fredericton/kozuma-presents-youknowkeegan-open-to-close/200031176969536",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1692295719141404/",
+"source": "Kozuma (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1570,6 +1585,7 @@
 "address": "Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"music",
 "nightlife"
 ],
 "url": "https://www.instagram.com/p/DgWSvYtDXGB/",
@@ -1581,8 +1597,8 @@
 "time": "22:15",
 "title": "Stunt Rock Live (2nd night)",
 "venue": "Dolan's Pub",
-"address": "",
-"town": "",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
 "types": [
 "music"
 ],
@@ -1600,8 +1616,8 @@
 "types": [
 "sports"
 ],
-"url": "https://allevents.in/oromocto/2026-tom-hasson-memorial-tournament/200031165884330",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/2670486946748081/",
+"source": "OMHA-Oromocto Minor Hockey (own Facebook event, via Apify)",
 "multi": true
 },
 {
@@ -1616,21 +1632,6 @@
 ],
 "url": "https://www.instagram.com/p/DgtEgNqkWyk",
 "source": "thehideout.fredericton (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "",
-"title": "Feeds'n Needs Fredericton Cat & Kitten Adoption and Bake Sale",
-"venue": "50 Saunders St",
-"address": "50 Saunders St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community",
-"markets"
-],
-"url": "https://allevents.in/fredericton/feedsn-needs-fredericton-cat-kitten-adoption-and-bake-sale/200031130626208",
-"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {
@@ -1757,8 +1758,8 @@
 "types": [
 "markets"
 ],
-"url": "https://allevents.in/fredericton/firelight-metaphysical-mini-popup/200031150821005",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1027874310362995/",
+"source": "Firelight Metaphysical (own Facebook event, via Apify)",
 "multi": true
 },
 {
@@ -1786,8 +1787,8 @@
 "markets",
 "holiday"
 ],
-"url": "https://allevents.in/fredericton/fredericton-vintage-coach-pop-up/200031248177708",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1959328605447482/",
+"source": "Pink Honey Boutique (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1873,7 +1874,7 @@
 "family",
 "sports"
 ],
-"url": "https://www.eventbrite.ca/e/toy-story-on-ice-tickets-2004929907324",
+"url": "https://www.eventbrite.ca/e/toy-story-on-ice-tickets-2004929908327",
 "source": "Eventbrite",
 "multi": false
 },
@@ -1908,6 +1909,21 @@
 },
 {
 "date": "2026-12-13",
+"time": "16:00",
+"title": "Festive Sunday Supper at The Lunar Rogue",
+"venue": "Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.lunarrogue.com/calendar/oldest-distillers-whisky-tasting-mt9dr-98j48-3nxjb-c6d9x",
+"source": "Lunar Rogue Pub (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
 "time": "17:00",
 "title": "Beyblade X Weekly Tournament",
 "venue": "Flippins Bar/Arcade, 375 King St",
@@ -1916,8 +1932,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/fredericton/beyblade-x-weekly-tournaments-flippins/200030991329903",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1136771199273404/",
+"source": "Fredericton Beyblade (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1959,8 +1975,8 @@
 "types": [
 "sports"
 ],
-"url": "https://allevents.in/oromocto/2026-tom-hasson-memorial-tournament/200031165884330",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/2670486946748081/",
+"source": "OMHA-Oromocto Minor Hockey (own Facebook event, via Apify)",
 "multi": true
 },
 {

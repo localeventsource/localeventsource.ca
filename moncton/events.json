@@ -1095,8 +1095,8 @@
 "arts",
 "holiday"
 ],
-"url": "https://allevents.in/moncton/marché-des-fêtes-holiday-market-livres-·-art-·-books/200031114313923",
-"source": "Aberdeen Cultural Centre (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/1142794181828845/",
+"source": "festival FRYE festival (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1242,8 +1242,8 @@
 "community",
 "arts"
 ],
-"url": "https://allevents.in/memramcook/your-embodied-self-~-an-azul-conscious-dance-weekend-workshop-with-leah-huff/200030952151023",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/836261679565697/",
+"source": "Lealexa Conscious Dance (own Facebook event, via Apify)",
 "multi": true
 },
 {
@@ -1328,7 +1328,21 @@
 "types": [
 "nightlife"
 ],
-"url": "https://allevents.in/moncton/après-ski-throwback-night-loli-café-and-lounge/200031209944744",
+"url": "https://www.facebook.com/events/1897230434785873/",
+"source": "LOLI Café & Lounge (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "19:00",
+"title": "Bar 55 CAFE Edition",
+"venue": "Canvas Moncton, Tapestry Collection by Hilton",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/moncton/bar-55-cafe-edition/200031253980353",
 "source": "AllEvents",
 "multi": false
 },
@@ -1358,6 +1372,20 @@
 ],
 "url": "https://www.eventbrite.com/e/foodies-new-friends-moncton-dinner-benefits-for-the-water-project-tickets-1816547896659",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "19:00",
+"title": "Friday Nights with Amine Saasaai",
+"venue": "LoLi Café & Lounge",
+"address": "LoLi Café & Lounge, 6 Gordon St",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/3055271718013405/",
+"source": "LOLI Café & Lounge (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1495,20 +1523,6 @@
 {
 "date": "2026-12-11",
 "time": "",
-"title": "Friday Nights with Amine Saasaai",
-"venue": "LoLi Café & Lounge",
-"address": "LoLi Café & Lounge, 6 Gordon St",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://allevents.in/moncton/friday-nights-with-amine-saasaai/200031048089901",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "",
 "title": "Holiday Book Sale - Riverview Public Library",
 "venue": "Riverview Public Library",
 "address": "Riverview, NB",
@@ -1561,8 +1575,8 @@
 "types": [
 "food"
 ],
-"url": "https://allevents.in/riverview/rlc-monthly-pancake-breakfast/200031213033505",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/2198621417434995/",
+"source": "Riverview Lions Club (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1589,8 +1603,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/moncton/a-morning-of-renewal-a-kundalini-yoga-experience/200031112720923",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/4680886945566899/",
+"source": "Jacynte Leger Yoga & Wellness (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1604,8 +1618,8 @@
 "family",
 "holiday"
 ],
-"url": "https://allevents.in/moncton/christmas-at-toys-2026/200031112720521",
-"source": "Toys for Big Boys (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/1838871957363000/",
+"source": "Toys for Big Boys (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1619,8 +1633,8 @@
 "markets",
 "holiday"
 ],
-"url": "https://allevents.in/shediac/christmas-crafts-and-goodies-sale-at-the-pointe-vente-de-noËl/200030721285153",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1112800414503483/",
+"source": "Our Lady of Mercy Catholic Church (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1709,8 +1723,8 @@
 "family",
 "holiday"
 ],
-"url": "https://allevents.in/riverview/gingerbread-bash/200031142876639",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1055852024187398/",
+"source": "Journey Kids (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1724,8 +1738,8 @@
 "markets",
 "holiday"
 ],
-"url": "https://allevents.in/dieppe/lou-macnarins-holiday-craft-fair/200031185395559",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1630693398304033/",
+"source": "Lou MacNarin School (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1782,6 +1796,7 @@
 "address": "145 Pointe-du-Chêne Rd, Pointe-du-Chêne, NB E4P 4S9",
 "town": "",
 "types": [
+"community",
 "family",
 "holiday"
 ],
@@ -1799,8 +1814,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/moncton/modern-calligraphy-101/200031164943353",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/3025695391133288/",
+"source": "Art Time Moncton (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1830,8 +1845,8 @@
 "family",
 "holiday"
 ],
-"url": "https://allevents.in/shediac/activité-familiale-des-fêtes-holiday-family-activity/200031148666438",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1745046000381414/",
+"source": "Ville régionale de Cap-Acadie / Regional Town of Cap-Acadie (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1858,8 +1873,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/moncton/un-souffle-pour-soi-avant-les-fÊtes/200031142995944",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1692446708898530/",
+"source": "Esseva Holistic (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1946,8 +1961,8 @@
 "family",
 "holiday"
 ],
-"url": "https://allevents.in/moncton/holiday-cheer-day/200031245136917",
-"source": "Corey Craig Group (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/1979012516618072/",
+"source": "Corey Craig Group (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2062,8 +2077,8 @@
 "types": [
 "markets"
 ],
-"url": "https://allevents.in/riverview/kloud-k9s-annual-xmas-market/200030796308821",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/3940052296291092/",
+"source": "Kloud K9 Dog Psychology Centre (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2499,8 +2514,23 @@
 "nightlife",
 "arts"
 ],
-"url": "https://allevents.in/moncton/the-wandering-page-bookshop-at-loli-café-and-lounge/200031240314552",
-"source": "The Wandering Page Bookshop (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/1669713901307718/",
+"source": "The Wandering Page Bookshop (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "10:00",
+"title": "Marché traditionnel des fêtes / Traditional Holiday Market",
+"venue": "City of Dieppe",
+"address": "1150 Rue Amirault, Dieppe, NB E1A 1E2",
+"town": "Dieppe",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/events/29177343098594768/",
+"source": "City of Dieppe (own Facebook event)",
 "multi": false
 },
 {
@@ -2513,8 +2543,8 @@
 "types": [
 "markets"
 ],
-"url": "https://allevents.in/riverview/rlc-monthly-community-market/200031213034005",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1852204435970214/",
+"source": "Riverview Lions Club (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2529,8 +2559,8 @@
 "theatre",
 "family"
 ],
-"url": "https://allevents.in/moncton/uncertain-poor-shepherds-musical-performed-by-children-and-youth-of-hfbc/200031059428500",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/2938190699878418/",
+"source": "Highfield Baptist Church (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2545,8 +2575,8 @@
 "family",
 "holiday"
 ],
-"url": "https://allevents.in/dieppe/free-family-christmas-concert/200031154343558",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1466230511657019/",
+"source": "Grace Point Church NB (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2618,8 +2648,22 @@
 "arts",
 "holiday"
 ],
-"url": "https://allevents.in/moncton/watercolor-holiday-cards-workshop/200031158930517",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1118216074546315/",
+"source": "Art Time Moncton (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "12:30",
+"title": "Conférence - Jour du souvenir acadien",
+"venue": "CCNB Campus de Dieppe",
+"address": "CCNB Campus de Dieppe, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/29410597615260724/",
+"source": "Société historique acadienne (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2634,8 +2678,8 @@
 "food",
 "holiday"
 ],
-"url": "https://allevents.in/riverview/christmas-open-house/200031237977410",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/2200859630468329/",
+"source": "Time & Place - A Riverview Event Space (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2884,8 +2928,8 @@
 "nightlife",
 "arts"
 ],
-"url": "https://allevents.in/moncton/sunday-evening-social-dance-with-dj-ron-gallant-5-keillor-street-moncton/200031191821634",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1131290976371923/",
+"source": "Gallant's Mobile Music (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2912,8 +2956,8 @@
 "types": [
 "music"
 ],
-"url": "https://allevents.in/memramcook/noël-jazz/200031229603226",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1155258807224763/",
+"source": "Bistro l'Angélique  (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2940,8 +2984,8 @@
 "types": [
 "music"
 ],
-"url": "https://allevents.in/moncton/pixelwav-ii-chronos-stasis-aeon/200030954652750",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/1640573984376341/",
+"source": "Pixel.wav (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2954,8 +2998,8 @@
 "types": [
 "community"
 ],
-"url": "https://allevents.in/dieppe/sound-meditation/200031193054154",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1125933870443788/",
+"source": "Embody Therapy (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -3000,20 +3044,6 @@
 ],
 "url": "https://www.instagram.com/p/DgbHA-LAWQC/",
 "source": "@tjcmoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Conférence - Jour du souvenir acadien",
-"venue": "CCNB Campus de Dieppe",
-"address": "CCNB Campus de Dieppe, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://allevents.in/dieppe/conférence-jour-du-souvenir-acadien/200031239492413",
-"source": "AllEvents (T825 miss check)",
 "multi": false
 },
 {

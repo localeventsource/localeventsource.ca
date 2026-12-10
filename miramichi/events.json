@@ -464,8 +464,8 @@
 "markets",
 "holiday"
 ],
-"url": "https://allevents.in/miramichi/country-christmas-craft-and-bake-sale/200031122175431",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/1016495348174157/",
+"source": "Darlene's Country Cottage in Miramichi (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -544,6 +544,20 @@
 {
 "date": "2026-12-12",
 "time": "17:00",
+"title": "Free Community Sleigh Rides",
+"venue": "Downtown Newcastle",
+"address": "Downtown Newcastle, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.discovermiramichi.com/events/free-community-sleigh-rides",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "17:00",
 "title": "STORMS",
 "venue": "Aréna Sportplex",
 "address": "22 rue Sportplex, Neguac, NB",
@@ -553,6 +567,21 @@
 ],
 "url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
 "source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:00",
+"title": "Natoaganeg Festival of Lights",
+"venue": "Natoaganeg Band Hall",
+"address": "Natoaganeg (Eel Ground), Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.discovermiramichi.com/events/natoaganeg-festival-of-lights",
+"source": "Discover Miramichi",
 "multi": false
 },
 {
@@ -651,8 +680,8 @@
 "food",
 "holiday"
 ],
-"url": "https://allevents.in/miramichi/the-great-christmas-cookie-crawl/200031052321540",
-"source": "AllEvents",
+"url": "https://www.facebook.com/events/4625523204359178/",
+"source": "The Great Christmas Cookie Crawl (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -712,21 +741,6 @@
 ],
 "url": "https://miramichirivervalley.com/events/community-card-party/",
 "source": "Father AA McKinnon Memorial Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Greater Miramichi Community Market CHRISTMAS MARKETS",
-"venue": "345 McKenna Ave., Miramichi, NB, Canada",
-"address": "345 McKenna Ave, Miramichi, NB E1V 3S9, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-markets/200031035451811",
-"source": "AllEvents",
 "multi": false
 },
 {

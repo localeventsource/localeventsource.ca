@@ -928,6 +928,21 @@
 },
 {
 "date": "2026-12-11",
+"time": "14:00",
+"title": "A Very Merry Pokemon Christmas",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/a-very-merry-pokemon-christmas/",
+"source": "Your Saint John community calendar",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "16:00",
 "title": "5th Annual Outdoor European Christmas Market",
 "venue": "Belding Hill Farms",
@@ -1030,6 +1045,34 @@
 {
 "date": "2026-12-11",
 "time": "18:00",
+"title": "Gundam TCG Tournament at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "Uptown Saint John",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgqCfMBlWDd/",
+"source": "@heroesbeaconsj (Instagram, T825 deep read) + Heroes' Beacon (own Facebook event)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "Lorcana Azurite Sea Release Day Draft",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/disney-lorcana-879/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
 "title": "MTG: Friday Night Magic",
 "venue": "Heroes' Beacon",
 "address": "25 Charlotte Street, Saint John, NB",
@@ -1040,6 +1083,20 @@
 ],
 "url": "https://heroesbeacon.com/calendar/",
 "source": "Heroes' Beacon (own page) (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "18:00",
+"title": "One Piece TCG at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1332914745261155/",
+"source": "Heroes' Beacon (own Facebook event)",
 "multi": false
 },
 {
@@ -1214,34 +1271,6 @@
 ],
 "url": "https://www.instagram.com/p/DfpQR-Lir7v/",
 "source": "@grandtheftbus (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "Gundam TCG Tournament at Heroes' Beacon",
-"venue": "Heroes' Beacon",
-"address": "Uptown Saint John",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DgqCfMBlWDd/",
-"source": "@heroesbeaconsj (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "Lorcana Azurite Sea Release Day Draft",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://heroesbeacon.com/events/disney-lorcana-879/",
-"source": "Heroes' Beacon",
 "multi": false
 },
 {
@@ -1714,7 +1743,7 @@
 "theatre"
 ],
 "url": "https://www.discoversaintjohn.com/event/nutcracker",
-"source": "Discover Saint John + Imperial Theatre",
+"source": "Discover Saint John + Imperial Theatre + Your Saint John",
 "multi": false
 },
 {
@@ -1745,7 +1774,7 @@
 "holiday"
 ],
 "url": "https://www.instagram.com/p/DgfRs8whRQs/",
-"source": "@prudeincsj (Instagram, T825 deep read)",
+"source": "@prudeincsj (Instagram, T825 deep read) + Your Saint John",
 "multi": false
 },
 {
@@ -1788,8 +1817,8 @@
 "community",
 "holiday"
 ],
-"url": "https://allevents.in/hampton/christmas-on-the-lane/200031049194740",
-"source": "AllEvents (T825 miss check)",
+"url": "https://www.facebook.com/events/2122631478362219/",
+"source": "Horseshoe Lane (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1833,7 +1862,7 @@
 "food"
 ],
 "url": "https://www.instagram.com/p/DgpYQaRGbl-/",
-"source": "@drinkfoghorn (Instagram, T825 deep read)",
+"source": "@drinkfoghorn (Instagram, T825 deep read) + Your Saint John (Big Foggin Tunes 6-8 PM)",
 "multi": false
 },
 {
@@ -1931,7 +1960,7 @@
 "sports"
 ],
 "url": "https://www.eventbrite.ca/e/saint-john-flames-vs-fredricton-express-tickets-1997567763955",
-"source": "Eventbrite + Discover Saint John",
+"source": "Eventbrite + Discover Saint John + BSHL schedule (league; Your Saint John says 7 PM)",
 "multi": false
 },
 {
@@ -1986,6 +2015,7 @@
 "address": "47 Charlotte St, Saint John",
 "town": "Saint John",
 "types": [
+"music",
 "markets"
 ],
 "url": "https://www.instagram.com/p/DgGmvwjR660/",
@@ -2171,6 +2201,20 @@
 {
 "date": "2026-12-13",
 "time": "12:00",
+"title": "Pokemon TCG at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "Uptown Saint John",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgqCfMBlWDd/",
+"source": "@heroesbeaconsj (Instagram, T825 deep read) + Heroes' Beacon (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "12:00",
 "title": "Yip Cider - Public Tours",
 "venue": "Yip Cider",
 "address": "3015 Route 845, Long Reach, NB E5S 2K3",
@@ -2232,6 +2276,7 @@
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
 "town": "Saint John",
 "types": [
+"community",
 "arts"
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_ENGLISH.png",
@@ -2250,6 +2295,20 @@
 ],
 "url": "https://www.instagram.com/p/DguwY1-DV1S",
 "source": "sjseadogs (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
+"title": "Sea Dogs Watch Party (vs Halifax, away game)",
+"venue": "Market Square Atrium",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://yoursaintjohn.ca/events/sea-dogs-watch-party/",
+"source": "Your Saint John community calendar + Sea Dogs schedule (Sun 2 PM at Halifax)",
 "multi": false
 },
 {
@@ -2332,6 +2391,7 @@
 "address": "10 Porter Rd, Nauwigewauk, NB E5N 6X1",
 "town": "Nauwigewauk",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://allevents.in/quispamsis/hraas-christmas-potluck/200031115345918",
@@ -2515,6 +2575,21 @@
 {
 "date": "2026-12-13",
 "time": "",
+"title": "Free Christmas Wrapping Day",
+"venue": "Harmony Community Hub",
+"address": "8 Upland Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/free-christmas-wrapping-day/",
+"source": "Your Saint John community calendar",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "",
 "title": "Happy Hour @ Britt’s",
 "venue": "",
 "address": "",
@@ -2524,20 +2599,6 @@
 ],
 "url": "https://uptownsj.com/event/happy-hour-britts/2026-12-13/",
 "source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Pokemon TCG at Heroes' Beacon",
-"venue": "Heroes' Beacon",
-"address": "Uptown Saint John",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DgqCfMBlWDd/",
-"source": "@heroesbeaconsj (Instagram, T825 deep read)",
 "multi": false
 },
 {
