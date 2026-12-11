@@ -1,555 +1,5 @@
 [
 {
-"date": "2026-12-10",
-"time": "07:00",
-"title": "Salisbury Lions Club Pancake and Sausage Breakfast",
-"venue": "Salisbury Lions Club 63 Peter Street Salisbury New Brunswick",
-"address": "Salisbury Lions Club 63 Peter Street Salisbury, NB",
-"town": "Salisbury",
-"types": [
-"food"
-],
-"url": "https://k945.ca/event/salisbury-lions-club-pancake-and-sausage-breakfast/",
-"source": "K94.5 community calendar",
-"multi": true
-},
-{
-"date": "2026-12-10",
-"time": "08:30",
-"title": "Greater Moncton Walking Group (Mapleton Park)",
-"venue": "Mapleton Lodge parking lot, Mapleton Park",
-"address": "600 Mapleton Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Mapleton Lodge parking lot, Mapleton Park (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "10:00",
-"title": "Drop In Family Craft",
-"venue": "Fundy Albert Public Library",
-"address": "2849 Main St, Hillsborough, NB E4H 2X7",
-"town": "Hillsborough",
-"types": [
-"family"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3129/1796911200000",
-"source": "Connecting Albert County (Hillsborough community calendar)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "10:00",
-"title": "Moncton Market Food Court",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"markets",
-"food"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "10:00",
-"title": "Morning Mingle (drop-in social)",
-"venue": "Uplands Baptist Church",
-"address": "398 Salisbury Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Uplands Baptist Church (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "11:00",
-"title": "Dieppe Market: Thursday Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
-"town": "Dieppe",
-"types": [
-"markets"
-],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "14:00",
-"title": "Thursday Afternoon Book Club (FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "15:15",
-"title": "Sing It On! community singing group",
-"venue": "Greater Moncton YMCA",
-"address": "30 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Greater Moncton YMCA (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "15:30",
-"title": "The Makery (EN/FR)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "17:00",
-"title": "Aura : A Moncton Holiday Experience",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/aura-a-moncton-holiday-experience",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "17:00",
-"title": "Aura ✨",
-"venue": "Marché Moncton Market",
-"address": "120 Westmorland St, Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1687402632747158/",
-"source": "City of Moncton (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "17:00",
-"title": "Aura: A Moncton Holiday Experience",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/aura-a-moncton-holiday-experience",
-"source": "City of Moncton events calendar",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "17:00",
-"title": "Fricot, Holiday Music & Good Company (Music NB)",
-"venue": "Music/Musique NB office",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.instagram.com/p/Df7SGV7DaTM/",
-"source": "@musicmusiquenb (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "17:00",
-"title": "Mr. Tomato Night Market",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"markets"
-],
-"url": "https://k945.ca/event/mr-tomato-night-market/",
-"source": "K94.5 community calendar",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "17:00",
-"title": "Vernissage - FORMISSE",
-"venue": "Centre des arts et de la culture de Dieppe",
-"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1619058016103892/",
-"source": "Centre des arts et de la culture de Dieppe (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "17:00",
-"title": "Wild Lights at the Magnetic Hill Zoo / Zoo en Lumières au Zoo de Magnetic Hill",
-"venue": "Magnetic Hill Zoo",
-"address": "112 Chemin Mountain, Moncton, NB E1C",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/1654262166238788/",
-"source": "Magnetic Hill Zoo (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "18:00",
-"title": "Cérémonie de graduation du PRÉi - CAFi",
-"venue": "Amphithéâtre du CCNB – Campus de Dieppe",
-"address": "505 rue du Collège, Dieppe",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/DgidXeMzGXT/",
-"source": "@le.cafi (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "18:00",
-"title": "MTG Commander Night @ Comic Hunter MONCTON - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/2299429420542318/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "18:00",
-"title": "Murder Mystery Game & Dinner Package",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"sports",
-"food"
-],
-"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492614940",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:00",
-"title": "Nutcracker - Academy of Classical Ballet & Modern Dances",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre",
-"arts"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/nutcracker-academy-classical-ballet-modern-dances",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:00",
-"title": "The Nutcracker/Le Casse-Noisette",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/1059224890004086/",
-"source": "Capitol Theatre (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:00",
-"title": "Ugly Christmas Sweater Party at The Furnace Room",
-"venue": "The Furnace Room",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.instagram.com/p/Df5a7BOhvrY/",
-"source": "@thefurnaceroommoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:30",
-"title": "21 novembre (theatre, French)",
-"venue": "Théâtre l'Escaouette",
-"address": "170 rue Botsford, Moncton, NB E1C 4X6",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://escaouette.com/21-novembre/",
-"source": "Théâtre l'Escaouette",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:30",
-"title": "Amanda Marshall - The Dirty 30 Tour",
-"venue": "Casino New Brunswick - Molson Canadian Centre",
-"address": "21 Casino Dr., Moncton, NB E1G 0R7",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://greatcanadian.com/event/amanda-marshall/",
-"source": "Casino New Brunswick + Live Nation venue page",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:30",
-"title": "Amanda Marshall Dirty 30 : Pearl Celebration, Diamond Legacy",
-"venue": "",
-"address": "Casino, NB, 21 Casino Drive, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://tourism.nbse.ca/amanda-marshall-dirty-30-pearl-celebration-diamond-legacy",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:30",
-"title": "Amanda Marshall Dirty 30 Tour",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://k945.ca/event/amanda-marshall-dirty-30-tour/",
-"source": "K94.5 community calendar",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:30",
-"title": "Battle of the Badges",
-"venue": "Greenfoot Energy 4plex (Rink A)",
-"address": "Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.instagram.com/p/DgqIkgAEStJ",
-"source": "Moncton Wildcats (monctonwildcats) (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "19:30",
-"title": "Police Vs Fire Hockey Game",
-"venue": "Greenfoot Energy 4-Plex",
-"address": "55 Russ Howard Dr, Moncton, NB E1C 0L7",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://k945.ca/event/police-vs-fire-hockey-game/",
-"source": "K94.5 community calendar",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "20:00",
-"title": "Adult Cartoon Trivia",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.facebook.com/events/1017812331367429/",
-"source": "Xeroz Arcade Bar (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "20:00",
-"title": "Live at Palette: Acoustic Set with Amine SAASAAI",
-"venue": "Palette Urban Rooftop Bar",
-"address": "9th Floor, 55 Queen Street, Moncton",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://canvasmoncton.com/happenings/live-at-palette-amine-saasaai/",
-"source": "Canvas Moncton (Tapestry Collection by Hilton)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "20:30",
-"title": "Jam with Tim at the Igloo (open jam)",
-"venue": "Igloo Beverage Room",
-"address": "300 Elmwood Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://monctonlivemusic.ca/event/jam-with-tim-at-the-igloo-88/",
-"source": "Igloo Beverage Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "20:30",
-"title": "Kover Gale at Happy Craft Brewing",
-"venue": "Happy Craft Brewing",
-"address": "Downtown Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DgakqHgB0JP/",
-"source": "@happycraftbrewing (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "20:30",
-"title": "Trivia Night with Van Waylon (Adult Cartoon)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "",
-"source": "Xeroz Arcade Bar",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "21:00",
-"title": "Canada's Drag Race Viewing Party (S7)",
-"venue": "Bar le Coude",
-"address": "Université de Moncton, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DgItpCYJbnx/",
-"source": "@barbe.a.daddy (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-10",
-"time": "",
-"title": "Fibre Arts",
-"venue": "Lutz Mountain Heritage Museum",
-"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://lutzmtnheritage.ca/events/fibre-arts-4/",
-"source": "Lutz Mountain Heritage Museum",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-10",
-"time": "",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd., Moncton, NB E1G 6A9",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/wild-lights",
-"source": "City of Moncton",
-"multi": true
-},
-{
 "date": "2026-12-11",
 "time": "07:00",
 "title": "Salisbury Lions Club Pancake and Sausage Breakfast",
@@ -3594,6 +3044,20 @@
 {
 "date": "2026-12-16",
 "time": "20:30",
+"title": "PUNK ROCK TRIVIA NIGHT",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "20:30",
 "title": "Punk Rock Trivia Night at Xeroz",
 "venue": "Xeroz Arcade Bar",
 "address": "234 St George St, Moncton",
@@ -3763,15 +3227,29 @@
 "date": "2026-12-17",
 "time": "17:00",
 "title": "Aura: A Moncton Holiday Experience",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"venue": "",
+"address": "Moncton Market, 120 Westmorland Street, Moncton, NB",
 "town": "Moncton",
 "types": [
 "holiday"
 ],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/aura-a-moncton-holiday-experience",
-"source": "City of Moncton events calendar",
+"url": "https://tourism.nbse.ca/aura-moncton-holiday-experience",
+"source": "Tourism Southeast NB",
 "multi": false
+},
+{
+"date": "2026-12-17",
+"time": "17:00",
+"title": "Wild Lights",
+"venue": "",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://tourism.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB",
+"multi": true
 },
 {
 "date": "2026-12-17",
@@ -3914,6 +3392,21 @@
 ],
 "url": "https://www.instagram.com/p/DgakqHgB0JP/",
 "source": "@happycraftbrewing (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "20:30",
+"title": "CHRISTMAS TRIVIA NIGHT",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife",
+"holiday"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -4297,6 +3790,20 @@
 ],
 "url": "https://www.instagram.com/p/DgakqHgB0JP/",
 "source": "@happycraftbrewing (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "21:00",
+"title": "Botfly / Lebaron / Give Freely",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -4696,20 +4203,6 @@
 "url": "https://www.facebook.com/events/1824942072049366/",
 "source": "Town of Riverview (Facebook)",
 "multi": false
-},
-{
-"date": "2026-12-19",
-"time": "18:00",
-"title": "Різдвяні вечорниці | Ukrainian Christmas Vechornytsi",
-"venue": "O'Creek Brewing Company",
-"address": "175 Barker Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/ukrainian-christmas-vechornytsi-tickets-2004096232781",
-"source": "Eventbrite",
-"multi": true
 },
 {
 "date": "2026-12-19",
@@ -5881,6 +5374,20 @@
 },
 {
 "date": "2026-12-25",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2026-12-25",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -6038,6 +5545,20 @@
 {
 "date": "2026-12-26",
 "time": "17:00",
+"title": "Wild Lights",
+"venue": "",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://tourism.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB",
+"multi": true
+},
+{
+"date": "2026-12-26",
+"time": "17:00",
 "title": "Wild Lights at Magnetic Hill Zoo",
 "venue": "Magnetic Hill Zoo",
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
@@ -6089,6 +5610,20 @@
 ],
 "url": "https://www.facebook.com/events/3820941544711919/",
 "source": "Xeroz Arcade Bar (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "21:00",
+"title": "Diner Drugs / Johnny Deathwish / Free Dopamine",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -6653,6 +6188,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "12:00",
+"title": "New Year's Eve Family Fun Fest in Moncton",
+"venue": "",
+"address": "150 Canada Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "https://tourism.nbse.ca/new-years-eve-family-fun-fest-moncton",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "14:30",
 "title": "🎉 New Year’s Eve Family Fun Fest | Fête familiale de la veille du Nouvel An 🎉",
 "venue": "City of Moncton",
@@ -6908,6 +6457,20 @@
 {
 "date": "2026-12-31",
 "time": "",
+"title": "GOTH NIGHT",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
 "address": "359 Coverdale Rd, Riverview, NB",
@@ -6944,7 +6507,7 @@
 "community"
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/new-years-day-moncton",
-"source": "City of Moncton",
+"source": "City of Moncton + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -6963,6 +6526,34 @@
 },
 {
 "date": "2027-01-01",
+"time": "13:00",
+"title": "Riverview's New Year's Day Levee",
+"venue": "",
+"address": "Riverview Town Hall, 30 Honour House Court, Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://tourism.nbse.ca/riverviews-new-years-day-levee",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -6975,6 +6566,20 @@
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
 "multi": false
+},
+{
+"date": "2027-01-01",
+"time": "17:00",
+"title": "Wild Lights",
+"venue": "",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://tourism.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB",
+"multi": true
 },
 {
 "date": "2027-01-01",
@@ -7992,14 +7597,14 @@
 "date": "2027-01-09",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -8028,6 +7633,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -8848,6 +8467,20 @@
 },
 {
 "date": "2027-01-15",
+"time": "13:00",
+"title": "Watercolour Afternoon (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-15",
 "time": "15:30",
 "title": "Painting on Wooden Clothing Hangers (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
@@ -8858,6 +8491,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -8991,14 +8638,14 @@
 "date": "2027-01-16",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -9027,6 +8674,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -9668,6 +9329,20 @@
 {
 "date": "2027-01-20",
 "time": "18:30",
+"title": "Artist Trading Cards (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library + Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "18:30",
 "title": "Book Club: Horror (EN)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -9709,6 +9384,20 @@
 },
 {
 "date": "2027-01-20",
+"time": "19:00",
+"title": "HubCap Comedy Festival",
+"venue": "",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://tourism.nbse.ca/hubcap-comedy-festival",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
+},
+{
+"date": "2027-01-20",
 "time": "19:30",
 "title": "Savage Society : Little Red Warrior & His Lawyer",
 "venue": "Capitol Theatre",
@@ -9734,20 +9423,6 @@
 "url": "https://www.instagram.com/p/Df5AVKutO9-/",
 "source": "@thirdglassbar (Instagram, T825 deep read)",
 "multi": false
-},
-{
-"date": "2027-01-20",
-"time": "",
-"title": "HubCap Comedy Festival",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"theatre"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/hubcap-comedy-festival",
-"source": "City of Moncton",
-"multi": true
 },
 {
 "date": "2027-01-20",
@@ -9849,6 +9524,20 @@
 },
 {
 "date": "2027-01-21",
+"time": "19:30",
+"title": "Luc LeBlanc : À Moitié Fou",
+"venue": "Capitol Theatre",
+"address": "811 Main Street, Moncton, NB E1C 1G1",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.capitol.nb.ca/en/tickets-events/luc-leblanc-a-moitie-fou",
+"source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-01-21",
 "time": "20:30",
 "title": "Jam with Tim at the Igloo (open jam)",
 "venue": "Igloo Beverage Room",
@@ -9887,6 +9576,20 @@
 ],
 "url": "https://marchedieppemarket.com/",
 "source": "Dieppe Market (own page)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -10034,14 +9737,14 @@
 "date": "2027-01-23",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -10070,6 +9773,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -11171,6 +10888,20 @@
 },
 {
 "date": "2027-01-29",
+"time": "10:00",
+"title": "Riverview Winter Carnival",
+"venue": "",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://tourism.nbse.ca/riverview-winter-carnival-1",
+"source": "Tourism Southeast NB",
+"multi": true
+},
+{
+"date": "2027-01-29",
 "time": "11:00",
 "title": "Dieppe Market: Friday Express Market",
 "venue": "Dieppe Market",
@@ -11210,6 +10941,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -11357,14 +11102,14 @@
 "date": "2027-01-30",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -11393,6 +11138,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -12087,14 +11846,14 @@
 {
 "date": "2027-02-04",
 "time": "",
-"title": "NB RV & Camping Show",
+"title": "Moncton RV Show & Sale",
 "venue": "Moncton Coliseum",
 "address": "377 Killam Dr., Moncton, NB E1C 3T1",
 "town": "Moncton",
 "types": [
-"community"
+"markets"
 ],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/nb-rv-camping-show",
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-rv-show-sale",
 "source": "City of Moncton",
 "multi": true
 },
@@ -12110,6 +11869,20 @@
 ],
 "url": "https://marchedieppemarket.com/",
 "source": "Dieppe Market (own page)",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -12229,14 +12002,14 @@
 "date": "2027-02-06",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -12265,6 +12038,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -13084,6 +12871,34 @@
 },
 {
 "date": "2027-02-12",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "17:00",
+"title": "Barbegazi x PolarFest",
+"venue": "Downtown Place",
+"address": "150 Canada Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://tourism.nbse.ca/barbegazi-x-polarfest",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
+},
+{
+"date": "2027-02-12",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -13196,31 +13011,17 @@
 "multi": false
 },
 {
-"date": "2027-02-12",
-"time": "",
-"title": "Barbegazi x PolarFest",
-"venue": "Downtown Place",
-"address": "150 Canada St., Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/barbegazi-x-polarfest",
-"source": "City of Moncton",
-"multi": true
-},
-{
 "date": "2027-02-13",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -13250,6 +13051,34 @@
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
 "multi": false
+},
+{
+"date": "2027-02-13",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "10:00",
+"title": "2026 PolarFest",
+"venue": "",
+"address": "Centennial Park, 801 St. George blvd, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://tourism.nbse.ca/2026-polarfest",
+"source": "Tourism Southeast NB",
+"multi": true
 },
 {
 "date": "2027-02-13",
@@ -13368,14 +13197,14 @@
 "date": "2027-02-13",
 "time": "19:30",
 "title": "Sinatra & Friends",
-"venue": "Casino New Brunswick - Molson Canadian Centre",
-"address": "21 Casino Dr., Moncton, NB E1G 0R7",
+"venue": "",
+"address": "Casino, NB, 21 Casino Drive, Moncton, NB",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://greatcanadian.com/event/sinatra-friends/",
-"source": "Casino New Brunswick + Live Nation venue page",
+"url": "https://tourism.nbse.ca/sinatra-friends",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -14154,6 +13983,20 @@
 },
 {
 "date": "2027-02-19",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-02-19",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -14283,14 +14126,14 @@
 "date": "2027-02-20",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -14319,6 +14162,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -14590,6 +14447,20 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "21:00",
+"title": "Mean Street / East End Rivals / The Gamma Rays",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -15129,6 +15000,21 @@
 "multi": false
 },
 {
+"date": "2027-02-24",
+"time": "19:00",
+"title": "Matilda The Musical",
+"venue": "Capitol Theatre",
+"address": "811 Main Street, Moncton, NB E1C 1G1",
+"town": "Moncton",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.capitol.nb.ca/en/tickets-events/matilda-the-musical",
+"source": "Capitol Theatre",
+"multi": false
+},
+{
 "date": "2027-02-25",
 "time": "10:00",
 "title": "Morning Mingle (drop-in social)",
@@ -15243,6 +15129,20 @@
 },
 {
 "date": "2027-02-26",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-02-26",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -15345,14 +15245,14 @@
 "date": "2027-02-27",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -15385,6 +15285,20 @@
 },
 {
 "date": "2027-02-27",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-02-27",
 "time": "10:00",
 "title": "Creative Writer's Circle (EN/FR)",
 "venue": "Moncton Public Library",
@@ -15409,6 +15323,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "11:00",
+"title": "Cannabis Expo",
+"venue": "Moncton Coliseum",
+"address": "Moncton Coliseum, 377 Killam Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://tourism.nbse.ca/cannabis-expo-0",
+"source": "Tourism Southeast NB + City of Moncton",
 "multi": false
 },
 {
@@ -15510,20 +15438,6 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-27",
-"time": "",
-"title": "Cannabis Expo",
-"venue": "Moncton Coliseum",
-"address": "377 Killam Dr., Moncton, NB E1C 3T1",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/cannabis-expo",
-"source": "City of Moncton",
 "multi": false
 },
 {
@@ -15667,6 +15581,21 @@
 ],
 "url": "https://www.xerozarcadebar.com/",
 "source": "Xeroz Arcade Bar (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-28",
+"time": "19:00",
+"title": "Matilda The Musical",
+"venue": "Capitol Theatre",
+"address": "811 Main Street, Moncton, NB E1C 1G1",
+"town": "Moncton",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.capitol.nb.ca/en/tickets-events/matilda-the-musical",
+"source": "Capitol Theatre",
 "multi": false
 },
 {
@@ -16161,6 +16090,20 @@
 },
 {
 "date": "2027-03-05",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-03-05",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -16262,14 +16205,14 @@
 "date": "2027-03-06",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -16298,6 +16241,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -17132,6 +17089,20 @@
 },
 {
 "date": "2027-03-12",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-03-12",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -17205,14 +17176,14 @@
 "date": "2027-03-13",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -17241,6 +17212,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -17979,15 +17964,29 @@
 "date": "2027-03-19",
 "time": "14:00",
 "title": "Greater Moncton Home Show",
-"venue": "Moncton Coliseum",
-"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"venue": "",
+"address": "Moncton Coliseum, 377 Killam Drive, Moncton, NB",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://greatermonctonhomeshow.com/",
-"source": "Organizer site",
+"url": "https://tourism.nbse.ca/greater-moncton-home-show",
+"source": "Tourism Southeast NB",
 "multi": true
+},
+{
+"date": "2027-03-19",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
 },
 {
 "date": "2027-03-19",
@@ -18078,14 +18077,14 @@
 "date": "2027-03-20",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -18114,6 +18113,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -18239,6 +18252,20 @@
 "music"
 ],
 "url": "https://www.eventbrite.com/e/gypsy-fleetwood-mac-tribute-band-tickets-2004860359304",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "20:00",
+"title": "Riley Taylor - Live at The Holy Whale Beer Hall",
+"venue": "391 Coverdale Rd",
+"address": "391 Coverdale Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.com/e/riley-taylor-live-at-the-holy-whale-beer-hall-tickets-2006383723728",
 "source": "Eventbrite",
 "multi": false
 },
@@ -18906,6 +18933,20 @@
 },
 {
 "date": "2027-03-26",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-03-26",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -18965,14 +19006,14 @@
 "date": "2027-03-27",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://marchedieppemarket.com/",
-"source": "Dieppe Market (own page)",
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
@@ -19001,6 +19042,20 @@
 ],
 "url": "https://www.marchemonctonmarket.ca/",
 "source": "Moncton Market (own page)",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {
