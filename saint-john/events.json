@@ -1655,6 +1655,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "20:00",
+"title": "Live music: Absolute Losers + Nate and the Busy Boys (Another Bloody Tour)",
+"venue": "Wasted Day Brewing",
+"address": "36 Water St, Saint John, NB E2L 2A5",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgN30JaTPKi/",
+"source": "Absolute Losers + Wasted Day (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "20:15",
 "title": "Saint John Flames Vs Fredricton Express",
 "venue": "Lord Beaverbrook Rink",
@@ -1744,20 +1758,6 @@
 {
 "date": "2026-12-12",
 "time": "",
-"title": "Live music: Absolute Losers + Nate and the Busy Boys (Another Bloody Tour)",
-"venue": "Wasted Day Brewing",
-"address": "36 Water St, Saint John, NB E2L 2A5",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DgN30JaTPKi/",
-"source": "Absolute Losers + Wasted Day (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "",
 "title": "Mike Redblue at Five & Dime",
 "venue": "Five & Dime",
 "address": "Saint John, NB",
@@ -1781,6 +1781,20 @@
 ],
 "url": "https://www.instagram.com/p/DgP1nd-RzyF/",
 "source": "The Write Cup (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "09:00",
+"title": "Believe in Wishes Train Ride (sold out)",
+"venue": "TD Station",
+"address": "99 Station Street, Saint John, NB E2L 4X4",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://tdstation.com/",
+"source": "TD Station (own page)",
 "multi": false
 },
 {
@@ -1812,6 +1826,21 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-writes-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "10:00",
+"title": "Teen Sewing Drop In",
+"venue": "686 Nerepis Road, Grand Bay-Westfield",
+"address": "686 Nerepis Rd, Grand Bay-Westfield, NB E5K 3B4",
+"town": "Grand Bay-Westfield",
+"types": [
+"family",
+"arts"
+],
+"url": "https://www.facebook.com/events/1836783997536831/",
+"source": "CHAVAH LINDSAY (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2121,6 +2150,21 @@
 },
 {
 "date": "2026-12-13",
+"time": "16:30",
+"title": "Holiday Dreamland Light Display",
+"venue": "Quispamsis Arts & Culture Park",
+"address": "12 Landing Court, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
+"source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2026-12-13",
 "time": "17:00",
 "title": "Alison Dawn Voice & Music- Junior & Intermediate Recital 5pm",
 "venue": "Saint John Arts Centre",
@@ -2231,20 +2275,6 @@
 ],
 "url": "https://www.facebook.com/events/1026380357185732/",
 "source": "Comedy Forge Comedy (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Believe in Wishes Train Ride (sold out)",
-"venue": "TD Station",
-"address": "99 Station Street, Saint John, NB E2L 4X4",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://tdstation.com/",
-"source": "TD Station (own page)",
 "multi": false
 },
 {

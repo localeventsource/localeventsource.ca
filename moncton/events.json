@@ -608,6 +608,37 @@
 },
 {
 "date": "2026-12-11",
+"time": "10:30",
+"title": "Holiday Sing-Along (EN/FR)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"family",
+"music",
+"holiday"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "11:00",
+"title": "Dieppe Market (Food Court)",
+"venue": "Dieppe Market",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets",
+"food"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB + Dieppe Market",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "12:00",
 "title": "2026 Transportation Club of Moncton Christmas luncheon (sold out)",
 "venue": "Lakeside Golf & Country Club",
@@ -619,20 +650,6 @@
 ],
 "url": "https://www.eventbrite.ca/e/2026-transportation-club-of-moncton-christmas-luncheon-tickets-2002713543119",
 "source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "13:30",
-"title": "Meet Service Canada (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -652,15 +669,17 @@
 {
 "date": "2026-12-11",
 "time": "16:00",
-"title": "Dieppe Market",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB",
-"town": "Dieppe",
+"title": "Barrel & Bloom holiday pop-up (non-alcoholic tastings) with Jon Black",
+"venue": "Bright & Brine Fine Art Gallery",
+"address": "49 Foundry St, Suite 101, Moncton, NB E1C 0W7",
+"town": "Moncton",
 "types": [
-"markets"
+"food",
+"markets",
+"holiday"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
-"source": "Tourism Southeast NB + Dieppe Market",
+"url": "https://www.facebook.com/events/1548596497317484/",
+"source": "Bright & Brine Fine Art Gallery (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1162,6 +1181,20 @@
 {
 "date": "2026-12-12",
 "time": "08:00",
+"title": "Salisbury Farmers & Artisan Market",
+"venue": "3134 Main St",
+"address": "3134 Main Street, Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"markets"
+],
+"url": "https://www.eventbrite.com/e/salisbury-farmers-artisan-market-tickets-1989770908350",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "08:00",
 "title": "The Moncton Market",
 "venue": "Moncton Market",
 "address": "120 Westmorland Street, Moncton, NB",
@@ -1264,6 +1297,21 @@
 {
 "date": "2026-12-12",
 "time": "10:00",
+"title": "Creative Writer's Circle (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community",
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "10:00",
 "title": "Femmes fortes Memramcook : Emballez vos cadeaux de Noël • Christmas Wrapping Party",
 "venue": "Monument-Lefebvre",
 "address": "491 Centrale St, Memramcook, NB E4K 3R3",
@@ -1334,6 +1382,21 @@
 ],
 "url": "https://www.facebook.com/events/1158182403325098/",
 "source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "10:30",
+"title": "Saturday Storytime (EN + FR) - Winter Wonderland",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"family",
+"holiday"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
 "multi": false
 },
 {
@@ -1517,6 +1580,20 @@
 {
 "date": "2026-12-12",
 "time": "14:00",
+"title": "Chinese Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
 "title": "Dance Creation Studio's 2026 Christmas Show: A Christmas Wonder",
 "venue": "Tidal Church",
 "address": "945 Saint George Boulevard, Moncton, NB E1E 2C9",
@@ -1528,6 +1605,20 @@
 ],
 "url": "https://www.eventbrite.com/e/dance-creation-studios-2026-christmas-show-a-christmas-wonder-tickets-2004677008898",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "14:00",
+"title": "Dungeons & Dragons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -1591,6 +1682,37 @@
 },
 {
 "date": "2026-12-12",
+"time": "15:00",
+"title": "Creativity Workshop - Decoupage (EN/FR)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community",
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "15:00",
+"title": "Hackmatack Children’s Choice Award book club (FR)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community",
+"family",
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "15:15",
 "title": "Public Swim with Wibit inflatable - Dieppe Aquatic Centre",
 "venue": "Dieppe Aquatic and Sports Centre",
@@ -1645,6 +1767,22 @@
 ],
 "url": "https://www.moncton.ca/en/publicskating",
 "source": "Moncton Coliseum (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "16:00",
+"title": "Hackmatack Children’s Choice Award book club (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community",
+"family",
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
 "multi": false
 },
 {
@@ -2043,20 +2181,6 @@
 {
 "date": "2026-12-12",
 "time": "",
-"title": "Salisbury Farmers & Artisan Market",
-"venue": "3134 Main St",
-"address": "3134 Main Street, Salisbury, NB",
-"town": "Salisbury",
-"types": [
-"markets"
-],
-"url": "https://www.eventbrite.com/e/salisbury-farmers-artisan-market-tickets-1989770908350",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "",
 "title": "The Debaters Live at Casino New Brunswick",
 "venue": "Casino New Brunswick",
 "address": "21 Casino Dr, Moncton, NB",
@@ -2325,6 +2449,20 @@
 {
 "date": "2026-12-13",
 "time": "14:00",
+"title": "Noël par chez nous (Mainlanders et Réveil)",
+"venue": "Monument-Lefebvre National Historic Site",
+"address": "480 Central Street, Memramcook, NB",
+"town": "Memramcook",
+"types": [
+"music"
+],
+"url": "https://monumentlefebvre.ca/fr/theatre/billets-et-evenements",
+"source": "Monument-Lefebvre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "14:00",
 "title": "Nutcracker",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -2352,6 +2490,20 @@
 },
 {
 "date": "2026-12-13",
+"time": "14:30",
+"title": "Scholastic Chess Club (EN/FR)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2026-12-13",
 "time": "15:00",
 "title": "Dance Envy Presents: The Grinch",
 "venue": "Riverview Arts Centre",
@@ -2363,6 +2515,34 @@
 ],
 "url": "https://riverviewartscentre.ca/upcoming-events/",
 "source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "15:00",
+"title": "English Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "15:00",
+"title": "French Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -2599,6 +2779,20 @@
 {
 "date": "2026-12-13",
 "time": "21:00",
+"title": "Tim's Open Jam",
+"venue": "Moncton Dart Club",
+"address": "28 Eaton Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://monctonlivemusic.ca/post-an-event/",
+"source": "Moncton Live Music (listing) + AllEvents (T825 miss check)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "21:00",
 "title": "Tim's Open Jam - Moncton Dart Club",
 "venue": "Moncton Dart Club",
 "address": "28 Eaton St, Moncton, NB",
@@ -2644,20 +2838,6 @@
 {
 "date": "2026-12-13",
 "time": "",
-"title": "Noël par chez nous (Mainlanders et Réveil)",
-"venue": "Monument-Lefebvre National Historic Site",
-"address": "480 Central Street, Memramcook, NB",
-"town": "Memramcook",
-"types": [
-"music"
-],
-"url": "https://monumentlefebvre.ca/fr/theatre/billets-et-evenements",
-"source": "Monument-Lefebvre (own page)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
 "title": "St. James' Gate 23rd Annual Turkey Dinner",
 "venue": "St. James Gate",
 "address": "14 Church St, Moncton",
@@ -2667,20 +2847,6 @@
 ],
 "url": "https://www.instagram.com/p/DgIAx3LF1iE/",
 "source": "@sjgmoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Tim's Open Jam",
-"venue": "Moncton Dart Club",
-"address": "28 Eaton Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://monctonlivemusic.ca/post-an-event/",
-"source": "Moncton Live Music (listing) + AllEvents (T825 miss check)",
 "multi": false
 },
 {

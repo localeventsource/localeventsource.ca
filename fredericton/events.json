@@ -742,6 +742,20 @@
 {
 "date": "2026-12-11",
 "time": "",
+"title": "Karma Yin Yoga - Honouring Our Elders (donations only)",
+"venue": "Brookside Wellness Centre (Nashwaaksis)",
+"address": "Nashwaaksis, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/4591046617819041/",
+"source": "Brookside Wellness Centre (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "",
 "title": "Kiwanis Christmas Tree Sale",
 "venue": "Fredericton Exhibition Grounds",
 "address": "",
@@ -860,6 +874,20 @@
 {
 "date": "2026-12-12",
 "time": "10:00",
+"title": "Firelight Metaphysical Mini Pop-up",
+"venue": "Firelight Metaphysical",
+"address": "92 Wesbett St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://www.facebook.com/events/1027874310362995/",
+"source": "Firelight Metaphysical (own Facebook event, via Apify)",
+"multi": true
+},
+{
+"date": "2026-12-12",
+"time": "10:00",
 "title": "Holiday Pop Up Shop (Open Your Art pottery)",
 "venue": "Charlotte Street Arts Centre, 732 Charlotte St",
 "address": "Charlotte Street Arts Centre, 732 Charlotte St, Fredericton, NB",
@@ -919,7 +947,7 @@
 {
 "date": "2026-12-12",
 "time": "11:00",
-"title": "Black Boys Code Maritimes - Creative Coding Lab",
+"title": "Black Boys Code Maritimes - Creative Coding Lab (sold out)",
 "venue": "University of New Brunswick: Brydone Jack Observatory Museum",
 "address": "10 Bailey Drive, Fredericton, NB",
 "town": "Fredericton",
@@ -928,6 +956,22 @@
 ],
 "url": "https://www.eventbrite.ca/e/black-boys-code-maritimes-creative-coding-lab-tickets-2005431051259",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "11:00",
+"title": "Cookie Sale & Adoption Event for Saving Paws Cat Rescue & Countrycatz",
+"venue": "Shur-Gain Feeds N' Needs",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"family",
+"markets"
+],
+"url": "https://www.facebook.com/events/2581676855576454/",
+"source": "Saving paws Animal Rescue (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -986,20 +1030,6 @@
 "url": "https://www.facebook.com/events/1958657092159843/",
 "source": "Dog Eared Books (own Facebook event, via Apify)",
 "multi": false
-},
-{
-"date": "2026-12-12",
-"time": "12:00",
-"title": "Firelight Metaphysical Mini Pop-up",
-"venue": "Firelight Metaphysical",
-"address": "92 Wesbett St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://www.facebook.com/events/1027874310362995/",
-"source": "Firelight Metaphysical (own Facebook event, via Apify)",
-"multi": true
 },
 {
 "date": "2026-12-12",
@@ -1552,6 +1582,20 @@
 {
 "date": "2026-12-13",
 "time": "10:00",
+"title": "Firelight Metaphysical Mini Pop-up",
+"venue": "Firelight Metaphysical",
+"address": "92 Wesbett St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://www.facebook.com/events/1027874310362995/",
+"source": "Firelight Metaphysical (own Facebook event, via Apify)",
+"multi": true
+},
+{
+"date": "2026-12-13",
+"time": "10:00",
 "title": "Hanwell Christmas Market",
 "venue": "Kingswood lodge",
 "address": "1700 Kingswood Park, Hanwell, NB",
@@ -1576,6 +1620,20 @@
 ],
 "url": "https://www.facebook.com/events/1781709769575099/",
 "source": "Tourism Fredericton + Oromocto Market (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "10:00",
+"title": "Restorative Yoga for Transitions",
+"venue": "151 Main St",
+"address": "151 Main St, Fredericton, NB E3A 1C6",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/29589916153981077/",
+"source": "Wellness with Kelly (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1620,20 +1678,6 @@
 "url": "https://www.facebook.com/events/1247739073864913/",
 "source": "New Maryland Market (Facebook) + Tourism Fredericton",
 "multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "Firelight Metaphysical Mini Pop-up",
-"venue": "Firelight Metaphysical",
-"address": "92 Wesbett St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://www.facebook.com/events/1027874310362995/",
-"source": "Firelight Metaphysical (own Facebook event, via Apify)",
-"multi": true
 },
 {
 "date": "2026-12-13",
@@ -1734,6 +1778,21 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider (own page)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "15:00",
+"title": "Found Family Fredericton - first meet-up",
+"venue": "Starbucks Prospect St",
+"address": "1040 Prospect Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"family"
+],
+"url": "https://allevents.in/fredericton/found-family-starbucks-prospect-st/200031140401129",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1851,6 +1910,20 @@
 "url": "https://www.facebook.com/events/2670486946748081/",
 "source": "OMHA-Oromocto Minor Hockey (own Facebook event, via Apify)",
 "multi": true
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Beyblade X Weekly Tournaments @ Flippins",
+"venue": "Flippins Bar/Arcade",
+"address": "375 King St, Fredericton, NB, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/fredericton/beyblade-x-weekly-tournaments-flippins/200030991329903",
+"source": "Fredericton Beyblade (Flippins) (Facebook, via AllEvents)",
+"multi": false
 },
 {
 "date": "2026-12-14",
