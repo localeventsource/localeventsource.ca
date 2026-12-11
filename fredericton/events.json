@@ -961,6 +961,20 @@
 {
 "date": "2026-12-12",
 "time": "18:00",
+"title": "Fiesta Latina Fredericton",
+"venue": "Klub Khrome",
+"address": "Fredericton, NB, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/fredericton/fiesta-latina-fredericton/200031067612507",
+"source": "Klub Khrome (Instagram Dec 10: salsa lessons + social 6-10 PM; Facebook via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "18:00",
 "title": "Winter Wonderland 22nd FCNB Christmas Party",
 "venue": "The Fredericton Inn",
 "address": "1315 Regent Street, Fredericton, NB, Canada E3C 1A1",
@@ -999,20 +1013,6 @@
 ],
 "url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
 "source": "Fredericton Indoor Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "19:00",
-"title": "Fiesta Latina Fredericton",
-"venue": "Klub Khrome",
-"address": "Fredericton, NB, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://allevents.in/fredericton/fiesta-latina-fredericton/200031067612507",
-"source": "Klub Khrome (Facebook, via AllEvents)",
 "multi": false
 },
 {

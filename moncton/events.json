@@ -1514,20 +1514,6 @@
 },
 {
 "date": "2026-12-12",
-"time": "20:45",
-"title": "Adult Skating - Arthur-J.-LeBlanc Centre",
-"venue": "Arthur-J.-LeBlanc Centre (Olympic surface)",
-"address": "Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"sports"
-],
-"url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
-"source": "City of Dieppe (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-12",
 "time": "21:00",
 "title": "Adventure Club - Moncton",
 "venue": "Tide & Boar Ballroom",
