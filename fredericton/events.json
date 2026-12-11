@@ -147,6 +147,20 @@
 {
 "date": "2026-12-11",
 "time": "17:00",
+"title": "Fredericton Snowmobile Club Ski-Doo Draw Night (Club 5)",
+"venue": "Torque Motorsports",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1160492183090466/",
+"source": "Fredericton Snowmobile Club (Facebook posts)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "17:00",
 "title": "Grimross Ugly Christmas Sweater Party",
 "venue": "Grimross Brewing Co.",
 "address": "600 Bishop Dr, Fredericton, NB",
@@ -318,6 +332,20 @@
 },
 {
 "date": "2026-12-11",
+"time": "22:00",
+"title": "DJ Jaytee Cruz at The Hideout",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dg0HiQjxZI4/",
+"source": "thehideout.fredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-11",
 "time": "22:15",
 "title": "Stunt Rock Live",
 "venue": "Dolan's Pub",
@@ -371,34 +399,6 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
 "source": "Tourism Fredericton",
 "multi": true
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "DJ Jaytee Cruz at The Hideout",
-"venue": "The Hideout",
-"address": "466 Queen St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DgtEgNqkWyk",
-"source": "thehideout.fredericton (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "Fredericton Snowmobile Club Ski-Doo Draw Night (Club 5)",
-"venue": "Torque Motorsports",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/FrederictonSnowmobileClubInc/posts/pfbid0vByhWPyvMxxDCFD8vifgpRB13TLWLC4gFUYWmP3rxFzrnDgmHuBcpv1YoCLKJeACl",
-"source": "Fredericton Snowmobile Club (Facebook posts)",
-"multi": false
 },
 {
 "date": "2026-12-11",
@@ -515,6 +515,22 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/taymouth-community-christmas-market",
 "source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:30",
+"title": "Santa at the Market (Fredericton Boyce Farmers Market, 9:30-11:30am)",
+"venue": "Fredericton Boyce Farmers Market",
+"address": "665 George St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"family",
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1683400323195910/",
+"source": "Fredericton Boyce Farmers' Market (own Facebook event, via Apify)",
 "multi": false
 },
 {

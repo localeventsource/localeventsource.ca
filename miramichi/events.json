@@ -188,6 +188,22 @@
 {
 "date": "2026-12-11",
 "time": "19:00",
+"title": "Movie Trivia at New Maritime Beer Company",
+"venue": "New Maritime Beer Company",
+"address": "55 Newcastle Blvd, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"theatre",
+"nightlife",
+"food"
+],
+"url": "https://www.facebook.com/events/2248549635875433/",
+"source": "New Maritime Beer Company (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-11",
+"time": "19:00",
 "title": "Victory Baptist Gospel Jam",
 "venue": "Victory Baptist Fellowship",
 "address": "55 Route 420, South Esk, NB",
