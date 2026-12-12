@@ -859,16 +859,16 @@
 },
 {
 "date": "2026-12-18",
-"time": "10:30",
-"title": "Songs and Rhymes",
-"venue": "Blackville Community Centre",
-"address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
-"town": "Blackville",
+"time": "10:00",
+"title": "Parent & Littles Swim",
+"venue": "Golden Hawk Pool",
+"address": "Miramichi, NB",
+"town": "Miramichi",
 "types": [
-"community"
+"family"
 ],
-"url": "https://miramichirivervalley.com/events/songs-and-rhymes/?occurrence=2026-12-18",
-"source": "Municipality of Miramichi River Valley",
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -879,7 +879,7 @@
 "address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
 "town": "Blackville",
 "types": [
-"community"
+"family"
 ],
 "url": "https://miramichirivervalley.com/events/songs-and-rhymes/",
 "source": "Blackville Community Centre (weekly)",
@@ -887,8 +887,67 @@
 },
 {
 "date": "2026-12-18",
+"time": "12:00",
+"title": "Public/Preschool Skating",
+"venue": "Lord Beaverbrook Arena",
+"address": "101 University Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family",
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Lord Beaverbrook Arena (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "12:10",
+"title": "Public/Preschool Skating",
+"venue": "Miramichi Civic Centre",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family",
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Miramichi Civic Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "13:10",
+"title": "Senior/Adult Skating",
+"venue": "Lord Beaverbrook Arena",
+"address": "101 University Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Lord Beaverbrook Arena (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "17:00",
+"title": "Franky Corcoran book launch (debut novel)",
+"venue": "Cali.Co Cafe",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"arts",
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Rewind 95.9 What's Happening",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
+"title": "Paul Lamb live at Riverside Pub",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
@@ -896,7 +955,35 @@
 "music"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:00",
+"title": "Public & Youth Night Swim",
+"venue": "Golden Hawk Pool",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:05",
+"title": "Public Swim",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -921,7 +1008,7 @@
 "address": "55 Route 420, South Esk, NB",
 "town": "South Esk",
 "types": [
-"community"
+"music"
 ],
 "url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2026-12-18",
 "source": "Municipality of Miramichi River Valley",
@@ -972,13 +1059,27 @@
 },
 {
 "date": "2026-12-19",
+"time": "12:05",
+"title": "Public Swim",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "17:00",
 "title": "FREE COMMUNITY SLEIGH RIDES",
 "venue": "Downtown Newcastle",
 "address": "Miramichi, NB",
 "town": "Miramichi",
 "types": [
-"community"
+"family"
 ],
 "url": "https://www.discovermiramichi.com/events/free-community-sleigh-rides-djms6",
 "source": "Discover Miramichi",
@@ -1001,7 +1102,7 @@
 {
 "date": "2026-12-19",
 "time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
+"title": "Paul Lamb live at Riverside Pub",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
@@ -1009,7 +1110,21 @@
 "music"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Golden Hawk Pool",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -1020,10 +1135,25 @@
 "address": "131 Duke st, Miramichi, NB, Miramichi, NB",
 "town": "Miramichi",
 "types": [
+"nightlife",
 "holiday"
 ],
 "url": "https://allevents.in/miramichi/christmas-for-the-critters/200031100259334",
-"source": "AllEvents",
+"source": "AllEvents + Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
+"title": "Ugly Sweater Party with Dram & A Draw at O'Donaghue's",
+"venue": "O'Donaghue's Irish Pub",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgQmGZODH7q/",
+"source": "@odonaghues (Instagram, T825 deep read) + Mighty Miramichi calendar",
 "multi": false
 },
 {
@@ -1038,20 +1168,6 @@
 ],
 "url": "https://www.eventbrite.ca/e/dave-matthews-and-tim-reynolds-tribute-by-stephen-lewis-and-bobby-mahar-tickets-2003710679581",
 "source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook) + Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "",
-"title": "Ugly Christmas Sweater Party at O'Donaghue's",
-"venue": "O'Donaghue's Irish Pub",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgQmGZODH7q/",
-"source": "@odonaghues (Instagram, T825 deep read)",
 "multi": false
 },
 {
@@ -1084,12 +1200,72 @@
 },
 {
 "date": "2026-12-20",
+"time": "12:30",
+"title": "Public/Preschool Skating",
+"venue": "Miramichi Civic Centre",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family",
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Miramichi Civic Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "14:00",
+"title": "Art Richard - Spectacle de Noël",
+"venue": "Salle Lisa LeBlanc",
+"address": "46 rue de l'École, Rogersville, NB E4Y 1V7",
+"town": "Rogersville",
+"types": [
+"music",
+"arts"
+],
+"url": "https://www.facebook.com/events/947839764803334/",
+"source": "La Société culturelle de la grande région de Rogersville (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "14:00",
+"title": "Public Swim",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "19:00",
+"title": "Gingerbread Bash",
+"venue": "Boom Road Pentecostal Church",
+"address": "1525 Route 425, Boom Road, NB",
+"town": "",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.liferadio.ca/",
+"source": "Life Radio Miramichi events",
+"multi": false
+},
+{
+"date": "2026-12-20",
 "time": "19:00",
 "title": "Knights of Columbus (Nelson) Auction 45's card game",
 "venue": "Friendly Neighbour Senior Citizens Hall",
 "address": "26 Sutton Road, Miramichi (Nelson), NB",
 "town": "Miramichi",
 "types": [
+"community",
 "sports"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/event.aspx?i=19367",
@@ -1108,20 +1284,6 @@
 ],
 "url": "https://miramichirivervalley.com/events/community-card-party/",
 "source": "Father AA McKinnon Memorial Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "",
-"title": "Art Richard - Spectacle de Noël",
-"venue": "46 rue de l'école, Rogersville, NB, Canada",
-"address": "46 Ecole St, Rogersville, NB E4Y 1V7, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"arts"
-],
-"url": "https://allevents.in/miramichi/art-richard-spectacle-de-noël/200030953391721",
-"source": "AllEvents",
 "multi": false
 },
 {

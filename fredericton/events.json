@@ -2230,6 +2230,7 @@
 "address": "715 Priestman St, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"community",
 "family",
 "holiday"
 ],
@@ -2239,12 +2240,28 @@
 },
 {
 "date": "2026-12-18",
+"time": "10:00",
+"title": "The Nutcracker Trail",
+"venue": "Downtown Fredericton",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"theatre"
+],
+"url": "https://www.downtownfredericton.ca/event/the-nutcracker-trail/",
+"source": "Downtown Fredericton",
+"multi": true
+},
+{
+"date": "2026-12-18",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://picaroons.ca/tours/",
@@ -2255,14 +2272,30 @@
 "date": "2026-12-18",
 "time": "16:00",
 "title": "Christmas Village Aglow",
-"venue": "",
-"address": "",
-"town": "",
+"venue": "Kings Landing",
+"address": "5804 Route 102, Prince William, NB",
+"town": "Prince William",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-18/",
 "source": "Kings Landing",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "16:00",
+"title": "Intergalactic Roller Night with DJ Philly",
+"venue": "Capital Exhibit Centre",
+"address": "355 Smythe Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"family",
+"nightlife"
+],
+"url": "https://allevents.in/fredericton/intergalactic-w-dj-philly-roller-night-friday-december-18th-2026/200030786004333",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -2284,11 +2317,11 @@
 "date": "2026-12-18",
 "time": "18:00",
 "title": "Spoiled Rotten DUO (FREE SHOW)",
-"venue": "",
-"address": "",
-"town": "",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.dolanspubfredericton.ca/dolanspub-live-events/spoiled-rotten-live",
 "source": "Dolan's Pub",
@@ -2311,15 +2344,16 @@
 {
 "date": "2026-12-18",
 "time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
+"title": "Local Author Book Club at Dog Eared Books",
+"venue": "Dog Eared Books",
+"address": "268 Restigouche Rd, Unit 4, Oromocto, NB E2V 2G9",
+"town": "Oromocto",
 "types": [
-"community"
+"community",
+"arts"
 ],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864955675",
-"source": "Eventbrite",
+"url": "https://www.facebook.com/events/36364746379838232/",
+"source": "Dog Eared Books (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2345,6 +2379,7 @@
 "address": "686 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://www.facebook.com/events/1457674129504118/",
@@ -2359,10 +2394,11 @@
 "address": "362 Queen Street, Fredericton",
 "town": "Fredericton",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://www.thecaplive.com/events-list/christmas-cover-shows-thursday-b66x7",
-"source": "The Cap (incl. Wilser's Room)",
+"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
 "multi": true
 },
 {
@@ -2373,7 +2409,7 @@
 "address": "514 Queen Street, Fredericton, NB, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"food"
+"nightlife"
 ],
 "url": "https://allevents.in/fredericton/dram-and-a-draw-at-ohickeys-irish-pub/200031145329730",
 "source": "O'Hickey's Irish Pub (Facebook, via AllEvents) + O'Hickey's Irish Pub (Facebook)",
@@ -2381,16 +2417,46 @@
 },
 {
 "date": "2026-12-18",
-"time": "20:55",
-"title": "Annual Christmas Cover Shows - Friday (sold out)",
-"venue": "The Cap",
-"address": "362 Queen St, Fredericton, NB E3B 1B2",
+"time": "20:00",
+"title": "Holiday Hop with the Thomists Orchestra",
+"venue": "The Cultural Centre",
+"address": "28 Saunders St, Fredericton, NB E3B 1N1",
 "town": "Fredericton",
 "types": [
+"music",
 "holiday"
 ],
-"url": "https://www.showpass.com/annual-christmas-cover-shows-friday-2/",
-"source": "The Cap (Showpass)",
+"url": "https://www.facebook.com/events/1722134852894885/",
+"source": "The Thomists (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "21:00",
+"title": "The Expletives: Christmas show at The Crown",
+"venue": "The Crown Pub",
+"address": "749 Lincoln Road, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://allevents.in/fredericton/the-expletives-‘wish-you-a-merry-christmasand-‘a-happy-new-year-live-‘the-crown/200031149260134",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "",
+"title": "Beaverbrook Art Gallery Exhibits",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
+"source": "Tourism Fredericton",
 "multi": true
 },
 {
@@ -2406,6 +2472,21 @@
 "url": "https://www.instagram.com/p/DgcqsrxBDAr",
 "source": "deltafre (Instagram)",
 "multi": false
+},
+{
+"date": "2026-12-18",
+"time": "",
+"title": "Kiwanis Christmas Tree Sale",
+"venue": "Fredericton Exhibition Grounds",
+"address": "",
+"town": "Fredericton",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/KiwanisClubFredericton",
+"source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
+"multi": true
 },
 {
 "date": "2026-12-19",
@@ -2429,6 +2510,7 @@
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "sports"
 ],
 "url": "https://www.parkrun.ca/billthorpewalkingbridge/",
@@ -2443,11 +2525,25 @@
 "address": "703 Queen Street, Fredericton, NB E3B 1C4",
 "town": "Fredericton",
 "types": [
-"family",
-"arts"
+"arts",
+"family"
 ],
 "url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
 "source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "09:00",
+"title": "Tinsel & Tales pop-up at The Landing",
+"venue": "The Landing Fredericton",
+"address": "7 Mill Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://www.facebook.com/events/1146593254939913/",
+"source": "Page 28 Books (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2458,10 +2554,25 @@
 "address": "291 Chemin Restigouche, Oromocto, NB E2V 2H2",
 "town": "Oromocto",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.facebook.com/events/1095049316904224/",
 "source": "Oromocto Galleria (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "10:00",
+"title": "WIP Together - Craft Together",
+"venue": "Second Cup Café (Prospect Street)",
+"address": "973 Prospect St W, Fredericton, NB E3B 2T7",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1730466228507610/",
+"source": "Yarn Over Café (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2481,15 +2592,15 @@
 {
 "date": "2026-12-19",
 "time": "11:00",
-"title": "Visites Libres | Visite guidée du Musée des beaux Arts Beaverbrook",
-"venue": "703, rue Queen Fredericton, N.-B.",
-"address": "Fredericton, NB",
-"town": "Fredericton",
+"title": "Zumba in the Greenhouse",
+"venue": "Scott's Nursery",
+"address": "2192 Route 102, Lincoln, NB E3B 8N1",
+"town": "Lincoln",
 "types": [
-"arts"
+"community"
 ],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/visites-libres-visite-guidee-du-musee-des-beaux-arts-beaverbrook-19-decembre-2026",
-"source": "Centre communautaire Sainte-Anne",
+"url": "https://www.facebook.com/events/2175211699765961/",
+"source": "Scott's Nursery (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2500,6 +2611,7 @@
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://picaroons.ca/tours/",
@@ -2514,6 +2626,7 @@
 "address": "686 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://theplayhouse.ca/en/schedule-and-tickets/home-christmas-11",
@@ -2524,10 +2637,11 @@
 "date": "2026-12-19",
 "time": "16:00",
 "title": "Christmas Village Aglow",
-"venue": "",
-"address": "",
-"town": "",
+"venue": "Kings Landing",
+"address": "5804 Route 102, Prince William, NB",
+"town": "Prince William",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-19/",
@@ -2536,11 +2650,26 @@
 },
 {
 "date": "2026-12-19",
+"time": "16:30",
+"title": "Candlelight: Christmas Classics",
+"venue": "Wilmot United Church",
+"address": "473 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://feverup.com/en/fredericton-nb-canada/candlelight",
+"source": "Fever (producer, own page)",
+"multi": false
+},
+{
+"date": "2026-12-19",
 "time": "17:00",
 "title": "Spoiled Rotten Band (FREE SHOW)",
-"venue": "",
-"address": "",
-"town": "",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
 "types": [
 "music"
 ],
@@ -2556,6 +2685,7 @@
 "address": "375 King Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"nightlife",
 "holiday"
 ],
 "url": "https://www.eventbrite.ca/e/christmas-party--tickets-2004550148455",
@@ -2573,7 +2703,22 @@
 "music"
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/candlelight-tribute-micheal-jackson",
-"source": "Tourism Fredericton",
+"source": "Tourism Fredericton + Fever (producer, own page)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
+"title": "Christmas Cantata and Carols of the Season (Fredericton Choral Society)",
+"venue": "Christ Church Parish Church",
+"address": "245 Westmorland St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1837260970643450/",
+"source": "Fredericton Choral Society (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2584,10 +2729,11 @@
 "address": "362 Queen Street, Fredericton",
 "town": "Fredericton",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://www.thecaplive.com/events-list/christmas-cover-shows-thursday-b66x7-kn933",
-"source": "The Cap (incl. Wilser's Room)",
+"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass, says 8 PM)",
 "multi": true
 },
 {
@@ -2598,7 +2744,7 @@
 "address": "362 Queen Street, Fredericton, NB E3B 1B2",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
@@ -2612,25 +2758,12 @@
 "address": "686 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://theplayhouse.ca/en/schedule-and-tickets/home-christmas-12",
 "source": "Fredericton Playhouse",
 "multi": false
-},
-{
-"date": "2026-12-19",
-"time": "20:00",
-"title": "Annual Christmas Cover Shows - Saturday",
-"venue": "The Cap",
-"address": "362 Queen St, Fredericton, NB E3B 1B2",
-"town": "Fredericton",
-"types": [
-"holiday"
-],
-"url": "https://www.showpass.com/annual-christmas-cover-shows-saturday-2/",
-"source": "The Cap (Showpass)",
-"multi": true
 },
 {
 "date": "2026-12-19",
@@ -2640,38 +2773,11 @@
 "address": "473 King Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/candlelight-christmas-classics",
-"source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "",
-"title": "Saturday Market",
-"venue": "Fredericton Boyce Farmers Market",
-"address": "",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
-"source": "Fredericton Boyce Farmers Market",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675058063",
-"source": "Eventbrite",
+"source": "Tourism Fredericton + Fever (producer, own page)",
 "multi": false
 },
 {
@@ -2725,7 +2831,7 @@
 "address": "362 Queen Street, Fredericton",
 "town": "Fredericton",
 "types": [
-"community"
+"nightlife"
 ],
 "url": "https://www.thecaplive.com/events-list/feelsgood-x-mas-party",
 "source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
@@ -2739,10 +2845,25 @@
 "address": "686 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://theplayhouse.ca/en/schedule-and-tickets/home-christmas-13",
 "source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "14:00",
+"title": "Memory Café - Fredericton",
+"venue": "Nashwaaksis United Church",
+"address": "46 Main St, Fredericton, NB E3A 1C1",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1157510006653187/",
+"source": "Alzheimer Society of New Brunswick (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2753,6 +2874,7 @@
 "address": "38 Main Street, Fredericton, NB E3A 1B8",
 "town": "Fredericton",
 "types": [
+"community",
 "nightlife"
 ],
 "url": "https://www.yorkcountycider.net/general-7",
@@ -2763,10 +2885,11 @@
 "date": "2026-12-20",
 "time": "16:00",
 "title": "Christmas Village Aglow",
-"venue": "",
-"address": "",
-"town": "",
+"venue": "Kings Landing",
+"address": "5804 Route 102, Prince William, NB",
+"town": "Prince William",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-20/",
@@ -2775,17 +2898,47 @@
 },
 {
 "date": "2026-12-20",
-"time": "18:15",
-"title": "YMCA Zumba Holiday Fundraiser",
-"venue": "YMCA of Fredericton",
-"address": "570 York St, Fredericton, NB E3B 3R2",
+"time": "18:00",
+"title": "Winter Solstice Sound Bath Meditation (evening)",
+"venue": "Killarney Lake Rotary Lodge",
+"address": "1600 St Mary's St, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "community",
 "holiday"
 ],
-"url": "https://www.facebook.com/events/1862336055098434/",
-"source": "YMCA of Fredericton (Facebook)",
+"url": "https://www.facebook.com/events/2370868883657079/",
+"source": "Lee Miller Spark of Awareness (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "18:00",
+"title": "Winter Solstice Sound Bath Meditation (morning)",
+"venue": "Killarney Lake Rotary Lodge",
+"address": "1600 St Mary's St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.facebook.com/events/2370868883657079/",
+"source": "Lee Miller Spark of Awareness (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "18:15",
+"title": "YMCA Zumba Holiday Fundraiser",
+"venue": "YMCA of Fredericton",
+"address": "570 York St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DgnIDuqFBD2/",
+"source": "@ymcafredericton (Instagram, T825 deep read)",
 "multi": false
 },
 {

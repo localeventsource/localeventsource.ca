@@ -3482,17 +3482,17 @@
 },
 {
 "date": "2026-12-18",
-"time": "11:00",
-"title": "Moncton Job Fair - Moncton Career Fair",
-"venue": "Moncton",
-"address": "Job Fair, Moncton, NB",
-"town": "Moncton",
+"time": "07:00",
+"title": "Salisbury Lions Club Pancake and Sausage Breakfast",
+"venue": "Salisbury Lions Club 63 Peter Street Salisbury New Brunswick",
+"address": "Salisbury Lions Club 63 Peter Street Salisbury, NB",
+"town": "Salisbury",
 "types": [
-"markets"
+"food"
 ],
-"url": "https://www.eventbrite.com/e/moncton-job-fair-moncton-career-fair-registration-2004899780213",
-"source": "Eventbrite",
-"multi": false
+"url": "https://k945.ca/event/salisbury-lions-club-pancake-and-sausage-breakfast/",
+"source": "K94.5 community calendar",
+"multi": true
 },
 {
 "date": "2026-12-18",
@@ -3502,6 +3502,7 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"family",
 "holiday"
 ],
 "url": "",
@@ -3516,6 +3517,7 @@
 "address": "359 Coverdale Rd., Riverview, NB",
 "town": "Riverview",
 "types": [
+"family",
 "holiday"
 ],
 "url": "https://www.townofriverview.ca/events/coca-cola-holiday-caravan",
@@ -3534,6 +3536,21 @@
 ],
 "url": "https://tourism.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "16:30",
+"title": "Santa Photos at Grey Cove Veterinary",
+"venue": "Grey Cove Veterinary Health Centre",
+"address": "82 Rufin St, Dieppe, NB E1A 9A6",
+"town": "Dieppe",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1897182828303099/",
+"source": "Grey Cove Veterinary Health Centre (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -3559,10 +3576,27 @@
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
 "town": "Moncton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
 "source": "Magnetic Hill Zoo (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "17:30",
+"title": "Kids Christmas Workshop",
+"venue": "Old North End",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"family",
+"arts",
+"holiday"
+],
+"url": "https://www.facebook.com/events/2005944716757442/",
+"source": "Drashty Mehta Saggar (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -3581,16 +3615,47 @@
 },
 {
 "date": "2026-12-18",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"theatre",
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492619955",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:30",
+"title": "Candlelight: Christmas Classics",
+"venue": "Cathédrale Notre-Dame-de-l'Assomption",
+"address": "226 St George Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://feverup.com/en/moncton/candlelight",
+"source": "Fever (producer, own page)",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "18:30",
 "title": "Fun on Ice",
 "venue": "Place 1604",
 "address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
 "town": "Dieppe",
 "types": [
-"community"
+"family"
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2026-12-18-1830-Fun-on-Ice",
-"source": "City of Dieppe",
+"source": "City of Dieppe + City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -3610,16 +3675,47 @@
 },
 {
 "date": "2026-12-18",
-"time": "18:30",
-"title": "Plaisirs sur glace / Fun on Ice",
-"venue": "City of Dieppe",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
+"time": "19:00",
+"title": "Chris Colepaugh at Pump House Fill Station",
+"venue": "Pump House Fill Station",
+"address": "131 Mill Rd, Moncton, NB",
+"town": "Moncton",
 "types": [
-"community"
+"music"
 ],
-"url": "https://www.facebook.com/events/2205452587076246/",
-"source": "City of Dieppe (Facebook)",
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
+"title": "Christmas Dance 2026 (DJ Ron Gallant)",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife",
+"arts",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1081125971222565/",
+"source": "Danse Natalie Pomerleau Dance (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
+"title": "Christmas With The Choir (CWTC)",
+"venue": "Crandall University",
+"address": "333 Gorge Rd, Moncton, NB E1G 3H9",
+"town": "Moncton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1169628422682253/",
+"source": "Family Worship Center Moncton (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -3647,7 +3743,22 @@
 "sports"
 ],
 "url": "https://www.facebook.com/events/1407138334937779/",
-"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB + Moncton Wildcats schedule (own page)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
+"title": "Peter McKee food bank benefit",
+"venue": "Moncton Dart Club",
+"address": "28 Eaton St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://allevents.in/moncton/peter-mckee-food-bank/200031117799837",
+"source": "Moncton Dart Club (via AllEvents)",
 "multi": false
 },
 {
@@ -3687,24 +3798,11 @@
 "address": "400 Whitepine Road, Riverview, NB",
 "town": "Riverview",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://riverviewartscentre.ca/upcoming-events/",
 "source": "Riverview Arts Centre (own page)",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "19:30",
-"title": "Lennie Gallant – The Innkeeper’s Christmas",
-"venue": "Riverview Arts Centre",
-"address": "400 Whitepine Rd, Riverview, NB E1B 4H8",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/28812085328473491/",
-"source": "Riverview Arts Centre (Facebook)",
 "multi": false
 },
 {
@@ -3715,7 +3813,7 @@
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
-"theatre"
+"music"
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/noel-avec-les-muses-les-freres-belivo-roland-gauvin-2026",
 "source": "Capitol Theatre",
@@ -3729,24 +3827,10 @@
 "address": "234 St George St, Moncton, NB E1C 1V9",
 "town": "Moncton",
 "types": [
-"nightlife"
+"music"
 ],
 "url": "https://www.facebook.com/events/2367219674026779/",
-"source": "Xeroz Arcade Bar (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "20:00",
-"title": "Karaoke with Cedric The Entertainer",
-"venue": "Flying Boats Brewing",
-"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
-"town": "Dieppe",
-"types": [
-"nightlife"
-],
-"url": "https://www.flyingboatsbrewing.com/",
-"source": "Flying Boats Brewing",
+"source": "Xeroz Arcade Bar (Facebook) + Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -3757,6 +3841,7 @@
 "address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
 "town": "Dieppe",
 "types": [
+"community",
 "nightlife",
 "food"
 ],
@@ -3767,29 +3852,31 @@
 {
 "date": "2026-12-18",
 "time": "20:30",
+"title": "Candlelight: Christmas Classics",
+"venue": "Cathédrale Notre-Dame-de-l'Assomption",
+"address": "226 St George Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://feverup.com/en/moncton/candlelight",
+"source": "Fever (producer, own page)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "20:30",
 "title": "Daryn Hudson at Happy Craft Brewing",
 "venue": "Happy Craft Brewing",
 "address": "Downtown Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://www.instagram.com/p/DgakqHgB0JP/",
 "source": "@happycraftbrewing (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "21:00",
-"title": "Botfly / Lebaron / Give Freely",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "",
-"source": "Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -3808,12 +3895,41 @@
 },
 {
 "date": "2026-12-18",
+"time": "21:00",
+"title": "Ugly Sweater Karaoke Party",
+"venue": "Storm's Billiard",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/moncton/storms-ugly-sweater-karaoke-party/200031263105244",
+"source": "Storm's Billiard (via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-18",
 "time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
 "address": "359 Coverdale Rd, Riverview, NB",
 "town": "Riverview",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
@@ -3879,11 +3995,28 @@
 {
 "date": "2026-12-19",
 "time": "09:00",
+"title": "Holiday Community Care Fun-Fair & Make-Over",
+"venue": "75 Albert St",
+"address": "75 Albert St, Moncton, NB E1C 1B3",
+"town": "Moncton",
+"types": [
+"community",
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/events/2080648679303296/",
+"source": "The Mandate Development Centre (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "09:00",
 "title": "Matinée active de Noël • Christmas Active Morning",
 "venue": "École Abbey-Landry",
 "address": "432 Centrale St, Memramcook, NB E4K 3S5",
 "town": "Memramcook",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.facebook.com/events/1099937689708751/",
@@ -3907,11 +4040,42 @@
 {
 "date": "2026-12-19",
 "time": "10:00",
+"title": "Cap-Acadie Christmas Market (Marché de Noël)",
+"venue": "Salle Grand-Barachois Hall",
+"address": "Grand-Barachois, NB",
+"town": "",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1609115960555418/",
+"source": "Manon Phillips (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "10:00",
+"title": "Christmas on the Farm (Noël à la ferme)",
+"venue": "Tanilou",
+"address": "224 South Shediac River Rd, NB E4R 1Y4",
+"town": "Shediac",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://allevents.in/shediac/noel-à-la-ferme-christmas-at-the-farm/200031061728725",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "10:00",
 "title": "RESCHEDULED: Book Club: Mystery (EN)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "arts"
 ],
 "url": "",
@@ -3970,11 +4134,27 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
-"theatre",
-"family"
+"family",
+"theatre"
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "12:00",
+"title": "Christmas Line Dance Party with Gilles Beaulieu",
+"venue": "Salle NDG (Club d'Âge d'Or Notre-Dame-de-Grâce)",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife",
+"arts",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1965849421055242/",
+"source": "Danse Natalie Pomerleau Dance (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -3999,24 +4179,10 @@
 "address": "234 St George St, Moncton, NB E1C 1V9",
 "town": "Moncton",
 "types": [
-"nightlife"
+"community"
 ],
 "url": "https://www.facebook.com/events/1402229405324063/",
-"source": "Xeroz Arcade Bar (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "13:00",
-"title": "Hub City Flip Out",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "",
-"source": "Xeroz Arcade Bar",
+"source": "Xeroz Arcade Bar (Facebook) + Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -4027,24 +4193,11 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "",
 "source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "13:30",
-"title": "Tri-City Tide x Tri-State Admirals 2027 Joint Tryout",
-"venue": "TH Sports Group & 506 Elite Basketball",
-"address": "2603, NB 115, Irishtown, NB",
-"town": "Irishtown",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/tri-city-tide-x-tri-state-admirals-2027-joint-tryout-tickets-2005102473474",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4083,7 +4236,7 @@
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
-"theatre"
+"music"
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/noel-avec-les-muses-les-freres-belivo-roland-gauvin-2026",
 "source": "Capitol Theatre",
@@ -4097,8 +4250,8 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
-"theatre",
-"family"
+"family",
+"theatre"
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
@@ -4141,7 +4294,7 @@
 "address": "191 Robinson St, Moncton, NB",
 "town": "Moncton",
 "types": [
-"community"
+"nightlife"
 ],
 "url": "https://www.eventbrite.com/e/new-year-masquerade-tickets-2004018383933",
 "source": "Eventbrite + The Furnace Room (Facebook, via AllEvents)",
@@ -4155,6 +4308,7 @@
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
 "town": "Moncton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
@@ -4169,6 +4323,7 @@
 "address": "710 Coverdale Rd, Riverview, NB, Moncton, NB",
 "town": "Moncton",
 "types": [
+"nightlife",
 "holiday"
 ],
 "url": "https://www.eventbrite.com/e/crbc-presents-1st-annual-ugly-christmas-sweater-dive-bar-pub-crawl-monct-tickets-2005597433914",
@@ -4183,6 +4338,7 @@
 "address": "350 Coverdale Rd, Riverview, NB E1B 3J4",
 "town": "Riverview",
 "types": [
+"community",
 "music",
 "holiday"
 ],
@@ -4192,16 +4348,17 @@
 },
 {
 "date": "2026-12-19",
-"time": "19:00",
-"title": "Iron Giant - The Motorleague - Gallactus - Tide & Boar Ballroom",
-"venue": "Tide & Boar Gastropub and Ballroom",
-"address": "700 Rue Main, Moncton, NB E1C 1E4",
+"time": "18:00",
+"title": "Ukrainian Christmas Vechornytsi",
+"venue": "O'Creek Brewing Company",
+"address": "Moncton, NB",
 "town": "Moncton",
 "types": [
-"food"
+"arts",
+"holiday"
 ],
-"url": "https://www.facebook.com/events/1158920313254787/",
-"source": "Tide & Boar Gastropub and Ballroom (Facebook)",
+"url": "https://allevents.in/moncton/різдвяні-вечорниці-ukrainian-christmas-vechornytsi/100002004096232781",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -4212,7 +4369,7 @@
 "address": "150 Queen Street, Moncton, NB E1C 1K8",
 "town": "Moncton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.greatermonctonchorale.ca/events/the-man-with-the-bag",
 "source": "Greater Moncton Chorale + Greater Moncton Chorale (Facebook)",
@@ -4226,7 +4383,7 @@
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
-"theatre"
+"music"
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/noel-avec-les-muses-les-freres-belivo-roland-gauvin-2026",
 "source": "Capitol Theatre",
@@ -4240,10 +4397,10 @@
 "address": "234 St George St, Moncton, NB E1C 1V9",
 "town": "Moncton",
 "types": [
-"nightlife"
+"music"
 ],
 "url": "https://www.facebook.com/events/2380346686069677/",
-"source": "Xeroz Arcade Bar (Facebook) + Xeroz Arcade/Bar (Showpass)",
+"source": "Xeroz Arcade Bar (Facebook) + Xeroz Arcade/Bar (Showpass) + Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -4254,10 +4411,10 @@
 "address": "700 Main Street, Moncton, NB E1C 1E4",
 "town": "Moncton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.tickettailor.com/events/tideandboargastropubinc/2509043",
-"source": "Tide & Boar",
+"source": "Tide & Boar + Tide & Boar Gastropub and Ballroom (Facebook) (doors 7 PM, show 8 PM)",
 "multi": false
 },
 {
@@ -4278,11 +4435,27 @@
 {
 "date": "2026-12-19",
 "time": "20:30",
+"title": "Candlelight: Christmas Classics",
+"venue": "Cathédrale Notre-Dame-de-l'Assomption",
+"address": "226 St George Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://feverup.com/en/moncton/candlelight",
+"source": "Fever (producer, own page)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "20:30",
 "title": "Kathy and Moe at Happy Craft Brewing",
 "venue": "Happy Craft Brewing",
 "address": "Downtown Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://www.instagram.com/p/DgakqHgB0JP/",
@@ -4292,15 +4465,15 @@
 {
 "date": "2026-12-19",
 "time": "21:00",
-"title": "Absolute Losers / Send",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB",
+"title": "Off the Record at the Dart Club",
+"venue": "Moncton Dart Club",
+"address": "28 Eaton St, Moncton, NB",
 "town": "Moncton",
 "types": [
-"nightlife"
+"music"
 ],
-"url": "",
-"source": "Xeroz Arcade Bar",
+"url": "https://www.facebook.com/events/4857554067854485/",
+"source": "Off The Record (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -4311,7 +4484,7 @@
 "address": "391 Coverdale Road, Riverview, NB",
 "town": "Riverview",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.eventbrite.com/e/slowcoaster-xmas-show-at-holy-whale-riverview-nb-with-special-guests-tba-tickets-2004478725828",
 "source": "Eventbrite",
@@ -4325,7 +4498,7 @@
 "address": "Salisbury, NB",
 "town": "Salisbury",
 "types": [
-"food"
+"community"
 ],
 "url": "https://www.instagram.com/p/DgfnbRJu3Dq/",
 "source": "@trashoysterband (Instagram, T825 deep read)",
@@ -4353,24 +4526,11 @@
 "address": "359 Coverdale Rd, Riverview, NB",
 "town": "Riverview",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
 "source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "",
-"title": "Tri-City Tide December Youth Basketball Camp",
-"venue": "Crandall University",
-"address": "333 Gorge Road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.eventbrite.ca/e/tri-city-tide-december-youth-basketball-camp-tickets-2005103561729",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4395,6 +4555,7 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"family",
 "sports"
 ],
 "url": "",
@@ -4409,6 +4570,7 @@
 "address": "99 Wynwood Drive, Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.eventbrite.ca/e/holiday-house-social-tickets-2005822308520",
@@ -4467,10 +4629,26 @@
 "address": "2891 Main St, Hillsborough, NB E4H 2X8",
 "town": "Hillsborough",
 "types": [
+"music",
 "holiday"
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3135/1797789600000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "14:30",
+"title": "Christmas Around the World concert (Voix autour du monde)",
+"venue": "11 St Andrews St",
+"address": "11 St Andrews St, Pointe-du-Chêne, NB",
+"town": "",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/2969550786741515/",
+"source": "Our Lady of Mercy Catholic Church (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -4509,24 +4687,10 @@
 "address": "150 Queen Street, Moncton, NB E1C 1K8",
 "town": "Moncton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.greatermonctonchorale.ca/events/the-man-with-the-bag-r6rxd",
 "source": "Greater Moncton Chorale + Greater Moncton Chorale (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "15:30",
-"title": "The Princess Concert",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://downtownmoncton.com/event/the-princess-concert/",
-"source": "Downtown Moncton",
 "multi": false
 },
 {
@@ -4540,7 +4704,7 @@
 "music"
 ],
 "url": "https://k945.ca/event/the-princess-proms-concert/",
-"source": "K94.5 community calendar + Avenir Centre (Facebook) + Tourism Southeast NB",
+"source": "K94.5 community calendar + Avenir Centre (Facebook) + Tourism Southeast NB + Downtown Moncton",
 "multi": false
 },
 {
@@ -4565,10 +4729,24 @@
 "address": "751 Main St, Moncton, NB",
 "town": "Moncton",
 "types": [
-"food"
+"community"
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "17:00",
+"title": "Banquet de Noël",
+"venue": "Shediac Community Centre",
+"address": "Shediac, NB",
+"town": "Shediac",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1735926784632781/",
+"source": "Centre Nouvelle Vie Shédiac (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -4579,6 +4757,7 @@
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
 "town": "Moncton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
@@ -4589,14 +4768,61 @@
 "date": "2026-12-20",
 "time": "18:00",
 "title": "Christmas Crafting Party Night at the Riverview Lions Club",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.facebook.com/events/1697557211949528/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "18:00",
+"title": "Family Christmas Movie Night",
+"venue": "Glad Tidings Moncton",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"family",
+"theatre",
+"holiday"
+],
+"url": "https://allevents.in/moncton/christmas-family-movie-night/200031191822538",
+"source": "Glad Tidings Moncton (via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"theatre",
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492621961",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "18:30",
+"title": "Special Sunday Evening Social with DJ Ron Gallant",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/1303421745295478/",
+"source": "Danse Natalie Pomerleau Dance (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -4621,10 +4847,24 @@
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
-"theatre"
+"music"
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/noel-avec-les-muses-les-freres-belivo-roland-gauvin-2026",
 "source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "20:00",
+"title": "Chris Colepaugh Live at St. James Gate",
+"venue": "St. James' Gate",
+"address": "14 Church Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {
@@ -4649,6 +4889,7 @@
 "address": "234 St George St, Moncton, NB",
 "town": "Moncton",
 "types": [
+"music",
 "food"
 ],
 "url": "",
@@ -4663,6 +4904,7 @@
 "address": "359 Coverdale Rd, Riverview, NB",
 "town": "Riverview",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
