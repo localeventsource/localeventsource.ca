@@ -817,6 +817,20 @@
 },
 {
 "date": "2026-12-12",
+"time": "22:00",
+"title": "DJ Magnetic at The Hideout (Twisted in Denim)",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgtEgNqkWyk",
+"source": "thehideout.fredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-12",
 "time": "22:15",
 "title": "Stunt Rock Live (2nd night)",
 "venue": "Dolan's Pub",
@@ -856,20 +870,6 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
 "source": "Tourism Fredericton",
 "multi": true
-},
-{
-"date": "2026-12-12",
-"time": "",
-"title": "DJ Magnetic at The Hideout (Twisted in Denim)",
-"venue": "The Hideout",
-"address": "466 Queen St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DgtEgNqkWyk",
-"source": "thehideout.fredericton (Instagram)",
-"multi": false
 },
 {
 "date": "2026-12-12",

@@ -623,20 +623,6 @@
 {
 "date": "2026-12-12",
 "time": "19:00",
-"title": "Hilary Ladd at Sussex Ale Works",
-"venue": "Sussex Ale Works",
-"address": "Sussex, NB",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/Dgs-RnYFEo6",
-"source": "Hilary Ladd (thehilary.ladd) (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "19:00",
 "title": "Ringsmas 2026",
 "venue": "RKYC",
 "address": "1042 Millidge Avenue, Saint John, NB",
@@ -660,6 +646,20 @@
 ],
 "url": "https://www.hamptonbrewingco.ca/events",
 "source": "Hampton Brewing Co. (own page)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "19:30",
+"title": "Hilary Ladd at Sussex Ale Works",
+"venue": "Sussex Ale Works",
+"address": "Sussex, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dgs-RnYFEo6",
+"source": "Hilary Ladd (thehilary.ladd) (Instagram)",
 "multi": false
 },
 {
