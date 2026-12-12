@@ -1,249 +1,5 @@
 [
 {
-"date": "2026-12-11",
-"time": "09:00",
-"title": "Metepenagiag Breakfast with Santa",
-"venue": "Metepenagiag School",
-"address": "Metepenagiag School, 1926 Micmac Rd, Miramichi River Valley, NB E9E 1B3, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family",
-"food",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/metepenagiag-breakfast-with-santa/200031157843940",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "10:00",
-"title": "Newcastle Farmers Market",
-"venue": "Newcastle Farmers Market",
-"address": "21 Cove Road, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "10:00",
-"title": "Parent & Littles Swim",
-"venue": "Golden Hawk Pool",
-"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Golden Hawk Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "10:30",
-"title": "Songs and Rhymes (parents/caregivers with babies 0-16 months; also 1:00-1:45 pm)",
-"venue": "Blackville Community Centre",
-"address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
-"town": "Blackville",
-"types": [
-"family"
-],
-"url": "https://miramichirivervalley.com/events/songs-and-rhymes/?occurrence=2026-12-11",
-"source": "Blackville Community Centre (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "12:00",
-"title": "Public/Preschool Skating",
-"venue": "Lord Beaverbrook Arena",
-"address": "101 University Ave, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://www.miramichi.org/public-skating-schedule",
-"source": "Lord Beaverbrook Arena (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "12:10",
-"title": "Public/Preschool Skating",
-"venue": "Miramichi Civic Centre",
-"address": "487 King George Hwy, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://www.miramichi.org/public-skating-schedule",
-"source": "Miramichi Civic Centre (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "13:10",
-"title": "Senior/Adult Skating",
-"venue": "Lord Beaverbrook Arena",
-"address": "101 University Ave, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://www.miramichi.org/public-skating-schedule",
-"source": "Lord Beaverbrook Arena (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "17:00",
-"title": "Christmas in the Pines at Black River Bridge",
-"venue": "Black River Bridge campground",
-"address": "116 North Black River Road, Black River Bridge, NB E1N 5S5",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discovermiramichi.com/events/christmas-in-the-pines-at-black-river-bridge-heyc3-g5z5s-pfdwy-2ah92",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Club KidsPoint: Jingle Jam (kids Christmas party; cookies, ornaments, games)",
-"venue": "The Point Church",
-"address": "582 King George Highway, Miramichi, NB E1V 1N5",
-"town": "Miramichi",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.thepointchurch.ca/events",
-"source": "The Point Church (own page)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Crossover live at Riverside Pub",
-"venue": "Riverside Pub",
-"address": "Douglastown, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Public & Youth Night Swim",
-"venue": "Golden Hawk Pool",
-"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Golden Hawk Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:05",
-"title": "Public Swim",
-"venue": "Miramichi Valley High School (MVHS) Pool",
-"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Cornhole Night",
-"venue": "Loggieville Community Center",
-"address": "Loggieville, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://rewind959.ca/happening",
-"source": "Loggieville Community Center (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Movie Trivia at New Maritime Beer Company",
-"venue": "New Maritime Beer Company",
-"address": "55 Newcastle Blvd, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"theatre",
-"nightlife",
-"food"
-],
-"url": "https://www.facebook.com/events/2248549635875433/",
-"source": "New Maritime Beer Company (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Victory Baptist Gospel Jam",
-"venue": "Victory Baptist Fellowship",
-"address": "55 Route 420, South Esk, NB",
-"town": "South Esk",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2026-12-11",
-"source": "Municipality of Miramichi River Valley (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "20:15",
-"title": "Miramichi Northmen vs Dalhousie (BSHL senior hockey)",
-"venue": "Miramichi Civic Centre",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://beausejourseniorhockeyleague.ca/schedule.php",
-"source": "Beausejour Senior Hockey League schedule",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "22:00",
-"title": "SOG Live! at Mike's Bar & Grill",
-"venue": "Mikes Bar and Grill",
-"address": "484 King George Hwy, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://allevents.in/miramichi/sog-live-at-mikes-bar-and-grill/200031201530635",
-"source": "AllEvents",
-"multi": false
-},
-{
 "date": "2026-12-12",
 "time": "08:30",
 "title": "Breakfast with Santa",
@@ -575,6 +331,21 @@
 ],
 "url": "https://miramichirivervalley.com/events/community-card-party/",
 "source": "Father AA McKinnon Memorial Hall (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "",
+"title": "Greater Miramichi Community Market CHRISTMAS MARKETS",
+"venue": "345 McKenna Ave., Miramichi, NB, Canada",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-markets/200031035451811",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1755,14 +1526,14 @@
 "date": "2026-12-31",
 "time": "21:00",
 "title": "New Year's Eve Rager",
-"venue": "55 Newcastle Blvd, Miramichi, NB, Canada, New Brunswick E1V 2B2",
-"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2, Miramichi, NB",
+"venue": "New Maritime Beer Co.",
+"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://allevents.in/miramichi/new-years-eve-rager/200031212739106",
-"source": "AllEvents + New Maritime Beer Co. (Facebook) + Discover Miramichi",
+"url": "https://www.facebook.com/events/1710400663914269/",
+"source": "New Maritime Beer Co. (Facebook) + Discover Miramichi",
 "multi": false
 },
 {
@@ -2624,14 +2395,14 @@
 "date": "2027-02-06",
 "time": "21:00",
 "title": "Guns N' Roses Tribute - Nice Boys",
-"venue": "New Maritime Beer Co.",
-"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
+"venue": "New Maritime Beer Company",
+"address": "55 Newcastle Boulevard, Miramichi, NB",
 "town": "Miramichi",
 "types": [
 "music"
 ],
-"url": "https://www.facebook.com/events/1860717208410568/",
-"source": "New Maritime Beer Co. (Facebook)",
+"url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
+"source": "Eventbrite + New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {

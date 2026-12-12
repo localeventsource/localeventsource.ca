@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-11",
+"date": "2026-12-12",
 "time": "07:00",
 "title": "Salisbury Lions Club Pancake and Sausage Breakfast",
 "venue": "Salisbury Lions Club 63 Peter Street Salisbury New Brunswick",
@@ -12,593 +12,6 @@
 "url": "https://k945.ca/event/salisbury-lions-club-pancake-and-sausage-breakfast/",
 "source": "K94.5 community calendar",
 "multi": true
-},
-{
-"date": "2026-12-11",
-"time": "09:30",
-"title": "Public Skate (morning) - Byron Dobson Arena",
-"venue": "Byron Dobson Memorial Arena",
-"address": "90 Biggs Dr, Riverview, NB E1B 3Y8",
-"town": "Riverview",
-"types": [
-"sports"
-],
-"url": "https://www.townofriverview.ca/sites/default/files/2026-09/2026-2027%20Arena%20Public%20Skates%20Schedule%20Oct%2013%20to%20Mar%2025_0.pdf",
-"source": "Byron Dobson Memorial Arena (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "10:00",
-"title": "Book Club: Friday Morning (EN)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community",
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "10:00",
-"title": "Club de marche (walking club)",
-"venue": "Shediac (Town)",
-"address": "Shediac (Town), Shediac, NB",
-"town": "Shediac",
-"types": [
-"community"
-],
-"url": "https://shediac.ca/fr/vie-communautaire/calendrier-des-activites-2/calendrier-des-activites",
-"source": "Town of Shediac (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "10:30",
-"title": "Holiday Sing-Along (EN/FR)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family",
-"music",
-"holiday"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "11:00",
-"title": "Dieppe Market (Food Court)",
-"venue": "Dieppe Market",
-"address": "232 Gauvin Road, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"markets",
-"food"
-],
-"url": "https://tourism.nbse.ca/dieppe-market",
-"source": "Tourism Southeast NB + Dieppe Market",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "12:00",
-"title": "2026 Transportation Club of Moncton Christmas luncheon (sold out)",
-"venue": "Lakeside Golf & Country Club",
-"address": "1896, NB 134, Lakeville, NB",
-"town": "Lakeville",
-"types": [
-"food",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/2026-transportation-club-of-moncton-christmas-luncheon-tickets-2002713543119",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "13:30",
-"title": "Public Skate (afternoon) - Byron Dobson Arena",
-"venue": "Byron Dobson Memorial Arena",
-"address": "90 Biggs Dr, Riverview, NB E1B 3Y8",
-"town": "Riverview",
-"types": [
-"sports"
-],
-"url": "https://www.townofriverview.ca/sites/default/files/2026-09/2026-2027%20Arena%20Public%20Skates%20Schedule%20Oct%2013%20to%20Mar%2025_0.pdf",
-"source": "Byron Dobson Memorial Arena (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "16:00",
-"title": "Barrel & Bloom holiday pop-up (non-alcoholic tastings) with Jon Black",
-"venue": "Bright & Brine Fine Art Gallery",
-"address": "49 Foundry St, Suite 101, Moncton, NB E1C 0W7",
-"town": "Moncton",
-"types": [
-"food",
-"markets",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1548596497317484/",
-"source": "Bright & Brine Fine Art Gallery (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "16:00",
-"title": "Marché des fêtes | Holiday Market: Livres · Art · Books",
-"venue": "Centre Culturel Aberdeen Cultural Centre",
-"address": "140 Botsford St, Moncton, NB E1C 4X5, Moncton, NB",
-"town": "Moncton",
-"types": [
-"markets",
-"arts",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1142794181828845/",
-"source": "festival FRYE festival (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "17:00",
-"title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.gallaghersirishpub.ca/live-music-events",
-"source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "17:00",
-"title": "Jollof & Jamz Vol 2",
-"venue": "28 Eaton St",
-"address": "28 Eaton Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.eventbrite.ca/e/jollof-jamz-vol-2-tickets-2003072494753",
-"source": "Eventbrite",
-"multi": true
-},
-{
-"date": "2026-12-11",
-"time": "17:00",
-"title": "Trouvailles des fêtes / Festive Finds",
-"venue": "Place 1604 (333 av. Acadie Ave)",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://calendrier-calendar.dieppe.ca/default/Detail/2026-12-11-1700-Festive-Finds",
-"source": "City of Dieppe (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Dining in the Dark in Shediac",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.com/e/dining-in-the-dark-in-shediac-tickets-1998500802699",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Gundam TCG @ The Comic Hunter MONCTON - Bi-weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "https://www.facebook.com/events/1596120095030593/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Legion Cards",
-"venue": "Royal Canadian Legion (Hillsborough)",
-"address": "Hillsborough, NB",
-"town": "Hillsborough",
-"types": [
-"community"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/2868/1797026400000",
-"source": "Connecting Albert County",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "MTG: Friday Night Magic (Pioneer) @ The Comic Hunter (MONCTON) - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"family",
-"theatre"
-],
-"url": "https://www.facebook.com/events/1076177174794737/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Murder Mystery Game & Dinner Package",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"theatre",
-"sports",
-"food"
-],
-"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492615943",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Your Embodied Self: Azul Conscious Dance Weekend Workshop",
-"venue": "La Solitude de Pré-d'en-Haut",
-"address": "1188 rue Principale, Memramcook, NB",
-"town": "Memramcook",
-"types": [
-"community",
-"arts"
-],
-"url": "https://www.facebook.com/events/836261679565697/",
-"source": "Lealexa Conscious Dance (own Facebook event, via Apify)",
-"multi": true
-},
-{
-"date": "2026-12-11",
-"time": "18:30",
-"title": "Fun Friday!",
-"venue": "Curl Moncton",
-"address": "80 Lockhart Avenue, Moncton, NB, Canada E1C 3B8",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.facebook.com/events/1019637487250864/",
-"source": "Curl Moncton (Facebook) + AllEvents (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:30",
-"title": "Fun on Ice",
-"venue": "Place 1604",
-"address": "Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"family"
-],
-"url": "https://calendrier-calendar.dieppe.ca/default/Detail/2026-12-11-1830-Fun-on-Ice",
-"source": "City of Dieppe",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:30",
-"title": "Plaisirs sur glace / Fun on Ice",
-"venue": "City of Dieppe",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"family"
-],
-"url": "https://www.facebook.com/events/1384669591403771/",
-"source": "City of Dieppe (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "18:30",
-"title": "Public Swim ($3) - Greater Moncton YMCA",
-"venue": "Greater Moncton YMCA",
-"address": "30 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Greater Moncton YMCA (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "A Christmas Carol: The Musical (Atlantic Ballet)",
-"venue": "Riverview Arts Centre",
-"address": "400 Whitepine Road, Riverview, NB",
-"town": "Riverview",
-"types": [
-"theatre",
-"music",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1522096086414545/",
-"source": "Riverview Arts Centre (own page) + Riverview Arts Centre (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Après-Ski Throwback Night",
-"venue": "LoLi Café & Lounge",
-"address": "6 Gordon Street, Moncton, NB E1C 1L7",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.facebook.com/events/1897230434785873/",
-"source": "LOLI Café & Lounge (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Bar 55 CAFE Edition",
-"venue": "Canvas Moncton, Tapestry Collection by Hilton",
-"address": "Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://allevents.in/moncton/bar-55-cafe-edition/200031253980353",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Chris Colepaugh live",
-"venue": "Pump House Fill Station",
-"address": "Pump House Fill Station, 131 Mill Rd",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://monctonlivemusic.ca/event/chris-colepaugh-fill-station-92/",
-"source": "Moncton Live Music (listing) (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Foodies + New Friends: Moncton: | Dinner Benefits for The Water Project",
-"venue": "Restaurant of the Week",
-"address": "Moncton, Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.com/e/foodies-new-friends-moncton-dinner-benefits-for-the-water-project-tickets-1816547896659",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Friday Nights with Amine Saasaai",
-"venue": "LoLi Café & Lounge",
-"address": "LoLi Café & Lounge, 6 Gordon St",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/3055271718013405/",
-"source": "LOLI Café & Lounge (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Nutcracker - Academy of Classical Ballet & Modern Dances",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre",
-"arts"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/nutcracker-academy-classical-ballet-modern-dances-0",
-"source": "City of Moncton + Capitol Theatre",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Shuffleboard - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "20:00",
-"title": "Dining in the Dark in Shediac",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB E4P 2A8",
-"town": "Shediac",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.com/e/dining-in-the-dark-in-shediac-tickets-1998500803702",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "20:00",
-"title": "Karaoke with Cedric The Entertainer - Flying Boats Brewing",
-"venue": "Flying Boats Brewing",
-"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
-"town": "Dieppe",
-"types": [
-"community",
-"nightlife",
-"food"
-],
-"url": "https://www.flyingboatsbrewing.com/",
-"source": "Flying Boats Brewing (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "20:30",
-"title": "Kyle and Wes at Happy Craft Brewing",
-"venue": "Happy Craft Brewing",
-"address": "Downtown Moncton, NB",
-"town": "Moncton",
-"types": [
-"community",
-"food"
-],
-"url": "https://www.instagram.com/p/DgakqHgB0JP/",
-"source": "@happycraftbrewing (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "21:00",
-"title": "Blind Witch / Squander / Yhorm / Exultance",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "",
-"source": "Xeroz Arcade Bar",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "21:00",
-"title": "Jock Jamz (rotating Moncton musicians) - Gallagher's",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.gallaghersirishpub.ca/live-music-events",
-"source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "A Christmas Carol: The Musical",
-"venue": "Riverview Arts Centre",
-"address": "400 Whitepine Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"music",
-"theatre",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DggC8r_DS6e",
-"source": "Atlantic Ballet Atlantique (atlanticballetatlantique) (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "Holiday Book Sale - Riverview Public Library",
-"venue": "Riverview Public Library",
-"address": "Riverview, NB",
-"town": "Riverview",
-"types": [
-"markets",
-"arts",
-"community"
-],
-"url": "https://www.townofriverview.ca/events",
-"source": "Town of Riverview (own page)",
-"multi": true
-},
-{
-"date": "2026-12-11",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
 },
 {
 "date": "2026-12-12",
@@ -698,6 +111,22 @@
 ],
 "url": "https://www.facebook.com/events/1112800414503483/",
 "source": "Our Lady of Mercy Catholic Church (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-12",
+"time": "09:00",
+"title": "CHRISTMAS CRAFTS AND GOODIES SALE AT THE POINTE * VENTE DE NOEL - OUR LADY OF MERCY CHURCH",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"markets",
+"community",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1006952702022345/",
+"source": "olol.liturgy (Facebook)",
 "multi": false
 },
 {
@@ -1268,6 +697,20 @@
 {
 "date": "2026-12-12",
 "time": "17:00",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://tourism.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-12",
+"time": "17:00",
 "title": "Wild Lights at Magnetic Hill Zoo",
 "venue": "Magnetic Hill Zoo",
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
@@ -1573,6 +1016,20 @@
 {
 "date": "2026-12-12",
 "time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-12",
+"time": "",
 "title": "Holiday Book Sale - Riverview Public Library",
 "venue": "Riverview Public Library",
 "address": "Riverview, NB",
@@ -1717,6 +1174,20 @@
 ],
 "url": "https://www.facebook.com/events/1466230511657019/",
 "source": "Grace Point Church NB (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "11:00",
+"title": "Holy SUNDAY Mass at Our Lady of Mercy Catholic Church",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1717196172689178/",
+"source": "olol.liturgy (Facebook)",
 "multi": false
 },
 {
@@ -2287,6 +1758,21 @@
 },
 {
 "date": "2026-12-14",
+"time": "08:00",
+"title": "Collecte de nourriture de Noël • Christmas Food Drive",
+"venue": "École Abbey-Landry",
+"address": "432 Centrale St, Memramcook, NB E4K 3S5",
+"town": "Memramcook",
+"types": [
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1168283695890907/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-14",
 "time": "10:00",
 "title": "Creat-ABILITY Mornings (EN/FR)",
 "venue": "Moncton Public Library",
@@ -2297,6 +1783,21 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "10:00",
+"title": "Moncton Market Food Court",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"markets",
+"food"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
+"source": "City of Moncton",
 "multi": false
 },
 {
@@ -2862,6 +2363,34 @@
 {
 "date": "2026-12-16",
 "time": "18:00",
+"title": "Danse en ligne • Line Dancing",
+"venue": "Club d'âge d'or de Pré d'en Haut",
+"address": "1027 Rue Principale, Memramcook, NB E4K 2S3",
+"town": "Memramcook",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1464856342277011/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "18:00",
+"title": "Dragon Ball Super Masters Locals @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1819133006169530/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "18:00",
 "title": "French Conversation Circle",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -2871,6 +2400,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "18:00",
+"title": "One Piece TCG Locals @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/25865194329813638/",
+"source": "The Comic Hunter (Facebook)",
 "multi": false
 },
 {
@@ -3057,6 +2600,20 @@
 },
 {
 "date": "2026-12-16",
+"time": "20:30",
+"title": "SimBang Gabi Celebrations at Our Lady of Mercy Church",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1466750964871759/",
+"source": "olol.liturgy (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-16",
 "time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
@@ -3155,6 +2712,20 @@
 },
 {
 "date": "2026-12-17",
+"time": "13:00",
+"title": "THURSDAY NOON CONFESSIONS AND 1PM MASSES AT OUR LADY OF MERCY CHURCH",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1554042106096641/",
+"source": "olol.liturgy (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-17",
 "time": "15:00",
 "title": "Book Club: Around the World (EN)",
 "venue": "Moncton Public Library",
@@ -3212,15 +2783,43 @@
 {
 "date": "2026-12-17",
 "time": "17:00",
-"title": "Aura: A Moncton Holiday Experience",
-"venue": "",
-"address": "Moncton Market, 120 Westmorland Street, Moncton, NB",
+"title": "Aura : A Moncton Holiday Experience",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
 "town": "Moncton",
 "types": [
 "holiday"
 ],
-"url": "https://tourism.nbse.ca/aura-moncton-holiday-experience",
-"source": "Tourism Southeast NB",
+"url": "https://www.moncton.ca/en/things-do/events/calendar/aura-a-moncton-holiday-experience",
+"source": "City of Moncton + Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "17:00",
+"title": "Aura ✨",
+"venue": "Marché Moncton Market",
+"address": "120 Westmorland St, Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1687402636080491/",
+"source": "City of Moncton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "17:00",
+"title": "Aura: A Moncton Holiday Experience",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/aura-a-moncton-holiday-experience",
+"source": "City of Moncton events calendar",
 "multi": false
 },
 {
@@ -3278,6 +2877,34 @@
 ],
 "url": "https://riverviewartscentre.ca/upcoming-events/",
 "source": "Riverview Arts Centre (own page)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "18:00",
+"title": "Beginner Plus Mostly Latin Line Dancing",
+"venue": "100089995267246",
+"address": "5 Keillor St, Moncton, NB E1C 9N6",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1120109314070519/",
+"source": "100089995267246 (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "18:00",
+"title": "MTG Commander Night @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2299429467208980/",
+"source": "The Comic Hunter (Facebook)",
 "multi": false
 },
 {
@@ -4217,6 +3844,21 @@
 {
 "date": "2026-12-19",
 "time": "14:00",
+"title": "Christmas Line Dance Party 2026 with guest Gilles Beaulieu",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor Street, Moncton, NB, Canada E1C 9N6",
+"town": "Moncton",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://www.facebook.com/events/2112381459418973/",
+"source": "100089995267246 (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "14:00",
 "title": "Dungeons & Dragons (EN)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -4535,6 +4177,34 @@
 },
 {
 "date": "2026-12-20",
+"time": "09:15",
+"title": "LEVEL UP YOUR BALLROOM - DANCE WORKSHOP WEEKEND WITH GILLES BEAULIEU",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor St, Moncton, NB E1C 9N6",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1653754746230012/",
+"source": "100089995267246 (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "11:00",
+"title": "LEVEL UP YOUR LATIN - SUNDAY EDITION - DANCE WORKSHOP WEEKEND WITH GILLES BEAULIEU",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor St, Moncton, NB E1C 9N6",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1690117732760621/",
+"source": "100089995267246 (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-20",
 "time": "12:00",
 "title": "Digimon TCG Locals @ Comic Hunter MONCTON - Bi-weekly",
 "venue": "The Comic Hunter",
@@ -4608,6 +4278,20 @@
 {
 "date": "2026-12-20",
 "time": "13:00",
+"title": "INTRO TO COUNTRY TWO-STEP - DANCE WORKSHOP WEEKEND WITH GILLES BEAULIEU",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor St, Moncton, NB E1C 9N6",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1946384876742135/",
+"source": "100089995267246 (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "13:00",
 "title": "Senior Social (live music, dancing, light lunch) - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -4649,6 +4333,20 @@
 ],
 "url": "https://www.facebook.com/events/2969550786741515/",
 "source": "Our Lady of Mercy Catholic Church (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "14:30",
+"title": "INTERNATIONAL RUMBA - DANCE WORKSHOP WEEKEND WITH GILLES BEAULIEU",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor St, Moncton, NB E1C 9N6",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1102907246109021/",
+"source": "100089995267246 (Facebook)",
 "multi": false
 },
 {
@@ -4705,6 +4403,20 @@
 ],
 "url": "https://k945.ca/event/the-princess-proms-concert/",
 "source": "K94.5 community calendar + Avenir Centre (Facebook) + Tourism Southeast NB + Downtown Moncton",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"title": "MAMBO SPECIAL - DANCE WORKSHOP WEEKEND WITH GILLES BEAULIEU",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor St, Moncton, NB E1C 9N6",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/2559883771087020/",
+"source": "100089995267246 (Facebook)",
 "multi": false
 },
 {
@@ -4980,6 +4692,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2026-12-21",
+"time": "14:00",
+"title": "Noël à la SCM: Bricolage et film",
+"venue": "Société Culturelle de Memramcook",
+"address": "540 Centrale St, Memramcook, NB E4K 3S6",
+"town": "Memramcook",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1875032676865163/",
+"source": "Village of Memramcook (Facebook)",
 "multi": false
 },
 {
@@ -6515,6 +6241,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "19:30",
+"title": "New Year's Eve 2026 with DJ Ron Gallant",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor Street, Moncton, NB, Canada E1C 9N6",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/28256842904008128/",
+"source": "100089995267246 (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "20:00",
 "title": "Midnight Fever NYE with DRIPSTATE at The Furnace Room",
 "venue": "The Furnace Room",
@@ -6637,7 +6377,7 @@
 "community"
 ],
 "url": "https://www.tickettailor.com/events/tideandboargastropubinc/2530285",
-"source": "Tide & Boar",
+"source": "Tide & Boar + Tide & Boar Gastropub and Ballroom (Facebook)",
 "multi": false
 },
 {
@@ -7318,6 +7058,20 @@
 },
 {
 "date": "2027-01-05",
+"time": "18:30",
+"title": "Mardi actif: Danse en ligne / Active Tuesday: Line Dancing",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1053405584442175/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-05",
 "time": "19:15",
 "title": "Moncton Cares Yoga ($4 drop-in)",
 "venue": "Crossman Community Centre",
@@ -7459,15 +7213,15 @@
 {
 "date": "2027-01-06",
 "time": "17:00",
-"title": "Art Opening - Nancy Cole",
+"title": "Art Opening - Nancy Cole \"Collaboration With the Dead\"",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "arts"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/art-opening-nancy-cole",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/1445224054266454/",
+"source": "Capitol Theatre (Facebook)",
 "multi": false
 },
 {
@@ -8176,6 +7930,20 @@
 },
 {
 "date": "2027-01-11",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-11",
 "time": "22:00",
 "title": "Karaoke with Ruben Sterckel at The Furnace Room",
 "venue": "The Furnace Room",
@@ -8358,6 +8126,20 @@
 },
 {
 "date": "2027-01-12",
+"time": "18:30",
+"title": "Mardi actif: Yoga / Active Tuesday: Yoga",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1298427382486797/",
+"source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-12",
 "time": "19:15",
 "title": "Moncton Cares Yoga ($4 drop-in)",
 "venue": "Crossman Community Centre",
@@ -8368,6 +8150,21 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Crossman Community Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "20:30",
+"title": "NEW ABSOLUTE BEGINNERS SOCIAL DANCE CLASS",
+"venue": "Danse Natalie Pomerleau Dance",
+"address": "5 Keillor Street, Moncton, NB, Canada E1C 9N6",
+"town": "Moncton",
+"types": [
+"arts",
+"community"
+],
+"url": "https://www.facebook.com/events/1465426598899264/",
+"source": "100089995267246 (Facebook)",
 "multi": false
 },
 {
@@ -9220,6 +9017,20 @@
 },
 {
 "date": "2027-01-18",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-18",
 "time": "11:00",
 "title": "Moncton Healthcare Job Fair - Moncton Career Fair",
 "venue": "Moncton",
@@ -9384,6 +9195,20 @@
 ],
 "url": "https://www.instagram.com/p/DfkF7zrII9-/",
 "source": "@gallaghersirishpubmoncton (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "18:30",
+"title": "Mardi actif: Pound Fitness / Active Tuesday: Pound Fitness",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1932973497876251/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -9808,6 +9633,20 @@
 },
 {
 "date": "2027-01-22",
+"time": "14:30",
+"title": "Letter Writing Workshop (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-22",
 "time": "16:00",
 "title": "Dieppe Market",
 "venue": "",
@@ -10033,6 +9872,20 @@
 },
 {
 "date": "2027-01-23",
+"time": "10:00",
+"title": "Radio-Canada Workshops (FR)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "10:30",
 "title": "Storytime (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
@@ -10119,21 +9972,6 @@
 "date": "2027-01-23",
 "time": "15:00",
 "title": "Hackmatack Children’s Choice Award book club (FR)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family",
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2027-01-23",
-"time": "16:00",
-"title": "Hackmatack Children’s Choice Award book club (EN)",
 "venue": "Moncton Public Library (kids & family calendar)",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
@@ -10486,6 +10324,20 @@
 },
 {
 "date": "2027-01-25",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-25",
 "time": "13:30",
 "title": "Social Issues Film Series (EN)",
 "venue": "Moncton Public Library",
@@ -10692,6 +10544,20 @@
 ],
 "url": "https://www.instagram.com/p/DfkF7zrII9-/",
 "source": "@gallaghersirishpubmoncton (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-26",
+"time": "18:30",
+"title": "Mardi actif: Latino FIT / Active Tuesday: Latino FIT",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1519303863728163/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -11638,6 +11504,20 @@
 "multi": false
 },
 {
+"date": "2027-02-01",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
 "date": "2027-02-02",
 "time": "10:15",
 "title": "Toddler Time (EN)",
@@ -11775,6 +11655,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-02",
+"time": "18:30",
+"title": "Mardi actif: Pilates / Active Tuesday: Pilates",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1828889135014489/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -12608,6 +12502,20 @@
 "multi": false
 },
 {
+"date": "2027-02-08",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
 "date": "2027-02-09",
 "time": "10:15",
 "title": "Toddler Time (EN)",
@@ -12745,6 +12653,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "18:30",
+"title": "Mardi actif: Danse en ligne / Active Tuesday: Line Dancing",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/29768897936074980/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -13721,6 +13643,20 @@
 },
 {
 "date": "2027-02-15",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-02-15",
 "time": "",
 "title": "PolarFest / Festipolaire",
 "venue": "Centennial Park",
@@ -13857,6 +13793,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3112/1802817000000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "18:30",
+"title": "Mardi actif: Yoga / Active Tuesday: Yoga",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2090273831626203/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -14536,21 +14486,6 @@
 },
 {
 "date": "2027-02-20",
-"time": "16:00",
-"title": "Hackmatack Children’s Choice Award book club (EN)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family",
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2027-02-20",
 "time": "19:00",
 "title": "Ella Fitzgerald Tribute by Dee Hernandez Live at The Tide & Boar Ballroom",
 "venue": "Tide & Boar Gastropub and Ballroom",
@@ -14851,6 +14786,20 @@
 },
 {
 "date": "2027-02-22",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-02-22",
 "time": "13:30",
 "title": "Social Issues Film Series (EN)",
 "venue": "Moncton Public Library",
@@ -15029,6 +14978,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3112/1803421800000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-02-23",
+"time": "18:30",
+"title": "Mardi actif: Pilates / Active Tuesday: Pilates",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2382310759272178/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -15852,6 +15815,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-01",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
 "multi": false
 },
 {
@@ -16798,6 +16775,20 @@
 },
 {
 "date": "2027-03-08",
+"time": "10:30",
+"title": "Babies at the Library (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-03-08",
 "time": "19:30",
 "title": "Le Téton Tardif | Caroline Raynaud",
 "venue": "Centre des arts et de la culture de Dieppe",
@@ -16949,6 +16940,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "18:30",
+"title": "Mardi actif: Latino FIT / Active Tuesday: Latino FIT",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1661718438129533/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -17243,6 +17248,20 @@
 ],
 "url": "https://www.instagram.com/p/Dfry6HDm9iZ/",
 "source": "@riverviewartscentre (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "19:30",
+"title": "Jason Cheny Live | Riverview Arts Centre",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Rd, Riverview, NB E1B 4H8",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1849996519385272/",
+"source": "Riverview Arts Centre (Facebook)",
 "multi": false
 },
 {
@@ -17727,6 +17746,20 @@
 "multi": false
 },
 {
+"date": "2027-03-15",
+"time": "10:30",
+"title": "Babies & Books (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
 "date": "2027-03-16",
 "time": "10:15",
 "title": "Toddler Time (EN)",
@@ -17822,6 +17855,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3112/1805232600000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "18:30",
+"title": "Mardi actif: Danse en ligne / Active Tuesday: Line Dancing",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1653194432436393/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -18500,6 +18547,20 @@
 {
 "date": "2027-03-20",
 "time": "20:00",
+"title": "Riley Taylor @ 391 Coverdale Rd",
+"venue": "391 Coverdale Rd",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.songkick.com/concerts/43572047-riley-taylor-at-391-coverdale-rd?utm_medium=organic&utm_source=microformat",
+"source": "Songkick (Moncton metro)",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -18699,6 +18760,20 @@
 },
 {
 "date": "2027-03-22",
+"time": "10:30",
+"title": "Baby Talk (EN)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-03-22",
 "time": "13:30",
 "title": "Social Issues Film Series (EN)",
 "venue": "Moncton Public Library",
@@ -18849,6 +18924,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3112/1805837400000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-03-23",
+"time": "18:30",
+"title": "Mardi actif: Zumba / Active Tuesday: Zumba",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1139902955545864/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -19359,21 +19448,6 @@
 },
 {
 "date": "2027-03-27",
-"time": "16:00",
-"title": "Hackmatack Children’s Choice Award book club (EN)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family",
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2027-03-27",
 "time": "20:00",
 "title": "Gerry Dee - The New Stuff Tour",
 "venue": "Casino New Brunswick - Molson Canadian Centre",
@@ -19597,6 +19671,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3112/1806442200000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-03-30",
+"time": "18:30",
+"title": "Mardi actif: Pilates / Active Tuesday: Pilates",
+"venue": "BGC Dieppe",
+"address": "76 Emmanuel St, Dieppe, NB E1A 2J5",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2718040251973613/",
+"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
