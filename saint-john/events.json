@@ -2795,6 +2795,21 @@
 },
 {
 "date": "2026-12-18",
+"time": "14:00",
+"title": "Holiday Cookie Social: Cookie Exchange & Decoration",
+"venue": "Rothesay Hive",
+"address": "70 Hampton Rd, Rothesay",
+"town": "Rothesay",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/holiday-cookie-social-cookie-exchange-decoration/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -2841,6 +2856,34 @@
 {
 "date": "2026-12-18",
 "time": "18:00",
+"title": "Gundam TCG at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/4357313907849169/",
+"source": "Heroes' Beacon (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:00",
+"title": "Lorcana Azurite Sea Release Day Draft",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/disney-lorcana-879/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:00",
 "title": "MTG: Friday Night Magic",
 "venue": "Heroes' Beacon",
 "address": "25 Charlotte Street, Saint John, NB",
@@ -2849,8 +2892,22 @@
 "community",
 "theatre"
 ],
-"url": "https://heroesbeacon.com/calendar/",
+"url": "https://www.facebook.com/groups/HeroesBeaconMTG/",
 "source": "Heroes' Beacon (own page) + Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:00",
+"title": "One Piece TCG at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1332914685261161/",
+"source": "Heroes' Beacon (Facebook)",
 "multi": false
 },
 {
@@ -2911,7 +2968,7 @@
 "holiday"
 ],
 "url": "https://www.rothesay.ca/event/christmas-jam-open-mic-at-the-kennebecasis-legion/",
-"source": "Town of Rothesay",
+"source": "Town of Rothesay + Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -2940,7 +2997,7 @@
 "sports"
 ],
 "url": "https://www.facebook.com/events/1651513565900378/",
-"source": "Saint John Sea Dogs (Facebook) + Discover Saint John + Saint John Sea Dogs (own page, home game)",
+"source": "Saint John Sea Dogs (Facebook) + Discover Saint John + Saint John Sea Dogs (own page, home game) + Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -3030,6 +3087,20 @@
 ],
 "url": "https://www.instagram.com/p/DgfqOLYh_Ed/",
 "source": "@thehilary.ladd (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "22:00",
+"title": "Slowcoaster at Wasted Day",
+"venue": "Wasted Day Brewing",
+"address": "36 Water Street, Saint John, NB E2L 2A5",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://yoursaintjohn.ca/events/slowcoaster-at-wasted-day/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -3369,7 +3440,7 @@
 "music"
 ],
 "url": "https://www.discoversaintjohn.com/event/area-506-presents-winter-coming",
-"source": "Discover Saint John + AREA 506 (own page) + AREA 506 (Facebook)",
+"source": "Discover Saint John + AREA 506 (own page) + AREA 506 (Facebook) + Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
