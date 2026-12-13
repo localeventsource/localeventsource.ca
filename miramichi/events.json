@@ -1,236 +1,5 @@
 [
 {
-"date": "2026-12-12",
-"time": "08:30",
-"title": "Breakfast with Santa",
-"venue": "North & South Esk Regional High School",
-"address": "40 Northwest Road, Sunny Corner, NB",
-"town": "Sunny Corner",
-"types": [
-"family",
-"food",
-"holiday"
-],
-"url": "https://miramichirivervalley.com/events/breakfast-with-santa/?occurrence=2026-12-12",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "09:00",
-"title": "Chatham Farmers Market",
-"venue": "Chatham Farmers Market",
-"address": "Chatham, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "09:00",
-"title": "Water Street Farmers Market",
-"venue": "Water Street Farmers Market",
-"address": "1 Ellis Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets"
-],
-"url": "https://www.facebook.com/WaterStreetFarmersMarket",
-"source": "Water Street Farmers Market (Facebook posts)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "10:00",
-"title": "Country Christmas Craft & Bake Sale",
-"venue": "Country Christmas Craft & Bake Sale (186 Barnettville Rd)",
-"address": "186 Barnettville Rd, Barnettville, NB",
-"town": "Barnettville",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1016495348174157/",
-"source": "Darlene's Country Cottage in Miramichi (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "10:00",
-"title": "Newcastle Farmers Market: extra Christmas market",
-"venue": "Newcastle Farmers Market (Curling Club / Eco Centre)",
-"address": "21 Cove Road, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.facebook.com/miramichifarmersmarket",
-"source": "Newcastle Farmers Market (Facebook posts)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"title": "RENOUS REC CHRISTMAS MARKET",
-"venue": "Renous, New Brunswick",
-"address": "Blackville, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/renous-rec-christmas-market/200030952781320",
-"source": "AllEvents + Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "12:05",
-"title": "Public Swim",
-"venue": "Miramichi Valley High School (MVHS) Pool",
-"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"title": "Swift Kick: Taylor Swift Tribute (All Ages)",
-"venue": "The Kinsmen Club of Miramichi",
-"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://allevents.in/miramichi/swift-kick-a-taylor-swift-tribute-afternoon-all-ages/100001999228211398",
-"source": "Discover Miramichi + AllEvents (New Maritime Beer Co.)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "17:00",
-"title": "Christmas in the Pines at Black River Bridge",
-"venue": "Black River Bridge campground",
-"address": "116 North Black River Road, Black River Bridge, NB E1N 5S5",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discovermiramichi.com/events/christmas-in-the-pines-at-black-river-bridge-heyc3-g5z5s-pfdwy-2fexc",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "17:00",
-"title": "Free Community Sleigh Rides",
-"venue": "Downtown Newcastle",
-"address": "Downtown Newcastle, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family"
-],
-"url": "https://www.discovermiramichi.com/events/free-community-sleigh-rides",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "17:00",
-"title": "STORMS",
-"venue": "Aréna Sportplex",
-"address": "22 rue Sportplex, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "18:00",
-"title": "Natoaganeg Festival of Lights",
-"venue": "Natoaganeg Band Hall",
-"address": "Natoaganeg (Eel Ground), Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discovermiramichi.com/events/natoaganeg-festival-of-lights",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "18:00",
-"title": "Norm & Jean Marc live at Riverside Pub",
-"venue": "Riverside Pub",
-"address": "Douglastown, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "18:30",
-"title": "Public Swim",
-"venue": "Golden Hawk Pool",
-"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Golden Hawk Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "19:00",
-"title": "Miramichi Timberwolves Junior B Hockey",
-"venue": "Miramichi Civic Centre",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "21:00",
-"title": "Swift Kick: Taylor Swift Tribute (19+)",
-"venue": "The Kinsmen Club of Miramichi",
-"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://allevents.in/miramichi/swift-kick-a-taylor-swift-tribute-night-show-19/100001999228252521",
-"source": "Discover Miramichi + AllEvents (New Maritime Beer Co.)",
-"multi": false
-},
-{
 "date": "2026-12-13",
 "time": "12:00",
 "title": "Greater Miramichi Christmas Markets",
@@ -430,6 +199,20 @@
 ],
 "url": "https://www.facebook.com/events/1028869276208076/",
 "source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook) + Discover Miramichi + AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-15",
+"time": "",
+"title": "55th Annual Miramichi Christmas Bird Count",
+"venue": "Miramichi",
+"address": "1797 Route King George, Miramichi, NB E1V 5L8, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"holiday"
+],
+"url": "https://allevents.in/miramichi/55th-annual-miramichi-christmas-bird-count/200031115464738",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1310,7 +1093,7 @@
 "family"
 ],
 "url": "https://www.eventbrite.com/e/laugh-your-family-away-at-apero-lounge-tickets-2005518725495",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -1932,6 +1715,20 @@
 },
 {
 "date": "2027-01-17",
+"time": "15:00",
+"title": "Lavender & Linen : Creative Spa Experience at Rejuv Nordic Spa",
+"venue": "Rejuv Nordic Spa",
+"address": "179 Kenna Road, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/lavender-and-linen-creative-spa-experience-at-rejuv-nordic-spa/200031268420600",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-17",
 "time": "19:00",
 "title": "St. Raphael's Parish Community Card Party",
 "venue": "Father AA McKinnon Memorial Hall",
@@ -2207,7 +2004,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/ben-caplan-live-at-new-maritime-tickets-2003912409962",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -2416,8 +2213,8 @@
 "types": [
 "music"
 ],
-"url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
-"source": "Eventbrite + New Maritime Beer Co. (Facebook)",
+"url": "https://allevents.in/miramichi/guns-n-roses-tribute-nice-boys/100002005980774496",
+"source": "AllEvents + New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {
@@ -3321,13 +3118,13 @@
 "time": "19:30",
 "title": "Le Pays de la Sagouine : Les Forlaqueries... 30 ans!",
 "venue": "Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V, Miramichi, NB",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/4291711411043378/",
-"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
+"url": "https://allevents.in/miramichi/le-pays-de-la-sagouine-les-forlaqueries-30-ans/200030455815734",
+"source": "AllEvents + Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
 "multi": false
 },
 {

@@ -1,812 +1,5 @@
 [
 {
-"date": "2026-12-12",
-"time": "09:00",
-"title": "An Introduction to Winter Birding and the Christmas Bird Count with Hank Scarth",
-"venue": "Rockwood Park Interpretation Centre",
-"address": "10 Fisher Lakes Dr, Saint John, NB E2K 5S6",
-"town": "Saint John",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://saintjohnnaturalistsclub.org/event/winter-birding-workshop/",
-"source": "Saint John Naturalists Club",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "09:00",
-"title": "Craft & Bake Sale",
-"venue": "Stella Maris Church",
-"address": "201 Bayside Drive, Saint John, NB",
-"town": "Saint John",
-"types": [
-"markets"
-],
-"url": "https://yoursaintjohn.ca/events/craft-bake-sale/",
-"source": "Your Saint John calendar (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "09:00",
-"title": "Holiday Market (Hampton United Church)",
-"venue": "Hampton United Church",
-"address": "24 Robb Court, Hampton, NB",
-"town": "Hampton",
-"types": [
-"markets",
-"community",
-"holiday"
-],
-"url": "https://allevents.in/hampton/holiday-market/200031077256025",
-"source": "AllEvents + Your Saint John calendar (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "09:00",
-"title": "Last Minute Holiday Bazaar (with basketball invitational)",
-"venue": "Saint John High School",
-"address": "200 Prince William Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"markets",
-"sports",
-"holiday"
-],
-"url": "https://www.facebook.com/events/2186413695602343/",
-"source": "SJHS Holiday Bazaar (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"community",
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-12",
-"time": "10:00",
-"title": "Christmas Watercolor Card Workshop at St. Paul's (sold out)",
-"venue": "4 Church Ave",
-"address": "4 Church Avenue, Rothesay, NB",
-"town": "Rothesay",
-"types": [
-"community",
-"arts",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/christmas-watercolor-card-workshop-at-st-pauls-tickets-2004832477910",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "10:00",
-"title": "Dungeons and Dragons (Adventures League)",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://heroesbeacon.com/calendar/",
-"source": "Heroes' Beacon (own page) (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "10:00",
-"title": "Fort La Tour Parkrun Post-Run Meet-Up",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"sports",
-"community"
-],
-"url": "https://www.discoversaintjohn.com/event/fort-la-tour-parkrun-post-run-meet",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "10:00",
-"title": "Lovely Little Holiday Market",
-"venue": "Bill McGuire Centre",
-"address": "95 James Renforth Drive, Rothesay, NB",
-"town": "Rothesay",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/lovely-little-holiday-market-1",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "10:00",
-"title": "The Saturday Bakery",
-"venue": "East Coast Bistro",
-"address": "60 Prince William Street, Saint John, NB E2L 2B1",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/the-saturday-bakery/2026-12-12/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"title": "Acadian Sturgeon & Caviar Tasting Experience Master Class",
-"venue": "Acadian Sturgeon & Caviar",
-"address": "30 Carters Wharf Rd, Carters Point, NB E5S 1S5",
-"town": "",
-"types": [
-"food",
-"community"
-],
-"url": "https://www.discoversaintjohn.com/event/acadian-sturgeon-caviar-tasting-experience-master-class",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"title": "Believe in Wishes Train Ride",
-"venue": "TD Station",
-"address": "99 Station Street, Saint John, NB E2L 4X4",
-"town": "Saint John",
-"types": [
-"sports"
-],
-"url": "https://www.universe.com/events/believe-in-wishes-train-ride-tickets-QZ936K",
-"source": "Ticketmaster",
-"multi": true
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"title": "Believe in Wishes Train Ride (sold out)",
-"venue": "TD Station",
-"address": "99 Station Street, Saint John, NB E2L 4X4",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://www.universe.com/events/believe-in-wishes-train-ride-tickets-QZ936K",
-"source": "Ticketmaster",
-"multi": true
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"title": "FREE Santa Photos This Holiday Season at Market Square!",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"markets",
-"family",
-"holiday"
-],
-"url": "https://marketsquaresj.com/event/free-santa-photos-this-holiday-season-at-market-square/2026-12-12/",
-"source": "Market Square",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "11:00",
-"title": "Get Crafty (kids drop-in craft)",
-"venue": "Saint John Free Public Library (Market Square)",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
-"source": "Saint John Free Public Library (Market Square) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "12:00",
-"title": "5th Annual Outdoor European Christmas Market",
-"venue": "Belding Hill Farms",
-"address": "404 Ravine Road, Hampton, NB",
-"town": "Hampton",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/5th-annual-outdoor-european-christmas-market",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-12",
-"time": "12:00",
-"title": "Chess Club (ages 13+)",
-"venue": "Saint John Free Public Library (Market Square)",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_ENGLISH.png",
-"source": "Saint John Free Public Library (Market Square) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "12:00",
-"title": "Exploring the Shaman's Path (workshop)",
-"venue": "The Crone on the Crescent",
-"address": "30 O'Brien St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community",
-"arts"
-],
-"url": "https://www.facebook.com/events/1072910421947251/",
-"source": "The Crone on the Crescent (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "12:00",
-"title": "Indigenous Christmas Market",
-"venue": "Market Square Atrium",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgqZQGNmf8Q",
-"source": "marketsquaresj (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "12:00",
-"title": "Menahqesk Indigenous Christmas Market",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://marketsquaresj.com/event/menahqesk-indigenous-christmas-market/",
-"source": "Market Square",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "13:00",
-"title": "Holiday Painting Workshop",
-"venue": "PRUDE Inc. office",
-"address": "1 Market Square, Unit W301, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community",
-"arts",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgXfgR0tfpq/",
-"source": "PRUDE Inc. (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "13:00",
-"title": "Musquash MPA 20th Anniversary Celebration",
-"venue": "Lorneville Community Centre",
-"address": "1141 Lorneville Road, Saint John, NB, Canada E2M 7G9",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://allevents.in/saint-john/musquash-mpa-20th-anniversary-celebration/200031150483943",
-"source": "ACAP Saint John (Facebook) + Lorneville Community Centre (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "13:00",
-"title": "Picture with Santa",
-"venue": "Maple Lane Barn",
-"address": "7515 Route 102, Browns Flat, NB",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1681428073611786/",
-"source": "Maple Lane Barn (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "13:00",
-"title": "Winter Reading Session (stories, crafts, photo booth)",
-"venue": "Wee Wild Ones Saint John",
-"address": "621 Fairville Boulevard, Saint John, NB E2M 4X5",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://www.facebook.com/events/1871686553835592/",
-"source": "WWO Saint John (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "13:00",
-"title": "Yule Festivities",
-"venue": "The Forgotten Fern Oddities",
-"address": "96 Princess St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1133755679577779/",
-"source": "Forget Me Not Oddities  (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "13:00",
-"title": "🏁 Tournoi Mario Kart sur grand écran !",
-"venue": "Centre communautaire Samuel-de-Champlain (ARCf)",
-"address": "67 Ragged Point Rd, Saint John, NB E2K 5C3",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://www.facebook.com/events/1513114997548991/",
-"source": "Centre communautaire Samuel-de-Champlain (ARCf) (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "13:30",
-"title": "Forever Highland Christmas Closing",
-"venue": "Meenan's Cove Beach House",
-"address": "199 Model Farm Road, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/forever-highland-christmas-closing-tickets-2004196560865",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"title": "Carols of Hope (Ukrainian carols)",
-"venue": "90 Mount Pleasant Avenue",
-"address": "90 Mount Pleasant Ave, Saint John, NB E2K 3T7",
-"town": "Saint John",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1133027366186381/",
-"source": "Living Stones Church (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"title": "CATAPULT Arts Accelerator Launch Day!",
-"venue": "Saint John Arts Centre",
-"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
-"town": "Saint John",
-"types": [
-"arts",
-"community"
-],
-"url": "https://uptownsj.com/event/catapult-arts-accelerator-launch-day/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"title": "Holiday Party and Red Gobbo Gift Exchange (Warhammer Saint John)",
-"venue": "20 Plaza Avenue, Unit 11",
-"address": "20 Plaza Ave, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1447303454279653/",
-"source": "Warhammer Saint John (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"title": "The Nutcracker",
-"venue": "Imperial Theatre",
-"address": "12 King Square South, Saint John, NB E2L 5B8",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.discoversaintjohn.com/event/nutcracker",
-"source": "Discover Saint John + Imperial Theatre + Your Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "14:00",
-"title": "Uptown Sparkles at Stone Church (hot chocolate, cookie decorating, carol sing, mini craft fair)",
-"venue": "Stone Church",
-"address": "87 Carleton St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community",
-"music",
-"markets"
-],
-"url": "https://saintjohn.ca/en/event-calendar-list",
-"source": "City of Saint John (posted by Stone Church)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "15:00",
-"title": "Christmas Around the World: A CAP Holiday Special",
-"venue": "PRUDE Office",
-"address": "1 Market Square, Unit W301, Saint John",
-"town": "Saint John",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgfRs8whRQs/",
-"source": "@prudeincsj (Instagram, T825 deep read) + Your Saint John",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "16:00",
-"title": "Bark & Brew",
-"venue": "Wasted Day Brewing",
-"address": "36 Water Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/bark-brew/",
-"source": "Uptown Saint John (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "16:00",
-"title": "Gingerbread Trail 2026 in Uptown Saint John",
-"venue": "Uptown Saint John",
-"address": "17 Canterbury St, Saint John, NB E2L 2C3",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1332310249021993/",
-"source": "Uptown Saint John (Facebook)",
-"multi": true
-},
-{
-"date": "2026-12-12",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-12",
-"time": "17:00",
-"title": "Christmas on The Lane",
-"venue": "15 Woodhaven Drive",
-"address": "15 Woodhaven Dr, Kingston, NB",
-"town": "Kingston",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.facebook.com/events/2122631478362219/",
-"source": "Horseshoe Lane (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "17:00",
-"title": "Saturday Early Karaoke",
-"venue": "R-Bar",
-"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/saturday-early-karaoke/2026-12-12/",
-"source": "Uptown Saint John + @vitossjnb (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "17:30",
-"title": "Holiday Hearts Fundraising Gala (2nd Christmas for a Cause)",
-"venue": "2452 Westfield Road",
-"address": "2452 Westfield Road, Saint John, NB E2M 6L1",
-"town": "Saint John",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1157131407249477/",
-"source": "Bobbie Craft (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "18:00",
-"title": "Dillon Ryan at Foghorn Brewing",
-"venue": "Foghorn Brewing Company",
-"address": "47 Clark Rd, Rothesay",
-"town": "Rothesay",
-"types": [
-"music",
-"food"
-],
-"url": "https://www.instagram.com/p/DgpYQaRGbl-/",
-"source": "@drinkfoghorn (Instagram, T825 deep read) + Your Saint John (Big Foggin Tunes 6-8 PM)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "18:00",
-"title": "Winter Celebration Spell Jar Class",
-"venue": "The Forgotten Fern Oddities",
-"address": "96 Princess St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1802797367711975/",
-"source": "Emerald Stag Hand Made Goods (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "18:30",
-"title": "Ship Happens!",
-"venue": "Water Street Dinner Theater",
-"address": "110 Water Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.eventbrite.com/e/ship-happens-tickets-1998601756655",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "19:00",
-"title": "Hilary Ladd at Sussex Ale Works",
-"venue": "Sussex Ale Works",
-"address": "Sussex, NB",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/Dgs-RnYFEo6",
-"source": "Hilary Ladd (thehilary.ladd) (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "19:00",
-"title": "Ringsmas 2026",
-"venue": "RKYC",
-"address": "1042 Millidge Avenue, Saint John, NB",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://allevents.in/saint-john/ringsmas-2026/200030895125700",
-"source": "Punch Lines Comedy Club (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "19:00",
-"title": "Taproom Tunes: Connor Fox",
-"venue": "Hampton Brewing Co.",
-"address": "64 Robertson Road, Hampton, NB E5N 6N8",
-"town": "Hampton",
-"types": [
-"music"
-],
-"url": "https://www.hamptonbrewingco.ca/events",
-"source": "Hampton Brewing Co. (own page)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "19:30",
-"title": "Naughty List Bingo",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://allevents.in/saint-john/naughty-list-bingo/200031237723441",
-"source": "The Write Cup (Instagram) + The Write Cup Bookstore Cafe (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "20:00",
-"title": "Live music: Absolute Losers + Nate and the Busy Boys (Another Bloody Tour)",
-"venue": "Wasted Day Brewing",
-"address": "36 Water St, Saint John, NB E2L 2A5",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DgN30JaTPKi/",
-"source": "Absolute Losers + Wasted Day (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "20:15",
-"title": "Saint John Flames Vs Fredricton Express",
-"venue": "Lord Beaverbrook Rink",
-"address": "536 Main Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"sports"
-],
-"url": "https://www.eventbrite.ca/e/saint-john-flames-vs-fredricton-express-tickets-1997567763955",
-"source": "Eventbrite + Discover Saint John + BSHL schedule (league; Your Saint John says 7 PM)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "20:30",
-"title": "Karaoke at Vito's KV",
-"venue": "Vito's KV",
-"address": "111 Hampton Road, Rothesay",
-"town": "Rothesay",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/Dgk-9PWDb2R/",
-"source": "@vitossjnb (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "22:00",
-"title": "SLEIGHING FOR A GOOD CAUSE",
-"venue": "Callie's Pub",
-"address": "2 Princess Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://allevents.in/saint-john/sleighing-for-a-good-cause/200031134673013",
-"source": "Callie's Pub (Facebook, via AllEvents)",
-"multi": true
-},
-{
-"date": "2026-12-12",
-"time": "",
-"title": "Cake Ornament Workshop with Artisserie (ages 8+, free, register)",
-"venue": "Saint John Free Public Library, Main Branch",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community",
-"arts",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgVKgngoWkt/",
-"source": "Saint John Free Public Library (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "",
-"title": "Dillon Ryan at Saint John City Market",
-"venue": "Saint John City Market",
-"address": "47 Charlotte St, Saint John",
-"town": "Saint John",
-"types": [
-"music",
-"markets"
-],
-"url": "https://www.instagram.com/p/DgGmvwjR660/",
-"source": "@dillonryanmusic (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-12",
-"time": "",
-"title": "Mike Redblue at Five & Dime",
-"venue": "Five & Dime",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/DgtUZWsFIme",
-"source": "fiveanddimesj (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-12",
-"time": "",
-"title": "Naughty List Bingo",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/DgP1nd-RzyF/",
-"source": "The Write Cup (Instagram)",
-"multi": false
-},
-{
 "date": "2026-12-13",
 "time": "09:00",
 "title": "Believe in Wishes Train Ride (sold out)",
@@ -908,6 +101,22 @@
 ],
 "url": "https://www.instagram.com/p/DgaQokqxmwi/",
 "source": "@drifterbrewco (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-13",
+"time": "11:00",
+"title": "FREE Santa Photos at Market Square!",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family",
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/events/954656390854080/",
+"source": "Market Square (Facebook)",
 "multi": false
 },
 {
@@ -1124,6 +333,21 @@
 "url": "https://www.eventbrite.com/e/alison-dawn-voice-music-junior-intermediate-recital-4pm-tickets-2005914114113",
 "source": "Eventbrite",
 "multi": false
+},
+{
+"date": "2026-12-13",
+"time": "16:00",
+"title": "Gingerbread Trail 2026 in Uptown Saint John",
+"venue": "Uptown Saint John",
+"address": "17 Canterbury St, Saint John, NB E2L 2C3",
+"town": "Saint John",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1332310249021993/",
+"source": "Uptown Saint John (Facebook)",
+"multi": true
 },
 {
 "date": "2026-12-13",
@@ -2609,6 +1833,20 @@
 {
 "date": "2026-12-17",
 "time": "19:30",
+"title": "The Elm City String Quartet Plays Holiday Classics",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/the-elm-city-string-quartet-plays-holiday-classics/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "19:30",
 "title": "TIFF Third Thursday - The Baltimorons",
 "venue": "Town of Hampton",
 "address": "657 Main St, Hampton, NB E5N",
@@ -2618,6 +1856,20 @@
 ],
 "url": "https://www.facebook.com/events/1124173823791010/",
 "source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "20:00",
+"title": "Chase the Ace",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/chase-the-ace/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -3514,6 +2766,22 @@
 ],
 "url": "https://www.hamptonbrewingco.ca/events",
 "source": "Hampton Brewing Co. (own page)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
+"title": "The Cool Chicks and the Ugly Doclings Christmas Concert at Westfield United Church",
+"venue": "Westfield United Church",
+"address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
+"town": "Grand Bay-Westfield",
+"types": [
+"music",
+"community",
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/the-cool-chicks-and-the-ugly-doclings-christmas-concert-at-westfield-united-church/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -4652,7 +3920,7 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/acadian-sturgeon-caviar-tasting-experience-master-class",
 "source": "Discover Saint John",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-26",
