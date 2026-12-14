@@ -1887,6 +1887,22 @@
 {
 "date": "2026-12-19",
 "time": "19:00",
+"title": "Broadway & Movie Musicals Trivia",
+"venue": "Sour Grape",
+"address": "281 Restigouche Road, Oromocto, NB",
+"town": "Oromocto",
+"types": [
+"nightlife",
+"music",
+"theatre"
+],
+"url": "https://www.facebook.com/events/1450570137059488/",
+"source": "Sour Grape (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
 "title": "Christmas Cantata and Carols of the Season (Fredericton Choral Society)",
 "venue": "Christ Church Parish Church",
 "address": "245 Westmorland St, Fredericton, NB",

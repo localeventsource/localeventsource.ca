@@ -2249,7 +2249,7 @@
 "sports"
 ],
 "url": "https://www.facebook.com/events/1651513565900378/",
-"source": "Saint John Sea Dogs (Facebook) + Discover Saint John + Saint John Sea Dogs (own page, home game) + Your Saint John community calendar (Country 94 / K100)",
+"source": "Saint John Sea Dogs (Facebook) + Discover Saint John + Saint John Sea Dogs (own page, home game) + Your Saint John community calendar (Country 94 / K100) + Saint John Sea Dogs newsletter",
 "multi": false
 },
 {
@@ -2461,6 +2461,20 @@
 {
 "date": "2026-12-19",
 "time": "10:00",
+"title": "Dungeons and Dragons",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/groups/725739594128413",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "10:00",
 "title": "Fort La Tour Parkrun Post-Run Meet-Up",
 "venue": "The Write Cup Bookstore Cafe",
 "address": "1 Market Square, Saint John, NB",
@@ -2559,6 +2573,20 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
 "source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "12:00",
+"title": "Bingo on the Boardwalk",
+"venue": "Grannan's Seafood & Grill",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/1175765584792942/",
+"source": "Grannan's Seafood & Grill (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -2771,22 +2799,6 @@
 {
 "date": "2026-12-19",
 "time": "19:00",
-"title": "The Cool Chicks and the Ugly Doclings Christmas Concert at Westfield United Church",
-"venue": "Westfield United Church",
-"address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
-"town": "Grand Bay-Westfield",
-"types": [
-"music",
-"community",
-"holiday"
-],
-"url": "https://yoursaintjohn.ca/events/the-cool-chicks-and-the-ugly-doclings-christmas-concert-at-westfield-united-church/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "19:00",
 "title": "Westfield United Church presents Cool Chicks & Ugly Doclings Christmas Concert 2026",
 "venue": "Westfield United Church",
 "address": "133 Nerepis Road, Grand Bay-Westfield, NB E5K 2Z3",
@@ -2797,7 +2809,7 @@
 "holiday"
 ],
 "url": "https://grandbaywestfield.ca/eventscalendar/westfield-united-church-presents-cool-chicks-ugly-doclings-christmas-concert-2026/",
-"source": "Town of Grand Bay-Westfield (own page checked)",
+"source": "Town of Grand Bay-Westfield (own page checked) + Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -2988,7 +3000,7 @@
 "music"
 ],
 "url": "https://allevents.in/saint-john/tidings-of-joy/200031176759728",
-"source": "AllEvents",
+"source": "AllEvents + Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {

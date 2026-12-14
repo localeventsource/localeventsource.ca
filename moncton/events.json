@@ -2389,6 +2389,20 @@
 {
 "date": "2026-12-18",
 "time": "19:00",
+"title": "Friday Nights with Amine Saasaai",
+"venue": "LoLi Café & Lounge",
+"address": "6 Gordon Street, Moncton, NB E1C 1L7",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://allevents.in/moncton/friday-nights-with-amine-saasaai/200031048089901",
+"source": "LoLi Café & Lounge (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
 "title": "Moncton Wildcats vs. Charlottetown Islanders",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -3068,23 +3082,7 @@
 "holiday"
 ],
 "url": "https://www.townofriverview.ca/events",
-"source": "Town of Riverview (own page)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "18:00",
-"title": "R in R: Holiday Music Walk",
-"venue": "Riverview Riverfront Trail",
-"address": "350 Coverdale Rd, Riverview, NB E1B 3J4",
-"town": "Riverview",
-"types": [
-"community",
-"music",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1824942072049366/",
-"source": "Town of Riverview (Facebook)",
+"source": "Town of Riverview (own page) + Town of Riverview (Facebook)",
 "multi": false
 },
 {
