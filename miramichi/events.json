@@ -1,123 +1,5 @@
 [
 {
-"date": "2026-12-13",
-"time": "12:00",
-"title": "Greater Miramichi Christmas Markets",
-"venue": "Miramichi Valley High School",
-"address": "345 McKenna Avenue, Miramichi, NB E1V 3S9",
-"town": "Miramichi",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-market/200031243977313",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "STORMS",
-"venue": "Aréna Sportplex",
-"address": "22 rue Sportplex, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "THE GREAT CHRISTMAS COOKIE CRAWL 🍪",
-"venue": "Miramichi, New Brunswick",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"food",
-"holiday"
-],
-"url": "https://www.facebook.com/events/4625523204359178/",
-"source": "The Great Christmas Cookie Crawl (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:30",
-"title": "Holiday Skating Party (free public skate; food bank donations welcome)",
-"venue": "Miramichi Civic Centre",
-"address": "487 King George Hwy, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family",
-"sports",
-"food"
-],
-"url": "https://www.miramichi.org/public-skating-schedule",
-"source": "Miramichi Civic Centre (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "14:00",
-"title": "Public Swim",
-"venue": "Miramichi Valley High School (MVHS) Pool",
-"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "19:00",
-"title": "Knights of Columbus (Nelson) Auction 45's card game",
-"venue": "Friendly Neighbour Senior Citizens Hall",
-"address": "26 Sutton Road, Miramichi (Nelson), NB",
-"town": "Miramichi",
-"types": [
-"community",
-"sports"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/event.aspx?i=19367",
-"source": "Friendly Neighbour Senior Citizens Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "19:00",
-"title": "St. Raphael's Parish Community Card Party",
-"venue": "Father AA McKinnon Memorial Hall",
-"address": "105 Main Street, Blackville, NB",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/community-card-party/",
-"source": "Father AA McKinnon Memorial Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Greater Miramichi Community Market CHRISTMAS MARKETS",
-"venue": "345 McKenna Ave., Miramichi, NB, Canada",
-"address": "345 McKenna Ave, Miramichi, NB E1V 3S9, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/greater-miramichi-community-market-christmas-markets/200031035451811",
-"source": "AllEvents",
-"multi": false
-},
-{
 "date": "2026-12-14",
 "time": "19:00",
 "title": "North & South Esk Lions Club Bingo",
@@ -2424,7 +2306,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/ashwyn-singh-in-miramichi-the-imperfect-ally-tour-tickets-2004408365378",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -2984,7 +2866,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/wed-east-2027-wedding-event-discovery-miramichi-wedding-show-tickets-2003552594745",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {

@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-13",
+"date": "2026-12-14",
 "time": "07:00",
 "title": "Salisbury Lions Club Pancake and Sausage Breakfast",
 "venue": "Salisbury Lions Club 63 Peter Street Salisbury New Brunswick",
@@ -12,705 +12,6 @@
 "url": "https://k945.ca/event/salisbury-lions-club-pancake-and-sausage-breakfast/",
 "source": "K94.5 community calendar",
 "multi": true
-},
-{
-"date": "2026-12-13",
-"time": "09:00",
-"title": "Matinée des flocons / Morning with the Elves",
-"venue": "Shediac Multipurpose Centre",
-"address": "Shediac Multipurpose Centre, 58 Festival St",
-"town": "Shediac",
-"types": [
-"family"
-],
-"url": "https://shediac.ca/fr/vie-communautaire/calendrier-des-activites-2/calendrier-des-activites",
-"source": "Town of Shediac (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "09:00",
-"title": "The Wandering Page Bookshop pop-up at Loli Café & Lounge",
-"venue": "Loli Café & Lounge",
-"address": "Downtown Moncton",
-"town": "Moncton",
-"types": [
-"markets",
-"nightlife",
-"arts"
-],
-"url": "https://www.facebook.com/events/1669713901307718/",
-"source": "The Wandering Page Bookshop (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "10:00",
-"title": "Marché traditionnel des fêtes / Traditional Holiday Market",
-"venue": "City of Dieppe",
-"address": "1150 Rue Amirault, Dieppe, NB E1A 1E2",
-"town": "Dieppe",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.facebook.com/events/29177343098594768/",
-"source": "City of Dieppe (own Facebook event)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "10:00",
-"title": "Riverview Lions Club Monthly Community Market",
-"venue": "Riverview Lions Centre",
-"address": "Riverview Lions Centre, 701 Coverdale Rd",
-"town": "Riverview",
-"types": [
-"markets"
-],
-"url": "https://www.facebook.com/events/1852204435970214/",
-"source": "Riverview Lions Club (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "10:30",
-"title": "Uncertain Poor Shepherds - Christmas musical by children & youth",
-"venue": "Highfield Baptist Church",
-"address": "Highfield Baptist Church, 290 St George St",
-"town": "",
-"types": [
-"music",
-"theatre",
-"family"
-],
-"url": "https://www.facebook.com/events/2938190699878418/",
-"source": "Highfield Baptist Church (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "11:00",
-"title": "FREE Family Christmas Concert",
-"venue": "Grace Point Church",
-"address": "Grace Point Church, 2018 Route 134",
-"town": "",
-"types": [
-"music",
-"family",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1466230511657019/",
-"source": "Grace Point Church NB (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "11:00",
-"title": "Holy SUNDAY Mass at Our Lady of Mercy Catholic Church",
-"venue": "olol.liturgy",
-"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1717196172689178/",
-"source": "olol.liturgy (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "11:45",
-"title": "Public Skating - Greenfoot Energy 4-Plex",
-"venue": "Greenfoot Energy 4-Plex",
-"address": "55 Russ Howard Dr, Moncton, NB E1C 0L7",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.moncton.ca/en/publicskating",
-"source": "Greenfoot Energy 4-Plex (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "Book Club: Sci-Fi & Fantasy (EN)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community",
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "Mug Swap (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "NOËL REVERIE (lunch + supper seatings)",
-"venue": "Brix Experience Moncton",
-"address": "Brix Experience Moncton, Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.ca/e/noel-reverie-tickets-2004849873942",
-"source": "Eventbrite (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:00",
-"title": "Watercolor Holiday Cards Workshop",
-"venue": "525 Main St",
-"address": "525 Main St",
-"town": "",
-"types": [
-"community",
-"arts",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1118216074546315/",
-"source": "Art Time Moncton (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "12:30",
-"title": "Conférence - Jour du souvenir acadien",
-"venue": "CCNB Campus de Dieppe",
-"address": "CCNB Campus de Dieppe, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/29410597615260724/",
-"source": "Société historique acadienne (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "13:00",
-"title": "Christmas Open House (food bank donation entry)",
-"venue": "Time & Place event space",
-"address": "Time & Place event space, 1174 Coverdale Rd",
-"town": "",
-"types": [
-"community",
-"food",
-"holiday"
-],
-"url": "https://www.facebook.com/events/2200859630468329/",
-"source": "Time & Place - A Riverview Event Space (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "13:00",
-"title": "Drop-in Drawing Session",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://www.moncton.ca/sites/default/files/document/decembre-2026-calendrier-d-activites-pour-les-aines-2.pdf",
-"source": "City of Moncton (Seniors in the City calendar)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "13:00",
-"title": "Les chantiers de création (47th edition, new dance works)",
-"venue": "Théâtre l'Escaouette",
-"address": "Théâtre l'Escaouette, 170 rue Botsford",
-"town": "",
-"types": [
-"theatre",
-"arts"
-],
-"url": "https://escaouette.com/les-chantiers-de-creation-3/",
-"source": "Théâtre l'Escaouette (own page) (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "13:00",
-"title": "Senior Social (live music, dancing, light lunch) - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music",
-"arts",
-"holiday"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "13:15",
-"title": "Family Skating - Arthur-J.-LeBlanc Centre",
-"venue": "Arthur-J.-LeBlanc Centre (Olympic surface)",
-"address": "432 Melanson Rd, Dieppe, NB E1A 1A6",
-"town": "Dieppe",
-"types": [
-"sports",
-"family"
-],
-"url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
-"source": "Arthur-J.-LeBlanc Centre (Olympic surface) (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "14:00",
-"title": "Noël par chez nous (Mainlanders et Réveil)",
-"venue": "Monument-Lefebvre National Historic Site",
-"address": "480 Central Street, Memramcook, NB",
-"town": "Memramcook",
-"types": [
-"music"
-],
-"url": "https://monumentlefebvre.ca/fr/theatre/billets-et-evenements",
-"source": "Monument-Lefebvre (own page)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "14:00",
-"title": "Nutcracker",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.capitol.nb.ca/en/tickets-events/nutcracker-2026",
-"source": "Capitol Theatre",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "14:30",
-"title": "Public Swim ($3) - Greater Moncton YMCA",
-"venue": "Greater Moncton YMCA",
-"address": "30 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Greater Moncton YMCA (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "14:30",
-"title": "Scholastic Chess Club (EN/FR)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "15:00",
-"title": "Dance Envy Presents: The Grinch",
-"venue": "Riverview Arts Centre",
-"address": "400 Whitepine Road, Riverview, NB",
-"town": "Riverview",
-"types": [
-"theatre",
-"arts"
-],
-"url": "https://riverviewartscentre.ca/upcoming-events/",
-"source": "Riverview Arts Centre (own page)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "15:00",
-"title": "English Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "15:00",
-"title": "French Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "15:00",
-"title": "The Joy Story Presentation",
-"venue": "Hillsborough Baptist Church",
-"address": "Hillsborough, NB",
-"town": "Hillsborough",
-"types": [
-"community"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3122/1797188400000",
-"source": "Connecting Albert County",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "15:00",
-"title": "Voice + Song Circle",
-"venue": "Hope-Wellness Eco-Resort",
-"address": "3544 Route 114, Hillsborough, NB",
-"town": "Hillsborough",
-"types": [
-"music"
-],
-"url": "https://allevents.in/memramcook/voice-song-circle/200031163018825",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "15:15",
-"title": "Public Swim - Dieppe Aquatic Centre",
-"venue": "Dieppe Aquatic and Sports Centre",
-"address": "111 Aquatique St, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://media-003-ca.cdn.govstack.com/dieppe-ca/media/su2hn0kv/20260824-co-regular-schedule-casd_automne-2026.pdf",
-"source": "Dieppe Aquatic and Sports Centre (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "16:00",
-"title": "Les chantiers de création (47th edition, new dance works)",
-"venue": "Théâtre l'Escaouette",
-"address": "Théâtre l'Escaouette, 170 rue Botsford",
-"town": "",
-"types": [
-"theatre",
-"arts"
-],
-"url": "https://escaouette.com/les-chantiers-de-creation-3/",
-"source": "Théâtre l'Escaouette (own page)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "16:30",
-"title": "Sunday Seisiun (Acadian & Irish trad session) - Gallagher's",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.gallaghersirishpub.ca/live-music-events",
-"source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://tourism.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-13",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "17:30",
-"title": "Patinage familial avec le Père Noël / Family Skating with Santa",
-"venue": "Festival Arena",
-"address": "Festival Arena, 84 Festival St",
-"town": "",
-"types": [
-"family",
-"sports",
-"holiday"
-],
-"url": "https://shediac.ca/fr/vie-communautaire/calendrier-des-activites-2/calendrier-des-activites",
-"source": "Town of Shediac (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "18:00",
-"title": "Murder Mystery Game & Dinner Package",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB E4P 2A8",
-"town": "Shediac",
-"types": [
-"food",
-"sports"
-],
-"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492617949",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "18:30",
-"title": "NOËL REVERIE (lunch + supper seatings)",
-"venue": "Brix Experience Moncton",
-"address": "Brix Experience Moncton, Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.ca/e/noel-reverie-tickets-2004849877954",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "18:30",
-"title": "Sunday Evening Social Dance with DJ Ron Gallant",
-"venue": "5 Keillor Street",
-"address": "5 Keillor St, Moncton, NB E1C 9N6",
-"town": "Moncton",
-"types": [
-"music",
-"nightlife",
-"arts"
-],
-"url": "https://www.facebook.com/events/1131290976371923/",
-"source": "Gallant's Mobile Music (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "19:00",
-"title": "Noël Jazz (Nancy Breau & Philippe Desjardins)",
-"venue": "Bistro L'Angélique",
-"address": "Bistro L'Angélique, 314 rue Principale",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/1155258807224763/",
-"source": "Bistro l'Angélique  (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "19:00",
-"title": "Nutcracker",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.capitol.nb.ca/en/tickets-events/nutcracker-2026",
-"source": "Capitol Theatre",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "19:00",
-"title": "Pixel.wav II: Chronos Stasis Aeon",
-"venue": "Aberdeen Cultural Centre",
-"address": "140 Botsford Street, Moncton, NB E1C 4X5",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/1640573984376341/",
-"source": "Pixel.wav (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "19:00",
-"title": "Sound Meditation",
-"venue": "368 rue Damien",
-"address": "368 rue Damien",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1125933870443788/",
-"source": "Embody Therapy (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "20:00",
-"title": "Chris Colepaugh Live",
-"venue": "St. James Gate",
-"address": "St. James Gate, 14 Church St",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://monctonlivemusic.ca/event/chris-colepaugh-live-st-james-gate-downtown-115/",
-"source": "Moncton Live Music (listing) (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "21:00",
-"title": "Tim's Open Jam",
-"venue": "Moncton Dart Club",
-"address": "28 Eaton Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://monctonlivemusic.ca/post-an-event/",
-"source": "Moncton Live Music (listing) + AllEvents (T825 miss check)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "21:00",
-"title": "Tim's Open Jam - Moncton Dart Club",
-"venue": "Moncton Dart Club",
-"address": "28 Eaton St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://monctonlivemusic.ca/event/tims-jam-moncton-dart-club-155/",
-"source": "Moncton Dart Club (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Christmas Carol Sing",
-"venue": "TJC (The Journey Church)",
-"address": "Riverview",
-"town": "Riverview",
-"types": [
-"community",
-"music",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgbHA-LAWQC/",
-"source": "@tjcmoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-13",
-"time": "",
-"title": "St. James' Gate 23rd Annual Turkey Dinner",
-"venue": "St. James Gate",
-"address": "14 Church St, Moncton",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DgIAx3LF1iE/",
-"source": "@sjgmoncton (Instagram, T825 deep read)",
-"multi": false
 },
 {
 "date": "2026-12-14",
@@ -801,6 +102,20 @@
 {
 "date": "2026-12-14",
 "time": "17:00",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://tourism.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-14",
+"time": "17:00",
 "title": "Wild Lights at Magnetic Hill Zoo",
 "venue": "Magnetic Hill Zoo",
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
@@ -824,6 +139,21 @@
 ],
 "url": "https://www.facebook.com/events/894483360027084/",
 "source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-14",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-2001005953673",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -881,6 +211,20 @@
 "url": "https://lutzmtnheritage.ca/events/card-club-2/",
 "source": "Lutz Mountain Heritage Museum",
 "multi": false
+},
+{
+"date": "2026-12-14",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-14",
@@ -5645,6 +4989,21 @@
 {
 "date": "2026-12-31",
 "time": "22:00",
+"title": "NYE - DANCE PARTY WITH DJ LU",
+"venue": "Soeur Claudette Cocktails Inc.",
+"address": "149 John St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife",
+"arts"
+],
+"url": "https://www.eventbrite.com/e/nye-dance-party-with-dj-lu-tickets-2006471320733",
+"source": "Eventbrite",
+"multi": true
+},
+{
+"date": "2026-12-31",
+"time": "22:00",
 "title": "NYE at the Igloo!",
 "venue": "Igloo Beverage Room",
 "address": "300 Elmwood Drive, Moncton, NB",
@@ -8195,6 +7554,20 @@
 },
 {
 "date": "2027-01-17",
+"time": "14:30",
+"title": "Mini Book Charms (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-17",
 "time": "15:00",
 "title": "English Conversation Circle",
 "venue": "Moncton Public Library",
@@ -8602,7 +7975,7 @@
 {
 "date": "2027-01-20",
 "time": "17:30",
-"title": "Wills, Powers of Attorney, and Estate Planning (EN)",
+"title": "Wills, Power of Attorney, and Estate Planning (EN)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
@@ -9475,6 +8848,20 @@
 {
 "date": "2027-01-24",
 "time": "14:30",
+"title": "DIY Glass Magnets (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "14:30",
 "title": "Scholastic Chess Club (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
 "address": "644 Main Street, Moncton, NB",
@@ -10007,7 +9394,7 @@
 {
 "date": "2027-01-27",
 "time": "17:30",
-"title": "Wills, Powers of Attorney, and Estate Planning (FR)",
+"title": "Wills, Power of Attorney, and Estate Planning (FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
