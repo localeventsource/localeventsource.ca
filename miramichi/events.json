@@ -1,33 +1,5 @@
 [
 {
-"date": "2026-12-14",
-"time": "19:00",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-14",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-14",
-"time": "19:00",
-"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
-"venue": "White Rapids CWL Hall",
-"address": "1481 Route 118, White Rapids, NB",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
-"source": "White Rapids CWL Hall (weekly)",
-"multi": false
-},
-{
 "date": "2026-12-15",
 "time": "13:00",
 "title": "Chasse à l'As de pique",
@@ -462,6 +434,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2026-12-18",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:30",
+"title": "Female Hockey Night In Miramichi 🏒",
+"venue": "Miramichi Civic Centre",
+"address": "487 King George Hwy, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://allevents.in/miramichi/female-hockey-night-in-miramichi/200031295332123",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1261,6 +1247,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "22:00",
+"title": "Crossover - Rock.Pop.Country",
+"venue": "Riverside Pub",
+"address": "2546 King George Highway, Miramichi, NB E1V 0M6",
+"town": "Miramichi",
+"types": [
+"food"
+],
+"url": "https://www.discovermiramichi.com/events/crossover-rockpopcountry",
+"source": "Discover Miramichi",
+"multi": true
+},
+{
+"date": "2026-12-31",
 "time": "",
 "title": "New Year's Eve at The Classic Bar",
 "venue": "The Classic Bar",
@@ -1383,6 +1383,20 @@
 ],
 "url": "https://miramichinaturalistclub.com/events/",
 "source": "Senior Citizens' Centre (Nelson) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "10:15",
+"title": "Songs & Rhymes for children newborn-16 months",
+"venue": "King Street Elementary School",
+"address": "101 King Street, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://allevents.in/miramichi/songs-and-rhymes-for-children-newborn-16-months/200031291919230",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -2123,8 +2137,8 @@
 "types": [
 "music"
 ],
-"url": "https://allevents.in/miramichi/guns-n-roses-tribute-nice-boys/100002005980774496",
-"source": "AllEvents + New Maritime Beer Co. (Facebook)",
+"url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
+"source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {
@@ -2894,7 +2908,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/wed-east-2027-wedding-event-discovery-miramichi-wedding-show-tickets-2003552594745",
-"source": "Eventbrite + AllEvents",
+"source": "Eventbrite",
 "multi": false
 },
 {
