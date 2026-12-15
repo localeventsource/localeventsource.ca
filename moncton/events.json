@@ -1196,6 +1196,20 @@
 {
 "date": "2026-12-17",
 "time": "18:00",
+"title": "Chris Colepaugh at Holy Whale (Fox n Hound)",
+"venue": "Holy Whale (Fox n Hound)",
+"address": "720 Coverdale Road, Riverview, NB E1B 3L8",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "18:00",
 "title": "Dining in the Dark in Shediac",
 "venue": "Tait House by Bower Boutique Hotels",
 "address": "293 Main Street, Shediac, NB",
@@ -1834,20 +1848,6 @@
 {
 "date": "2026-12-18",
 "time": "20:00",
-"title": "Botfly live @ Xeroz Arcade Bar W/ Lebaron & Give Freely",
-"venue": "Xeroz Arcade/Bar",
-"address": "234 St George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/2367219674026779/",
-"source": "Xeroz Arcade Bar (Facebook) + Xeroz Arcade Bar",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "20:00",
 "title": "Karaoke with Cedric The Entertainer - Flying Boats Brewing",
 "venue": "Flying Boats Brewing",
 "address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
@@ -1889,6 +1889,20 @@
 ],
 "url": "https://www.instagram.com/p/DgakqHgB0JP/",
 "source": "@happycraftbrewing (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "21:00",
+"title": "Botfly live @ Xeroz Arcade Bar W/ Lebaron & Give Freely",
+"venue": "Xeroz Arcade/Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/2367219674026779/",
+"source": "Xeroz Arcade Bar (own page) + Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -3892,6 +3906,20 @@
 },
 {
 "date": "2026-12-24",
+"time": "18:00",
+"title": "Chris Colepaugh at Holy Whale (Fox n Hound)",
+"venue": "Holy Whale (Fox n Hound)",
+"address": "720 Coverdale Road, Riverview, NB E1B 3L8",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
+"multi": false
+},
+{
+"date": "2026-12-24",
 "time": "20:30",
 "title": "Jam with Tim at the Igloo (open jam)",
 "venue": "Igloo Beverage Room",
@@ -3959,6 +3987,20 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2026-12-25-1830-Fun-on-Ice",
 "source": "City of Dieppe",
+"multi": false
+},
+{
+"date": "2026-12-25",
+"time": "19:00",
+"title": "Chris Colepaugh at Pump House Fill Station",
+"venue": "Pump House Fill Station",
+"address": "131 Mill Road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {
@@ -4240,6 +4282,20 @@
 ],
 "url": "https://www.eventbrite.com/e/table-27-moncton-dinner-with-new-friends-tickets-1985666296345",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "20:00",
+"title": "Chris Colepaugh at St. James Gate",
+"venue": "St. James Gate",
+"address": "14 Church Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {
@@ -4815,6 +4871,20 @@
 ],
 "url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-1993752723065",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "18:00",
+"title": "Chris Colepaugh at Holy Whale (Fox n Hound)",
+"venue": "Holy Whale (Fox n Hound)",
+"address": "720 Coverdale Road, Riverview, NB E1B 3L8",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {
@@ -6180,6 +6250,20 @@
 ],
 "url": "https://www.royalcanadianlegionbranch6moncton.com",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "20:00",
+"title": "Matadors de Mathieu-Martin vs Blues d'Oromocto (high school hockey)",
+"venue": "Memramcook",
+"address": "Memramcook, NB",
+"town": "Memramcook",
+"types": [
+"sports"
+],
+"url": "https://memramcook.com/fr/culture-et-loisir/communaute/calendrier-d-evenements",
+"source": "Village of Memramcook calendar",
 "multi": false
 },
 {

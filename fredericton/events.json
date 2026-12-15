@@ -1278,7 +1278,7 @@
 "arts"
 ],
 "url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (weekly)",
+"source": "Beaverbrook Art Gallery (weekly) + Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -1718,6 +1718,20 @@
 {
 "date": "2026-12-20",
 "time": "14:00",
+"title": "Kitchen Party (every other Sunday)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider (own page)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "14:00",
 "title": "Memory Café - Fredericton",
 "venue": "Nashwaaksis United Church",
 "address": "46 Main St, Fredericton, NB E3A 1C1",
@@ -1727,21 +1741,6 @@
 ],
 "url": "https://www.facebook.com/events/1157510006653187/",
 "source": "Alzheimer Society of New Brunswick (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"title": "Open Mic with Derek Gullison (alternate Sundays)",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"community",
-"nightlife"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
 "multi": false
 },
 {
@@ -1771,6 +1770,20 @@
 ],
 "url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-20/",
 "source": "Kings Landing",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "17:00",
+"title": "Beyblade X Weekly Tournament",
+"venue": "Flippins Bar/Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1136771205940070/",
+"source": "Fredericton Beyblade (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1815,20 +1828,6 @@
 ],
 "url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
 "source": "Fredericton Indoor Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "",
-"title": "Beyblade X Weekly Tournaments @ Flippins",
-"venue": "Flippins Bar/Arcade",
-"address": "375 King St, Fredericton, NB, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://allevents.in/fredericton/beyblade-x-weekly-tournaments-flippins/200030991329903",
-"source": "Fredericton Beyblade (Flippins) (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -2858,6 +2857,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "21:00",
+"title": "Y2K: Waves Edition (alcohol-free New Year's Eve dance)",
+"venue": "Waves",
+"address": "924 Prospect Street (back of building), Fredericton, NB E3B 2T8",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.tickettailor.com/events/eventsbywaves",
+"source": "Events by Waves (own Ticket Tailor page)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "",
 "title": "Emo Night with Bucket (final) at Monarch Nightclub",
 "venue": "Monarch Nightclub",
@@ -3209,6 +3222,20 @@
 {
 "date": "2027-01-06",
 "time": "19:00",
+"title": "STU Public Lecture Series: Dr. Dewitt King, Data Centre Geographies",
+"venue": "St. Thomas University",
+"address": "51 Dineen Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.stu.ca/events/",
+"source": "St. Thomas University (own page)",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "19:00",
 "title": "Trivia Night (weekly themes)",
 "venue": "The Cap (Wilser's Room)",
 "address": "362 Queen Street, Fredericton, NB E3B 1B2",
@@ -3457,6 +3484,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "",
+"title": "Tick-Tock! Art Around the Clock",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/programs-and-events/",
+"source": "Beaverbrook Art Gallery (own page)",
 "multi": false
 },
 {
@@ -6474,15 +6515,15 @@
 "date": "2027-02-07",
 "time": "",
 "title": "Theatre New Brunswick Winter Brunch & Silent Auction",
-"venue": "Theatre New Brunswick (venue TBA)",
-"address": "Fredericton, NB",
+"venue": "Delta Hotels Fredericton",
+"address": "225 Woodstock Road, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "theatre",
 "food"
 ],
 "url": "https://www.instagram.com/p/DgQDyE1R3Uz/",
-"source": "@theatrenewbrunswick (Instagram, T825 deep read)",
+"source": "@theatrenewbrunswick (Instagram, T825 deep read) + Theatre New Brunswick newsletter (Dec 14)",
 "multi": false
 },
 {

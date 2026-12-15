@@ -128,15 +128,29 @@
 {
 "date": "2026-12-16",
 "time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
+"title": "Kyle live at Riverside Pub",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
 "types": [
-"music"
+"nightlife"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "18:00",
+"title": "Trivia Night at Boston Pizza",
+"venue": "Boston Pizza Miramichi",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"nightlife"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi calendar",
 "multi": false
 },
 {
@@ -198,15 +212,15 @@
 {
 "date": "2026-12-17",
 "time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
+"title": "Paul Lamb live at Riverside Pub",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
 "types": [
-"music"
+"nightlife"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
 "multi": false
 },
 {
@@ -824,15 +838,15 @@
 {
 "date": "2026-12-23",
 "time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
+"title": "Sonny Newman live at Riverside Pub",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
 "types": [
-"music"
+"nightlife"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
 "multi": false
 },
 {
@@ -952,15 +966,15 @@
 {
 "date": "2026-12-26",
 "time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
+"title": "Cook'n with Ross live at Riverside Pub",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
 "types": [
-"music"
+"nightlife"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
 "multi": false
 },
 {
@@ -1163,15 +1177,15 @@
 {
 "date": "2026-12-31",
 "time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
+"title": "Crossover live at Riverside Pub",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
 "types": [
-"music"
+"nightlife"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
 "multi": false
 },
 {
@@ -1276,15 +1290,15 @@
 {
 "date": "2027-01-02",
 "time": "18:00",
-"title": "Live music at Riverside Pub (performer varies)",
+"title": "Shane Dougthwright live at Riverside Pub",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
 "types": [
-"music"
+"nightlife"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
 "multi": false
 },
 {
@@ -1453,6 +1467,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
 "source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "20:15",
+"title": "Miramichi Northmen vs Saint John (BSHL senior hockey)",
+"venue": "Miramichi Civic Centre",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://beausejourseniorhockeyleague.ca/schedule.php",
+"source": "Beausejour Senior Hockey League schedule",
 "multi": false
 },
 {

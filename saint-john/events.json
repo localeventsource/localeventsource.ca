@@ -3084,6 +3084,20 @@
 },
 {
 "date": "2026-12-24",
+"time": "10:00",
+"title": "Christmas Eve Community Skate (free)",
+"venue": "Stewart Hurley Arena",
+"address": "1500 Hickey Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://saintjohn.ca/en/event-calendar-list",
+"source": "City of Saint John (own page)",
+"multi": false
+},
+{
+"date": "2026-12-24",
 "time": "13:00",
 "title": "Yip Cider Tour",
 "venue": "Yip Cider",
@@ -3350,6 +3364,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/acadian-sturgeon-caviar-tasting-experience-master-class",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "14:00",
+"title": "Boxing Day Community Skate (free)",
+"venue": "Stewart Hurley Arena",
+"address": "1500 Hickey Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/en/event-calendar-list",
+"source": "City of Saint John (own page)",
 "multi": false
 },
 {
@@ -3843,6 +3871,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-31",
+"time": "10:00",
+"title": "New Year's Eve Community Skate (free)",
+"venue": "Stewart Hurley Arena",
+"address": "1500 Hickey Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/en/event-calendar-list",
+"source": "City of Saint John (own page)",
+"multi": false
 },
 {
 "date": "2026-12-31",
