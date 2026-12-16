@@ -1754,12 +1754,27 @@
 {
 "date": "2026-12-19",
 "time": "11:00",
-"title": "FREE Christmas Mini Cake Decorating at Market Square",
+"title": "Christmas Mini Cake Decorating at Market Square",
 "venue": "Market Square",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
 "town": "Saint John",
 "types": [
 "family",
+"markets",
+"holiday"
+],
+"url": "https://marketsquaresj.com/event/christmas-mini-cake-decorating-at-market-square/",
+"source": "Market Square (own page) + Market Square (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "11:00",
+"title": "FREE Christmas Mini Cake Decorating at Market Square",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
 "markets",
 "holiday"
 ],
@@ -1986,6 +2001,20 @@
 ],
 "url": "https://grandbaywestfield.ca/eventscalendar/westfield-united-church-presents-cool-chicks-ugly-doclings-christmas-concert-2026/",
 "source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
+"title": "Danny Hoskin",
+"venue": "Long Bay Brewery",
+"address": "82 Marr Rd, Quispamsis",
+"town": "Quispamsis",
+"types": [
+"music"
+],
+"url": "https://yoursaintjohn.ca/events/danny-hoskin/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {

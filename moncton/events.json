@@ -1620,6 +1620,21 @@
 },
 {
 "date": "2026-12-18",
+"time": "19:00",
+"title": "Sketchy Sweaters & Holiday Cheer",
+"venue": "Laundromat Espresso Bar",
+"address": "382 St. George Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://allevents.in/moncton/sketchy-sweaters-and-holiday-cheer/200031300034629",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "19:30",
 "title": "Codiac Concert Band 2026 Holiday Concert",
 "venue": "Codiac Concert Band",
@@ -2796,6 +2811,20 @@
 ],
 "url": "https://media-003-ca.cdn.govstack.com/dieppe-ca/media/su2hn0kv/20260824-co-regular-schedule-casd_automne-2026.pdf",
 "source": "Dieppe Aquatic and Sports Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "15:30",
+"title": "The Princess Concert",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://downtownmoncton.com/event/the-princess-concert/",
+"source": "Downtown Moncton",
 "multi": false
 },
 {
