@@ -401,6 +401,20 @@
 {
 "date": "2026-12-17",
 "time": "18:00",
+"title": "Newcomer Community Conversation over Coffee (Kennebecasis Valley)",
+"venue": "Tim Hortons",
+"address": "173 Hampton Road, Rothesay",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg7p8SyDbsk/",
+"source": "sjnewcomerscentre (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "18:00",
 "title": "Trench Crusade at Heroes' Beacon",
 "venue": "Heroes' Beacon",
 "address": "25 Charlotte Street, Saint John, NB E2L 2H3",
@@ -737,6 +751,20 @@
 ],
 "url": "https://yoursaintjohn.ca/events/carnegie-colours/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "",
+"title": "Cheers for Charity",
+"venue": "Union House by Trailway",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg8m2o6SKZY/",
+"source": "unionhousebytw (Instagram)",
 "multi": false
 },
 {
@@ -1609,6 +1637,20 @@
 {
 "date": "2026-12-19",
 "time": "19:00",
+"title": "Days Off Skate Video Night at Wasted Day Brewing",
+"venue": "Wasted Day Brewing",
+"address": "36 Water St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dg2goOzhQNa/",
+"source": "daysoff.nb (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:00",
 "title": "Taproom Tunes: Paul Evans",
 "venue": "Hampton Brewing Co.",
 "address": "64 Robertson Road, Hampton, NB E5N 6N8",
@@ -1649,6 +1691,20 @@
 ],
 "url": "https://www.showpass.com/does-she-know-its-christmas-26-12-19-19-5692/",
 "source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "19:30",
+"title": "Hilary Ladd at The Warehouse Lounge",
+"venue": "The Warehouse Lounge",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dg-_15wiI1c/",
+"source": "thehilary.ladd (Instagram)",
 "multi": false
 },
 {
@@ -3885,6 +3941,20 @@
 "multi": false
 },
 {
+"date": "2027-01-04",
+"time": "",
+"title": "Biblio Cup Book Club: Deep Deceit",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "",
+"town": "",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dgv7G4oCKzE/",
+"source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
 "date": "2027-01-05",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -4848,6 +4918,34 @@
 ],
 "url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-15/",
 "source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "20:00",
+"title": "Screaming the Bridge 2: The Encore",
+"venue": "Wasted Day Brewing",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dg8Nmbvjb7t/",
+"source": "wasteddaybrew (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "22:00",
+"title": "Ranger Thin Band at Callie's Pub",
+"venue": "Callie's Pub",
+"address": "",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgvxJFvojbG/",
+"source": "therangerthinband (Instagram)",
 "multi": false
 },
 {
@@ -6503,6 +6601,20 @@
 "multi": false
 },
 {
+"date": "2027-02-05",
+"time": "",
+"title": "We Were Here (Saint John Theatre Company)",
+"venue": "BMO Studio Theatre",
+"address": "",
+"town": "",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/DgvXJcIjmGk/",
+"source": "sjtheatreco (Instagram)",
+"multi": false
+},
+{
 "date": "2027-02-06",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -6598,6 +6710,20 @@
 ],
 "url": "https://uptownsj.com/event/happy-hour-britts/2027-02-06/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "",
+"title": "We Were Here (Saint John Theatre Company)",
+"venue": "BMO Studio Theatre",
+"address": "",
+"town": "",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/DgvXJcIjmGk/",
+"source": "sjtheatreco (Instagram)",
 "multi": false
 },
 {
@@ -9799,6 +9925,21 @@
 "multi": false
 },
 {
+"date": "2027-04-09",
+"time": "",
+"title": "Jane Siberry at BMO Studio Theatre",
+"venue": "BMO Studio Theatre (Saint John Theatre Company)",
+"address": "112 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre",
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg-aG3tCsNU/",
+"source": "sjtheatreco (Instagram)",
+"multi": false
+},
+{
 "date": "2027-04-15",
 "time": "",
 "title": "Harlem Globetrotters: The Rivalry Tour",
@@ -9810,6 +9951,20 @@
 ],
 "url": "https://www.instagram.com/p/DgPoTDpJdkp/",
 "source": "TD Station (Instagram)",
+"multi": false
+},
+{
+"date": "2027-08-21",
+"time": "",
+"title": "Broadway by the Sea",
+"venue": "KIRA Amphitheatre",
+"address": "",
+"town": "",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dg-n0EYNglz/",
+"source": "rogueprods (Instagram)",
 "multi": false
 }
 ]

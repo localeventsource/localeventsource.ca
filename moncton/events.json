@@ -298,6 +298,21 @@
 {
 "date": "2026-12-16",
 "time": "19:00",
+"title": "Brett's Musical Bingo: 2000s & 2010s Edition",
+"venue": "CAVOK Brewing",
+"address": "",
+"town": "",
+"types": [
+"music",
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dg8Y7bcPnmj/",
+"source": "cavokbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "19:00",
 "title": "Cribbage and Euchre - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -321,6 +336,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3113/1797462000000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2026-12-16",
+"time": "19:00",
+"title": "LIO Grande Finale (season 13)",
+"venue": "Centre des arts de Dieppe",
+"address": "",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg2rUwvMRdE/",
+"source": "lio_impro (Instagram)",
 "multi": false
 },
 {
@@ -559,6 +588,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "15:00",
+"title": "Homeless Memorial Gathering",
+"venue": "Victoria Park",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhAxJMLDyCx/",
+"source": "ymcagreatermoncton (Instagram)",
 "multi": false
 },
 {
@@ -2754,6 +2797,20 @@
 },
 {
 "date": "2026-12-20",
+"time": "22:00",
+"title": "Projet X-Mas end-of-session party",
+"venue": "Bar Le Coude (Universite de Moncton)",
+"address": "",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dg8NYtSz_2Q/",
+"source": "aeeicum (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-20",
 "time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
@@ -3178,6 +3235,20 @@
 {
 "date": "2026-12-22",
 "time": "",
+"title": "Elm City String Quartet Holiday Classics at Mt. A Chapel",
+"venue": "Mount Allison University Chapel",
+"address": "",
+"town": "",
+"types": [
+"holiday"
+],
+"url": "https://www.instagram.com/p/Dgu9Pj_HG3m/",
+"source": "elmcitysq (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-22",
+"time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
 "address": "359 Coverdale Rd, Riverview, NB",
@@ -3355,6 +3426,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3113/1798066800000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "20:00",
+"title": "Tibb's Eve Party: Marty Surette and Ben Melanson at CAVOK Brewing",
+"venue": "CAVOK Brewing Co.",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dg8QnpAP4hY/",
+"source": "cavokbrewing (Instagram)",
 "multi": false
 },
 {
@@ -5763,6 +5848,34 @@
 "multi": false
 },
 {
+"date": "2027-01-08",
+"time": "",
+"title": "Fun Friday (learn to curl)",
+"venue": "Curl Moncton",
+"address": "",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg2Te6Nt_Q1/",
+"source": "curlinginmoncton (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "",
+"title": "jack west coast at Xeroz Arcade Bar",
+"venue": "Xeroz Arcade Bar",
+"address": "",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dg0IiYLBMQu/",
+"source": "jackwestcoastmd (Instagram)",
+"multi": false
+},
+{
 "date": "2027-01-09",
 "time": "08:00",
 "title": "Dieppe Market",
@@ -6029,6 +6142,20 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "14:00",
+"title": "New Brunswick Youth Orchestra with Rodrigo Ojeda",
+"venue": "Convocation Hall, Mount Allison University",
+"address": "",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DgzyvBhCaOS/",
+"source": "nbyo_ojnb (Instagram)",
 "multi": false
 },
 {
@@ -16603,6 +16730,20 @@
 "multi": false
 },
 {
+"date": "2027-03-13",
+"time": "",
+"title": "The Bridal Night Market",
+"venue": "TireShack Brewing",
+"address": "",
+"town": "",
+"types": [
+"markets"
+],
+"url": "https://www.instagram.com/p/DgijZChhlL1/",
+"source": "thebridalnightmarket (Instagram)",
+"multi": false
+},
+{
 "date": "2027-03-14",
 "time": "09:00",
 "title": "Opportunity Bridal - Wedding Dress Sale - Moncton",
@@ -19079,6 +19220,34 @@
 "multi": false
 },
 {
+"date": "2027-04-10",
+"time": "",
+"title": "Free Label Love at Tide and Boar Gastropub",
+"venue": "Tide and Boar Gastropub",
+"address": "700 Main St, Moncton",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/DgxUrgFBNP8/",
+"source": "tideandboarmusic (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-10",
+"time": "",
+"title": "Russell Peters at Casino New Brunswick",
+"venue": "Casino New Brunswick",
+"address": "21 Casino Dr, Moncton",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg-aLh7l8-4/",
+"source": "casino_nb (Instagram)",
+"multi": false
+},
+{
 "date": "2027-04-15",
 "time": "19:00",
 "title": "Disney's Frozen: The Musical",
@@ -19167,6 +19336,49 @@
 "multi": false
 },
 {
+"date": "2027-05-08",
+"time": "19:30",
+"title": "Wes Barker: Mostly Magic at Riverview Arts Centre",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"theatre",
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg3DuHQpj_V/",
+"source": "riverviewartscentre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "",
+"title": "East Coast Music Awards and Festival 2027",
+"venue": "Various venues, Moncton",
+"address": "",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dg5RLYlCLSG/",
+"source": "ecmaofficial (Instagram)",
+"multi": false
+},
+{
+"date": "2027-05-27",
+"time": "20:00",
+"title": "39th East Coast Music Awards Gala",
+"venue": "Avenir Centre",
+"address": "150 Canada St, Moncton",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhAhvQRiLhL/",
+"source": "ecmaofficial (Instagram)",
+"multi": false
+},
+{
 "date": "2027-05-30",
 "time": "15:00",
 "title": "Planet KPOP",
@@ -19178,6 +19390,21 @@
 ],
 "url": "https://www.instagram.com/p/DgNRqSwl9Dm/",
 "source": "Avenir Centre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-06-19",
+"time": "19:30",
+"title": "Matt Minglewood Band at Riverview Arts Centre",
+"venue": "Riverview Arts Centre",
+"address": "400 Whitepine Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"music",
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg3DuHQpj_V/",
+"source": "riverviewartscentre (Instagram)",
 "multi": false
 },
 {

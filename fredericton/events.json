@@ -239,6 +239,20 @@
 },
 {
 "date": "2026-12-16",
+"time": "22:00",
+"title": "Kandy Muse at Monarch Nightclub",
+"venue": "Monarch Nightclub",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg7fMVSxX2k/",
+"source": "districtevnts (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-16",
 "time": "",
 "title": "Beaverbrook Art Gallery Exhibits",
 "venue": "Beaverbrook Art Gallery",
@@ -479,6 +493,20 @@
 "multi": true
 },
 {
+"date": "2026-12-17",
+"time": "23:00",
+"title": "Nate and the Busy Boys at The Cap (Wilser's Room)",
+"venue": "The Cap - Wilser's Room",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg72rCMxVhk/",
+"source": "nateandthebusyboys (Instagram)",
+"multi": false
+},
+{
 "date": "2026-12-18",
 "time": "10:00",
 "title": "Heure du conte des Fêtes / Holiday Story Time",
@@ -670,6 +698,21 @@
 {
 "date": "2026-12-18",
 "time": "19:00",
+"title": "Holiday Jazz with the Don Bossé Quartet at The Cardinal Room",
+"venue": "The Cardinal Room",
+"address": "422 Queen Street, Fredericton",
+"town": "Fredericton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.instagram.com/p/Dg2QRGejjsn/",
+"source": "cardinalroombar (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
 "title": "Local Author Book Club at Dog Eared Books",
 "venue": "Dog Eared Books",
 "address": "268 Restigouche Rd, Unit 4, Oromocto, NB E2V 2G9",
@@ -825,6 +868,20 @@
 ],
 "url": "https://www.instagram.com/p/DgcqsrxBDAr",
 "source": "deltafre (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "",
+"title": "DJ RGG at The Hideout",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dg_Yw3eRpPu/",
+"source": "thehideout.fredericton (Instagram)",
 "multi": false
 },
 {
@@ -1260,6 +1317,20 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/candlelight-christmas-classics",
 "source": "Tourism Fredericton + Fever (producer, own page)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "21:00",
+"title": "Riversmoke at Speedbumps Sports Bar",
+"venue": "Speedbumps Sports Bar",
+"address": "102 Main St, Fredericton",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dg7xv8uDfSe/",
+"source": "speedbumpssportsbar (Instagram)",
 "multi": false
 },
 {
@@ -2000,6 +2071,20 @@
 },
 {
 "date": "2026-12-26",
+"time": "17:00",
+"title": "Dave Beattie & Jay Pennell at Dolan's Pub",
+"venue": "Dolan's Pub",
+"address": "",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dg8qQoNpi9T/",
+"source": "dolanspubfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-26",
 "time": "19:00",
 "title": "The CAP's Kitchen Party (pay what you can)",
 "venue": "The Cap (Wilser's Room)",
@@ -2024,6 +2109,20 @@
 ],
 "url": "https://allevents.in/fredericton/keith-hallett-live-the-rogue/200031278470529",
 "source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "20:00",
+"title": "World Juniors Watch: Canada vs Switzerland at Speedbumps Sports Bar",
+"venue": "Speedbumps Sports Bar",
+"address": "",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DgvUxeSFlv0/",
+"source": "speedbumpssportsbar (Instagram)",
 "multi": false
 },
 {
@@ -2209,6 +2308,20 @@
 "multi": true
 },
 {
+"date": "2026-12-28",
+"time": "20:00",
+"title": "World Juniors Watch: Canada vs Latvia at Speedbumps Sports Bar",
+"venue": "Speedbumps Sports Bar",
+"address": "",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DgvUxeSFlv0/",
+"source": "speedbumpssportsbar (Instagram)",
+"multi": false
+},
+{
 "date": "2026-12-29",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -2262,6 +2375,20 @@
 ],
 "url": "https://www.dolanspubfredericton.ca/",
 "source": "Dolan's Pub (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "20:00",
+"title": "World Juniors Watch: Canada vs Norway at Speedbumps Sports Bar",
+"venue": "Speedbumps Sports Bar",
+"address": "",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DgvUxeSFlv0/",
+"source": "speedbumpssportsbar (Instagram)",
 "multi": false
 },
 {
@@ -2444,6 +2571,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/nye-2027-a-red-carpet-gala-tickets-2002626311206",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "20:00",
+"title": "World Juniors Watch: Canada vs Czechia at Speedbumps Sports Bar",
+"venue": "Speedbumps Sports Bar",
+"address": "",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DgvUxeSFlv0/",
+"source": "speedbumpssportsbar (Instagram)",
 "multi": false
 },
 {
@@ -3061,6 +3202,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864958684",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "",
+"title": "Voodoo Sometimes with Connor Shane Fox at The Cap",
+"venue": "The Cap",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhAxIqqQnIR/",
+"source": "thecaplive (Instagram)",
 "multi": false
 },
 {
@@ -8643,6 +8798,20 @@
 "multi": false
 },
 {
+"date": "2027-03-16",
+"time": "",
+"title": "Bluebirds (Theatre New Brunswick)",
+"venue": "TNB Open Space Theatre",
+"address": "",
+"town": "",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dg0iXuKBuSp/",
+"source": "theatrenewbrunswick (Instagram)",
+"multi": false
+},
+{
 "date": "2027-03-17",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9623,6 +9792,34 @@
 "multi": false
 },
 {
+"date": "2027-04-16",
+"time": "",
+"title": "Into the Woods (TNB Theatre School)",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen St, Fredericton",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dgvfoz3Tkm5/",
+"source": "theatrenewbrunswick (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-17",
+"time": "",
+"title": "Into the Woods (TNB Theatre School)",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen St, Fredericton",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dgvfoz3Tkm5/",
+"source": "theatrenewbrunswick (Instagram)",
+"multi": false
+},
+{
 "date": "2027-05-07",
 "time": "",
 "title": "Stewart McKelvey Fredericton Marathon 2027 (race weekend May 7-9)",
@@ -9634,6 +9831,20 @@
 ],
 "url": "https://www.instagram.com/p/DgbUvufiAxn",
 "source": "ftonmarathon (Instagram)",
+"multi": false
+},
+{
+"date": "2027-05-09",
+"time": "14:00",
+"title": "Jesus Christ Superstar (Rogue Productions)",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg7yRj-RWDm/",
+"source": "rogueprods (Instagram)",
 "multi": false
 },
 {
