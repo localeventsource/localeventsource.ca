@@ -1,345 +1,5 @@
 [
 {
-"date": "2026-12-15",
-"time": "06:30",
-"title": "HoHoHoliday 5K",
-"venue": "Irving Oil Field House",
-"address": "129 McAllister Dr, Saint John, NB",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://yoursaintjohn.ca/events/hohoholiday-5k/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-15",
-"time": "10:00",
-"title": "Age Friendly Advisory Committee",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/age-friendly-advisory-committee-2-2/2026-12-15/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "10:00",
-"title": "Discover the Mayor's Breakfast",
-"venue": "SJNC Community Hub",
-"address": "75 Prince William, Saint John, NB E2E 1B1",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://yoursaintjohn.ca/events/discover-the-mayors-breakfast/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "10:30",
-"title": "Pre-K Storytime",
-"venue": "Saint John Free Public Library (Market Square)",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
-"source": "Saint John Free Public Library (Market Square) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "12:00",
-"title": "Senior Hockey (55+)",
-"venue": "Summit Centre",
-"address": "300 William Bell Drive, Hampton, NB E5N 5S9",
-"town": "Hampton",
-"types": [
-"sports"
-],
-"url": "https://hampton.ca/event/senior-hockey-55-5/2026-12-15/",
-"source": "Town of Hampton",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "14:30",
-"title": "Seniors Connections - Tech Workshop",
-"venue": "Kennebecasis Public Library",
-"address": "1 Landing Crt, Quispamsis, E2E 4R2",
-"town": "Quispamsis",
-"types": [
-"arts"
-],
-"url": "https://www.rothesay.ca/event/seniors-connections-tech-workshop/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "16:00",
-"title": "Gingerbread Trail 2026 in Uptown Saint John",
-"venue": "Uptown Saint John",
-"address": "17 Canterbury St, Saint John, NB E2L 2C3",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1332310249021993/",
-"source": "Uptown Saint John (Facebook)",
-"multi": true
-},
-{
-"date": "2026-12-15",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "17:00",
-"title": "The North Pole Spaghetti Social: A Very Buddy Christmas",
-"venue": "Saint David's United Church",
-"address": "7 Gondola Point Road, Rothesay, NB",
-"town": "Rothesay",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/the-north-pole-spaghetti-social-a-very-buddy-christmas-tickets-2005925455034",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:00",
-"title": "Battletech",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/856765956362409/856765969695741/",
-"source": "Heroes' Beacon + Heroes' Beacon (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:00",
-"title": "Bingo at Exhibition Park",
-"venue": "Exhibition Park",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"arts"
-],
-"url": "https://www.instagram.com/p/Df98te6BzEk/",
-"source": "@area506fest (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:00",
-"title": "KV Chess Club at Foghorn Brewing",
-"venue": "Foghorn Brewing Company",
-"address": "47 Clark Rd, Rothesay",
-"town": "Rothesay",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DgIAy7oiRvF/",
-"source": "@drinkfoghorn (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:00",
-"title": "PULSE Annual Tree Lighting",
-"venue": "PULSE",
-"address": "251 Wentworth, Saint John, NB E2L 0B7",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://yoursaintjohn.ca/events/pulse-annual-tree-lighting/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:00",
-"title": "SJ Reversal (Guilty Gear Strive + Street Figher 6)",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/938901329311209/",
-"source": "Heroes' Beacon (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:30",
-"title": "Parks and Recreation Committee meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/parks-and-recreation-committee-meeting-2-2/2026-12-15/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Social Spark Trivia at Market Square",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John",
-"town": "Saint John",
-"types": [
-"nightlife",
-"markets"
-],
-"url": "https://www.instagram.com/p/Df4eC5eByeS/",
-"source": "@socialsparkentertainment (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:00",
-"title": "The Queen of Catena",
-"venue": "Catena Jobs Plus Skills & Development Center Inc. (Catena Group)",
-"address": "1123 Grandview Avenue, Saint John, NB E2J 4P6",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://yoursaintjohn.ca/events/the-queen-of-catena/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:30",
-"title": "James Mullinger at Hampton Brewing",
-"venue": "Hampton Brewing Co.",
-"address": "64 Robertson Road, Hampton, NB E5N 6N8",
-"town": "Hampton",
-"types": [
-"food"
-],
-"url": "https://www.hamptonbrewingco.ca/events",
-"source": "Hampton Brewing Co. (own page)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:30",
-"title": "Matt Dusk: A Very Sinatra Christmas",
-"venue": "Imperial Theatre",
-"address": "12 King Square South, Saint John, NB E2L 5B8",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://yoursaintjohn.ca/events/matt-dusk-a-very-sinatra-christmas/",
-"source": "Your Saint John community calendar (Country 94 / K100) + Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2026-12-15/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "20:00",
-"title": "Open Mic Night at Wasted Day Brewing",
-"venue": "Wasted Day Brewing",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"nightlife",
-"food"
-],
-"url": "https://www.instagram.com/p/DgFl3szBdFf/",
-"source": "@area506fest (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "",
-"title": "Future Engage Seniors Community Program (2026)",
-"venue": "Community Centrum (rear entrance)",
-"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
-"town": "Grand Bay-Westfield",
-"types": [
-"community"
-],
-"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program/",
-"source": "Town of Grand Bay-Westfield",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "",
-"title": "SJ Reversal – Weekly Street Fighter 6 and Guilty Gear STRIVE tournaments",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://heroesbeacon.com/events/sj-reversal-weekly-street-fighter-6-and-guilty-gear-strive-tournaments/",
-"source": "Heroes' Beacon",
-"multi": false
-},
-{
 "date": "2026-12-16",
 "time": "06:00",
 "title": "Magic the Gathering: Commander",
@@ -415,6 +75,21 @@
 {
 "date": "2026-12-16",
 "time": "16:00",
+"title": "Gingerbread Trail 2026 in Uptown Saint John",
+"venue": "Uptown Saint John",
+"address": "17 Canterbury St, Saint John, NB E2L 2C3",
+"town": "Saint John",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1332310249021993/",
+"source": "Uptown Saint John (Facebook)",
+"multi": true
+},
+{
+"date": "2026-12-16",
+"time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
 "address": "89 Main Street West, Saint John, NB",
@@ -425,20 +100,6 @@
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
 "multi": false
-},
-{
-"date": "2026-12-16",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
 },
 {
 "date": "2026-12-16",
@@ -470,35 +131,6 @@
 },
 {
 "date": "2026-12-16",
-"time": "17:30",
-"title": "Works and Utilities Committee Meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/works-and-utilities-committee-meeting-2-2/2026-12-16/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "18:00",
-"title": "Christmas Mini Cake Decorating at Market Square",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://marketsquaresj.com/event/christmas-mini-cake-decorating-at-market-square/",
-"source": "Market Square",
-"multi": false
-},
-{
-"date": "2026-12-16",
 "time": "18:00",
 "title": "Crafted Evening: Cardboard Gingerbread Houses",
 "venue": "Saint John Free Public Library, Main Branch",
@@ -524,20 +156,6 @@
 ],
 "url": "https://www.facebook.com/events/1877388199559447/",
 "source": "Heroes' Beacon (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "18:00",
-"title": "Open Mic Night",
-"venue": "Kingston Creek Cider Orchard and Taproom",
-"address": "198 NB-850, Kingston, NB",
-"town": "Kingston",
-"types": [
-"nightlife"
-],
-"url": "https://www.discoversaintjohn.com/event/open-mic-night",
-"source": "Discover Saint John",
 "multi": false
 },
 {
@@ -637,20 +255,6 @@
 "url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2026-12-16/",
 "source": "Uptown Saint John",
 "multi": false
-},
-{
-"date": "2026-12-16",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
 },
 {
 "date": "2026-12-17",
@@ -1770,21 +1374,6 @@
 {
 "date": "2026-12-19",
 "time": "11:00",
-"title": "FREE Christmas Mini Cake Decorating at Market Square",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1165753426198084/",
-"source": "Market Square (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "11:00",
 "title": "Get Crafty (kids drop-in craft)",
 "venue": "Saint John Free Public Library (Market Square)",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
@@ -2227,6 +1816,20 @@
 {
 "date": "2026-12-20",
 "time": "12:00",
+"title": "Meet the Makers of Winter Tails with Miss Wigglybum & Meet Mr. Poopsalot",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Unit 132, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://allevents.in/saint-john/meet-the-makers-of-winter-tails-with-miss-wigglybum-and-meet-mr-poopsalot/200031302329722",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "12:00",
 "title": "Tidings of Joy",
 "venue": "St. Luke's Anglican Church, Parish of Portland",
 "address": "369 Main St, Saint John, NB E2K 1J1",
@@ -2562,6 +2165,20 @@
 {
 "date": "2026-12-21",
 "time": "",
+"title": "#BeccaToldMeTo Blood Donation",
+"venue": "405 University Av",
+"address": "405 University Av, Saint John, NB, E2L-1R7",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/beccatoldmeto-blood-donation/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": true
+},
+{
+"date": "2026-12-21",
+"time": "",
 "title": "Caregiver Support Network December 21, 2026",
 "venue": "Community Centrum (rear entrance)",
 "address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
@@ -2647,6 +2264,20 @@
 {
 "date": "2026-12-22",
 "time": "18:00",
+"title": "Battletech",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/856765956362409/856765969695741/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-22",
+"time": "18:00",
 "title": "Bingo at Exhibition Park",
 "venue": "Exhibition Park",
 "address": "Saint John",
@@ -2663,13 +2294,28 @@
 "time": "18:00",
 "title": "Elizabeth Ball & Luke Francis Beirne author event.",
 "venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Unit 132, Saint John, NB, Canada E2L 4Z6",
+"address": "1 Market Square, Unit 132, Saint John, NB",
 "town": "Saint John",
 "types": [
 "arts"
 ],
-"url": "https://www.facebook.com/events/2079358119434948/",
-"source": "The Write Cup Bookstore Cafe (Facebook) + Discover Saint John",
+"url": "https://allevents.in/saint-john/elizabeth-ball-and-luke-francis-beirne-author-event/200031300255704",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents) + The Write Cup Bookstore Cafe (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-22",
+"time": "18:00",
+"title": "Holiday Family Night at the Field House!",
+"venue": "Irving Oil Field House",
+"address": "129 McAllister Dr, Saint John, NB",
+"town": "Saint John",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/holiday-family-night-at-the-field-house/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -2716,20 +2362,6 @@
 },
 {
 "date": "2026-12-22",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2026-12-22/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-22",
 "time": "20:00",
 "title": "Open Mic Night at Wasted Day Brewing",
 "venue": "Wasted Day Brewing",
@@ -2770,6 +2402,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-22",
+"time": "",
+"title": "SJ Reversal – Weekly Street Fighter 6 and Guilty Gear STRIVE tournaments",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/sj-reversal-weekly-street-fighter-6-and-guilty-gear-strive-tournaments/",
+"source": "Heroes' Beacon",
+"multi": false
 },
 {
 "date": "2026-12-23",
@@ -3056,6 +2702,20 @@
 },
 {
 "date": "2026-12-24",
+"time": "19:00",
+"title": "Christmas Eve Service at St. Luke's",
+"venue": "St. Luke's Anglican Church",
+"address": "Parish Of Portland, 375 Main Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"holiday"
+],
+"url": "https://yoursaintjohn.ca/events/christmas-eve-service-at-st-lukes/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-24",
 "time": "21:00",
 "title": "Sarahtonein at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -3312,6 +2972,20 @@
 {
 "date": "2026-12-26",
 "time": "20:00",
+"title": "Boxing Day Pajama Party",
+"venue": "Kent Theatre",
+"address": "24 Coburg St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://yoursaintjohn.ca/events/boxing-day-pajama-party/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "20:00",
 "title": "Our Sisters and Brothers (Jerry Garcia Band tribute) at Royal Kennebecasis Yacht Club",
 "venue": "Royal Kennebecasis Yacht Club",
 "address": "Rothesay",
@@ -3377,6 +3051,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-writes-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "14:30",
+"title": "Texas Hold'em Special Tournament",
+"venue": "Royal Canadian Legion Kennebecasis Branch 58",
+"address": "8 River Road, Rothesay, NB E2E 2C4",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/texas-holdem-special-tournament/",
+"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -3606,20 +3294,6 @@
 },
 {
 "date": "2026-12-29",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2026-12-29/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-29",
 "time": "20:00",
 "title": "Open Mic Night at Wasted Day Brewing",
 "venue": "Wasted Day Brewing",
@@ -3760,6 +3434,20 @@
 "multi": false
 },
 {
+"date": "2026-12-30",
+"time": "",
+"title": "Explore the Lights at Hampton's Town Square",
+"venue": "Hampton Town Square",
+"address": "625 Main Street, Hampton, NB",
+"town": "Hampton",
+"types": [
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
+"source": "Discover Saint John",
+"multi": true
+},
+{
 "date": "2026-12-31",
 "time": "10:00",
 "title": "New Year's Eve Community Skate (free)",
@@ -3813,6 +3501,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-newfoundland-regiment-1",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "15:00",
+"title": "NYE Kickoff at Market Square ft. Austin Eatman",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"markets"
+],
+"url": "https://marketsquaresj.com/event/nye-kickoff-at-market-square-ft-austin-eatman/",
+"source": "Market Square",
 "multi": false
 },
 {
@@ -4169,20 +3871,6 @@
 },
 {
 "date": "2027-01-04",
-"time": "17:30",
-"title": "Planning Advisory Committee Meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/planning-advisory-committee-meeting-3-2/2027-01-04/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-01-04",
 "time": "18:00",
 "title": "January Kids Sew Club : Mondays",
 "venue": "chavahlindsay",
@@ -4236,20 +3924,6 @@
 ],
 "url": "https://www.instagram.com/p/DgIAy7oiRvF/",
 "source": "@drinkfoghorn (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2027-01-05",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-01-05/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -4864,20 +4538,6 @@
 },
 {
 "date": "2027-01-12",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-01-12/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-01-12",
 "time": "20:00",
 "title": "Open Mic Night at Wasted Day Brewing",
 "venue": "Wasted Day Brewing",
@@ -5430,20 +5090,6 @@
 },
 {
 "date": "2027-01-19",
-"time": "10:00",
-"title": "Age Friendly Advisory Committee",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/age-friendly-advisory-committee-2-2/2027-01-19/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-01-19",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -5482,34 +5128,6 @@
 ],
 "url": "https://www.instagram.com/p/DgIAy7oiRvF/",
 "source": "@drinkfoghorn (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2027-01-19",
-"time": "18:30",
-"title": "Parks and Recreation Committee meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/parks-and-recreation-committee-meeting-2-2/2027-01-19/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-01-19",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-01-19/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -5567,20 +5185,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-01-20",
-"time": "17:30",
-"title": "Works and Utilities Committee Meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/works-and-utilities-committee-meeting-2-2/2027-01-20/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -5651,6 +5255,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "18:30",
+"title": "Creative Night at Chroma",
+"venue": "Chroma NB",
+"address": "200 Carmarthen Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/creative-night-at-chroma-tickets-2006213000089",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -6136,20 +5754,6 @@
 },
 {
 "date": "2027-01-26",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-01-26/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-01-26",
 "time": "20:00",
 "title": "Open Mic Night at Wasted Day Brewing",
 "venue": "Wasted Day Brewing",
@@ -6604,20 +6208,6 @@
 },
 {
 "date": "2027-02-01",
-"time": "17:30",
-"title": "Planning Advisory Committee Meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/planning-advisory-committee-meeting-3-2/2027-02-01/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-02-01",
 "time": "",
 "title": "Happy Hour @ Britt’s",
 "venue": "",
@@ -6642,20 +6232,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-02-02",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-02-02/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -7123,20 +6699,6 @@
 "multi": false
 },
 {
-"date": "2027-02-09",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-02-09/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
 "date": "2027-02-10",
 "time": "08:00",
 "title": "Southern Chicken Wedneday @ Britt's",
@@ -7577,20 +7139,6 @@
 },
 {
 "date": "2027-02-16",
-"time": "10:00",
-"title": "Age Friendly Advisory Committee",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/age-friendly-advisory-committee-2-2/2027-02-16/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-02-16",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -7605,20 +7153,6 @@
 },
 {
 "date": "2027-02-16",
-"time": "18:30",
-"title": "Parks and Recreation Committee meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/parks-and-recreation-committee-meeting-2-2/2027-02-16/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-02-16",
 "time": "19:00",
 "title": "TIFF: You Had to Be There",
 "venue": "Imperial Theatre",
@@ -7629,20 +7163,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/tiff-you-had-be-there",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-02-16",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-02-16/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -7699,20 +7219,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-02-17",
-"time": "17:30",
-"title": "Works and Utilities Committee Meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/works-and-utilities-committee-meeting-2-2/2027-02-17/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -8080,20 +7586,6 @@
 "url": "https://www.showpass.com/lady-day-at-emersons-bar-and-grill/",
 "source": "Showpass (Saint John Theatre Company)",
 "multi": true
-},
-{
-"date": "2027-02-23",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-02-23/",
-"source": "Town of Rothesay",
-"multi": false
 },
 {
 "date": "2027-02-24",
@@ -8518,20 +8010,6 @@
 "multi": false
 },
 {
-"date": "2027-03-01",
-"time": "17:30",
-"title": "Planning Advisory Committee Meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/planning-advisory-committee-meeting-3-2/2027-03-01/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
 "date": "2027-03-02",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -8543,20 +8021,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-03-02",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-02/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -8970,20 +8434,6 @@
 {
 "date": "2027-03-09",
 "time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-09/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-03-09",
-"time": "19:30",
 "title": "SNB: Verdi Requiem",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -9363,20 +8813,6 @@
 },
 {
 "date": "2027-03-16",
-"time": "10:00",
-"title": "Age Friendly Advisory Committee",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/age-friendly-advisory-committee-2-2/2027-03-16/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-03-16",
 "time": "17:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -9387,34 +8823,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-03-16",
-"time": "18:30",
-"title": "Parks and Recreation Committee meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/parks-and-recreation-committee-meeting-2-2/2027-03-16/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2027-03-16",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-16/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -9457,20 +8865,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-03-17",
-"time": "17:30",
-"title": "Works and Utilities Committee Meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/works-and-utilities-committee-meeting-2-2/2027-03-17/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -9840,20 +9234,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-03-23",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-23/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -10332,20 +9712,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-03-30",
-"time": "19:30",
-"title": "RIVER VALLEY CHASE THE ACE",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-03-30/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {

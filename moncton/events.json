@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-15",
+"date": "2026-12-16",
 "time": "07:00",
 "title": "Salisbury Lions Club Pancake and Sausage Breakfast",
 "venue": "Salisbury Lions Club 63 Peter Street Salisbury New Brunswick",
@@ -14,21 +14,7 @@
 "multi": true
 },
 {
-"date": "2026-12-15",
-"time": "08:30",
-"title": "Greater Moncton Walking Group (Mapleton Park)",
-"venue": "Mapleton Lodge parking lot, Mapleton Park",
-"address": "600 Mapleton Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Mapleton Lodge parking lot, Mapleton Park (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-15",
+"date": "2026-12-16",
 "time": "10:00",
 "title": "Moncton Market Food Court",
 "venue": "Moncton Market",
@@ -40,286 +26,6 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
 "source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "10:15",
-"title": "Songs and Rhymes – program offered by Parle-Moi (FR) (1-5)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "10:15",
-"title": "Storytime (EN)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "11:15",
-"title": "Songs and Rhymes – program offered by Parle-Moi (FR) (0-12 months)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "11:15",
-"title": "Toddler Time (EN)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "13:00",
-"title": "Casual Bridge ($5) - Codiac Bridge Club",
-"venue": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor)",
-"address": "429 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://bridgewebs.com/moncton",
-"source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "16:45",
-"title": "English Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "17:30",
-"title": "Little Zine Library Launch (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "17:30",
-"title": "Moncton Chess Club (EN)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "17:30",
-"title": "Spanish Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:00",
-"title": "Moncton Cares Dance Fitness ($4 drop-in)",
-"venue": "Crossman Community Centre",
-"address": "99 Wynwood Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Crossman Community Centre (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:00",
-"title": "MTG: Standard Showdown @ The Comic Hunter (MONCTON) - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/3719771528186663/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:00",
-"title": "Tabletop Tuesdays @ Comic Hunter MONCTON - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/26046634578328381/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:30",
-"title": "Bingo Night at the Legion",
-"venue": "Royal Canadian Legion",
-"address": "31 Legion St, Hillsborough, NB E4H 2W7",
-"town": "Hillsborough",
-"types": [
-"community"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3112/1797373800000",
-"source": "Connecting Albert County (Hillsborough community calendar)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:30",
-"title": "Clinton Fernandes at Gallagher's Irish Pub",
-"venue": "Gallagher's Irish Pub",
-"address": "Downtown Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DfkF7zrII9-/",
-"source": "@gallaghersirishpubmoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "18:30",
-"title": "Re-ignite Your Light",
-"venue": "Soul Connection Studio",
-"address": "1155 Shediac Road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.com/e/re-ignite-your-light-tickets-2005109649939",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:15",
-"title": "Moncton Cares Yoga ($4 drop-in)",
-"venue": "Crossman Community Centre",
-"address": "99 Wynwood Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Crossman Community Centre (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:30",
-"title": "Noël avec Les Muses, les frères Belivo et Roland Gauvin",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/1007317108765714/",
-"source": "Capitol Theatre (Facebook) + City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-15",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "",
-"title": "Moncton Kennel Club",
-"venue": "Lutz Mountain Heritage Museum",
-"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://lutzmtnheritage.ca/events/moncton-kennel-club-7/",
-"source": "Lutz Mountain Heritage Museum",
 "multi": false
 },
 {
@@ -549,20 +255,6 @@
 },
 {
 "date": "2026-12-16",
-"time": "18:00",
-"title": "Surviving Together - Tara Francis and Rachel Bryant",
-"venue": "Resurgo Place",
-"address": "20 Mountain Road, Moncton",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://downtownmoncton.com/event/surviving-together-tara-francis-and-rachel-bryant/",
-"source": "Downtown Moncton",
-"multi": false
-},
-{
-"date": "2026-12-16",
 "time": "18:30",
 "title": "Bingo Night & Happy Hour at Tait House – Every Wednesday",
 "venue": "Tait House by Bower Boutique Hotels",
@@ -728,6 +420,20 @@
 "url": "https://www.facebook.com/events/1466750964871759/",
 "source": "olol.liturgy (Facebook)",
 "multi": false
+},
+{
+"date": "2026-12-16",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-16",
@@ -2816,20 +2522,6 @@
 {
 "date": "2026-12-20",
 "time": "15:30",
-"title": "The Princess Concert",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://downtownmoncton.com/event/the-princess-concert/",
-"source": "Downtown Moncton",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "15:30",
 "title": "The Princess Proms Concert",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -3312,20 +3004,6 @@
 ],
 "url": "https://bridgewebs.com/moncton",
 "source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "14:00",
-"title": "Holiday Jigsaw Puzzle Challenge (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "",
-"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -4007,20 +3685,6 @@
 {
 "date": "2026-12-26",
 "time": "20:00",
-"title": "2026 Grand Year-End Gala – Caribbean Glow Night-Grand Gala De Fin D’année 2026 – Nuit Éclat Caribéen",
-"venue": "Crowne Plaza Downtown Moncton",
-"address": "1005 Main Street, Moncton",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://downtownmoncton.com/event/2026-grand-year-end-gala-caribbean-glow-night-grand-gala-de-fin-dannee-2026-nuit-eclat-caribeen/",
-"source": "Downtown Moncton",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "20:00",
 "title": "🌴 2026 GRAND YEAR-END GALA ✨ CARIBBEAN GLOW NIGHT",
 "venue": "",
 "address": "Crowne Plaza Hotel, 1005 Main St, Moncton, NB E1C 1G9",
@@ -4342,20 +4006,6 @@
 },
 {
 "date": "2026-12-29",
-"time": "16:45",
-"title": "English Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-29",
 "time": "17:00",
 "title": "Wild Lights at Magnetic Hill Zoo",
 "venue": "Magnetic Hill Zoo",
@@ -4366,34 +4016,6 @@
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
 "source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "17:30",
-"title": "Moncton Chess Club (EN)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "17:30",
-"title": "Spanish Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -4511,20 +4133,6 @@
 {
 "date": "2026-12-30",
 "time": "18:00",
-"title": "French Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "18:00",
 "title": "Running Room Moncton Free Run Club",
 "venue": "Running Room Moncton (Landing at the Bend)",
 "address": "300 Main St, Moncton, NB",
@@ -4624,14 +4232,14 @@
 "date": "2026-12-31",
 "time": "12:00",
 "title": "New Year's Eve Family Fun Fest",
-"venue": "Downtown",
-"address": "Moncton, NB",
+"venue": "Downtown Place",
+"address": "150 Canada St., Moncton, NB E1C 0V2",
 "town": "Moncton",
 "types": [
 "family"
 ],
-"url": "https://downtownmoncton.com/event/new-years-eve-family-fun-fest/",
-"source": "Downtown Moncton + City of Moncton",
+"url": "https://www.moncton.ca/en/things-do/events/calendar/new-years-eve-family-fun-fest",
+"source": "City of Moncton",
 "multi": false
 },
 {
@@ -5210,6 +4818,20 @@
 ],
 "url": "https://tourism.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -6240,6 +5862,20 @@
 },
 {
 "date": "2027-01-09",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "14:00",
 "title": "Chinese Conversation Circle",
 "venue": "Moncton Public Library",
@@ -6860,6 +6496,20 @@
 },
 {
 "date": "2027-01-13",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-13",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -6870,6 +6520,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "17:30",
+"title": "Loft 331 PRESENTS Loft and FOUND",
+"venue": "331 Elmwood Dr",
+"address": "331 Elmwood Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/loft-331-presents-loft-and-found-tickets-2006715128970",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -7306,6 +6970,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -7932,6 +7610,34 @@
 },
 {
 "date": "2027-01-20",
+"time": "15:00",
+"title": "A Practical Sales Workshop with Jeff Allen, Sandler Training",
+"venue": "331 Elmwood Dr",
+"address": "331 Elmwood Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.eventbrite.ca/e/a-practical-sales-workshop-with-jeff-allen-sandler-training-tickets-2006829098857",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-20",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -8083,20 +7789,6 @@
 "url": "https://www.instagram.com/p/Df5AVKutO9-/",
 "source": "@thirdglassbar (Instagram, T825 deep read)",
 "multi": false
-},
-{
-"date": "2027-01-20",
-"time": "",
-"title": "HubCap Comedy Festival 2027",
-"venue": "Downtown",
-"address": "Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://downtownmoncton.com/event/hubcap-comedy-festival-2027/",
-"source": "Downtown Moncton",
-"multi": true
 },
 {
 "date": "2027-01-21",
@@ -8466,6 +8158,20 @@
 {
 "date": "2027-01-23",
 "time": "10:00",
+"title": "Book Club: Mystery (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "10:00",
 "title": "Creative Writer's Circle (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -8503,6 +8209,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -9365,6 +9085,20 @@
 },
 {
 "date": "2027-01-27",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-27",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -10109,6 +9843,20 @@
 },
 {
 "date": "2027-01-30",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-30",
 "time": "14:00",
 "title": "Chinese Conversation Circle",
 "venue": "Moncton Public Library",
@@ -10784,6 +10532,20 @@
 },
 {
 "date": "2027-02-03",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-03",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -11187,6 +10949,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -11796,6 +11572,20 @@
 },
 {
 "date": "2027-02-10",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-10",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -12269,6 +12059,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -12964,6 +12768,20 @@
 },
 {
 "date": "2027-02-17",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-17",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -13423,6 +13241,20 @@
 ],
 "url": "https://k945.ca/event/the-moncton-medieval-market/",
 "source": "K94.5 community calendar",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -14163,6 +13995,20 @@
 },
 {
 "date": "2027-02-24",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-24",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -14532,6 +14378,20 @@
 {
 "date": "2027-02-27",
 "time": "10:00",
+"title": "Book Club: Mystery (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "10:00",
 "title": "Creative Writer's Circle (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -14569,6 +14429,20 @@
 ],
 "url": "https://tourism.nbse.ca/cannabis-expo-0",
 "source": "Tourism Southeast NB + City of Moncton",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -15308,6 +15182,20 @@
 },
 {
 "date": "2027-03-04",
+"time": "19:30",
+"title": "Amanda Marshall @ Molson Canadian Centre, Casino New Brunswick",
+"venue": "Molson Canadian Centre, Casino New Brunswick",
+"address": "21 Casino Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.songkick.com/concerts/43289401-amanda-marshall-at-molson-canadian-centre-casino-new-brunswick?utm_medium=organic&utm_source=microformat",
+"source": "Songkick (Moncton metro)",
+"multi": false
+},
+{
+"date": "2027-03-04",
 "time": "20:00",
 "title": "Choir! Choir! Choir!",
 "venue": "Capitol Theatre",
@@ -15543,6 +15431,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -16153,6 +16055,20 @@
 },
 {
 "date": "2027-03-10",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-10",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -16219,6 +16135,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3113/1804719600000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "09:00",
+"title": "L'humain au cœur du changement",
+"venue": "Formation continue Université de Moncton",
+"address": "9 Rue Sainte-Croix, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/lhumain-au-cur-du-changement-tickets-2006857192887",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -16294,15 +16224,15 @@
 {
 "date": "2027-03-11",
 "time": "19:30",
-"title": "Hotel California: The Original Eagles Tribute",
+"title": "Hotel California",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
-"music"
+"theatre"
 ],
-"url": "https://downtownmoncton.com/event/hotel-california-the-original-eagles-tribute/",
-"source": "Downtown Moncton + Capitol Theatre",
+"url": "https://www.capitol.nb.ca/en/tickets-events/hotel-california-2027",
+"source": "Capitol Theatre",
 "multi": false
 },
 {
@@ -16570,6 +16500,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -17068,6 +17012,20 @@
 },
 {
 "date": "2027-03-17",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-17",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -17513,6 +17471,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -18137,6 +18109,20 @@
 },
 {
 "date": "2027-03-24",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-24",
 "time": "17:00",
 "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
 "venue": "Moncton Public Library",
@@ -18475,6 +18461,20 @@
 {
 "date": "2027-03-27",
 "time": "10:00",
+"title": "Book Club: Mystery (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "10:00",
 "title": "Creative Writer's Circle (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -18498,6 +18498,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -18956,6 +18970,20 @@
 "date": "2027-03-31",
 "time": "15:30",
 "title": "Tax Preparation Clinic (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "16:30",
+"title": "Teen After School Drop-ins (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",

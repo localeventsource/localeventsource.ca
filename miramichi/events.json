@@ -1,89 +1,5 @@
 [
 {
-"date": "2026-12-15",
-"time": "13:00",
-"title": "Chasse à l'As de pique",
-"venue": "Royal Canadian Legion Branch 61 Neguac",
-"address": "916 rue Principale, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "13:00",
-"title": "Senior Carpet Bowling",
-"venue": "French Fort Cove Eco Centre (main lobby)",
-"address": "21 Cove Rd, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Bingo at Royal Canadian Legion Branch 3",
-"venue": "Royal Canadian Legion Branch 3",
-"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "http://chathamnblegion3.com/",
-"source": "Royal Canadian Legion Branch 3 (own page)",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "19:30",
-"title": "Les Gars du Nord : La grande tournée du temps des fêtes",
-"venue": "Carrefour communautaire Beausoleil",
-"address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1028869276208076/",
-"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook) + Discover Miramichi + AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "",
-"title": "55th Annual Miramichi Christmas Bird Count",
-"venue": "Miramichi",
-"address": "1797 Route King George, Miramichi, NB E1V 5L8, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://allevents.in/miramichi/55th-annual-miramichi-christmas-bird-count/200031115464738",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-15",
-"time": "",
-"title": "Damien Robitaille",
-"venue": "Carrefour communautaire Beausoleil (Théâtre Gilles-Laplante)",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.carbeau.ca/",
-"source": "Carrefour Beausoleil (own page)",
-"multi": false
-},
-{
 "date": "2026-12-16",
 "time": "10:00",
 "title": "Do Drop In Weekly Community Social",
@@ -2908,7 +2824,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/wed-east-2027-wedding-event-discovery-miramichi-wedding-show-tickets-2003552594745",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
