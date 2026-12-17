@@ -212,6 +212,20 @@
 {
 "date": "2026-12-18",
 "time": "10:30",
+"title": "Pajama Party Storytime",
+"venue": "Chatham Public Library",
+"address": "1780 Water St, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/3019358418408316/",
+"source": "Chatham Public Library (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "10:30",
 "title": "Songs and Rhymes (parents/caregivers with babies 0-16 months; also 1:00-1:45 pm)",
 "venue": "Blackville Community Centre",
 "address": "12 South Bartholomew Road, Blackville, NB E9B 1N2",
@@ -592,6 +606,20 @@
 ],
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "17:30",
+"title": "Dillon Ryan live at Calico",
+"venue": "Cali.co Café",
+"address": "1 Allan St, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/2020459096027828/",
+"source": "Dillon Ryan & The Dream Romantic (own Facebook event, via Apify)",
 "multi": false
 },
 {

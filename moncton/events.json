@@ -1320,8 +1320,8 @@
 "types": [
 "music"
 ],
-"url": "https://allevents.in/moncton/friday-nights-with-amine-saasaai/200031048089901",
-"source": "LoLi Café & Lounge (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/3055271721346738/",
+"source": "LoLi Café & Lounge (own Facebook event) + LoLi Café & Lounge (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -1706,6 +1706,22 @@
 {
 "date": "2026-12-19",
 "time": "11:00",
+"title": "Children's Christmas Concert",
+"venue": "Moncton Seventh-Day Adventist Church",
+"address": "161 Salisbury Rd, Moncton, NB E1E 1A6",
+"town": "Moncton",
+"types": [
+"music",
+"family",
+"holiday"
+],
+"url": "https://www.facebook.com/events/2846903379038204/",
+"source": "Moncton Seventh-Day Adventist Church (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "11:00",
 "title": "Crooked River Distillery Christmas Market",
 "venue": "Crooked River Distillery",
 "address": "Memramcook, NB",
@@ -2052,6 +2068,20 @@
 ],
 "url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
 "source": "Arthur-J.-LeBlanc Centre (Olympic surface) (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "18:30",
+"title": "Candlelight: Ed Sheeran et Coldplay",
+"venue": "Cathédrale Notre-Dame-de-l'Assomption",
+"address": "226 St George Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://feverup.com/m/675354",
+"source": "Fever (producer, own page)",
 "multi": false
 },
 {
@@ -2474,7 +2504,7 @@
 "holiday"
 ],
 "url": "https://www.facebook.com/events/2969550786741515/",
-"source": "Our Lady of Mercy Catholic Church (own Facebook event, via Apify)",
+"source": "Our Lady of Mercy Catholic Church (own Facebook event, via Apify) + Our Lady of Mercy Church (2nd Facebook event; its 2:30 AM is an entry error, its text says 2:30 p.m.)",
 "multi": false
 },
 {
@@ -2734,8 +2764,8 @@
 "types": [
 "nightlife"
 ],
-"url": "",
-"source": "Xeroz Arcade Bar",
+"url": "https://www.facebook.com/events/4460168764201736/",
+"source": "Xeroz Arcade Bar + Xeroz Arcade Bar (own Facebook event: doors 6 PM, bingo 7 PM)",
 "multi": false
 },
 {

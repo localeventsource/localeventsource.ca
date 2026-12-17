@@ -1003,6 +1003,20 @@
 {
 "date": "2026-12-18",
 "time": "18:00",
+"title": "MTG: Marvel Double Issue Draft",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1607288171414383/",
+"source": "Heroes' Beacon (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:00",
 "title": "One Piece TCG at Heroes' Beacon",
 "venue": "Heroes' Beacon",
 "address": "25 Charlotte Street, Saint John, NB E2L 2H3",
@@ -1101,7 +1115,7 @@
 "sports"
 ],
 "url": "https://www.facebook.com/events/1651513565900378/",
-"source": "Saint John Sea Dogs (Facebook) + Discover Saint John + Saint John Sea Dogs (own page, home game) + Your Saint John community calendar (Country 94 / K100) + Saint John Sea Dogs newsletter",
+"source": "Saint John Sea Dogs (Facebook) + Discover Saint John + Saint John Sea Dogs (own page, home game) + Your Saint John community calendar (Country 94 / K100) + Saint John Sea Dogs newsletter + Symphony NB newsletter",
 "multi": false
 },
 {
@@ -1397,6 +1411,22 @@
 ],
 "url": "https://marketsquaresj.com/event/christmas-mini-cake-decorating-at-market-square/",
 "source": "Market Square (own page) + Market Square (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-19",
+"time": "11:00",
+"title": "FREE Santa Photos at Market Square!",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family",
+"markets",
+"holiday"
+],
+"url": "https://www.facebook.com/events/954656394187413/",
+"source": "Market Square (Facebook) + Market Square (own page)",
 "multi": false
 },
 {
@@ -1877,10 +1907,10 @@
 "address": "1 Market Square, Unit 132, Saint John, NB",
 "town": "Saint John",
 "types": [
-"community"
+"arts"
 ],
 "url": "https://allevents.in/saint-john/meet-the-makers-of-winter-tails-with-miss-wigglybum-and-meet-mr-poopsalot/200031302329722",
-"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents)",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents) + The Write Cup Bookstore Cafe (Facebook)",
 "multi": false
 },
 {

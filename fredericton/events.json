@@ -353,20 +353,6 @@
 {
 "date": "2026-12-17",
 "time": "17:00",
-"title": "Open Studio - Adults 16+ (drop-in art)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
-"source": "Beaverbrook Art Gallery (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-17",
-"time": "17:00",
 "title": "Open Studio | L' Atelier",
 "venue": "Beaverbrook Art Gallery",
 "address": "703 Queen St, Fredericton, NB E3B 1C4",
@@ -419,20 +405,6 @@
 "url": "https://allevents.in/fredericton/student-nights-the-rogue/200031278829104",
 "source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
 "multi": true
-},
-{
-"date": "2026-12-17",
-"time": "19:00",
-"title": "York-Sunbury Historical Society Lecture Series (free)",
-"venue": "Fredericton Region Museum",
-"address": "571 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.frederictonregionmuseum.com/programs/lecture-series/",
-"source": "Fredericton Region Museum (weekly)",
-"multi": false
 },
 {
 "date": "2026-12-17",
@@ -536,6 +508,22 @@
 "url": "https://www.downtownfredericton.ca/event/the-nutcracker-trail/",
 "source": "Downtown Fredericton",
 "multi": true
+},
+{
+"date": "2026-12-18",
+"time": "10:30",
+"title": "Festive Puppet Show and Sing-Along",
+"venue": "Nashwaaksis Public Library",
+"address": "306 Fulton Ave, Fredericton, NB E3A 2C3",
+"town": "Fredericton",
+"types": [
+"family",
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1208676784944555/",
+"source": "Nashwaaksis Public Library (Facebook)",
+"multi": false
 },
 {
 "date": "2026-12-18",
@@ -684,20 +672,6 @@
 {
 "date": "2026-12-18",
 "time": "19:00",
-"title": "Friday Live Music ($10 cover)",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "19:00",
 "title": "Holiday Jazz with the Don Bossé Quartet at The Cardinal Room",
 "venue": "The Cardinal Room",
 "address": "422 Queen Street, Fredericton",
@@ -723,6 +697,21 @@
 ],
 "url": "https://www.facebook.com/events/36364746379838232/",
 "source": "Dog Eared Books (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "19:00",
+"title": "The Department of Improvised Comedy (holiday show, $10 cover)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"theatre",
+"holiday"
+],
+"url": "https://www.yorkcountycider.net/event-details-registration/the-department-of-improvised-comedy-2",
+"source": "York County Cider (own page)",
 "multi": false
 },
 {
@@ -1243,7 +1232,7 @@
 "holiday"
 ],
 "url": "https://www.facebook.com/events/1837260970643450/",
-"source": "Fredericton Choral Society (own Facebook event, via Apify)",
+"source": "Fredericton Choral Society (own Facebook event, via Apify) + Symphony NB newsletter",
 "multi": false
 },
 {
@@ -1465,20 +1454,6 @@
 {
 "date": "2026-12-20",
 "time": "14:00",
-"title": "Kitchen Party (every other Sunday)",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider (own page)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
 "title": "Memory Café - Fredericton",
 "venue": "Nashwaaksis United Church",
 "address": "46 Main St, Fredericton, NB E3A 1C1",
@@ -1488,6 +1463,21 @@
 ],
 "url": "https://www.facebook.com/events/1157510006653187/",
 "source": "Alzheimer Society of New Brunswick (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "14:00",
+"title": "Open Mic Sunday",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider (own page)",
 "multi": false
 },
 {
@@ -1502,6 +1492,21 @@
 ],
 "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
 "source": "Grant-Harvey Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "16:00",
+"title": "Christmas Lessons & Carols at the Cathedral",
+"venue": "Christ Church Cathedral",
+"address": "150 Church St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1866489494664823/",
+"source": "Christ Church Cathedral (Facebook)",
 "multi": false
 },
 {
