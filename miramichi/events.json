@@ -1,103 +1,5 @@
 [
 {
-"date": "2026-12-16",
-"time": "10:00",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-16",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "18:00",
-"title": "Kyle live at Riverside Pub",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"nightlife"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "18:00",
-"title": "Trivia Night at Boston Pizza",
-"venue": "Boston Pizza Miramichi",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"nightlife"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "18:30",
-"title": "Blackville Music Jam",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/blackville-music-jam/?occurrence=2026-12-16",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "19:00",
-"title": "Crib",
-"venue": "Club d'âge d'or de Neguac",
-"address": "135 rue Fair Isle, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "19:30",
-"title": "Cribbage – Sunny Corner",
-"venue": "Sunny Corner Legion",
-"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-16",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-16",
-"time": "",
-"title": "Silent Book Club - Décembre 2026",
-"venue": "ForêStation Café",
-"address": "Rogersville, 58 Carleton St, Rogersville, NB E4Y, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"arts"
-],
-"url": "https://allevents.in/miramichi/silent-book-club-décembre-2026/200031214756834",
-"source": "AllEvents",
-"multi": false
-},
-{
 "date": "2026-12-17",
 "time": "18:00",
 "title": "Paul Lamb live at Riverside Pub",
@@ -123,6 +25,20 @@
 ],
 "url": "https://www.instagram.com/p/DgoTlJsDb8X/",
 "source": "@sidequestmiramichi (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-17",
+"time": "19:00",
+"title": "90s Pop Culture Trivia",
+"venue": "New Maritime Beer Co.",
+"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
+"town": "Miramichi",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/3409438659445266/",
+"source": "New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {
@@ -1834,6 +1750,20 @@
 "multi": false
 },
 {
+"date": "2027-01-26",
+"time": "19:00",
+"title": "Celebrity Hockey Tour",
+"venue": "Prospect Place",
+"address": "22 Prospect Street, Doaktown, NB E9C 1C5",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.discovermiramichi.com/events/celebrity-hockey-tour",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
 "date": "2027-01-28",
 "time": "18:00",
 "title": "SideQuest After Hours Free Drop-in Night",
@@ -2306,7 +2236,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/ashwyn-singh-in-miramichi-the-imperfect-ally-tour-tickets-2004408365378",
-"source": "Eventbrite + AllEvents",
+"source": "Eventbrite + AllEvents + Discover Miramichi",
 "multi": false
 },
 {
