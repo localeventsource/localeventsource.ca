@@ -354,6 +354,20 @@
 },
 {
 "date": "2026-12-18",
+"time": "22:00",
+"title": "DJ RGG at The Hideout",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhGK91ZEbqy/",
+"source": "thehideout.fredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-18",
 "time": "",
 "title": "Beaverbrook Art Gallery Exhibits",
 "venue": "Beaverbrook Art Gallery",
@@ -378,20 +392,6 @@
 ],
 "url": "https://www.instagram.com/p/DgcqsrxBDAr",
 "source": "deltafre (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-18",
-"time": "",
-"title": "DJ RGG at The Hideout",
-"venue": "The Hideout",
-"address": "466 Queen St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/Dg_Yw3eRpPu/",
-"source": "thehideout.fredericton (Instagram)",
 "multi": false
 },
 {
