@@ -993,22 +993,6 @@
 },
 {
 "date": "2026-12-18",
-"time": "20:00",
-"title": "Karaoke with Cedric The Entertainer - Flying Boats Brewing",
-"venue": "Flying Boats Brewing",
-"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
-"town": "Dieppe",
-"types": [
-"community",
-"nightlife",
-"food"
-],
-"url": "https://www.flyingboatsbrewing.com/api/taproom-events",
-"source": "Flying Boats Brewing (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-18",
 "time": "20:30",
 "title": "Candlelight: Christmas Classics",
 "venue": "Cathédrale Notre-Dame-de-l'Assomption",
@@ -1035,6 +1019,22 @@
 ],
 "url": "https://www.instagram.com/p/DgakqHgB0JP/",
 "source": "@happycraftbrewing (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "20:30",
+"title": "Karaoke with Cedric The Entertainer - Flying Boats Brewing",
+"venue": "Flying Boats Brewing",
+"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
+"town": "Dieppe",
+"types": [
+"community",
+"nightlife",
+"food"
+],
+"url": "https://www.flyingboatsbrewing.com/api/taproom-events",
+"source": "Flying Boats Brewing (own events feed)",
 "multi": false
 },
 {
@@ -2169,6 +2169,21 @@
 ],
 "url": "https://k945.ca/event/the-princess-proms-concert/",
 "source": "K94.5 community calendar + Avenir Centre (Facebook) + Tourism Southeast NB + Downtown Moncton",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "15:30",
+"title": "The Princess Proms Concert comes to Moncton, NB 👑 TICKETS ON SALE NOW",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"music",
+"markets"
+],
+"url": "https://www.facebook.com/events/1945304879502074/",
+"source": "Avenir Centre (Facebook)",
 "multi": false
 },
 {

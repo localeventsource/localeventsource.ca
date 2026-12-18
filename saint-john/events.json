@@ -539,7 +539,7 @@
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John + Uptown Saint John (Facebook)",
+"source": "Discover Saint John + Uptown Saint John (Facebook) + Uptown Saint John (calendar)",
 "multi": true
 },
 {
@@ -758,6 +758,21 @@
 ],
 "url": "https://www.facebook.com/events/1742430430840692/",
 "source": "High Tide Art School. Quispamsis, Saint John, NB (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-18",
+"time": "18:00",
+"title": "RISE Basketball – Open Play",
+"venue": "NBCC Saint John Grandview Campus",
+"address": "950 Grandview Ave, Saint John, NB E2J 4C5",
+"town": "Saint John",
+"types": [
+"sports",
+"theatre"
+],
+"url": "https://www.zeffy.com/en-CA/ticketing/rise-basketball-open-play",
+"source": "RISE Athletic Club (own page) via AllEvents",
 "multi": false
 },
 {
