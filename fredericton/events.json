@@ -1132,26 +1132,13 @@
 },
 {
 "date": "2026-12-25",
-"time": "10:00",
-"title": "Holiday Turkey To Go 2026",
-"venue": "Delta Hotels by Marriott Fredericton",
-"address": "225 Woodstock Road, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/holiday-turkey-to-go-2026-tickets-2005511270196",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-25",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://picaroons.ca/tours/",
@@ -1174,16 +1161,44 @@
 },
 {
 "date": "2026-12-25",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
+"time": "",
+"title": "Beaverbrook Art Gallery Exhibits",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"arts"
 ],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864956678",
-"source": "Eventbrite",
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
+"date": "2026-12-25",
+"time": "",
+"title": "Still Here: Preserving Our Legacy",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
+"date": "2026-12-26",
+"time": "07:00",
+"title": "Saturday Market",
+"venue": "Fredericton Boyce Farmers Market",
+"address": "",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
+"source": "Fredericton Boyce Farmers Market",
 "multi": false
 },
 {
@@ -1194,6 +1209,7 @@
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "sports"
 ],
 "url": "https://www.parkrun.ca/billthorpewalkingbridge/",
@@ -1202,16 +1218,16 @@
 },
 {
 "date": "2026-12-26",
-"time": "11:00",
-"title": "Beaverbrook Highlights Drop-in Tour (French)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"time": "13:00",
+"title": "Boxing Day Karaoke",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main St, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"arts"
+"nightlife"
 ],
-"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (weekly)",
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider (own page)",
 "multi": false
 },
 {
@@ -1222,6 +1238,7 @@
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://picaroons.ca/tours/",
@@ -1250,7 +1267,7 @@
 "address": "362 Queen Street, Fredericton, NB E3B 1B2",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
@@ -1264,7 +1281,7 @@
 "address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"food"
+"music"
 ],
 "url": "https://allevents.in/fredericton/keith-hallett-live-the-rogue/200031278470529",
 "source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
@@ -1292,10 +1309,10 @@
 "address": "362 Queen Street, Fredericton",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.thecaplive.com/events-list/waylon-napadogan-1",
-"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
+"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass) (own page)",
 "multi": true
 },
 {
@@ -1306,52 +1323,40 @@
 "address": "375 King Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"nightlife"
 ],
 "url": "https://www.eventbrite.ca/e/decembizzy-fredericton-boxing-day-takeover-tickets-2005582909471",
 "source": "Eventbrite + Klub Khrome (Facebook, via AllEvents)",
 "multi": true
 },
 {
-"date": "2026-12-26",
-"time": "",
-"title": "Saturday Market",
-"venue": "Fredericton Boyce Farmers Market",
-"address": "",
+"date": "2026-12-27",
+"time": "10:30",
+"title": "Widowed Brunch Date - The Brass Rail in the Fredericton Inn",
+"venue": "Brass Rail Restaurant",
+"address": "1315 Regent St, Fredericton, NB E3C 1A1",
 "town": "Fredericton",
 "types": [
-"markets"
+"community",
+"food"
 ],
-"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
-"source": "Fredericton Boyce Farmers Market",
+"url": "https://www.facebook.com/events/2193892464551928/",
+"source": "Soaring Spirits Fredericton - Living Widowed (own Facebook event, via Apify)",
 "multi": false
 },
 {
 "date": "2026-12-27",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
+"time": "12:00",
+"title": "Christmas Roller Night | Sunday December 27th 2026",
+"venue": "Capital Exhibit Center",
+"address": "359 Smythe St, Fredericton, NB E3B",
 "town": "Fredericton",
 "types": [
-"community"
+"family",
+"holiday"
 ],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675059066",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "11:00",
-"title": "Beaverbrook Highlights Drop-in Tour (English)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (weekly)",
+"url": "https://www.facebook.com/events/1548936763077988/",
+"source": "sunshinerollers (Facebook)",
 "multi": false
 },
 {
@@ -1376,7 +1381,7 @@
 "address": "38 Main Street, Fredericton, NB E3A 1B8",
 "town": "Fredericton",
 "types": [
-"food"
+"music"
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
@@ -1393,35 +1398,7 @@
 "nightlife"
 ],
 "url": "https://www.lunarrogue.com/calendar/buck-dodge-and-the-mainlanders-jr54l-ngadh-het2t",
-"source": "Lunar Rogue Pub",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "14:30",
-"title": "Trivia @ The Rogue! Theme: Year in Review",
-"venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.facebook.com/events/2966015223772409/",
-"source": "The Lunar Rogue Pub (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"title": "Holiday Roller Night | Sunday December 27th 2026",
-"venue": "Capital Exhibit Center",
-"address": "359 Smythe St, Fredericton, NB E3B",
-"town": "Fredericton",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/1548936763077988/",
-"source": "sunshinerollers (Facebook)",
+"source": "Lunar Rogue Pub + The Lunar Rogue Pub (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -1446,6 +1423,7 @@
 "address": "732 Charlotte Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"theatre",
 "arts"
 ],
 "url": "https://www.charlottestreetarts.ca/event-tickets",
@@ -1460,10 +1438,10 @@
 "address": "362 Queen Street, Fredericton",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.thecaplive.com/events-list/saturdays-child",
-"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
+"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass) (own page)",
 "multi": true
 },
 {

@@ -484,35 +484,6 @@
 "multi": false
 },
 {
-"date": "2026-12-25",
-"time": "14:00",
-"title": "Community Christmas Dinner",
-"venue": "367 Main St, Doaktown, NB, Canada, New Brunswick E9C 1C1",
-"address": "367 Main St, Doaktown, NB E9C 1E1, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"food",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/community-christmas-dinner/200031210361847",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "19:00",
-"title": "Victory Baptist Gospel Jam",
-"venue": "Victory Baptist Fellowship",
-"address": "55 Route 420, South Esk, NB",
-"town": "South Esk",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
-"source": "Victory Baptist Fellowship (weekly)",
-"multi": false
-},
-{
 "date": "2026-12-26",
 "time": "16:00",
 "title": "Boxing Day Buffet at 1809 Restaurant",
@@ -534,10 +505,10 @@
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
 "types": [
-"nightlife"
+"music"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
+"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar + Mighty Miramichi calendar",
 "multi": false
 },
 {
@@ -548,6 +519,7 @@
 "address": "122 Newcastle Boulevard, Miramichi, NB",
 "town": "Miramichi",
 "types": [
+"theatre",
 "nightlife",
 "family"
 ],
@@ -568,6 +540,20 @@
 "url": "https://miramichirivervalley.com/events/community-card-party/",
 "source": "Father AA McKinnon Memorial Hall (weekly)",
 "multi": false
+},
+{
+"date": "2026-12-27",
+"time": "",
+"title": "Annual Ivan Matchett Tournament (hockey)",
+"venue": "Miramichi Civic Centre and Lord Beaverbrook Arena",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "City of Miramichi (own page, skating schedule images)",
+"multi": true
 },
 {
 "date": "2026-12-28",
@@ -848,20 +834,6 @@
 ],
 "url": "https://www.instagram.com/p/DgabJ9HRsF5/",
 "source": "@theclassicbar.miramichi (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Victory Baptist Gospel Jam",
-"venue": "Victory Baptist Fellowship",
-"address": "55 Route 420, South Esk, NB",
-"town": "South Esk",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
-"source": "Victory Baptist Fellowship (weekly)",
 "multi": false
 },
 {
