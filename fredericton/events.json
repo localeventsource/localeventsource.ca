@@ -9111,6 +9111,76 @@
 },
 {
 "date": "2027-04-07",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-07",
 "time": "",
 "title": "Sami Landri (moved from The CAP)",
 "venue": "The Grand Bella",
@@ -9135,6 +9205,76 @@
 ],
 "url": "https://www.instagram.com/p/DgsYg1XKKrb",
 "source": "thecaplive (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-14",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-14",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-14",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-14",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-14",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
 "multi": false
 },
 {
@@ -9166,6 +9306,216 @@
 "multi": false
 },
 {
+"date": "2027-04-21",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-21",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-21",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-21",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-21",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-28",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-28",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-28",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-28",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-28",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-05",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-05",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-05",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-05",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-05",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
 "date": "2027-05-07",
 "time": "",
 "title": "Stewart McKelvey Fredericton Marathon 2027 (race weekend May 7-9)",
@@ -9194,6 +9544,216 @@
 "multi": false
 },
 {
+"date": "2027-05-12",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-12",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-12",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-12",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-12",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-19",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-19",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-19",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-19",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-19",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
 "date": "2027-05-28",
 "time": "19:30",
 "title": "Leandra Gold",
@@ -9205,6 +9765,216 @@
 ],
 "url": "https://www.instagram.com/p/DgShtPIKled/",
 "source": "Charlotte Street Arts Centre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-06-02",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-02",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-02",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-02",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-02",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-09",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-09",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-09",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-09",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-09",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-16",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-16",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-16",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-16",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-16",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
 "multi": false
 },
 {
