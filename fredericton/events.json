@@ -1218,6 +1218,20 @@
 },
 {
 "date": "2026-12-26",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-26",
 "time": "13:00",
 "title": "Boxing Day Karaoke",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -1342,6 +1356,20 @@
 ],
 "url": "https://www.facebook.com/events/2193892464551928/",
 "source": "Soaring Spirits Fredericton - Living Widowed (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -1878,34 +1906,6 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/clock",
 "source": "Tourism Fredericton",
 "multi": true
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "Picaroons Brewery Tour & Tasting",
-"venue": "Picaroons Roundhouse",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"food"
-],
-"url": "https://picaroons.ca/tours/",
-"source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Friday Live Music ($10 cover)",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
 },
 {
 "date": "2027-01-01",

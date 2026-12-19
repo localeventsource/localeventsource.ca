@@ -1974,20 +1974,6 @@
 {
 "date": "2026-12-23",
 "time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -2900,20 +2886,6 @@
 {
 "date": "2026-12-30",
 "time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -3407,21 +3379,6 @@
 {
 "date": "2027-01-01",
 "time": "17:00",
-"title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.gallaghersirishpub.ca/live-music-events",
-"source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "17:00",
 "title": "Wild Lights",
 "venue": "",
 "address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
@@ -3432,20 +3389,6 @@
 "url": "https://tourism.nbse.ca/wild-lights",
 "source": "Tourism Southeast NB",
 "multi": true
-},
-{
-"date": "2027-01-01",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
 },
 {
 "date": "2027-01-01",
@@ -3473,34 +3416,6 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-01-1830-Fun-on-Ice",
 "source": "City of Dieppe",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Shuffleboard - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "21:00",
-"title": "Jock Jamz (rotating Moncton musicians) - Gallagher's",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.gallaghersirishpub.ca/live-music-events",
-"source": "Gallagher's Irish Pub (weekly)",
 "multi": false
 },
 {
@@ -4190,20 +4105,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2027-01-06",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -5419,20 +5320,6 @@
 {
 "date": "2027-01-13",
 "time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-13",
-"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -6541,20 +6428,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2027-01-20",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -7960,20 +7833,6 @@
 ],
 "url": "https://ca.shop.runningroom.com/en_ca/runclub",
 "source": "Running Room Moncton (Landing at the Bend) (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-27",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -9426,20 +9285,6 @@
 {
 "date": "2027-02-03",
 "time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-03",
-"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -10433,20 +10278,6 @@
 ],
 "url": "https://ca.shop.runningroom.com/en_ca/runclub",
 "source": "Running Room Moncton (Landing at the Bend) (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-10",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -11690,20 +11521,6 @@
 {
 "date": "2027-02-17",
 "time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-17",
-"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -12875,20 +12692,6 @@
 {
 "date": "2027-02-24",
 "time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-24",
-"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -13889,20 +13692,6 @@
 ],
 "url": "https://www.facebook.com/events/1460092136217694/",
 "source": "St. Paul's United Church (Riverview) (Facebook)",
-"multi": false
-},
-{
-"date": "2027-03-03",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -14921,20 +14710,6 @@
 {
 "date": "2027-03-10",
 "time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-10",
-"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -15915,20 +15690,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2027-03-17",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -17003,20 +16764,6 @@
 {
 "date": "2027-03-24",
 "time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-24",
-"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -17871,20 +17618,6 @@
 ],
 "url": "https://ca.shop.runningroom.com/en_ca/runclub",
 "source": "Running Room Moncton (Landing at the Bend) (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-31",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {

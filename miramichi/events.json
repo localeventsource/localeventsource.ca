@@ -302,6 +302,20 @@
 },
 {
 "date": "2026-12-21",
+"time": "10:00",
+"title": "Parent & Littles Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-21",
 "time": "19:00",
 "title": "North & South Esk Lions Club Bingo",
 "venue": "North & South Esk Lions Club",
@@ -354,6 +368,20 @@
 ],
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-22",
+"time": "17:30",
+"title": "Sensory Friendly Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (weekly)",
 "multi": false
 },
 {
@@ -880,6 +908,20 @@
 },
 {
 "date": "2027-01-04",
+"time": "10:00",
+"title": "Parent & Littles Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-04",
 "time": "19:00",
 "title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
 "venue": "White Rapids CWL Hall",
@@ -904,6 +946,20 @@
 ],
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "17:30",
+"title": "Sensory Friendly Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (weekly)",
 "multi": false
 },
 {
@@ -988,6 +1044,20 @@
 ],
 "url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
 "source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "10:00",
+"title": "Parent & Littles Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (weekly)",
 "multi": false
 },
 {
