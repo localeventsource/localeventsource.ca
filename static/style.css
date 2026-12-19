@@ -186,3 +186,10 @@ h2 { font-size: clamp(1.3rem, 3.5vw, 1.7rem); }
 .fine { font-size: .8rem; color: var(--muted); margin-top: 14px; }
 .foot .fine { color: var(--tint); }
 .updated { padding-bottom: 20px; }
+
+/* Dec 19, 2026: weekly email sign-up (beehiiv embed) */
+.hero-sub { margin-top: 6px; }
+.hero-sub a { color: inherit; font-weight: 600; text-decoration: underline; }
+.signup { text-align: center; padding-bottom: 28px; scroll-margin-top: 150px; }
+.signup p { margin: 4px 0 12px; }
+.signup-form { max-width: 520px; margin: 0 auto; min-height: 120px; }
