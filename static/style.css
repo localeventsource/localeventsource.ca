@@ -54,6 +54,15 @@ h2 { font-size: clamp(1.3rem, 3.5vw, 1.7rem); }
   .nav a:not(.btn) { display: none; }
   .brand span { font-size: .98rem; }
 }
+/* phone city switcher (Dec 20, 2026): the city links are hidden above, so phones get a row of city chips */
+.city-chips { display: none; }
+@media (max-width: 620px) {
+  .city-chips { display: block; background: var(--shade); }
+  .city-chips-in { display: flex; gap: 6px; overflow-x: auto; padding-top: 7px; padding-bottom: 8px; scrollbar-width: none; }
+  .city-chips-in::-webkit-scrollbar { display: none; }
+  .city-chips a { flex: 1 0 auto; text-align: center; color: #fff; text-decoration: none; font-weight: 600; font-size: .78rem; padding: 5px 8px; border-radius: 999px; border: 1px solid rgba(198,182,239,.55); white-space: nowrap; }
+  .city-chips a[aria-current="page"] { background: #fff; border-color: #fff; color: var(--main); }
+}
 
 /* buttons: amber = primary CTA only; tint = secondary */
 .btn { display: inline-block; border-radius: 999px; padding: 9px 16px; font-weight: 600; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-size: .95rem; font-family: var(--body); }
