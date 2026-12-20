@@ -527,20 +527,6 @@
 },
 {
 "date": "2026-12-26",
-"time": "18:00",
-"title": "Cook'n with Ross live at Riverside Pub",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar + Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-26",
 "time": "20:00",
 "title": "Laugh Your Family Away at Apero Lounge",
 "venue": "APÉRO",
@@ -582,6 +568,21 @@
 "url": "https://www.miramichi.org/public-skating-schedule",
 "source": "City of Miramichi (own page, skating schedule images)",
 "multi": true
+},
+{
+"date": "2026-12-27",
+"time": "",
+"title": "Christmas Bird Count - New Jersey/Neguac",
+"venue": "Neguac area",
+"address": "Neguac, NB",
+"town": "Neguac",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://miramichinaturalistclub.com/events/",
+"source": "Nature Miramichi (own page)",
+"multi": false
 },
 {
 "date": "2026-12-28",

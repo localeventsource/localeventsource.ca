@@ -1708,34 +1708,6 @@
 },
 {
 "date": "2026-12-25",
-"time": "13:00",
-"title": "Yip Cider Tour",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-25",
 "time": "16:30",
 "title": "Holiday Dreamland Light Display",
 "venue": "Quispamsis Arts & Culture Park",
@@ -1751,49 +1723,6 @@
 },
 {
 "date": "2026-12-25",
-"time": "16:30",
-"title": "MIX Live Music and Cocktails Friday",
-"venue": "MIX Resto | Bar",
-"address": "39 King Street, Saint John, NB E2L 4W3",
-"town": "Saint John",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2026-12-25/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "18:00",
-"title": "Lorcana Azurite Sea Release Day Draft",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://heroesbeacon.com/events/disney-lorcana-879/",
-"source": "Heroes' Beacon (own page)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "19:00",
-"title": "LIVE JAZZ FRIDAY'S",
-"venue": "Trinity Galleries",
-"address": "128 Germain St., Saint John, NB E2L 2E7",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://uptownsj.com/event/live-jazz-fridays/2026-12-25/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-25",
 "time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
@@ -1804,37 +1733,8 @@
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
+"source": "Discover Saint John (Town of Hampton contact)",
 "multi": true
-},
-{
-"date": "2026-12-26",
-"time": "10:00",
-"title": "The Saturday Bakery",
-"venue": "East Coast Bistro",
-"address": "60 Prince William Street, Saint John, NB E2L 2B1",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/the-saturday-bakery/2026-12-26/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "11:00",
-"title": "Acadian Sturgeon & Caviar Tasting Experience Master Class",
-"venue": "Acadian Sturgeon & Caviar",
-"address": "30 Carters Wharf Rd, Carters Point, NB E5S 1S5",
-"town": "",
-"types": [
-"food",
-"community"
-],
-"url": "https://www.discoversaintjohn.com/event/acadian-sturgeon-caviar-tasting-experience-master-class",
-"source": "Discover Saint John",
-"multi": false
 },
 {
 "date": "2026-12-26",
@@ -1864,34 +1764,6 @@
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
 "source": "Discover Saint John + Town of Quispamsis",
 "multi": true
-},
-{
-"date": "2026-12-26",
-"time": "17:00",
-"title": "Matt Currie + Open Mic at O'Leary's Pub",
-"venue": "O’Leary’s Pub",
-"address": "46 Princess Street, Saint John, NB E2L 1K2",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "",
-"source": "O’Leary’s Pub (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "17:00",
-"title": "Saturday Early Karaoke",
-"venue": "R-Bar",
-"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/saturday-early-karaoke/2026-12-26/",
-"source": "Uptown Saint John",
-"multi": false
 },
 {
 "date": "2026-12-26",
@@ -1961,7 +1833,7 @@
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
+"source": "Discover Saint John (Town of Hampton contact)",
 "multi": true
 },
 {
@@ -2094,7 +1966,7 @@
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
+"source": "Discover Saint John (Town of Hampton contact)",
 "multi": true
 },
 {

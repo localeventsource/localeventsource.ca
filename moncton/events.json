@@ -2143,34 +2143,6 @@
 {
 "date": "2026-12-25",
 "time": "19:00",
-"title": "Chris Colepaugh at Pump House Fill Station",
-"venue": "Pump House Fill Station",
-"address": "131 Mill Road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://monctonlivemusic.ca/events/",
-"source": "Moncton Live Music (listing)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "19:00",
-"title": "Foodies + New Friends: Moncton: | Dinner Benefits for The Water Project",
-"venue": "Restaurant of the Week",
-"address": "Moncton, Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.com/e/foodies-new-friends-moncton-dinner-benefits-for-the-water-project-tickets-1816547916719",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "19:00",
 "title": "Friday Nights with Amine Saasaai",
 "venue": "6 Gordon Street",
 "address": "6 Gordon St, Moncton, NB E1C 1L7",
@@ -2181,34 +2153,6 @@
 "url": "https://www.facebook.com/events/3055271724680071/",
 "source": "LOLI Café & Lounge (own Facebook event, via Apify)",
 "multi": false
-},
-{
-"date": "2026-12-25",
-"time": "19:00",
-"title": "Shuffleboard - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
 },
 {
 "date": "2026-12-25",
@@ -2238,20 +2182,6 @@
 ],
 "url": "https://www.facebook.com/events/1128589129776310/",
 "source": "Lutz Mountain Heritage Museum (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "08:00",
-"title": "Karaoke at the Legion",
-"venue": "Royal Canadian Legion",
-"address": "31 Legion St, Hillsborough, NB E4H 2W7",
-"town": "Hillsborough",
-"types": [
-"nightlife"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3114/1798286400000",
-"source": "Connecting Albert County (Hillsborough community calendar)",
 "multi": false
 },
 {
@@ -2310,7 +2240,7 @@
 "holiday"
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly) + Tourism Southeast NB",
+"source": "Magnetic Hill Zoo (weekly) + Tourism Southeast NB + Magnetic Hill Zoo (own page: open Dec 26-31)",
 "multi": false
 },
 {
@@ -2470,7 +2400,7 @@
 "holiday"
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly) + Tourism Southeast NB",
+"source": "Magnetic Hill Zoo (weekly) + Tourism Southeast NB + Magnetic Hill Zoo (own page: open Dec 26-31)",
 "multi": false
 },
 {

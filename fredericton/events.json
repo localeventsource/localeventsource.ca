@@ -1131,77 +1131,6 @@
 "multi": false
 },
 {
-"date": "2026-12-25",
-"time": "13:00",
-"title": "Picaroons Brewery Tour & Tasting",
-"venue": "Picaroons Roundhouse",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"community",
-"food"
-],
-"url": "https://picaroons.ca/tours/",
-"source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "19:00",
-"title": "Friday Live Music ($10 cover)",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "",
-"title": "Beaverbrook Art Gallery Exhibits",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
-"source": "Tourism Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-25",
-"time": "",
-"title": "Still Here: Preserving Our Legacy",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
-"source": "Tourism Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-26",
-"time": "07:00",
-"title": "Saturday Market",
-"venue": "Fredericton Boyce Farmers Market",
-"address": "",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
-"source": "Fredericton Boyce Farmers Market",
-"multi": false
-},
-{
 "date": "2026-12-26",
 "time": "09:00",
 "title": "Bill Thorpe Walking Bridge parkrun (free 5k)",
@@ -1214,20 +1143,6 @@
 ],
 "url": "https://www.parkrun.ca/billthorpewalkingbridge/",
 "source": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "11:00",
-"title": "Beaverbrook Highlights Drop-in Tour (French)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -1246,21 +1161,6 @@
 },
 {
 "date": "2026-12-26",
-"time": "13:00",
-"title": "Picaroons Brewery Tour & Tasting",
-"venue": "Picaroons Roundhouse",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"community",
-"food"
-],
-"url": "https://picaroons.ca/tours/",
-"source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-26",
 "time": "17:00",
 "title": "Dave Beattie & Jay Pennell at Dolan's Pub",
 "venue": "Dolan's Pub",
@@ -1271,20 +1171,6 @@
 ],
 "url": "https://www.instagram.com/p/Dg8qQoNpi9T/",
 "source": "dolanspubfreddy (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "19:00",
-"title": "The CAP's Kitchen Party (pay what you can)",
-"venue": "The Cap (Wilser's Room)",
-"address": "362 Queen Street, Fredericton, NB E3B 1B2",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.thecaplive.com/events-list",
-"source": "The Cap (Wilser's Room) (weekly)",
 "multi": false
 },
 {
