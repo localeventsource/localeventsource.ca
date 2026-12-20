@@ -132,3 +132,37 @@
   if (q) q.addEventListener("input", function () { state.q = q.value; apply(); });
   apply();
 })();
+
+// Dec 20, 2026: gentle weekly-email bar on city pages. Shows after 8 seconds, never while the sign-up box
+// is on screen, and stays away for 30 days once closed or clicked (remembered in this browser only, no cookie).
+(function () {
+  "use strict";
+  var bar = document.getElementById("nudge"), box = document.getElementById("weekly");
+  if (!bar || !box) return;
+  var KEY = "les-nudge", DAYS = 30, boxSeen = false;
+  function get() { try { return +localStorage.getItem(KEY) || 0; } catch (e) { return 0; } }
+  function set() { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {} }
+  if (/[?&]nudge=off\b/.test(location.search) || Date.now() - get() < DAYS * 864e5) return;
+  function hide() { bar.hidden = true; document.body.classList.remove("has-nudge"); }
+  function show() { if (boxSeen || get()) return; bar.hidden = false; document.body.classList.add("has-nudge"); }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      boxSeen = es[0].isIntersecting;
+      if (boxSeen) hide();
+    }).observe(box);
+  }
+  bar.addEventListener("click", function (e) {
+    var t = e.target.closest("[data-nudge]");
+    if (!t) return;
+    set(); hide();
+    if (t.getAttribute("data-nudge") === "close") return;
+    e.preventDefault();
+    // land the box just under the sticky header and filter bar
+    var over = 0;
+    [document.querySelector(".top"), document.getElementById("filters")].forEach(function (el) { if (el) over += el.getBoundingClientRect().height; });
+    window.scrollTo({ top: box.getBoundingClientRect().top + window.pageYOffset - over - 8 });
+    var f = box.querySelector("iframe");
+    if (f) setTimeout(function () { try { f.focus({ preventScroll: true }); } catch (x) {} }, 600);
+  });
+  setTimeout(show, 8000);
+})();

@@ -202,3 +202,22 @@ h2 { font-size: clamp(1.3rem, 3.5vw, 1.7rem); }
 .signup { text-align: center; padding-bottom: 28px; scroll-margin-top: 150px; }
 .signup p { margin: 4px 0 12px; }
 .signup-form { max-width: 520px; margin: 0 auto; min-height: 120px; }
+
+/* Dec 20, 2026: bigger sign-up (Dan: "do these"): a box under the list, and a gentle bar after a few seconds */
+.signup-box { background: var(--card); border: 2px solid var(--tint); border-radius: var(--radius); padding: 26px 18px 20px; margin-top: 26px; margin-bottom: 26px; max-width: 680px; }
+.signup-box h2 { margin: 0 0 6px; }
+.signup-box > p { color: var(--muted); max-width: 520px; margin-left: auto; margin-right: auto; }
+.signup-kick { display: inline-block; background: var(--accent); color: var(--deep); font: 600 .78rem var(--head); text-transform: uppercase; letter-spacing: .08em; padding: 4px 12px; border-radius: 999px; }
+.nudge { position: fixed; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 40; width: min(620px, calc(100% - 20px));
+  display: flex; align-items: center; gap: 12px; background: var(--deep); color: #fff; border-radius: var(--radius);
+  padding: 10px 10px 10px 18px; box-shadow: 0 8px 26px rgba(41,24,82,.35); animation: nudge-in .35s ease-out; }
+.nudge p { margin: 0; flex: 1; line-height: 1.3; font-size: .95rem; }
+.nudge p b { font-family: var(--head); display: block; }
+.nudge p span { color: var(--tint); }
+.nudge .btn { white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center; }
+.nudge-x { background: none; border: 0; color: var(--tint); font-size: 1.6rem; line-height: 1; width: 44px; height: 44px; cursor: pointer; border-radius: 50%; flex: none; }
+.nudge-x:hover, .nudge-x:focus-visible { color: #fff; background: rgba(255,255,255,.1); }
+body.has-nudge { padding-bottom: 90px; }
+@keyframes nudge-in { from { opacity: 0; transform: translate(-50%, 20px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: reduce) { .nudge { animation: none; } }
+@media (max-width: 420px) { .nudge { padding-left: 14px; gap: 8px; } .nudge p { font-size: .88rem; } .nudge .btn { padding-left: 14px; padding-right: 14px; } }
