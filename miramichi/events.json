@@ -1,161 +1,5 @@
 [
 {
-"date": "2026-12-19",
-"time": "08:00",
-"title": "Renous-Quarryville Fire Department Monthly Community Breakfast (3rd Saturday)",
-"venue": "Renous Quarryville Fire Hall",
-"address": "35 Memory Lane, Renous, NB",
-"town": "Renous",
-"types": [
-"food"
-],
-"url": "https://miramichirivervalley.com/events/rqfd-monthly-community-breakfast/",
-"source": "Renous Quarryville Fire Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "09:00",
-"title": "Water Street Farmers Market",
-"venue": "Water Street Farmers Market",
-"address": "1 Ellis Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"markets"
-],
-"url": "https://www.facebook.com/WaterStreetFarmersMarket",
-"source": "Water Street Farmers Market (Facebook posts)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "10:00",
-"title": "Grade 8 Christmas Market",
-"venue": "Esgenoopetitj School",
-"address": "603 Bayview Drive, NB E9G 2A5",
-"town": "",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.discovermiramichi.com/events/grade-8-christmas-market",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "12:05",
-"title": "Public Swim",
-"venue": "Miramichi Valley High School (MVHS) Pool",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "17:00",
-"title": "FREE COMMUNITY SLEIGH RIDES",
-"venue": "Downtown Newcastle",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family"
-],
-"url": "https://www.discovermiramichi.com/events/free-community-sleigh-rides-djms6",
-"source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "17:15",
-"title": "STORMS",
-"venue": "Aréna Sportplex",
-"address": "22 rue Sportplex, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "18:00",
-"title": "Paul Lamb live at Riverside Pub",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "18:30",
-"title": "Public Swim",
-"venue": "Golden Hawk Pool",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Golden Hawk Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "18:30",
-"title": "🐾Christmas for the Critters🐾",
-"venue": "The Q",
-"address": "131 Duke st, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"nightlife",
-"holiday"
-],
-"url": "https://allevents.in/miramichi/christmas-for-the-critters/200031100259334",
-"source": "AllEvents + Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "19:00",
-"title": "Ugly Sweater Party with Dram & A Draw at O'Donaghue's",
-"venue": "O'Donaghue's Irish Pub",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DgQmGZODH7q/",
-"source": "@odonaghues (Instagram, T825 deep read) + Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "20:00",
-"title": "Dave Matthews and Tim Reynolds tribute By Stephen Lewis and Bobby Mahar",
-"venue": "New Maritime Beer Company",
-"address": "55 Newcastle Boulevard, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.eventbrite.ca/e/dave-matthews-and-tim-reynolds-tribute-by-stephen-lewis-and-bobby-mahar-tickets-2003710679581",
-"source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook) + Discover Miramichi",
-"multi": false
-},
-{
 "date": "2026-12-20",
 "time": "08:00",
 "title": "Déjeuner",
@@ -181,6 +25,20 @@
 ],
 "url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
 "source": "Village of Neguac calendar (T825 newsletter/lead)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "12:00",
+"title": "Doug Underhill Book Signing-A Black Amulet",
+"venue": "144 Newcastle Blvd, Miramichi, NB E1V 2L7, Canada",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"arts"
+],
+"url": "https://allevents.in/miramichi/doug-underhill-book-signing-a-black-amulet/200031325204850",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -725,6 +583,20 @@
 "multi": false
 },
 {
+"date": "2026-12-30",
+"time": "21:00",
+"title": "Annual Get Together",
+"venue": "Three Dog Distilling Company",
+"address": "279 Newcastle Blvd, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"food"
+],
+"url": "https://allevents.in/miramichi/annual-get-together/200031319497251",
+"source": "AllEvents",
+"multi": true
+},
+{
 "date": "2026-12-31",
 "time": "09:00",
 "title": "New Years Eve Rager",
@@ -840,6 +712,20 @@
 {
 "date": "2026-12-31",
 "time": "22:00",
+"title": "A classic New Year's",
+"venue": "The Classic Bar",
+"address": "20 Fountainhead Lane, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"nightlife"
+],
+"url": "https://www.discovermiramichi.com/events/a-classic-new-years",
+"source": "Discover Miramichi",
+"multi": true
+},
+{
+"date": "2026-12-31",
+"time": "22:00",
 "title": "Crossover - Rock.Pop.Country",
 "venue": "Riverside Pub",
 "address": "2546 King George Highway, Miramichi, NB E1V 0M6",
@@ -933,6 +819,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
 "source": "White Rapids CWL Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-04",
+"time": "",
+"title": "North & South Esk Lions Club Bingo",
+"venue": "North & South Esk Lions Club",
+"address": "1762 Hwy 425, Sunny Corner, NB",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2027-01-04",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -1260,15 +1160,15 @@
 {
 "date": "2027-01-17",
 "time": "15:00",
-"title": "Lavender & Linen : Creative Spa Experience at Rejuv Nordic Spa",
+"title": "A LITTLE LAVENDER & LINEN A Creative Nordic Spa Experience",
 "venue": "Rejuv Nordic Spa",
-"address": "179 Kenna Road, Miramichi, NB, Miramichi, NB",
+"address": "179 Kenna Road, Miramichi, NB E1V 0M4",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://allevents.in/miramichi/lavender-and-linen-creative-spa-experience-at-rejuv-nordic-spa/200031268420600",
-"source": "AllEvents",
+"url": "https://www.discovermiramichi.com/events/a-little-lavender-linen-a-creative-nordic-spa-experience",
+"source": "Discover Miramichi",
 "multi": false
 },
 {
@@ -1486,13 +1386,13 @@
 "time": "19:00",
 "title": "Celebrity Hockey Game",
 "venue": "Prospect Place",
-"address": "22 Prospect Street, Doaktown, NB, Canada E9C 1C5",
-"town": "",
+"address": "22 Prospect Street, Doaktown, NB, Miramichi, NB",
+"town": "Miramichi",
 "types": [
 "sports"
 ],
-"url": "https://www.facebook.com/events/3789041581247304/",
-"source": "Village of Doaktown (Facebook)",
+"url": "https://allevents.in/miramichi/celebrity-hockey-game/200031210360541",
+"source": "AllEvents + Village of Doaktown (Facebook)",
 "multi": false
 },
 {
@@ -1750,6 +1650,20 @@
 {
 "date": "2027-02-06",
 "time": "19:30",
+"title": "Luc LeBlanc: Half Crazy",
+"venue": "Carrefour communautaire Beausoleil",
+"address": "200 Beaverbrook Road, Miramichi, NB, NB E1V",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.discovermiramichi.com/events/luc-leblanc-half-crazy",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "19:30",
 "title": "Luc LeBlanc: À Moitié Fou",
 "venue": "Carrefour Communautaire Beausoleil",
 "address": "300 Beaverbrook Rd, Miramichi, NB E1V 4Z8",
@@ -1771,8 +1685,8 @@
 "types": [
 "music"
 ],
-"url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
-"source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook)",
+"url": "https://allevents.in/miramichi/guns-n-roses-tribute-nice-boys/100002005980774496",
+"source": "AllEvents + New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {
@@ -1886,6 +1800,20 @@
 "url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
 "source": "Victory Baptist Fellowship (weekly)",
 "multi": false
+},
+{
+"date": "2027-02-13",
+"time": "10:00",
+"title": "'chi SCRAPS Winter Retreat",
+"venue": "Rodd Miramichi River",
+"address": "1809 Water Street, Miramichi, NB E1N 1B2",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.discovermiramichi.com/events/chi-winter-retreat",
+"source": "Discover Miramichi",
+"multi": true
 },
 {
 "date": "2027-02-13",
@@ -2851,6 +2779,188 @@
 ],
 "url": "http://chathamnblegion3.com/",
 "source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-04-02",
+"time": "19:30",
+"title": "Ballet atlantique du Canada : Le Fantôme de l'opéra",
+"venue": "Carrefour communautaire Beausoleil",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
+"town": "Miramichi",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/893722086452749/",
+"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
+"multi": false
+},
+{
+"date": "2027-04-02",
+"time": "19:30",
+"title": "Le Fantôme de l’opéra: Ballet atlantique du Canada",
+"venue": "Carrefour communautaire Beausoleil,",
+"address": "300 Beaverbrook Road, Miramichi, NB E1V 1A1",
+"town": "Miramichi",
+"types": [
+"theatre"
+],
+"url": "https://www.discovermiramichi.com/events/le-fantme-de-lopra-ballet-atlantique-du-canada",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-04-16",
+"time": "19:00",
+"title": "Paul Hébert - Une soirée intime",
+"venue": "Salle Lisa LeBlanc",
+"address": "46 Rue de l'École, Rogersville, NB",
+"town": "Rogersville",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/paul-hebert-une-soiree-intime-tickets-1993775984641",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-04-17",
+"time": "11:00",
+"title": "MIRACON 2027",
+"venue": "French Fort Cove Eco Centre",
+"address": "21 Cove Road, Miramichi, NB E1V 5P4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.discovermiramichi.com/events/miracon-2027",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-04-18",
+"time": "15:00",
+"title": "MIRACON 2027",
+"venue": "French Fort Cove Eco Centre",
+"address": "21 Cove Road, Miramichi, NB E1V 5P4",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.discovermiramichi.com/events/miracon-2027-r3wgj",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-04-23",
+"time": "19:00",
+"title": "John Muirhead's - The Never Ending Road Tour",
+"venue": "New Maritime Beer Company",
+"address": "55 Newcastle Boulevard, Miramichi, NB E1V 2B2",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.discovermiramichi.com/events/john-muirheads-the-never-ending-road-tour",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-04-23",
+"time": "19:30",
+"title": "King Melrose : Viens nous rejoindre",
+"venue": "Carrefour communautaire Beausoleil",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1501916954386376/",
+"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook) + Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-04-23",
+"time": "20:00",
+"title": "John Muirhead - The Never Ending Road Tour",
+"venue": "New Maritime Beer Company",
+"address": "55 Newcastle Boulevard, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/john-muirhead-the-never-ending-road-tour-tickets-2005970869871",
+"source": "Eventbrite + New Maritime Beer Co. (Facebook)",
+"multi": false
+},
+{
+"date": "2027-05-01",
+"time": "19:30",
+"title": "Agathe et Adrien : N.Ormes",
+"venue": "Carrefour communautaire Beausoleil",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V 1A1",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/27364884489834190/",
+"source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook)",
+"multi": false
+},
+{
+"date": "2027-05-01",
+"time": "19:30",
+"title": "N.Ormes: Agathe & Adrien",
+"venue": "Carrefour communautaire Beausoleil",
+"address": "300 Beaverbrook Road, Miramichi, NB E1V 1A1",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.discovermiramichi.com/events/normes-agathe-adrien",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-05-05",
+"time": "19:30",
+"title": "The Ultimate Fleetwood Mac Tribute Show: Rumors",
+"venue": "Carrefour communautaire Beausoleil",
+"address": "300 Beaverbrook Road, Miramichi, NB E1V 1A1",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.discovermiramichi.com/events/the-ultimate-fleetwood-mac-tribute-show-rumors",
+"source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-05-21",
+"time": "10:00",
+"title": "‘CHI SCRAPS SPRING SCRAPBOOK RETREAT",
+"venue": "Rodd Miramichi River",
+"address": "1809 Water Street, Miramichi, NB E1N 1B2",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.discovermiramichi.com/events/chi-winter-retreat-ad82k",
+"source": "Discover Miramichi",
+"multi": true
+},
+{
+"date": "2027-05-22",
+"time": "20:00",
+"title": "Steve Hill Solo Hanging on a String Springtime Tour",
+"venue": "New Maritime Beer Company",
+"address": "55 Newcastle Boulevard, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/steve-hill-solo-hanging-on-a-string-springtime-tour-tickets-2003454428126",
+"source": "Eventbrite + AllEvents",
 "multi": false
 }
 ]

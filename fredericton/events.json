@@ -1,452 +1,17 @@
 [
 {
-"date": "2026-12-19",
-"time": "07:00",
-"title": "Fredericton Boyce Farmers Market",
-"venue": "Fredericton Boyce Farmers Market",
-"address": "665 George Street, Fredericton, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/fredericton-boyce-farmers-market-159",
-"source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "09:00",
-"title": "Bill Thorpe Walking Bridge parkrun (free 5k)",
-"venue": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse)",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"community",
-"sports"
-],
-"url": "https://www.parkrun.ca/billthorpewalkingbridge/",
-"source": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "09:00",
-"title": "Family Open Studio (drop-in art, all ages)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts",
-"family"
-],
-"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
-"source": "Beaverbrook Art Gallery (weekly) + Beaverbrook Art Gallery (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "09:00",
-"title": "Tinsel & Tales pop-up at The Landing",
-"venue": "The Landing Fredericton",
-"address": "7 Mill Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://www.facebook.com/events/1146593254939913/",
-"source": "Page 28 Books (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "10:00",
-"title": "Roast Beef N Rails",
-"venue": "Crabbe Mountain",
-"address": "Central Hainesville, NB",
+"date": "2026-12-20",
+"time": "07:30",
+"title": "Downtown Dollar Deals",
+"venue": "",
+"address": "",
 "town": "",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1595051982391950",
-"source": "Crabbe Mountain (Facebook event, postponed from Dec 12)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "10:00",
-"title": "The Oromocto Galleria Christmas Oranment DIY Bar",
-"venue": "The Oromocto Galleria",
-"address": "291 Chemin Restigouche, Oromocto, NB E2V 2H2",
-"town": "Oromocto",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1095049316904224/",
-"source": "Oromocto Galleria (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "10:00",
-"title": "WIP Together - Craft Together",
-"venue": "Second Cup Café (Prospect Street)",
-"address": "973 Prospect St W, Fredericton, NB E3B 2T7",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1730466228507610/",
-"source": "Yarn Over Café (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "11:00",
-"title": "Beaverbrook Highlights Drop-in Tour (French)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (weekly) + Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "11:00",
-"title": "Zumba in the Greenhouse",
-"venue": "Scott's Nursery",
-"address": "2192 Route 102, Lincoln, NB E3B 8N1",
-"town": "Lincoln",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/2175211699765961/",
-"source": "Scott's Nursery (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "13:00",
-"title": "Free Public Skate",
-"venue": "York Arena",
-"address": "891 Barker Street, Fredericton, NB E3A 3K4",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
-"source": "York Arena (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "13:00",
-"title": "Picaroons Brewery Tour & Tasting",
-"venue": "Picaroons Roundhouse",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"community",
-"food"
-],
-"url": "https://picaroons.ca/tours/",
-"source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "14:00",
-"title": "Beaverbrook Highlights Drop-in Tour (English)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "14:00",
-"title": "Grand Ole Country Jam",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider (own page)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "14:00",
-"title": "Home For Christmas",
-"venue": "Fredericton Playhouse",
-"address": "686 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://theplayhouse.ca/en/schedule-and-tickets/home-christmas-11",
-"source": "Fredericton Playhouse",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "16:00",
-"title": "Christmas Village Aglow",
-"venue": "Kings Landing",
-"address": "5804 Route 102, Prince William, NB",
-"town": "Prince William",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-19/",
-"source": "Kings Landing",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "16:00",
-"title": "Picaroons Brewery Tour & Tasting",
-"venue": "Picaroons Roundhouse",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"food"
-],
-"url": "https://picaroons.ca/tours/",
-"source": "Picaroons Roundhouse (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "16:30",
-"title": "Candlelight: Christmas Classics",
-"venue": "Wilmot United Church",
-"address": "473 King Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://feverup.com/en/fredericton-nb-canada/candlelight",
-"source": "Fever (producer, own page)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "17:00",
-"title": "Spoiled Rotten Band (FREE SHOW)",
-"venue": "Dolan's Pub",
-"address": "349 King Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.dolanspubfredericton.ca/dolanspub-live-events/spoiled-rotten-live-648ms",
-"source": "Dolan's Pub",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "17:45",
-"title": "Free Public Skate",
-"venue": "Grant-Harvey Centre",
-"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
-"source": "Grant-Harvey Centre (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "18:00",
-"title": "Christmas party - Праздничное диско для своих",
-"venue": "Klub Khrome",
-"address": "375 King Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife",
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/christmas-party--tickets-2004550148455",
-"source": "Eventbrite + Klub Khrome (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "18:30",
-"title": "Candlelight: Tribute to Micheal Jackson",
-"venue": "Wilmot United Church",
-"address": "473 King Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/candlelight-tribute-micheal-jackson",
-"source": "Tourism Fredericton + Fever (producer, own page)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "18:30",
-"title": "Public Swim",
-"venue": "Fredericton Indoor Pool",
-"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
-"source": "Fredericton Indoor Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "19:00",
-"title": "Broadway & Movie Musicals Trivia",
-"venue": "Sour Grape",
-"address": "281 Restigouche Road, Oromocto, NB",
-"town": "Oromocto",
-"types": [
-"nightlife",
-"music",
-"theatre"
-],
-"url": "https://www.facebook.com/events/1450570137059488/",
-"source": "Sour Grape (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "19:00",
-"title": "Christmas Cantata and Carols of the Season (Fredericton Choral Society)",
-"venue": "Christ Church Parish Church",
-"address": "245 Westmorland St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1837260970643450/",
-"source": "Fredericton Choral Society (own Facebook event, via Apify) + Symphony NB newsletter",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "19:00",
-"title": "Christmas Cover Shows - Saturday",
-"venue": "The Cap",
-"address": "362 Queen Street, Fredericton",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.thecaplive.com/events-list/christmas-cover-shows-thursday-b66x7-kn933",
-"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass, says 8 PM)",
+"url": "https://www.downtownfredericton.ca/event/downtown-dollar-deals/",
+"source": "Downtown Fredericton",
 "multi": true
-},
-{
-"date": "2026-12-19",
-"time": "19:00",
-"title": "The CAP's Kitchen Party (pay what you can)",
-"venue": "The Cap (Wilser's Room)",
-"address": "362 Queen Street, Fredericton, NB E3B 1B2",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.thecaplive.com/events-list",
-"source": "The Cap (Wilser's Room) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "19:30",
-"title": "Home For Christmas",
-"venue": "Fredericton Playhouse",
-"address": "686 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://theplayhouse.ca/en/schedule-and-tickets/home-christmas-12",
-"source": "Fredericton Playhouse",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "20:00",
-"title": "Trevor Young & Johnny Cullen, Live @ The Rogue!",
-"venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/2673693223059487/",
-"source": "The Lunar Rogue Pub (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "20:30",
-"title": "Candlelight: Christmas Classics",
-"venue": "Wilmot United Church",
-"address": "473 King Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/candlelight-christmas-classics",
-"source": "Tourism Fredericton + Fever (producer, own page)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "21:00",
-"title": "Riversmoke at Speedbumps Sports Bar",
-"venue": "Speedbumps Sports Bar",
-"address": "102 Main St, Fredericton",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/Dg7xv8uDfSe/",
-"source": "speedbumpssportsbar (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-19",
-"time": "22:00",
-"title": "DJ Nhexie at The Hideout (Ugly Christmas Sweater Night)",
-"venue": "The Hideout",
-"address": "466 Queen St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhIt8CZkUe5/",
-"source": "thehideout.fredericton (Instagram)",
-"multi": false
 },
 {
 "date": "2026-12-20",
@@ -707,6 +272,48 @@
 "url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
 "source": "Fredericton Indoor Pool (own page, weekly)",
 "multi": false
+},
+{
+"date": "2026-12-20",
+"time": "",
+"title": "Beaverbrook Art Gallery Exhibits",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
+"date": "2026-12-20",
+"time": "",
+"title": "Beyblade X Weekly Tournaments @ Flippins",
+"venue": "Flippins Bar/Arcade",
+"address": "375 King St, Fredericton, NB, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://allevents.in/fredericton/beyblade-x-weekly-tournaments-flippins/200030991329903",
+"source": "Fredericton Beyblade (Flippins) (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-20",
+"time": "",
+"title": "Still Here: Preserving Our Legacy",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
+"source": "Tourism Fredericton",
+"multi": true
 },
 {
 "date": "2026-12-21",
@@ -1029,6 +636,20 @@
 ],
 "url": "https://www.facebook.com/events/30140086645583803/",
 "source": "Elm City String Quartet (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "20:00",
+"title": "DJ Frank Mack, Live @ The Rogue for Tibb's Eve!",
+"venue": "The Lunar Rogue Pub",
+"address": "625 King St, Fredericton, NB E3B 1E9",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/980530344990529/",
+"source": "The Lunar Rogue Pub (Facebook)",
 "multi": false
 },
 {
@@ -1587,13 +1208,13 @@
 "time": "19:00",
 "title": "Stuck in the Middle @ The Rogue!",
 "venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
+"address": "625 King St, Fredericton, NB E3B 1E9",
 "town": "Fredericton",
 "types": [
 "food"
 ],
-"url": "https://allevents.in/fredericton/stuck-in-the-middle-the-rogue/200031278823314",
-"source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
+"url": "https://www.facebook.com/events/1075173458911432/",
+"source": "The Lunar Rogue Pub (Facebook) + The Lunar Rogue Pub (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -1794,20 +1415,6 @@
 "multi": true
 },
 {
-"date": "2027-01-01",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864957681",
-"source": "Eventbrite",
-"multi": false
-},
-{
 "date": "2027-01-02",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -1903,20 +1510,6 @@
 ],
 "url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
 "source": "Fredericton Boyce Farmers Market",
-"multi": false
-},
-{
-"date": "2027-01-03",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675060069",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2029,6 +1622,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "19:00",
+"title": "Colour Your Pet, Canvas & Cocktails at the Provincial",
+"venue": "The Provincial Lounge – Restaurant & Cocktail Bar",
+"address": "550 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/colour-your-pet-canvas-cocktails-at-the-provincial-tickets-2007375848199",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2183,6 +1790,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "19:00",
+"title": "Student Nights @ The Rogue!",
+"venue": "The Lunar Rogue Pub",
+"address": "625 King St, Fredericton, NB E3B 1E9",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/2211234866408568/",
+"source": "The Lunar Rogue Pub (Facebook) + The Lunar Rogue Pub (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -2356,20 +1977,6 @@
 },
 {
 "date": "2027-01-10",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675061072",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-10",
 "time": "13:00",
 "title": "La fabrique à histoires",
 "venue": "Salle du patrimoine",
@@ -2535,6 +2142,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "18:30",
+"title": "After the Withdrawal: Canada’s Obligations to Those Who Served Alongside Us",
+"venue": "NB Military History Museum",
+"address": "119 Walnut Street, Oromocto, NB",
+"town": "Oromocto",
+"types": [
+"arts"
+],
+"url": "https://www.eventbrite.com/e/after-the-withdrawal-canadas-obligations-to-those-who-served-alongside-us-tickets-2006924330698",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2764,20 +2385,6 @@
 },
 {
 "date": "2027-01-15",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864959687",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-15",
 "time": "20:00",
 "title": "O Boy.... O'HICKEYS!!!",
 "venue": "O'Hickey's Irish Pub",
@@ -2876,20 +2483,6 @@
 },
 {
 "date": "2027-01-17",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675062075",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-17",
 "time": "14:00",
 "title": "Open Mic with Derek Gullison (alternate Sundays)",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -2957,21 +2550,6 @@
 ],
 "url": "https://www.facebook.com/events/1696048572251117/",
 "source": "Fredericton Concert and Marching Band (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-18",
-"time": "",
-"title": "Beginner block class 2 (7:15 pm-8:15 pm) + social dancing",
-"venue": "Charlotte Street Arts Centre",
-"address": "732 Charlotte St, Fredericton, NB E3B 1M5, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts",
-"community"
-],
-"url": "https://allevents.in/fredericton/beginner-block-class-2-7-15-pm-8-15-pm-social-dancing/200031254087841",
-"source": "Fredericton Swing Dance (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -3061,7 +2639,7 @@
 {
 "date": "2027-01-20",
 "time": "14:00",
-"title": "Causerie avec Karen White sur la maladie d'Alzheimer",
+"title": "Causerie sur la maladie d'Alzheimer",
 "venue": "Salle Oasis",
 "address": "715 Priestman Street, Fredericton, NB",
 "town": "Fredericton",
@@ -3283,34 +2861,6 @@
 "multi": true
 },
 {
-"date": "2027-01-21",
-"time": "",
-"title": "Shivering Songs 2027",
-"venue": "Shivering Songs",
-"address": "2027 Various Downtown Fredericton venues, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/shivering-songs-2027",
-"source": "Tourism Fredericton",
-"multi": true
-},
-{
-"date": "2027-01-21",
-"time": "",
-"title": "The Warm Up - Intro to Bouldering Week",
-"venue": "Fredericton Bouldering Co-op",
-"address": "528 Smythe Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/warm-intro-bouldering-week-9",
-"source": "Tourism Fredericton",
-"multi": true
-},
-{
 "date": "2027-01-22",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -3425,34 +2975,6 @@
 {
 "date": "2027-01-22",
 "time": "19:00",
-"title": "Live Music: Energize!",
-"venue": "York County Cider",
-"address": "38 Main Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/live-music-energize",
-"source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2027-01-22",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864960690",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-22",
-"time": "19:00",
 "title": "Shivering Songs 2027: Author Michael Rancic",
 "venue": "Fredericton Public Library",
 "address": "12 Rue Carleton St, Fredericton, NB E3B 5P4",
@@ -3475,7 +2997,7 @@
 "music"
 ],
 "url": "https://www.showpass.com/shivering-songs-2027-fuze-orchestra-with-pallmer/",
-"source": "Capital Arts Support Inc. (Showpass) + Tourism Fredericton",
+"source": "Capital Arts Support Inc. (Showpass)",
 "multi": false
 },
 {
@@ -3972,6 +3494,20 @@
 {
 "date": "2027-01-23",
 "time": "",
+"title": "Paul Wentzell UCT Poker Tournament",
+"venue": "Fredericton Inn",
+"address": "1315 Regent Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/paul-wentzell-uct-poker-tournament-0",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "",
 "title": "Peace, Love and Pickleball Pampering Day",
 "venue": "Backspin Fredericton",
 "address": "184 Doak Rd., Fredericton, NB",
@@ -3981,20 +3517,6 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/peace-love-and-pickleball-pampering-day",
 "source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2027-01-24",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675063078",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4353,7 +3875,7 @@
 {
 "date": "2027-01-27",
 "time": "14:00",
-"title": "Causerie avec Domitille Levesque du Rostu sur l'ostéopathie et ses bienfaits",
+"title": "Causerie sur l'ostéopathie et ses bienfaits",
 "venue": "Salle Oasis",
 "address": "715 Priestman Street, Fredericton, NB",
 "town": "Fredericton",
@@ -4362,6 +3884,20 @@
 ],
 "url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/causerie-avec-domitille-levesque-du-rostu-sur-losteopathie-et-ses-bienfaits",
 "source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "18:00",
+"title": "Soap Making Workshop",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.eventbrite.ca/e/soap-making-workshop-tickets-2006253676754",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4509,14 +4045,14 @@
 "date": "2027-01-28",
 "time": "19:30",
 "title": "YAMATO, Drummers of Japan",
-"venue": "Asian Heritage Society of New Brunswick",
-"address": "686 Queen St, Fredericton, NB E3B 1C2",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "community"
 ],
 "url": "https://www.facebook.com/events/1695647074998012/",
-"source": "Asian Heritage Society of New Brunswick (Facebook) + Tourism Fredericton + Fredericton Playhouse",
+"source": "Fredericton Playhouse (Facebook) + Tourism Fredericton",
 "multi": false
 },
 {
@@ -4592,20 +4128,6 @@
 {
 "date": "2027-01-29",
 "time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864961693",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-29",
-"time": "19:00",
 "title": "Next Stop Comedy Show",
 "venue": "Next Stop Comedy Show",
 "address": "73 Fairway Drive, Fredericton, NB",
@@ -4642,6 +4164,20 @@
 "sports"
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/stu-womens-hockey-vs-stfx",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "19:00",
+"title": "UNB REDS Women’s Hockey",
+"venue": "Aitken Center",
+"address": "20 MacKay Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/unb-reds-womens-hockey",
 "source": "Tourism Fredericton",
 "multi": false
 },
@@ -4733,6 +4269,20 @@
 },
 {
 "date": "2027-01-30",
+"time": "11:00",
+"title": "Black Boys Code Maritimes - Artificial Intelligence Unleashed",
+"venue": "University of New Brunswick: Brydone Jack Observatory Museum",
+"address": "10 Bailey Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.eventbrite.ca/e/black-boys-code-maritimes-artificial-intelligence-unleashed-tickets-2007172335487",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-30",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -4756,7 +4306,7 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/4204124753055168/",
-"source": "Theatre New Brunswick (Facebook) + Tourism Fredericton",
+"source": "Theatre New Brunswick (Facebook)",
 "multi": false
 },
 {
@@ -4831,16 +4381,16 @@
 },
 {
 "date": "2027-01-31",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
+"time": "13:00",
+"title": "Dog Man Party at the Library",
+"venue": "Fredericton Public Library",
+"address": "12 Carleton Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "community"
 ],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675064081",
-"source": "Eventbrite",
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/dog-man-party-library",
+"source": "Tourism Fredericton",
 "multi": false
 },
 {
@@ -5154,6 +4704,34 @@
 {
 "date": "2027-02-05",
 "time": "17:00",
+"title": "Downtown Fredericton Gallery Hop",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/2/5/downtown-fredericton-gallery-hop",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "17:00",
+"title": "Drop-in Workshop: Sequencing Images",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/2/5/drop-in-workshop-sequencing-photographs",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "17:00",
 "title": "FROSTival Gallery Hop",
 "venue": "",
 "address": "",
@@ -5177,20 +4755,6 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-05",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864962696",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -5421,6 +4985,20 @@
 },
 {
 "date": "2027-02-06",
+"time": "18:30",
+"title": "Rallye d'observation hivernal",
+"venue": "Fredericton",
+"address": "NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/rallye-dobservation-hivernal",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-02-06",
 "time": "19:00",
 "title": "Fredericton's GUNS N' HOSES Hockey Game",
 "venue": "Grant-Harvey Centre",
@@ -5521,20 +5099,6 @@
 },
 {
 "date": "2027-02-07",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675065084",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-02-07",
 "time": "11:00",
 "title": "Les évasions littéraires (club de lecture)",
 "venue": "Salle l'Oasis",
@@ -5600,7 +5164,7 @@
 "food"
 ],
 "url": "https://www.facebook.com/events/1859315928574526/",
-"source": "The Lunar Rogue Pub (Facebook) + The Lunar Rogue Pub (Facebook, via AllEvents)",
+"source": "The Lunar Rogue Pub (Facebook)",
 "multi": false
 },
 {
@@ -5844,20 +5408,6 @@
 },
 {
 "date": "2027-02-11",
-"time": "18:00",
-"title": "Soap Making Workshop",
-"venue": "Charlotte Street Arts Centre",
-"address": "732 Charlotte Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.eventbrite.ca/e/soap-making-workshop-tickets-2006136985728",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-02-11",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -5938,20 +5488,6 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-12",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864963699",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -6092,20 +5628,6 @@
 ],
 "url": "https://www.frederictonconventions.ca/en/events/the-new-brunswick-drag-awards/",
 "source": "Fredericton Convention Centre",
-"multi": false
-},
-{
-"date": "2027-02-14",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675066087",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -6390,20 +5912,6 @@
 },
 {
 "date": "2027-02-19",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864964702",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-02-19",
 "time": "19:30",
 "title": "FLIP Fabrique - Catch Me... Again!",
 "venue": "Fredericton Playhouse",
@@ -6530,20 +6038,6 @@
 },
 {
 "date": "2027-02-21",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675067090",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-02-21",
 "time": "12:00",
 "title": "Fredericton Wedding Show 2027 - Exclusive Events Inc.",
 "venue": "Delta Hotels by Marriott Fredericton",
@@ -6610,21 +6104,6 @@
 ],
 "url": "https://www.instagram.com/p/DgUzmncGXpp/",
 "source": "@beaverbrook_ag (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2027-02-22",
-"time": "19:15",
-"title": "Beginner block - class 6 + social dancing",
-"venue": "Charlotte Street Arts Centre",
-"address": "732 Charlotte St, Fredericton, NB E3B 1M5, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts",
-"community"
-],
-"url": "https://allevents.in/fredericton/beginner-block-class-6-social-dancing/200031259037318",
-"source": "Fredericton Swing Dance (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -6824,20 +6303,6 @@
 "multi": false
 },
 {
-"date": "2027-02-26",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864965705",
-"source": "Eventbrite",
-"multi": false
-},
-{
 "date": "2027-02-27",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -6934,20 +6399,6 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/yfc-burger-battle-2027",
 "source": "Tourism Fredericton",
 "multi": true
-},
-{
-"date": "2027-02-28",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675068093",
-"source": "Eventbrite",
-"multi": false
 },
 {
 "date": "2027-02-28",
@@ -7230,20 +6681,6 @@
 "multi": false
 },
 {
-"date": "2027-03-05",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864966708",
-"source": "Eventbrite",
-"multi": false
-},
-{
 "date": "2027-03-06",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -7353,20 +6790,6 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/forever-seger-silver-bullet-experience",
 "source": "Tourism Fredericton + Fredericton Playhouse",
-"multi": false
-},
-{
-"date": "2027-03-07",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675069096",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -7763,20 +7186,6 @@
 },
 {
 "date": "2027-03-12",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864967711",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-12",
 "time": "20:00",
 "title": "Next Stop Comedy at First Light Distillery! - Hanwell, NB",
 "venue": "First Light Distillery",
@@ -7901,20 +7310,6 @@
 ],
 "url": "https://www.facebook.com/events/2135590827010710/",
 "source": "Fredericton Playhouse (Facebook) + Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2027-03-14",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675070099",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -8297,20 +7692,6 @@
 },
 {
 "date": "2027-03-19",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864968714",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-19",
 "time": "19:30",
 "title": "Steven Page Trio featuring the Elm City String Quartet",
 "venue": "Fredericton Playhouse",
@@ -8382,6 +7763,20 @@
 {
 "date": "2027-03-20",
 "time": "19:00",
+"title": "80s & 90s Over 30s Daytime Clubbing - FREDERICTON",
+"venue": "Klub Khrome",
+"address": "Fredericton, NB, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://allevents.in/fredericton/80s-andamp;-90s-over-30s-daytime-clubbing-fredericton/3600031265262822",
+"source": "Klub Khrome (Facebook, via AllEvents)",
+"multi": true
+},
+{
+"date": "2027-03-20",
+"time": "19:00",
 "title": "The CAP's Kitchen Party (pay what you can)",
 "venue": "The Cap (Wilser's Room)",
 "address": "362 Queen Street, Fredericton, NB E3B 1B2",
@@ -8418,20 +7813,6 @@
 "music"
 ],
 "url": "https://www.eventbrite.com/e/gypsy-fleetwood-mac-tribute-band-tickets-2004860359304",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-21",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675071102",
 "source": "Eventbrite",
 "multi": false
 },
@@ -8703,20 +8084,6 @@
 },
 {
 "date": "2027-03-26",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864969717",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-26",
 "time": "",
 "title": "2027 U SPORTS Women's Hockey Championship",
 "venue": "Aitken Centre (UNB)",
@@ -8811,20 +8178,6 @@
 ],
 "url": "https://www.instagram.com/p/DgapBZfGGBi/",
 "source": "@unbreds (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2027-03-28",
-"time": "09:00",
-"title": "Connections Time Treat Donation",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/connections-time-treat-donation-registration-2004675072105",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -8996,6 +8349,118 @@
 "multi": false
 },
 {
+"date": "2027-04-01",
+"time": "16:00",
+"title": "Business After Hours Hosted by Fredericton Community Foundation | Networking Event",
+"venue": "Fredericton Community Foundation",
+"address": "117 York Street, Suite 102, Fredericton, NB, Canada E3B 3N6",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1727832432389886/",
+"source": "Fredericton Chamber of Commerce (Facebook)",
+"multi": false
+},
+{
+"date": "2027-04-01",
+"time": "17:00",
+"title": "Les 7 péchés capitaux... du rire!",
+"venue": "Galerie des Bâtisseurs",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/les-7-peches-capitaux-du-rire",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-01",
+"time": "19:30",
+"title": "The Grapes of Wrath w/ Kylie Fox",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB, Canada E3B 1M5",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/2018171532192117/",
+"source": "Charlotte Street Arts Centre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-04-01",
+"time": "19:30",
+"title": "The Grapes of Wrath: Acoustic Duo with Special Guest Kylie Fox",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/4/1/the-grapes-of-wrath-acoustic-duo-with-special-guest-kylie-fox",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-04-03",
+"time": "19:00",
+"title": "Concert: Red Dirt Skinners",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/4/3/concert-red-dirt-skinners",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-04-04",
+"time": "11:00",
+"title": "Les évasions littéraires (club de lecture)",
+"venue": "Salle l'Oasis",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/les-evasions-litteraires-club-de-lecture-04-april-2027",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-05",
+"time": "11:00",
+"title": "Voices of Resilience: Collaborative Approaches to Combat Human Trafficking",
+"venue": "Fredericton Convention Centre",
+"address": "670 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.eventbrite.ca/e/voices-of-resilience-collaborative-approaches-to-combat-human-trafficking-tickets-2005781069172",
+"source": "Eventbrite",
+"multi": true
+},
+{
+"date": "2027-04-05",
+"time": "19:30",
+"title": "Sea Shanties and Symphonies",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/sea-shanties-and-symphonies",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
 "date": "2027-04-07",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9021,6 +8486,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "19:00",
+"title": "Couleurs du tango",
+"venue": "Bernard-Poirier Theater",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/couleurs-du-tango",
+"source": "Tourism Fredericton + Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
@@ -9053,6 +8532,20 @@
 },
 {
 "date": "2027-04-07",
+"time": "19:30",
+"title": "Snowed In Comedy Tour",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/snowed-comedy-tour-4",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-04-07",
 "time": "20:00",
 "title": "Open Mic Night (hosted by Travis Flynn)",
 "venue": "The Cap (Wilser's Room)",
@@ -9063,6 +8556,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "20:00",
+"title": "Sami Landri - Sami Party",
+"venue": "The Grand Bella",
+"address": "400 George Street, Fredericton, NB E3B 1J9",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.thecaplive.com/events-list/sami-landri-sami-party",
+"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
 "multi": false
 },
 {
@@ -9080,6 +8587,90 @@
 "multi": false
 },
 {
+"date": "2027-04-09",
+"time": "17:00",
+"title": "5 à 7 avec Jonathan Sonier",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/5-a-7-avec-jonathan-sonier",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-09",
+"time": "19:30",
+"title": "Hotel California: The Original Eagles Tribute",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/hotel-california-original-eagles-tribute-0",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-04-09",
+"time": "",
+"title": "Fredericton Home Show",
+"venue": "Fredericton Exhibition Grounds",
+"address": "",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/FrederictonHomeShow",
+"source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
+"multi": true
+},
+{
+"date": "2027-04-11",
+"time": "19:00",
+"title": "John Muirhead - The Never Ending Road Tour",
+"venue": "The Cap",
+"address": "362 Queen Street, Fredericton",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.thecaplive.com/events-list/john-muirhead-the-never-ending-road-tour",
+"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
+"multi": false
+},
+{
+"date": "2027-04-11",
+"time": "19:30",
+"title": "Patrice L'ecuyer",
+"venue": "Bernard-Poirier Theater",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/patrice-lecuyer",
+"source": "Tourism Fredericton + Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-11",
+"time": "19:30",
+"title": "PATRICE L’ECUYER - Après seulement 32 ans d’absence sur scène",
+"venue": "Centre communautaire Sainte-Anne",
+"address": "715 Priestman St, Fredericton, NB E3B 5W7",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1033304405761331/",
+"source": "Centre communautaire Sainte-Anne (Facebook)",
+"multi": false
+},
+{
 "date": "2027-04-11",
 "time": "",
 "title": "John Muirhead at The CAP",
@@ -9091,6 +8682,34 @@
 ],
 "url": "https://www.instagram.com/p/DgsYg1XKKrb",
 "source": "thecaplive (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-12",
+"time": "19:00",
+"title": "HAYWIRE w/ guests live in Fredericton",
+"venue": "The Cap- Records / brewery / Live Music",
+"address": "362 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.ca/e/haywire-w-guests-live-in-fredericton-tickets-2003755831632",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-04-12",
+"time": "19:00",
+"title": "Haywire with guests",
+"venue": "The Cap",
+"address": "362 Queen Street, Fredericton",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.thecaplive.com/events-list/haywire-with-guests",
+"source": "The Cap (incl. Wilser's Room)",
 "multi": false
 },
 {
@@ -9161,6 +8780,48 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-15",
+"time": "08:30",
+"title": "Business Over Breakfast Hosted by Forever Fund | Networking Event",
+"venue": "Fredericton Chamber of Commerce",
+"address": "385 Wilsey Rd, Fredericton, NB E3B 5N6",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/2701530626965393/",
+"source": "Fredericton Chamber of Commerce (Facebook)",
+"multi": false
+},
+{
+"date": "2027-04-16",
+"time": "19:30",
+"title": "Into the Woods",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1109418781614766/",
+"source": "Theatre New Brunswick (Facebook) + Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-04-16",
+"time": "20:00",
+"title": "Comedian Brian Patafie's Funny as Puck Tour",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/4/16/comedian-brian-patafies-funny-as-puck-tour",
+"source": "Charlotte Street Arts Centre",
 "multi": false
 },
 {
@@ -9179,6 +8840,34 @@
 },
 {
 "date": "2027-04-17",
+"time": "10:00",
+"title": "Journée familiale",
+"venue": "Gymnase Michel-LeBlanc du CCSA",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/journee-familiale-17-avril-2027",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-17",
+"time": "14:00",
+"title": "Into the Woods",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1483187813931168/",
+"source": "Theatre New Brunswick (Facebook) + Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-04-17",
 "time": "",
 "title": "Into the Woods (TNB Theatre School)",
 "venue": "Fredericton Playhouse",
@@ -9192,6 +8881,34 @@
 "multi": false
 },
 {
+"date": "2027-04-18",
+"time": "19:30",
+"title": "Kathleen Edwards at the Fredericton Playhouse",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://musicrunsthroughit.com/event/kathleen-edwards-at-the-fredericton-playhouse/",
+"source": "The MRTI Agency (Music Runs Through It) + Fredericton Playhouse (Facebook) + Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-04-20",
+"time": "19:00",
+"title": "A Whole New World",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/whole-new-world",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
 "date": "2027-04-21",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9249,6 +8966,21 @@
 },
 {
 "date": "2027-04-21",
+"time": "19:30",
+"title": "The Sweet Caroline Tour: A Tribute to Neil Diamond - Fredericton, NB, Canada",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1442002834657505/",
+"source": "Fredericton Playhouse (Facebook)",
+"multi": false
+},
+{
+"date": "2027-04-21",
 "time": "20:00",
 "title": "Open Mic Night (hosted by Travis Flynn)",
 "venue": "The Cap (Wilser's Room)",
@@ -9259,6 +8991,90 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-22",
+"time": "19:30",
+"title": "Garrett Mason",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/garrett-mason",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-04-22",
+"time": "19:30",
+"title": "Garrett Mason Live",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://www.dolanspubfredericton.ca/dolanspub-live-events/garrett-mason-live",
+"source": "Dolan's Pub",
+"multi": false
+},
+{
+"date": "2027-04-23",
+"time": "",
+"title": "Freddy Tattoo Expo",
+"venue": "Fredericton Exhibition Grounds",
+"address": "",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://freddytattooexpo.ca/?fbclid=IwY2xjawU-DfZleHRuA2FlbQIxMABwZG9mAWJyaWQRMWdCalRuQVhBQ3dGMlBKOEdzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEexxPNvXCs27dFBkFUx5SXup2p0UJpJCaV5PRdavLpVu0FXJ_39Mc9OnfJsZQ_aem_2EWt0ybYlavI7AmVj1WEVw",
+"source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
+"multi": true
+},
+{
+"date": "2027-04-24",
+"time": "18:30",
+"title": "GLOB by Les Foutoukours",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/875878174907418/",
+"source": "Fredericton Playhouse (Facebook) + Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-25",
+"time": "19:30",
+"title": "VÍÍK",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/viik",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-04-27",
+"time": "19:30",
+"title": "AGATHE & ADRIEN : N.Ormes",
+"venue": "Centre communautaire Sainte-Anne",
+"address": "1014 Regent St, Fredericton, NB E3B",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1414331517184057/",
+"source": "Centre communautaire Sainte-Anne (Facebook) + Tourism Fredericton",
 "multi": false
 },
 {
@@ -9332,6 +9148,90 @@
 "multi": false
 },
 {
+"date": "2027-04-29",
+"time": "18:30",
+"title": "Trivia : Sports",
+"venue": "Centre communautaire Sainte-Anne",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/trivia-sports",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-29",
+"time": "19:30",
+"title": "Swan Lake - Ballet Jörgen",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/987609347192767/",
+"source": "Fredericton Playhouse (Facebook) + Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-04-30",
+"time": "20:00",
+"title": "Wes Barker: Mostly Magic",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/wes-barker-mostly-magic",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-05-01",
+"time": "10:00",
+"title": "Unearthing the Truth (writers intensive)",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/5/1/unearthing-the-truth-writers-intensive",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-05-02",
+"time": "10:00",
+"title": "Unearthing the Truth (writers intensive)",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/5/1/unearthing-the-truth-writers-intensive-clb3k",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-05-02",
+"time": "11:00",
+"title": "Les évasions littéraires (club de lecture)",
+"venue": "Salle l'Oasis",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/les-evasions-litteraires-club-de-lecture-02-may-2027",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
 "date": "2027-05-05",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9400,6 +9300,62 @@
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
 "multi": false
+},
+{
+"date": "2027-05-06",
+"time": "19:30",
+"title": "Jesus Christ Superstar",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/jesus-christ-superstar",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-05-07",
+"time": "17:00",
+"title": "5 à 7 avec Alexandre Dionne",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1141988538544622/",
+"source": "Centre communautaire Sainte-Anne (Facebook)",
+"multi": false
+},
+{
+"date": "2027-05-07",
+"time": "19:30",
+"title": "Jesus Christ Superstar",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/jesus-christ-superstar-0",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-05-07",
+"time": "",
+"title": "Fredericton Marathon 2027",
+"venue": "Officers’ Square",
+"address": "575 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/fredericton-marathon-2027-0",
+"source": "Tourism Fredericton",
+"multi": true
 },
 {
 "date": "2027-05-07",
@@ -9413,6 +9369,48 @@
 ],
 "url": "https://www.instagram.com/p/DgbUvufiAxn",
 "source": "ftonmarathon (Instagram)",
+"multi": false
+},
+{
+"date": "2027-05-08",
+"time": "14:00",
+"title": "Jesus Christ Superstar",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/jesus-christ-superstar-1",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-05-08",
+"time": "19:30",
+"title": "Jesus Christ Superstar",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/jesus-christ-superstar-2",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-05-09",
+"time": "14:00",
+"title": "Jesus Christ Superstar",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/jesus-christ-superstar-3",
+"source": "Fredericton Playhouse",
 "multi": false
 },
 {
@@ -9430,6 +9428,20 @@
 "multi": false
 },
 {
+"date": "2027-05-11",
+"time": "19:30",
+"title": "Signature 5: Character in Motion",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/signature-5-character-motion",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
 "date": "2027-05-12",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9500,6 +9512,62 @@
 "multi": false
 },
 {
+"date": "2027-05-13",
+"time": "19:30",
+"title": "Cassie and Maggie",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB, Canada E3B 1M5",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1493325155889877/",
+"source": "The MRTI Agency (Music Runs Through It) (Facebook)",
+"multi": false
+},
+{
+"date": "2027-05-14",
+"time": "19:00",
+"title": "La Maison des jeunes passe en mode party!",
+"venue": "Cafétéria de l’École Sainte-Anne",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/la-maison-des-jeunes-passe-en-mode-party-14-mai-2027",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-05-18",
+"time": "19:00",
+"title": "The Illusion Effect: Starring Anthony Street",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/illusion-effect-starring-anthony-street",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-05-18",
+"time": "19:30",
+"title": "MARIO TESSIER : Champion",
+"venue": "Centre communautaire Sainte-Anne",
+"address": "715 Priestman St, Fredericton, NB E3B 5W7",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1291832582777833/",
+"source": "Centre communautaire Sainte-Anne (Facebook) + Tourism Fredericton",
+"multi": false
+},
+{
 "date": "2027-05-19",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9570,6 +9638,20 @@
 "multi": false
 },
 {
+"date": "2027-05-23",
+"time": "19:30",
+"title": "Jean-Michel Blais",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1364642118846323/",
+"source": "Fredericton Playhouse (Facebook) + Tourism Fredericton",
+"multi": false
+},
+{
 "date": "2027-05-26",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9627,6 +9709,34 @@
 },
 {
 "date": "2027-05-26",
+"time": "19:30",
+"title": "Concert: The Andrew Collins Trio",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/5/26/concert-the-andrew-collins-trio",
+"source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "19:30",
+"title": "The Andrew Collins Trio",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte St, Fredericton, NB E3B 1M5",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1014510288369343/",
+"source": "Charlotte Street Arts Centre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-05-26",
 "time": "20:00",
 "title": "Open Mic Night (hosted by Travis Flynn)",
 "venue": "The Cap (Wilser's Room)",
@@ -9637,6 +9747,34 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-27",
+"time": "19:30",
+"title": "Figaro",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/figaro",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-05-28",
+"time": "19:30",
+"title": "Concert: Leandra Gold",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.charlottestreetarts.ca/events/2027/5/28/concert-leandra-gold",
+"source": "Charlotte Street Arts Centre",
 "multi": false
 },
 {
@@ -9654,6 +9792,48 @@
 "multi": false
 },
 {
+"date": "2027-05-28",
+"time": "19:30",
+"title": "Leandra Gold - Live at the Charlotte Street Arts Centre",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte St, Fredericton, NB E3B 1M5",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1455683259460520/",
+"source": "Charlotte Street Arts Centre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-05-30",
+"time": "20:00",
+"title": "Standup & Squeezebox - Fredericton NB",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte St, Fredericton, NB E3B 1M5",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.showpass.com/standup-squeezebox-fredericton-nb/",
+"source": "Mike Lynch Comedy (Showpass)",
+"multi": false
+},
+{
+"date": "2027-06-01",
+"time": "19:30",
+"title": "Signature 6: Of Words & Images",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/signature-6-words-images",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
 "date": "2027-06-02",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9724,6 +9904,76 @@
 "multi": false
 },
 {
+"date": "2027-06-05",
+"time": "11:00",
+"title": "Course Colorex",
+"venue": "École Arc-en-ciel",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/course-colorex",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-06-05",
+"time": "19:30",
+"title": "Gypsy: Premiere Fleetwood Mac Tribute Band",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/gypsy-premiere-fleetwood-mac-tribute-band",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-06-05",
+"time": "19:30",
+"title": "Les Forlaqueries",
+"venue": "Théâtre Bernard-Poirier",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/les-forlaqueries",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-06-07",
+"time": "19:30",
+"title": "Nautical Disaster live @ The Fredericton Playhouse",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1195801459545351/",
+"source": "Fredericton Playhouse (Facebook)",
+"multi": false
+},
+{
+"date": "2027-06-07",
+"time": "19:30",
+"title": "Nautical Disaster: Tribute to the Tragically Hip",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/nautical-disaster-tribute-tragically-hip",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
 "date": "2027-06-09",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -9791,6 +10041,48 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-10",
+"time": "18:30",
+"title": "Trivia : Star Wars",
+"venue": "Centre communautaire Sainte-Anne",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/trivia-star-wars",
+"source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-06-10",
+"time": "",
+"title": "Freddy Beach Ribfest 2027",
+"venue": "Fredericton Exhibition Grounds",
+"address": "",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://nbex.ca/",
+"source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
+"multi": true
+},
+{
+"date": "2027-06-12",
+"time": "09:00",
+"title": "Cours de secourisme de base + RCR",
+"venue": "Centre communautaire Sainte-Anne",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/cours-de-secourisme-de-base-rcr-3",
+"source": "Centre communautaire Sainte-Anne",
 "multi": false
 },
 {
