@@ -752,6 +752,20 @@
 "multi": false
 },
 {
+"date": "2026-12-25",
+"time": "10:00",
+"title": "Holiday Turkey To Go 2026",
+"venue": "Delta Hotels by Marriott Fredericton",
+"address": "225 Woodstock Road, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"holiday"
+],
+"url": "https://www.eventbrite.ca/e/holiday-turkey-to-go-2026-tickets-2005511270196",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2026-12-26",
 "time": "09:00",
 "title": "Bill Thorpe Walking Bridge parkrun (free 5k)",
@@ -978,6 +992,20 @@
 "url": "https://www.thecaplive.com/events-list/saturdays-child",
 "source": "The Cap (incl. Wilser's Room) + The Cap (Showpass) (own page)",
 "multi": true
+},
+{
+"date": "2026-12-27",
+"time": "",
+"title": "Beyblade X Weekly Tournaments @ Flippins",
+"venue": "Flippins Bar/Arcade",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://allevents.in/fredericton/beyblade-x-weekly-tournaments-flippins/200030991329903",
+"source": "Flippins Bar/Arcade (via AllEvents)",
+"multi": false
 },
 {
 "date": "2026-12-28",

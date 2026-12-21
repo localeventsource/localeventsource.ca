@@ -1412,6 +1412,21 @@
 },
 {
 "date": "2026-12-27",
+"time": "14:00",
+"title": "Christmas Dog Agility Fund Raising Event",
+"venue": "ABC Dog Training",
+"address": "1250 Latimore Lake Rd, Saint John, NB",
+"town": "Saint John",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1508467831218947/",
+"source": "ABC Dog Training Caroline Bird Cpdt - Ka (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-27",
 "time": "14:30",
 "title": "Texas Hold'em Special Tournament",
 "venue": "Royal Canadian Legion Kennebecasis Branch 58",
