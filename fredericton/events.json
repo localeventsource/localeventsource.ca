@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-20",
+"date": "2026-12-21",
 "time": "07:30",
 "title": "Downtown Dollar Deals",
 "venue": "",
@@ -11,308 +11,6 @@
 ],
 "url": "https://www.downtownfredericton.ca/event/downtown-dollar-deals/",
 "source": "Downtown Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-20",
-"time": "10:00",
-"title": "Winter Solstice Sound Bath Meditation (morning)",
-"venue": "Killarney Lake Rotary Lodge",
-"address": "1600 St Mary's St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1712668423814875/",
-"source": "Lee Miller Spark of Awareness (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "11:00",
-"title": "Beaverbrook Highlights Drop-in Tour (English)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "11:00",
-"title": "Visites Libres | Visite guidée du Musée des beaux Arts Beaverbrook",
-"venue": "703, rue Queen Fredericton, N.-B.",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/visites-libres-visite-guidee-du-musee-des-beaux-arts-beaverbrook-20-decembre-2026",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "12:00",
-"title": "Public Swim",
-"venue": "Fredericton Indoor Pool",
-"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
-"source": "Fredericton Indoor Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "13:00",
-"title": "Family Workshops / Ateliers d'art en famille",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen St, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"family",
-"arts"
-],
-"url": "https://www.facebook.com/events/1152273680555661/",
-"source": "Beaverbrook Art Gallery (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "13:00",
-"title": "Free Public Skate",
-"venue": "York Arena",
-"address": "891 Barker Street, Fredericton, NB E3A 3K4",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
-"source": "York Arena (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"title": "Beaverbrook Highlights Drop-in Tour (French)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"title": "FEELSGOOD X-Mas Party",
-"venue": "The Cap",
-"address": "362 Queen Street, Fredericton",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.thecaplive.com/events-list/feelsgood-x-mas-party",
-"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
-"multi": true
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"title": "Home For Christmas",
-"venue": "Fredericton Playhouse",
-"address": "686 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://theplayhouse.ca/en/schedule-and-tickets/home-christmas-13",
-"source": "Fredericton Playhouse",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"title": "Memory Café - Fredericton",
-"venue": "Nashwaaksis United Church",
-"address": "46 Main St, Fredericton, NB E3A 1C1",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1157510006653187/",
-"source": "Alzheimer Society of New Brunswick (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"title": "Open Mic Sunday",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider (own page)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "15:45",
-"title": "Free Public Skate",
-"venue": "Grant-Harvey Centre",
-"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
-"source": "Grant-Harvey Centre (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"title": "Christmas Lessons & Carols at the Cathedral",
-"venue": "Christ Church Cathedral",
-"address": "150 Church St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1866489494664823/",
-"source": "Christ Church Cathedral (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "16:00",
-"title": "Christmas Village Aglow",
-"venue": "Kings Landing",
-"address": "5804 Route 102, Prince William, NB",
-"town": "Prince William",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-20/",
-"source": "Kings Landing",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "17:00",
-"title": "Beyblade X Weekly Tournament",
-"venue": "Flippins Bar/Arcade",
-"address": "375 King Street, Fredericton, NB E3B 1E4",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1136771205940070/",
-"source": "Fredericton Beyblade (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "18:00",
-"title": "Winter Solstice Sound Bath Meditation (evening)",
-"venue": "Killarney Lake Rotary Lodge",
-"address": "1600 St Mary's St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.facebook.com/events/2370868883657079/",
-"source": "Lee Miller Spark of Awareness (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "18:15",
-"title": "YMCA Zumba Holiday Fundraiser",
-"venue": "YMCA of Fredericton",
-"address": "570 York St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgnIDuqFBD2/",
-"source": "@ymcafredericton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "18:30",
-"title": "Public Swim",
-"venue": "Fredericton Indoor Pool",
-"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
-"source": "Fredericton Indoor Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "",
-"title": "Beaverbrook Art Gallery Exhibits",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
-"source": "Tourism Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-20",
-"time": "",
-"title": "Beyblade X Weekly Tournaments @ Flippins",
-"venue": "Flippins Bar/Arcade",
-"address": "375 King St, Fredericton, NB, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://allevents.in/fredericton/beyblade-x-weekly-tournaments-flippins/200030991329903",
-"source": "Fredericton Beyblade (Flippins) (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "",
-"title": "Still Here: Preserving Our Legacy",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
-"source": "Tourism Fredericton",
 "multi": true
 },
 {
@@ -454,6 +152,34 @@
 ],
 "url": "https://www.thecaplive.com/events-list/metal-monday",
 "source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
+"multi": true
+},
+{
+"date": "2026-12-21",
+"time": "",
+"title": "Beaverbrook Art Gallery Exhibits",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
+"date": "2026-12-21",
+"time": "",
+"title": "Still Here: Preserving Our Legacy",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
+"source": "Tourism Fredericton",
 "multi": true
 },
 {
@@ -749,20 +475,6 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "10:00",
-"title": "Holiday Turkey To Go 2026",
-"venue": "Delta Hotels by Marriott Fredericton",
-"address": "225 Woodstock Road, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.ca/e/holiday-turkey-to-go-2026-tickets-2005511270196",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1242,7 +954,7 @@
 "food"
 ],
 "url": "https://www.facebook.com/events/1075173458911432/",
-"source": "The Lunar Rogue Pub (Facebook) + The Lunar Rogue Pub (Facebook, via AllEvents)",
+"source": "The Lunar Rogue Pub (Facebook)",
 "multi": false
 },
 {
@@ -2889,6 +2601,34 @@
 "multi": true
 },
 {
+"date": "2027-01-21",
+"time": "",
+"title": "Shivering Songs 2027",
+"venue": "Shivering Songs",
+"address": "2027 Various Downtown Fredericton venues, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/shivering-songs-2027",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
+"date": "2027-01-21",
+"time": "",
+"title": "The Warm Up - Intro to Bouldering Week",
+"venue": "Fredericton Bouldering Co-op",
+"address": "528 Smythe Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/warm-intro-bouldering-week-9",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
 "date": "2027-01-22",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -3003,6 +2743,20 @@
 {
 "date": "2027-01-22",
 "time": "19:00",
+"title": "Live Music: Energize!",
+"venue": "York County Cider",
+"address": "38 Main Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/live-music-energize",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:00",
 "title": "Shivering Songs 2027: Author Michael Rancic",
 "venue": "Fredericton Public Library",
 "address": "12 Rue Carleton St, Fredericton, NB E3B 5P4",
@@ -3011,7 +2765,7 @@
 "arts"
 ],
 "url": "https://www.showpass.com/shivering-songs-2027-author-michael-rancic/",
-"source": "Capital Arts Support Inc. (Showpass) + Tourism Fredericton",
+"source": "Capital Arts Support Inc. (Showpass)",
 "multi": false
 },
 {
@@ -3025,7 +2779,7 @@
 "music"
 ],
 "url": "https://www.showpass.com/shivering-songs-2027-fuze-orchestra-with-pallmer/",
-"source": "Capital Arts Support Inc. (Showpass)",
+"source": "Capital Arts Support Inc. (Showpass) + Tourism Fredericton",
 "multi": false
 },
 {
@@ -4043,20 +3797,6 @@
 },
 {
 "date": "2027-01-28",
-"time": "18:30",
-"title": "Karaoke Night with Leon Morris",
-"venue": "York County Cider",
-"address": "38 Main Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/karaoke-night-leon-morris",
-"source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2027-01-28",
 "time": "19:30",
 "title": "DAMIEN ROBITAILLE : Ultraviolet",
 "venue": "Centre communautaire Sainte-Anne",
@@ -4334,7 +4074,7 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/4204124753055168/",
-"source": "Theatre New Brunswick (Facebook)",
+"source": "Theatre New Brunswick (Facebook) + Tourism Fredericton",
 "multi": false
 },
 {

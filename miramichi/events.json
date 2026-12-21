@@ -1,164 +1,5 @@
 [
 {
-"date": "2026-12-20",
-"time": "08:00",
-"title": "Déjeuner",
-"venue": "Club d'âge d'or de Neguac",
-"address": "135 rue Fair Isle, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "11:00",
-"title": "STORMS",
-"venue": "Aréna Sportplex",
-"address": "22 rue Sportplex, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "12:00",
-"title": "Doug Underhill Book Signing-A Black Amulet",
-"venue": "144 Newcastle Blvd, Miramichi, NB E1V 2L7, Canada",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"arts"
-],
-"url": "https://allevents.in/miramichi/doug-underhill-book-signing-a-black-amulet/200031325204850",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "12:30",
-"title": "Public/Preschool Skating",
-"venue": "Miramichi Civic Centre",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family",
-"sports"
-],
-"url": "https://www.miramichi.org/public-skating-schedule",
-"source": "Miramichi Civic Centre (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"title": "Art Richard - Spectacle de Noël",
-"venue": "Salle Lisa LeBlanc",
-"address": "46 rue de l'École, Rogersville, NB E4Y 1V7",
-"town": "Rogersville",
-"types": [
-"music",
-"arts"
-],
-"url": "https://www.facebook.com/events/947839764803334/",
-"source": "La Société culturelle de la grande région de Rogersville (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "14:00",
-"title": "Public Swim",
-"venue": "Miramichi Valley High School (MVHS) Pool",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "17:30",
-"title": "Dillon Ryan live at Calico",
-"venue": "Cali.co Café",
-"address": "1 Allan St, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/2020459096027828/",
-"source": "Dillon Ryan & The Dream Romantic (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "19:00",
-"title": "Gingerbread Bash",
-"venue": "Boom Road Pentecostal Church",
-"address": "1525 Route 425, Boom Road, NB",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.liferadio.ca/",
-"source": "Life Radio Miramichi events",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "19:00",
-"title": "Knights of Columbus (Nelson) Auction 45's card game",
-"venue": "Friendly Neighbour Senior Citizens Hall",
-"address": "26 Sutton Road, Miramichi (Nelson), NB",
-"town": "Miramichi",
-"types": [
-"community",
-"sports"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/event.aspx?i=19367",
-"source": "Friendly Neighbour Senior Citizens Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "19:00",
-"title": "St. Raphael's Parish Community Card Party",
-"venue": "Father AA McKinnon Memorial Hall",
-"address": "105 Main Street, Blackville, NB",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/community-card-party/",
-"source": "Father AA McKinnon Memorial Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-20",
-"time": "",
-"title": "Christmas Bird Count - Red Bank/Sunny Corner",
-"venue": "Red Bank / Sunny Corner",
-"address": "Red Bank, NB",
-"town": "Red Bank",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://miramichinaturalistclub.com/events/",
-"source": "Nature Miramichi (own page)",
-"multi": false
-},
-{
 "date": "2026-12-21",
 "time": "10:00",
 "title": "Parent & Littles Swim",
@@ -537,7 +378,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/plan-your-year-in-advance-tickets-2006034445026",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -973,6 +814,20 @@
 ],
 "url": "https://rewind959.ca/happening",
 "source": "Loggieville Community Center (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "19:00",
+"title": "Next Stop Comedy at Flo's Hideaway",
+"venue": "Enclosure Campground & Flo's Hideaway",
+"address": "8 Enclosure Road, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"theatre"
+],
+"url": "https://allevents.in/miramichi/next-stop-comedy-at-flos-hideaway/200031078624930",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1685,8 +1540,8 @@
 "types": [
 "music"
 ],
-"url": "https://allevents.in/miramichi/guns-n-roses-tribute-nice-boys/100002005980774496",
-"source": "AllEvents + New Maritime Beer Co. (Facebook)",
+"url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
+"source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {
@@ -2092,7 +1947,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/greater-miramichi-regional-housing-and-construction-forum-2027-tickets-2003914848255",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
