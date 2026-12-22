@@ -1,47 +1,5 @@
 [
 {
-"date": "2026-12-21",
-"time": "10:00",
-"title": "Parent & Littles Swim",
-"venue": "Golden Hawk Pool",
-"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Golden Hawk Pool (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "19:00",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-21",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "19:00",
-"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
-"venue": "White Rapids CWL Hall",
-"address": "1481 Route 118, White Rapids, NB",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
-"source": "White Rapids CWL Hall (weekly)",
-"multi": false
-},
-{
 "date": "2026-12-22",
 "time": "13:00",
 "title": "Chasse à l'As de pique",
@@ -733,17 +691,31 @@
 "multi": false
 },
 {
-"date": "2027-01-07",
-"time": "10:15",
-"title": "Songs & Rhymes for children newborn-16 months",
-"venue": "King Street Elementary School",
-"address": "101 King Street, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
+"date": "2027-01-06",
+"time": "",
+"title": "Cribbage – Sunny Corner",
+"venue": "Sunny Corner Legion",
+"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
+"town": "Sunny Corner",
 "types": [
-"family"
+"community"
 ],
-"url": "https://allevents.in/miramichi/songs-and-rhymes-for-children-newborn-16-months/200031291919230",
-"source": "AllEvents",
+"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-01-06",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2027-01-06",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -1136,6 +1108,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
 "source": "Victory Baptist Fellowship (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "12:00",
+"title": "Memorial Dart Shoot",
+"venue": "Chatham Head Rec",
+"address": "181 McFarlane Ave., Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/memorial-dart-shoot/200031215386820",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1540,8 +1526,8 @@
 "types": [
 "music"
 ],
-"url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
-"source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook)",
+"url": "https://allevents.in/miramichi/guns-n-roses-tribute-nice-boys/100002005980774496",
+"source": "AllEvents + New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {

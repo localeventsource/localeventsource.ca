@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-21",
+"date": "2026-12-22",
 "time": "07:30",
 "title": "Downtown Dollar Deals",
 "venue": "",
@@ -11,175 +11,6 @@
 ],
 "url": "https://www.downtownfredericton.ca/event/downtown-dollar-deals/",
 "source": "Downtown Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-21",
-"time": "10:00",
-"title": "Journée familiale",
-"venue": "Gymnase Michel-LeBlanc du CCSA",
-"address": "715 Priestman Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/journee-familiale",
-"source": "Centre communautaire Sainte-Anne",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "13:00",
-"title": "Ball Mastery & Finishing Clinic with Dwight Hornibrook",
-"venue": "BMO Centre",
-"address": "25 Mckay Drive, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/ball-mastery-finishing-clinic-with-dwight-hornibrook-registration-2006341762220",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "13:00",
-"title": "Mental Health Mondays: Mindful Art (Christmas cards, free)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgUzmncGXpp/",
-"source": "Beaverbrook Art Gallery (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "13:00",
-"title": "Mental Health Mondays: Mindful Art - Fredericton",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.eventbrite.ca/e/mental-health-mondays-mindful-art-fredericton-tickets-2005098537702",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "13:00",
-"title": "Mental Health Mondays: Mindful Art | Art pour la santé mentale : les lundis créatifs.",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen St, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.facebook.com/events/2010642876298840/",
-"source": "Beaverbrook Art Gallery (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"title": "Christmas Village Aglow",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"holiday"
-],
-"url": "https://kingslanding.nb.ca/calendar/christmas-village-aglow-2/2026-12-21/",
-"source": "Kings Landing",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"title": "Grief Café - December 2026",
-"venue": "621 Churchill Row, Fredericton, NB, Canada",
-"address": "621 Churchill Row, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/grief-cafe-december-2026-registration-2002151453895",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "18:00",
-"title": "Odell lodge winter show!!",
-"venue": "Odell Lodge",
-"address": "Fredericton, NB, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://allevents.in/fredericton/odell-lodge-winter-show/200031211037228",
-"source": "Odell Lodge (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "18:00",
-"title": "Systematic Corruption with Temporary and The Port City Massacre at Odell Lodge",
-"venue": "Odell Lodge (Odell Park)",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/Df6OTlZAMjV/",
-"source": "@systematiccorruption.official (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "19:00",
-"title": "Metal Monday",
-"venue": "The Cap",
-"address": "362 Queen Street, Fredericton",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.thecaplive.com/events-list/metal-monday",
-"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
-"multi": true
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "Beaverbrook Art Gallery Exhibits",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
-"source": "Tourism Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "Still Here: Preserving Our Legacy",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
-"source": "Tourism Fredericton",
 "multi": true
 },
 {
@@ -265,6 +96,34 @@
 "url": "https://www.dolanspubfredericton.ca/",
 "source": "Dolan's Pub (weekly)",
 "multi": false
+},
+{
+"date": "2026-12-22",
+"time": "",
+"title": "Beaverbrook Art Gallery Exhibits",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
+"date": "2026-12-22",
+"time": "",
+"title": "Still Here: Preserving Our Legacy",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
+"source": "Tourism Fredericton",
+"multi": true
 },
 {
 "date": "2026-12-23",
@@ -946,6 +805,20 @@
 {
 "date": "2026-12-31",
 "time": "19:00",
+"title": "Pre-New Year’s Eve with Stuck in the Middle",
+"venue": "Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.lunarrogue.com/calendar/buck-dodge-and-the-mainlanders-jr54l-jy9mm-p9esj-7l7gx",
+"source": "Lunar Rogue Pub",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
 "title": "Stuck in the Middle @ The Rogue!",
 "venue": "The Lunar Rogue Pub",
 "address": "625 King St, Fredericton, NB E3B 1E9",
@@ -1153,6 +1026,20 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/clock",
 "source": "Tourism Fredericton",
 "multi": true
+},
+{
+"date": "2027-01-01",
+"time": "12:00",
+"title": "18 Annual Snow Bowl and Chilli Cook-Off",
+"venue": "Fredericton Loyalist Rugby Club: Loyal Fans' and Supporters' Page",
+"address": "20 Cityview Avenue, Fredericton, NB, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://allevents.in/fredericton/18-annual-snow-bowl-and-chilli-cook-off/200031341626658",
+"source": "The Lunar Rogue Pub (Facebook, via AllEvents)",
+"multi": false
 },
 {
 "date": "2027-01-02",
@@ -2238,6 +2125,20 @@
 {
 "date": "2027-01-17",
 "time": "16:00",
+"title": "Sunday Supper - Tammy’s Homemade Chicken Pot Pie",
+"venue": "Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.lunarrogue.com/calendar/oldest-distillers-whisky-tasting-mt9dr-98j48-3nxjb",
+"source": "Lunar Rogue Pub",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "16:00",
 "title": "🍽️ Sunday Suppers at The Rogue, Good Food Tastes Better Together!",
 "venue": "The Lunar Rogue Pub",
 "address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
@@ -2274,6 +2175,20 @@
 "food"
 ],
 "url": "https://www.eventbrite.ca/e/bread-mondays-bake-bread-for-the-food-bank-tickets-2006495414799",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-18",
+"time": "16:00",
+"title": "Grief Café - January 2027",
+"venue": "621 Churchill Row, Fredericton, NB, Canada",
+"address": "621 Churchill Row, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/grief-cafe-january-2027-registration-2002151585288",
 "source": "Eventbrite",
 "multi": false
 },
@@ -2765,7 +2680,7 @@
 "arts"
 ],
 "url": "https://www.showpass.com/shivering-songs-2027-author-michael-rancic/",
-"source": "Capital Arts Support Inc. (Showpass)",
+"source": "Capital Arts Support Inc. (Showpass) + Tourism Fredericton",
 "multi": false
 },
 {
@@ -3797,6 +3712,20 @@
 },
 {
 "date": "2027-01-28",
+"time": "18:30",
+"title": "Karaoke Night with Leon Morris",
+"venue": "York County Cider",
+"address": "38 Main Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/karaoke-night-leon-morris",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-28",
 "time": "19:30",
 "title": "DAMIEN ROBITAILLE : Ultraviolet",
 "venue": "Centre communautaire Sainte-Anne",
@@ -4074,7 +4003,7 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/4204124753055168/",
-"source": "Theatre New Brunswick (Facebook) + Tourism Fredericton",
+"source": "Theatre New Brunswick (Facebook)",
 "multi": false
 },
 {
@@ -4201,6 +4130,20 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/open-mic-derek-gullison",
 "source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-31",
+"time": "16:00",
+"title": "Sunday Supper",
+"venue": "Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.lunarrogue.com/calendar/oldest-distillers-whisky-tasting-mt9dr-98j48-3nxjb-g64sw",
+"source": "Lunar Rogue Pub",
 "multi": false
 },
 {
@@ -4923,20 +4866,6 @@
 },
 {
 "date": "2027-02-07",
-"time": "16:00",
-"title": "Sunday Suppers @ The Rogue!",
-"venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9",
-"town": "Fredericton",
-"types": [
-"food"
-],
-"url": "https://www.facebook.com/events/1859315928574526/",
-"source": "The Lunar Rogue Pub (Facebook)",
-"multi": false
-},
-{
-"date": "2027-02-07",
 "time": "",
 "title": "Theatre New Brunswick Winter Brunch & Silent Auction",
 "venue": "Delta Hotels Fredericton",
@@ -5317,15 +5246,15 @@
 {
 "date": "2027-02-13",
 "time": "14:30",
-"title": "An Afternoon of Wine with Randy Foster @ The Rogue",
-"venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9",
+"title": "An Afternoon of Wine with Randy Foster",
+"venue": "Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "food"
 ],
-"url": "https://www.facebook.com/events/2160473464828551/",
-"source": "The Lunar Rogue Pub (Facebook)",
+"url": "https://www.lunarrogue.com/calendar/oldest-distillers-whisky-tasting-9a9a3-t9re6",
+"source": "Lunar Rogue Pub + The Lunar Rogue Pub (Facebook)",
 "multi": false
 },
 {
@@ -5471,15 +5400,15 @@
 {
 "date": "2027-02-16",
 "time": "18:30",
-"title": "🥃 The Rogue's Whisky Experience Dinner",
-"venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9",
+"title": "Rogue’s Whisky Experience Dinner with Dan Vienneau",
+"venue": "Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "food"
 ],
-"url": "https://www.facebook.com/events/1465053495697672/",
-"source": "The Lunar Rogue Pub (Facebook)",
+"url": "https://www.lunarrogue.com/calendar/oldest-distillers-whisky-tasting-mt9dr-98j48-3nxjb-c6d9x-9nt8t",
+"source": "Lunar Rogue Pub + The Lunar Rogue Pub (Facebook)",
 "multi": false
 },
 {
@@ -8790,6 +8719,34 @@
 "multi": false
 },
 {
+"date": "2027-04-22",
+"time": "19:30",
+"title": "SIX: TEEN EDITION",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/six-teen-edition",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-04-23",
+"time": "19:30",
+"title": "SIX: TEEN EDITION",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/six-teen-edition-0",
+"source": "Fredericton Playhouse",
+"multi": false
+},
+{
 "date": "2027-04-23",
 "time": "",
 "title": "Freddy Tattoo Expo",
@@ -8815,6 +8772,20 @@
 ],
 "url": "https://www.facebook.com/events/875878174907418/",
 "source": "Fredericton Playhouse (Facebook) + Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-24",
+"time": "19:30",
+"title": "SIX: TEEN EDITION",
+"venue": "Fredericton Playhouse",
+"address": "686 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://theplayhouse.ca/en/schedule-and-tickets/six-teen-edition-1",
+"source": "Fredericton Playhouse",
 "multi": false
 },
 {
@@ -9922,6 +9893,20 @@
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
 "multi": false
+},
+{
+"date": "2027-06-23",
+"time": "",
+"title": "New Brunswick Highland Games Festival 2027",
+"venue": "Government House",
+"address": "51 Woodstock Road, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/new-brunswick-highland-games-festival-2027",
+"source": "Tourism Fredericton",
+"multi": true
 },
 {
 "date": "2027-09-15",

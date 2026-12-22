@@ -1,6 +1,20 @@
 [
 {
-"date": "2026-12-21",
+"date": "2026-12-22",
+"time": "08:30",
+"title": "Greater Moncton Walking Group (Mapleton Park)",
+"venue": "Mapleton Lodge parking lot, Mapleton Park",
+"address": "600 Mapleton Rd, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/media/3903",
+"source": "Mapleton Lodge parking lot, Mapleton Park (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-22",
 "time": "08:30",
 "title": "Winter Break Kids Art Camp",
 "venue": "arttimemoncton",
@@ -15,21 +29,7 @@
 "multi": true
 },
 {
-"date": "2026-12-21",
-"time": "10:00",
-"title": "Creat-ABILITY Mornings (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-21",
+"date": "2026-12-22",
 "time": "10:00",
 "title": "Moncton Market Food Court",
 "venue": "Moncton Market",
@@ -41,216 +41,6 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
 "source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "10:00",
-"title": "Paper Snowflakes Drop-in (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library + Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "10:00",
-"title": "Sensory Monday (EN/FR)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "14:00",
-"title": "Noël à la SCM: Bricolage et film",
-"venue": "Société Culturelle de Memramcook",
-"address": "540 Centrale St, Memramcook, NB E4K 3S6",
-"town": "Memramcook",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/1875032676865163/",
-"source": "Village of Memramcook (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://tourism.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-21",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "18:00",
-"title": "Flesh and Blood Armory @ Comic Hunter MONCTON - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/894483370027083/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "18:00",
-"title": "Star Wars Unlimited Weekly Play @ The Comic Hunter",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/3161719674020654/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "19:00",
-"title": "Last Bingo Night of 2026",
-"venue": "Tide & Boar Brewing",
-"address": "Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DgsgQhrmx7F",
-"source": "tideandboarbrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "19:30",
-"title": "Noël avec Les Muses, les frères Belivo & Roland Gauvin",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.capitol.nb.ca/en/tickets-events/noel-avec-les-muses-les-freres-belivo-roland-gauvin-2026",
-"source": "Capitol Theatre",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "22:00",
-"title": "Karaoke with Ruben Sterckel at The Furnace Room",
-"venue": "The Furnace Room",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DgNdsOygehZ/",
-"source": "@thefurnaceroommoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "23:59",
-"title": "Appel de dossiers - Mois de l'histoire des noirs",
-"venue": "Centre des arts et de la culture de Dieppe",
-"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/962286916577439/",
-"source": "Centre des arts et de la culture de Dieppe (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "Card Club",
-"venue": "Lutz Mountain Heritage Museum",
-"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://lutzmtnheritage.ca/events/card-club-2/",
-"source": "Lutz Mountain Heritage Museum",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "08:30",
-"title": "Greater Moncton Walking Group (Mapleton Park)",
-"venue": "Mapleton Lodge parking lot, Mapleton Park",
-"address": "600 Mapleton Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Mapleton Lodge parking lot, Mapleton Park (weekly)",
 "multi": false
 },
 {
@@ -308,6 +98,20 @@
 "url": "",
 "source": "Moncton Public Library",
 "multi": false
+},
+{
+"date": "2026-12-22",
+"time": "17:00",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://tourism.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-22",
@@ -505,6 +309,20 @@
 "url": "https://www.capitol.nb.ca/en/tickets-events/noel-avec-les-muses-les-freres-belivo-roland-gauvin-2026",
 "source": "Capitol Theatre",
 "multi": false
+},
+{
+"date": "2026-12-22",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-22",
@@ -856,6 +674,20 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Uplands Baptist Church (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-24",
+"time": "16:00",
+"title": "Beyond the Paycheque: Building Financial Confidence",
+"venue": "331 Elmwood Dr suite 200",
+"address": "331 Elmwood Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/beyond-the-paycheque-building-financial-confidence-tickets-2007693813241",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1613,6 +1445,20 @@
 ],
 "url": "https://www.instagram.com/p/Df5AVKutO9-/",
 "source": "@thirdglassbar (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "",
+"title": "2nd Annual Giving Season Show",
+"venue": "Working Class",
+"address": "127 Robinson Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/2nd-annual-giving-season-show-tickets-2007623726610",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2450,7 +2296,7 @@
 {
 "date": "2027-01-04",
 "time": "10:00",
-"title": "Create-Ability Mornings (EN/FR)",
+"title": "Creat-ABILITY Mornings (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
@@ -4608,6 +4454,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "18:00",
+"title": "Assemblée Générale Annuelle / Soirée de reconnaissance des Bénévoles",
+"venue": "377 High St",
+"address": "377 High Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/assemblee-generale-annuelle-soiree-de-reconnaissance-des-benevoles-tickets-2007666592824",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -24530,6 +24390,76 @@
 "date": "2027-06-22",
 "time": "18:00",
 "title": "Let's Speak French (FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "10:15",
+"title": "Toddler Time (FR)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "11:00",
+"title": "English Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "14:30",
+"title": "Tech & Connect (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "17:00",
+"title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "18:00",
+"title": "French Conversation Circle",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",

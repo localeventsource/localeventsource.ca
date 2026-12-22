@@ -1,163 +1,5 @@
 [
 {
-"date": "2026-12-21",
-"time": "06:00",
-"title": "Magic the Gathering: Commander",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/groups/HeroesBeaconMTG/",
-"source": "Heroes' Beacon",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-21",
-"time": "14:00",
-"title": "Cribbage Club",
-"venue": "Saint John Free Public Library (Market Square)",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/07_06-Cribbage2025.png",
-"source": "Saint John Free Public Library (Market Square) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"title": "Gingerbread Trail 2026 in Uptown Saint John",
-"venue": "Uptown Saint John",
-"address": "17 Canterbury St, Saint John, NB E2L 2C3",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1332310249021993/",
-"source": "Uptown Saint John (Facebook)",
-"multi": true
-},
-{
-"date": "2026-12-21",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "18:00",
-"title": "Henna Workshop: Holiday Edition",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"arts",
-"holiday"
-],
-"url": "https://marketsquaresj.com/event/henna-workshop-holiday-edition/",
-"source": "Market Square + Market Square (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "18:00",
-"title": "Smash Bros Melee",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://smash.gg/tournament/port-city-smash-heroes-beacon-1/details",
-"source": "Heroes' Beacon",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "20:00",
-"title": "Special Council Meeting",
-"venue": "Common Room",
-"address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
-"town": "Rothesay",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/special-council-meeting-3/",
-"source": "Town of Rothesay",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "#BeccaToldMeTo Blood Donation",
-"venue": "405 University Av",
-"address": "405 University Av, Saint John, NB, E2L-1R7",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://yoursaintjohn.ca/events/beccatoldmeto-blood-donation/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": true
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "Caregiver Support Network December 21, 2026",
-"venue": "Community Centrum (rear entrance)",
-"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
-"town": "Grand Bay-Westfield",
-"types": [
-"community"
-],
-"url": "https://grandbaywestfield.ca/eventscalendar/caregiver-support-network-december-21-2026/",
-"source": "Town of Grand Bay-Westfield",
-"multi": false
-},
-{
-"date": "2026-12-21",
-"time": "",
-"title": "Gingerbread Trail 2026",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://uptownsj.com/event/gingerbread-trail-2026/",
-"source": "Uptown Saint John",
-"multi": true
-},
-{
 "date": "2026-12-22",
 "time": "09:00",
 "title": "The Gingerbread Trail",
@@ -203,6 +45,21 @@
 {
 "date": "2026-12-22",
 "time": "16:00",
+"title": "Gingerbread Trail 2026 in Uptown Saint John",
+"venue": "Uptown Saint John",
+"address": "17 Canterbury St, Saint John, NB E2L 2C3",
+"town": "Saint John",
+"types": [
+"family",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1332310249021993/",
+"source": "Uptown Saint John (Facebook)",
+"multi": true
+},
+{
+"date": "2026-12-22",
+"time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
 "address": "89 Main Street West, Saint John, NB",
@@ -213,20 +70,6 @@
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
 "multi": false
-},
-{
-"date": "2026-12-22",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
 },
 {
 "date": "2026-12-22",
@@ -374,6 +217,20 @@
 {
 "date": "2026-12-22",
 "time": "",
+"title": "#BeccaToldMeTo Blood Donation",
+"venue": "405 University Av",
+"address": "405 University Av, Saint John, NB, E2L-1R7",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/beccatoldmeto-blood-donation/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": true
+},
+{
+"date": "2026-12-22",
+"time": "",
 "title": "Eating Junk & Watching Rubbish: A Home Alone Experience",
 "venue": "Picaroons General Store",
 "address": "Saint John",
@@ -384,20 +241,6 @@
 "url": "https://www.instagram.com/p/DgVJfuWRQEZ/",
 "source": "@socialsparkentertainment (Instagram, T825 deep read)",
 "multi": false
-},
-{
-"date": "2026-12-22",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
 },
 {
 "date": "2026-12-22",
@@ -425,20 +268,6 @@
 ],
 "url": "https://www.facebook.com/groups/HeroesBeaconMTG/",
 "source": "Heroes' Beacon",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2026-12-23/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -595,20 +424,6 @@
 "url": "https://yoursaintjohn.ca/events/hampton-free-holiday-skates/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": true
-},
-{
-"date": "2026-12-23",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-23/",
-"source": "Uptown Saint John",
-"multi": false
 },
 {
 "date": "2026-12-24",
@@ -1258,20 +1073,6 @@
 "multi": true
 },
 {
-"date": "2026-12-28",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2026-12-28/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2026-12-29",
 "time": "10:30",
 "title": "Pre-K Storytime",
@@ -1397,20 +1198,6 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
-},
-{
-"date": "2026-12-30",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2026-12-30/",
-"source": "Uptown Saint John",
-"multi": false
 },
 {
 "date": "2026-12-30",
@@ -1695,6 +1482,34 @@
 },
 {
 "date": "2026-12-31",
+"time": "16:30",
+"title": "Holiday Dreamland Light Display",
+"venue": "Quispamsis Arts & Culture Park",
+"address": "12 Landing Court, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
+"source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2026-12-31",
+"time": "17:00",
+"title": "New Year’s Eve festivities on the waterfront",
+"venue": "Your Saint John community calendar (Country 94 / K100)",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/new-years-eve-festivities-on-the-waterfront/",
+"source": "Your Saint John community calendar (Country 94 / K100) + Discover Saint John",
+"multi": true
+},
+{
+"date": "2026-12-31",
 "time": "17:30",
 "title": "Ship Happens!",
 "venue": "Water Street Dinner Theater",
@@ -1763,6 +1578,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2027-01-01",
+"time": "09:00",
+"title": "Canadian Blood Services | New Year, New Tradition!",
+"venue": "Canadian Blood Services",
+"address": "405 University Ave, Saint John, NB E2K 0H6, Saint John",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/canadian-blood-services-new-year-new-tradition/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
 },
 {
 "date": "2027-01-01",
@@ -2004,20 +1833,6 @@
 "multi": true
 },
 {
-"date": "2027-01-02",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-02/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2027-01-03",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -2171,20 +1986,6 @@
 ],
 "url": "https://www.instagram.com/p/Dgr9C5ZjM-n",
 "source": "drinkfoghorn (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-06",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-06/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -2427,20 +2228,6 @@
 ],
 "url": "https://yoursaintjohn.ca/events/carnegie-colours/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2027-01-07",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-07/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -2713,6 +2500,20 @@
 },
 {
 "date": "2027-01-10",
+"time": "14:00",
+"title": "Music at Portland - Winter Edition",
+"venue": "Portland United Church",
+"address": "50 Newport Cres, Saint John",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://yoursaintjohn.ca/events/music-at-portland-winter-edition/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-10",
 "time": "14:30",
 "title": "*SOLD OUT* January Kids Sew Club : Sundays",
 "venue": "chavahlindsay",
@@ -2882,34 +2683,6 @@
 "multi": false
 },
 {
-"date": "2027-01-12",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-12/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-01-13",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-13/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2027-01-13",
 "time": "13:00",
 "title": "Reclaim Your Calm: A Working Mom's Guide to Self-Care - Saint John",
@@ -2976,7 +2749,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-13/",
-"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Saint John Theatre Company (Showpass) + Discover Saint John",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
 "multi": false
 },
 {
@@ -2991,20 +2764,6 @@
 ],
 "url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-01-13/",
 "source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-01-14",
-"time": "13:30",
-"title": "Grief Cafe",
-"venue": "Rothesay Hive",
-"address": "70 Hampton Rd, Rothesay",
-"town": "Rothesay",
-"types": [
-"community"
-],
-"url": "https://yoursaintjohn.ca/events/grief-cafe/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -3121,20 +2880,6 @@
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-01-14/",
 "source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-01-14",
-"time": "",
-"title": "Carnegie Colours",
-"venue": "Saint John Arts Centre",
-"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
-"town": "Saint John",
-"types": [
-"arts"
-],
-"url": "https://yoursaintjohn.ca/events/carnegie-colours/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -3461,20 +3206,6 @@
 "multi": false
 },
 {
-"date": "2027-01-17",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-17/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2027-01-18",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -3571,20 +3302,6 @@
 ],
 "url": "https://www.instagram.com/p/DgFl3szBdFf/",
 "source": "@area506fest (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2027-01-20",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-20/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -3929,20 +3646,6 @@
 "multi": false
 },
 {
-"date": "2027-01-22",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-22/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2027-01-23",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -4253,20 +3956,6 @@
 },
 {
 "date": "2027-01-27",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-01-27/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-01-27",
 "time": "13:30",
 "title": "Tai Chi with Andre",
 "venue": "200 Carmarthen St",
@@ -4361,20 +4050,6 @@
 ],
 "url": "https://www.facebook.com/events/857899206905522/",
 "source": "Imperial Theatre (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-27",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-01-27/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -4719,20 +4394,6 @@
 "multi": false
 },
 {
-"date": "2027-02-01",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-01/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2027-02-02",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -4744,20 +4405,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-02-03",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-03/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -4890,14 +4537,14 @@
 "date": "2027-02-04",
 "time": "19:30",
 "title": "We Were Here",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
-"url": "https://www.facebook.com/events/1500794805262064/",
-"source": "Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass)",
+"url": "https://uptownsj.com/event/we-were-here/2027-02-04/",
+"source": "Uptown Saint John + Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -5018,14 +4665,14 @@
 "date": "2027-02-05",
 "time": "19:30",
 "title": "We Were Here",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
-"url": "https://www.showpass.com/we-were-here-2-27-02-05-19-3911/",
-"source": "Saint John Theatre Company (Showpass)",
+"url": "https://uptownsj.com/event/we-were-here/2027-02-05/",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -5102,14 +4749,14 @@
 "date": "2027-02-06",
 "time": "19:30",
 "title": "We Were Here",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
-"url": "https://www.showpass.com/we-were-here-2-27-02-06-19-1940/",
-"source": "Saint John Theatre Company (Showpass)",
+"url": "https://uptownsj.com/event/we-were-here/2027-02-06/",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -5138,20 +4785,6 @@
 ],
 "url": "https://www.instagram.com/p/DgGm6YGtDCw/",
 "source": "@moe.mustacherides (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2027-02-06",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-06/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -5197,6 +4830,20 @@
 "multi": false
 },
 {
+"date": "2027-02-07",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-02-08",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -5222,6 +4869,20 @@
 ],
 "url": "https://www.rothesay.ca/event/council-meeting-3-2018-02-12/2027-02-08/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-02-08",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-08/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -5267,16 +4928,16 @@
 "multi": false
 },
 {
-"date": "2027-02-10",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-02-09",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-10/",
+"url": "https://uptownsj.com/event/we-were-here/2027-02-09/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -5320,6 +4981,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-10/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -5381,21 +5056,6 @@
 {
 "date": "2027-02-11",
 "time": "19:30",
-"title": "BMO Studio Mid-Winter Jazz Fest ticket package",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
-"town": "Saint John",
-"types": [
-"music",
-"arts"
-],
-"url": "https://www.showpass.com/bmo-studio-mid-winter-jazz-fest/",
-"source": "Saint John Theatre Company (Showpass)",
-"multi": true
-},
-{
-"date": "2027-02-11",
-"time": "19:30",
 "title": "Classic Albums Live: The Cars",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -5424,6 +5084,21 @@
 {
 "date": "2027-02-11",
 "time": "19:30",
+"title": "Mid-Winter Jazz Fest BMO Studio",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"music",
+"arts"
+],
+"url": "https://www.showpass.com/mid-winter-jazz-fest-bmo-studio/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": true
+},
+{
+"date": "2027-02-11",
+"time": "19:30",
 "title": "Mid-Winter Jazz Fest: Dee Hernandez - Ella Fitzgerald Tribute",
 "venue": "BMO Studio Theatre",
 "address": "112 Princess St, Saint John, NB",
@@ -5433,6 +5108,20 @@
 ],
 "url": "https://www.showpass.com/dee-hernandez-ella/",
 "source": "Showpass (Saint John Theatre Company)",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-11/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -5461,20 +5150,6 @@
 "food"
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-02-11/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-02-11",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-11/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -5594,6 +5269,20 @@
 "multi": false
 },
 {
+"date": "2027-02-12",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-02-13",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -5678,6 +5367,34 @@
 "multi": false
 },
 {
+"date": "2027-02-13",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "14:00",
+"title": "Mike Biggar Jazz & Blues Revue",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.showpass.com/mike-biggar-jazz-blues-revue-3/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
 "date": "2027-02-14",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -5703,6 +5420,20 @@
 ],
 "url": "https://allevents.in/saint-john/set-upon-live-in-saint-john-w-turbo-and-monteith/200031225502634",
 "source": "Callie's Pub (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-14/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -5735,6 +5466,20 @@
 },
 {
 "date": "2027-02-15",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-15/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-15",
 "time": "",
 "title": "Elite Provincial Flag Football Championship",
 "venue": "Saint John (venue TBA)",
@@ -5759,20 +5504,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-02-16",
-"time": "18:30",
-"title": "Parks and Recreation Committee meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/parks-and-recreation-committee-meeting-2-2/2027-02-16/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -5805,29 +5536,15 @@
 },
 {
 "date": "2027-02-16",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-16/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-02-17",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-17/",
+"url": "https://uptownsj.com/event/we-were-here/2027-02-16/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -5885,6 +5602,20 @@
 ],
 "url": "https://www.rothesay.ca/event/heritage-preservation-review-board-meetings-2-2-2/2027-02-17/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-02-17",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-17/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -5973,6 +5704,20 @@
 },
 {
 "date": "2027-02-18",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-18",
 "time": "21:00",
 "title": "Sarahtonein at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -6040,6 +5785,20 @@
 "music"
 ],
 "url": "https://uptownsj.com/event/live-jazz-fridays/2027-02-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-19/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -6129,6 +5888,20 @@
 },
 {
 "date": "2027-02-20",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-20",
 "time": "20:30",
 "title": "Candlelight: Tribute to Coldplay",
 "venue": "Trinity Anglican Church",
@@ -6171,15 +5944,15 @@
 },
 {
 "date": "2027-02-21",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-21/",
+"url": "https://uptownsj.com/event/we-were-here/2027-02-21/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -6209,6 +5982,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-22",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-22/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -6268,16 +6055,16 @@
 "multi": false
 },
 {
-"date": "2027-02-24",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-02-23",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-02-24/",
+"url": "https://uptownsj.com/event/we-were-here/2027-02-23/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -6327,14 +6114,28 @@
 "date": "2027-02-24",
 "time": "19:30",
 "title": "LADY DAY AT EMERSON'S BAR & GRILL",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
-"url": "https://www.facebook.com/events/1029088179562517/",
-"source": "Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass)",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-02-24/",
+"source": "Uptown Saint John + Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-24",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-24/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -6382,15 +6183,29 @@
 {
 "date": "2027-02-25",
 "time": "19:30",
-"title": "Lady Day at Emerson's Bar and Grill",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
-"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-25-19-3099/",
-"source": "Saint John Theatre Company (Showpass)",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-02-25/",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-25",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-25/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -6496,28 +6311,28 @@
 {
 "date": "2027-02-26",
 "time": "19:30",
-"title": "Lady Day at Emerson's Bar and Grill",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
-"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-26-19-5435/",
-"source": "Saint John Theatre Company (Showpass)",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-02-26/",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
 "multi": false
 },
 {
 "date": "2027-02-26",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-02-26/",
+"url": "https://uptownsj.com/event/we-were-here/2027-02-26/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -6636,15 +6451,29 @@
 {
 "date": "2027-02-27",
 "time": "19:30",
-"title": "Lady Day at Emerson's Bar and Grill",
-"venue": "Saint John Theatre Company",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
-"url": "https://www.showpass.com/lady-day-at-emersons-bar-and-g-27-02-27-19-4808/",
-"source": "Saint John Theatre Company (Showpass)",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-02-27/",
+"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-27/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -6672,6 +6501,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2027-02-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-28",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-02-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-28",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-02-28/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -6718,6 +6575,34 @@
 "multi": false
 },
 {
+"date": "2027-03-01",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-01/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-01",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-01/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-03-02",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -6729,6 +6614,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-02",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-02/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -6746,16 +6645,16 @@
 "multi": false
 },
 {
-"date": "2027-03-03",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-03-02",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-03/",
+"url": "https://uptownsj.com/event/we-were-here/2027-03-02/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -6817,6 +6716,34 @@
 },
 {
 "date": "2027-03-03",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-03",
 "time": "20:00",
 "title": "Landslide: An EPIC Fleetwood Mac Sing-Along with Choir! Choir! Choir!",
 "venue": "Imperial Theatre",
@@ -6840,20 +6767,6 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-03-03/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-03-03",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-03/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -6883,6 +6796,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-04",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-04",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-04/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -6973,6 +6914,34 @@
 },
 {
 "date": "2027-03-05",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-05",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-05",
 "time": "20:00",
 "title": "THE PIANO MEN – A Tribute to Billy Joel & Elton John | Saint John, NB",
 "venue": "Lily Lake Pavilion",
@@ -7042,6 +7011,34 @@
 "multi": false
 },
 {
+"date": "2027-03-06",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-03-07",
 "time": "15:00",
 "title": "Saint John Sea Dogs vs. Victoriaville Tigres",
@@ -7084,6 +7081,34 @@
 "multi": false
 },
 {
+"date": "2027-03-07",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-07",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-03-08",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
@@ -7113,15 +7138,29 @@
 },
 {
 "date": "2027-03-08",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-08/",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-08",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-08/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -7137,6 +7176,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-09/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -7196,16 +7249,16 @@
 "multi": false
 },
 {
-"date": "2027-03-10",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-03-09",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-10/",
+"url": "https://uptownsj.com/event/we-were-here/2027-03-09/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -7267,6 +7320,34 @@
 },
 {
 "date": "2027-03-10",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-10",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-10",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -7310,6 +7391,20 @@
 {
 "date": "2027-03-11",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "19:30",
 "title": "The Espionage Orchestra",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -7319,6 +7414,20 @@
 ],
 "url": "https://uptownsj.com/event/the-espionage-orchestra/",
 "source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-11",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-11/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -7422,6 +7531,34 @@
 "multi": false
 },
 {
+"date": "2027-03-12",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-12",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-03-13",
 "time": "09:00",
 "title": "Opportunity Bridal - Wedding Dress Sale - Saint John",
@@ -7507,6 +7644,34 @@
 },
 {
 "date": "2027-03-13",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-13",
 "time": "20:00",
 "title": "Montreal’s Derek Seguin is coming to 'Laughs at the Lake!'",
 "venue": "Lily Lake Pavilion",
@@ -7517,20 +7682,6 @@
 ],
 "url": "https://www.eventbrite.ca/e/montreals-derek-seguin-is-coming-to-laughs-at-the-lake-tickets-2003696724842",
 "source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-13",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-13/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -7562,6 +7713,34 @@
 "multi": false
 },
 {
+"date": "2027-03-14",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-14",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-03-15",
 "time": "17:00",
 "title": "Moosehead Brewery Tour",
@@ -7573,6 +7752,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-15",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-15/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-15",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-15/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -7620,6 +7827,20 @@
 {
 "date": "2027-03-16",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
 "venue": "",
 "address": "",
@@ -7632,16 +7853,16 @@
 "multi": false
 },
 {
-"date": "2027-03-17",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-03-16",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-17/",
+"url": "https://uptownsj.com/event/we-were-here/2027-03-16/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -7704,6 +7925,20 @@
 {
 "date": "2027-03-17",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "19:30",
 "title": "Murder on the Orient Express",
 "venue": "",
 "address": "12 Kings Square South, Saint John, NB",
@@ -7713,6 +7948,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/murder-orient-express",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-17",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-17/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -7760,6 +8009,20 @@
 {
 "date": "2027-03-18",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "19:30",
 "title": "Murder on the Orient Express",
 "venue": "",
 "address": "12 Kings Square South, Saint John, NB",
@@ -7769,6 +8032,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/murder-orient-express",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-18",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-18/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -7797,20 +8074,6 @@
 "food"
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-03-18/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-03-18",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-18/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -7904,6 +8167,20 @@
 {
 "date": "2027-03-19",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "19:30",
 "title": "Murder on the Orient Express",
 "venue": "",
 "address": "12 Kings Square South, Saint John, NB",
@@ -7913,6 +8190,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/murder-orient-express",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-19",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-19/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -8017,6 +8308,20 @@
 {
 "date": "2027-03-20",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "19:30",
 "title": "Murder on the Orient Express",
 "venue": "",
 "address": "12 Kings Square South, Saint John, NB",
@@ -8026,6 +8331,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/murder-orient-express",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-20/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -8043,6 +8362,34 @@
 "multi": false
 },
 {
+"date": "2027-03-21",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-21",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-03-22",
 "time": "17:00",
 "title": "Moosehead Brewery Tour",
@@ -8054,6 +8401,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-22",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-22/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-22",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-22/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -8073,6 +8448,20 @@
 {
 "date": "2027-03-23",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-23",
+"time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
 "venue": "",
 "address": "",
@@ -8086,29 +8475,15 @@
 },
 {
 "date": "2027-03-23",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-23/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-03-24",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-24/",
+"url": "https://uptownsj.com/event/we-were-here/2027-03-23/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -8138,6 +8513,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-24",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-24",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-24/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -8213,6 +8616,20 @@
 {
 "date": "2027-03-25",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "19:30",
 "title": "Steven Page",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -8222,6 +8639,20 @@
 ],
 "url": "https://uptownsj.com/event/steven-page/",
 "source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-25",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-25/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -8311,6 +8742,34 @@
 "multi": false
 },
 {
+"date": "2027-03-26",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-26",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-03-27",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -8395,6 +8854,34 @@
 "multi": false
 },
 {
+"date": "2027-03-27",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-03-28",
 "time": "09:00",
 "title": "BKT World Men's Curling",
@@ -8452,15 +8939,29 @@
 },
 {
 "date": "2027-03-28",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-03-28/",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-28/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -8518,6 +9019,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-29",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-29/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-29",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-29/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -8579,6 +9108,20 @@
 {
 "date": "2027-03-30",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-30/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-30",
+"time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
 "venue": "",
 "address": "",
@@ -8591,16 +9134,16 @@
 "multi": false
 },
 {
-"date": "2027-03-31",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-03-30",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-03-31/",
+"url": "https://uptownsj.com/event/we-were-here/2027-03-30/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -8658,6 +9201,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/bkt-world-mens-curling",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-03-31/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-31",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-03-31/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -8742,6 +9313,34 @@
 ],
 "url": "https://uptownsj.com/event/dwayne-gretzky-2/",
 "source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-04-01",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-01/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-01",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-01/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -8833,6 +9432,20 @@
 {
 "date": "2027-04-02",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-02/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-02",
+"time": "19:30",
 "title": "The Grapes of Wrath: Acoustic Duo",
 "venue": "Saint John Theatre Company",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
@@ -8846,15 +9459,15 @@
 },
 {
 "date": "2027-04-02",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-04-02/",
+"url": "https://uptownsj.com/event/we-were-here/2027-04-02/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -8957,6 +9570,34 @@
 "multi": false
 },
 {
+"date": "2027-04-03",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-03",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-04-04",
 "time": "13:00",
 "title": "BKT World Men's Curling",
@@ -9027,6 +9668,34 @@
 "multi": false
 },
 {
+"date": "2027-04-04",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-04",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-04-05",
 "time": "17:30",
 "title": "Planning Advisory Committee Meeting",
@@ -9038,6 +9707,48 @@
 ],
 "url": "https://www.rothesay.ca/event/planning-advisory-committee-meeting-3-2/2027-04-05/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-04-05",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-05",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-06",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-06/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -9055,16 +9766,16 @@
 "multi": false
 },
 {
-"date": "2027-04-07",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-04-06",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-04-07/",
+"url": "https://uptownsj.com/event/we-were-here/2027-04-06/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9084,6 +9795,34 @@
 },
 {
 "date": "2027-04-07",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-07",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -9093,20 +9832,6 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-04-07/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-04-07",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-04-07/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9121,6 +9846,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/after-school-special/2027-04-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-08",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-08",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-08/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9212,6 +9965,34 @@
 },
 {
 "date": "2027-04-09",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-09/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-09",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-09/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-09",
 "time": "",
 "title": "Jane Siberry at BMO Studio Theatre",
 "venue": "BMO Studio Theatre (Saint John Theatre Company)",
@@ -9282,6 +10063,34 @@
 "multi": false
 },
 {
+"date": "2027-04-10",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-10",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-04-11",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -9292,6 +10101,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2027-04-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-11",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-11",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-11/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9311,15 +10148,43 @@
 },
 {
 "date": "2027-04-12",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-04-12/",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-12",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-13",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-13/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9338,16 +10203,16 @@
 "multi": false
 },
 {
-"date": "2027-04-14",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-04-13",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-04-14/",
+"url": "https://uptownsj.com/event/we-were-here/2027-04-13/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9396,6 +10261,20 @@
 {
 "date": "2027-04-14",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-14",
+"time": "19:30",
 "title": "Vanya",
 "venue": "Saint John Theatre Company",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
@@ -9405,6 +10284,20 @@
 ],
 "url": "https://www.showpass.com/vanya-27-04-14-19-9761/",
 "source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-04-14",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-14/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -9466,6 +10359,20 @@
 {
 "date": "2027-04-15",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-15/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-15",
+"time": "19:30",
 "title": "Vanya",
 "venue": "Saint John Theatre Company",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
@@ -9475,6 +10382,20 @@
 ],
 "url": "https://www.showpass.com/vanya-27-04-15-19-5811/",
 "source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-04-15",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-15/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -9566,6 +10487,20 @@
 {
 "date": "2027-04-16",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-16",
+"time": "19:30",
 "title": "Vanya",
 "venue": "Saint John Theatre Company",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
@@ -9575,6 +10510,20 @@
 ],
 "url": "https://www.showpass.com/vanya-27-04-16-19-9923/",
 "source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-04-16",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-16/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -9664,6 +10613,20 @@
 {
 "date": "2027-04-17",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-17",
+"time": "19:30",
 "title": "Vanya",
 "venue": "Saint John Theatre Company",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
@@ -9677,15 +10640,15 @@
 },
 {
 "date": "2027-04-17",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-04-17/",
+"url": "https://uptownsj.com/event/we-were-here/2027-04-17/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9704,6 +10667,34 @@
 "multi": false
 },
 {
+"date": "2027-04-18",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-18",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-04-19",
 "time": "19:00",
 "title": "Retro Film: The Sound of Music",
@@ -9716,6 +10707,34 @@
 ],
 "url": "https://uptownsj.com/event/retro-film-the-sound-of-music/",
 "source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-04-19",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-19",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-19/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -9749,6 +10768,20 @@
 {
 "date": "2027-04-20",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-20",
+"time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
 "venue": "",
 "address": "",
@@ -9761,16 +10794,16 @@
 "multi": false
 },
 {
-"date": "2027-04-21",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-04-20",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-04-21/",
+"url": "https://uptownsj.com/event/we-were-here/2027-04-20/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9805,6 +10838,20 @@
 {
 "date": "2027-04-21",
 "time": "19:00",
+"title": "A Whole New World",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.discoversaintjohn.com/event/whole-new-world",
+"source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-04-21",
+"time": "19:00",
 "title": "Heritage Preservation Review Board Meetings",
 "venue": "Common Room",
 "address": "Town Hall, 70 Hampton Road, Rothesay, NB E2E 5L5",
@@ -9814,6 +10861,34 @@
 ],
 "url": "https://www.rothesay.ca/event/heritage-preservation-review-board-meetings-2-2-2/2027-04-21/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-04-21",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-21",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-21/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -9860,6 +10935,34 @@
 },
 {
 "date": "2027-04-22",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-22/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-22",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-22/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-22",
 "time": "21:00",
 "title": "Sarahtonein at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -9884,20 +10987,6 @@
 "food"
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-04-22/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-04-22",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-04-22/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -9945,6 +11034,34 @@
 "multi": false
 },
 {
+"date": "2027-04-23",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-23",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-04-24",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -9983,6 +11100,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-04-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-24",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-24",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-24/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10044,6 +11189,34 @@
 "multi": false
 },
 {
+"date": "2027-04-25",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-25",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-04-26",
 "time": "18:00",
 "title": "Billy Goats Gruff & Other Tales",
@@ -10055,6 +11228,48 @@
 ],
 "url": "https://uptownsj.com/event/billy-goats-gruff-other-tales/",
 "source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-04-26",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-26",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-27",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-27/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -10073,29 +11288,15 @@
 },
 {
 "date": "2027-04-27",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-04-27/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-04-28",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-04-28/",
+"url": "https://uptownsj.com/event/we-were-here/2027-04-27/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10125,6 +11326,34 @@
 ],
 "url": "https://www.showpass.com/boy-gets-girl-27-04-28-19-3077/",
 "source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-04-28",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-28",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-28/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -10167,6 +11396,34 @@
 ],
 "url": "https://www.showpass.com/boy-gets-girl-27-04-29-19-9755/",
 "source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-04-29",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-29/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-29",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-29/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -10242,6 +11499,34 @@
 "multi": false
 },
 {
+"date": "2027-04-30",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-04-30/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-30",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-04-30/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-01",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -10300,6 +11585,20 @@
 {
 "date": "2027-05-01",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-01/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-01",
+"time": "19:30",
 "title": "Rumours: The Ultimate Fleetwood Mac Tribute Show",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -10309,6 +11608,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/rumours-ultimate-fleetwood-mac-tribute-show",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-05-01",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-01/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -10327,15 +11640,29 @@
 },
 {
 "date": "2027-05-02",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-05-02/",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-02/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-02",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-02/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10354,6 +11681,48 @@
 "multi": false
 },
 {
+"date": "2027-05-03",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-03",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-04",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-04",
 "time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
@@ -10368,16 +11737,16 @@
 "multi": false
 },
 {
-"date": "2027-05-05",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-05-04",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-05-05/",
+"url": "https://uptownsj.com/event/we-were-here/2027-05-04/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10392,6 +11761,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/after-school-special/2027-05-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-05",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-05",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-05/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10426,6 +11823,20 @@
 {
 "date": "2027-05-06",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-06",
+"time": "19:30",
 "title": "Queen: It's a Kinda Magic - Saint John, NB, Canada",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -10435,6 +11846,20 @@
 ],
 "url": "https://www.facebook.com/events/1697402035294159/",
 "source": "Imperial Theatre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-05-06",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-06/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -10498,6 +11923,20 @@
 {
 "date": "2027-05-07",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-07",
+"time": "19:30",
 "title": "Valdy",
 "venue": "Saint John Theatre Company",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
@@ -10511,15 +11950,15 @@
 },
 {
 "date": "2027-05-07",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-05-07/",
+"url": "https://uptownsj.com/event/we-were-here/2027-05-07/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10576,7 +12015,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/k-hunters-the-show/",
-"source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"source": "Uptown Saint John + Discover Saint John",
 "multi": false
 },
 {
@@ -10594,6 +12033,34 @@
 "multi": false
 },
 {
+"date": "2027-05-08",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-08",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-09",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -10604,6 +12071,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2027-05-09/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-09",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-09/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-09",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-09/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10636,6 +12131,48 @@
 "multi": false
 },
 {
+"date": "2027-05-10",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-10",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-11",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-11",
 "time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
@@ -10651,6 +12188,20 @@
 },
 {
 "date": "2027-05-11",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-11",
 "time": "20:00",
 "title": "Darcy & Jer: Average At Best Tour",
 "venue": "Imperial Theatre",
@@ -10661,20 +12212,6 @@
 ],
 "url": "https://www.facebook.com/events/1790163758904532/",
 "source": "Imperial Theatre (Facebook) + Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-05-12",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-05-12/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -10708,6 +12245,20 @@
 {
 "date": "2027-05-12",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-12",
+"time": "19:30",
 "title": "SNB: Character in Motion",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -10717,6 +12268,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/snb-character-motion",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-05-12",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-12/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -10734,20 +12299,6 @@
 "multi": false
 },
 {
-"date": "2027-05-12",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-05-12/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2027-05-13",
 "time": "16:00",
 "title": "After School Special",
@@ -10758,6 +12309,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/after-school-special/2027-05-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-13",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-13",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-13/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10820,6 +12399,34 @@
 "multi": false
 },
 {
+"date": "2027-05-14",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-14",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-15",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -10862,6 +12469,34 @@
 "multi": false
 },
 {
+"date": "2027-05-15",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-15/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-15",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-15/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-16",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -10876,16 +12511,58 @@
 "multi": false
 },
 {
-"date": "2027-05-17",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-05-16",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-05-17/",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-16",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-17",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-17",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-17/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10920,6 +12597,20 @@
 {
 "date": "2027-05-18",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-18",
+"time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
 "venue": "",
 "address": "",
@@ -10932,16 +12623,16 @@
 "multi": false
 },
 {
-"date": "2027-05-19",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-05-18",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-05-19/",
+"url": "https://uptownsj.com/event/we-were-here/2027-05-18/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -10990,6 +12681,20 @@
 {
 "date": "2027-05-19",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-19",
+"time": "19:30",
 "title": "Spamalot",
 "venue": "",
 "address": "12 King Square South, Saint John, NB",
@@ -10999,6 +12704,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/spamalot",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-05-19",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-19/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -11032,6 +12751,20 @@
 {
 "date": "2027-05-20",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-20",
+"time": "19:30",
 "title": "Spamalot",
 "venue": "",
 "address": "12 King Square South, Saint John, NB",
@@ -11041,6 +12774,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/spamalot",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-05-20",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-20/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -11104,6 +12851,20 @@
 {
 "date": "2027-05-21",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-21",
+"time": "19:30",
 "title": "Spamalot",
 "venue": "",
 "address": "12 King Square South, Saint John, NB",
@@ -11113,6 +12874,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/spamalot",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-05-21",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-21/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -11174,6 +12949,20 @@
 {
 "date": "2027-05-22",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-22/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-22",
+"time": "19:30",
 "title": "Spamalot",
 "venue": "",
 "address": "12 King Square South, Saint John, NB",
@@ -11187,15 +12976,15 @@
 },
 {
 "date": "2027-05-22",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-05-22/",
+"url": "https://uptownsj.com/event/we-were-here/2027-05-22/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11214,6 +13003,76 @@
 "multi": false
 },
 {
+"date": "2027-05-23",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-23",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-24",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-24",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-25",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-25",
 "time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
@@ -11228,16 +13087,16 @@
 "multi": false
 },
 {
-"date": "2027-05-26",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-05-25",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-05-26/",
+"url": "https://uptownsj.com/event/we-were-here/2027-05-25/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11252,6 +13111,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/after-school-special/2027-05-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-26",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-26/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11300,6 +13187,20 @@
 {
 "date": "2027-05-27",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-27",
+"time": "19:30",
 "title": "Old Friends: The Songs of Simon & Garfunkel",
 "venue": "Imperial Theatre",
 "address": "12 King Square South, Saint John, NB E2L 5B8",
@@ -11309,6 +13210,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/old-friends-songs-simon-garfunkel",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-05-27",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-27/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -11337,20 +13252,6 @@
 "food"
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-05-27/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-05-27",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-05-27/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11412,6 +13313,34 @@
 "multi": false
 },
 {
+"date": "2027-05-28",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-28",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-29",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -11454,6 +13383,34 @@
 "multi": false
 },
 {
+"date": "2027-05-29",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-29/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-29",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-29/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-05-30",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -11464,6 +13421,62 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2027-05-30/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-30",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-30/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-30",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-30/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-31",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-05-31/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-05-31",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-05-31/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11484,6 +13497,20 @@
 {
 "date": "2027-06-01",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-01/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-01",
+"time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
 "venue": "",
 "address": "",
@@ -11497,29 +13524,15 @@
 },
 {
 "date": "2027-06-01",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-06-01/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-06-02",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-06-02/",
+"url": "https://uptownsj.com/event/we-were-here/2027-06-01/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11534,6 +13547,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/after-school-special/2027-06-02/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-02",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-02/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-02",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-02/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11562,6 +13603,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/after-school-special/2027-06-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-03",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-03",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-03/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11624,6 +13693,34 @@
 "multi": false
 },
 {
+"date": "2027-06-04",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-04",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-06-05",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -11666,6 +13763,34 @@
 "multi": false
 },
 {
+"date": "2027-06-05",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-05",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-05/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-06-06",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -11681,15 +13806,29 @@
 },
 {
 "date": "2027-06-06",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-06-06/",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-06/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-06",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-06/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11708,6 +13847,48 @@
 "multi": false
 },
 {
+"date": "2027-06-07",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-07",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-07/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-08",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-08/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-06-08",
 "time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
@@ -11722,16 +13903,16 @@
 "multi": false
 },
 {
-"date": "2027-06-09",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-06-08",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-06-09/",
+"url": "https://uptownsj.com/event/we-were-here/2027-06-08/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11765,6 +13946,34 @@
 },
 {
 "date": "2027-06-09",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-09/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-09",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-09/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-09",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -11788,6 +13997,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/after-school-special/2027-06-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-10",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-10/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-10",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-10/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11851,15 +14088,29 @@
 },
 {
 "date": "2027-06-11",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-06-11/",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-11/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-11",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-11/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11906,6 +14157,34 @@
 "multi": false
 },
 {
+"date": "2027-06-12",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-12",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-12/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-06-13",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -11916,6 +14195,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2027-06-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-13",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-13/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-13",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-13/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -11931,6 +14238,34 @@
 ],
 "url": "https://www.rothesay.ca/event/council-meeting-3-2018-02-12/2027-06-14/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-06-14",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-14/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-14",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-14/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -11964,6 +14299,20 @@
 {
 "date": "2027-06-15",
 "time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-15/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-15",
+"time": "19:30",
 "title": "RIVER VALLEY CHASE THE ACE",
 "venue": "",
 "address": "",
@@ -11976,16 +14325,16 @@
 "multi": false
 },
 {
-"date": "2027-06-16",
-"time": "08:00",
-"title": "Southern Chicken Wedneday @ Britt's",
-"venue": "",
-"address": "",
-"town": "",
+"date": "2027-06-15",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"food"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/southern-chicken-wedneday-britts/2027-06-16/",
+"url": "https://uptownsj.com/event/we-were-here/2027-06-15/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -12033,6 +14382,34 @@
 },
 {
 "date": "2027-06-16",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-16",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-16/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-16",
 "time": "20:00",
 "title": "Open Mic Night at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -12042,20 +14419,6 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-06-16/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-06-16",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-06-16/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -12070,6 +14433,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/after-school-special/2027-06-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-17",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-17/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-17",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-17/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -12146,6 +14537,34 @@
 "multi": false
 },
 {
+"date": "2027-06-18",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-18",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-18/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-06-19",
 "time": "10:00",
 "title": "The Saturday Bakery",
@@ -12188,6 +14607,34 @@
 "multi": false
 },
 {
+"date": "2027-06-19",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-19",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-19/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
 "date": "2027-06-20",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
@@ -12198,6 +14645,34 @@
 "nightlife"
 ],
 "url": "https://uptownsj.com/event/early-sunday-karaoke/2027-06-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-20",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-20/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-20",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-20/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -12217,15 +14692,43 @@
 },
 {
 "date": "2027-06-21",
-"time": "",
-"title": "Happy Hour @ Britt’s",
-"venue": "",
-"address": "",
-"town": "",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
 "types": [
-"nightlife"
+"theatre"
 ],
-"url": "https://uptownsj.com/event/happy-hour-britts/2027-06-21/",
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-21",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-21/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-22",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-22/",
 "source": "Uptown Saint John",
 "multi": false
 },
@@ -12255,6 +14758,76 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/ultimate-tribute-ccr-john-fogerty-mystic-highway",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-06-22",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-22/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "16:00",
+"title": "After School Special",
+"venue": "The Mars Hotel Cocktail Lounge",
+"address": "60 Water Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/after-school-special/2027-06-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-23/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "20:00",
+"title": "Open Mic Night at O’Leary’s Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2027-06-23/",
+"source": "Uptown Saint John",
 "multi": false
 },
 {
