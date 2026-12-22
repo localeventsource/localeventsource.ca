@@ -1057,6 +1057,20 @@
 },
 {
 "date": "2026-12-27",
+"time": "12:00",
+"title": "Pokemon",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://heroesbeacon.com/events/pokemon/",
+"source": "Heroes' Beacon (own page)",
+"multi": false
+},
+{
+"date": "2026-12-27",
 "time": "14:00",
 "title": "Christmas Dog Agility Fund Raising Event",
 "venue": "ABC Dog Training",
