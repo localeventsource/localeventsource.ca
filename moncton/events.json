@@ -867,6 +867,20 @@
 },
 {
 "date": "2026-12-26",
+"time": "19:00",
+"title": "Boxing Day with Don Allain of Fired-Up!",
+"venue": "Route 6 Spicy Bar & Grill",
+"address": "1905 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/1827823011848872/",
+"source": "Fired-Up (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-26",
 "time": "20:00",
 "title": "🌴 2026 GRAND YEAR-END GALA ✨ CARIBBEAN GLOW NIGHT",
 "venue": "",

@@ -523,6 +523,20 @@
 },
 {
 "date": "2026-12-27",
+"time": "17:00",
+"title": "Beyblade X Weekly Tournaments @ Flippins",
+"venue": "Flippins Bar/Arcade",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1136771209273403/",
+"source": "Fredericton Beyblade (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-27",
 "time": "18:00",
 "title": "Dufflebag Theatre - The Three Musketeers",
 "venue": "Fredericton Playhouse",
@@ -563,20 +577,6 @@
 "url": "https://www.thecaplive.com/events-list/saturdays-child",
 "source": "The Cap (incl. Wilser's Room) + The Cap (Showpass) (own page)",
 "multi": true
-},
-{
-"date": "2026-12-27",
-"time": "",
-"title": "Beyblade X Weekly Tournaments @ Flippins",
-"venue": "Flippins Bar/Arcade",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://allevents.in/fredericton/beyblade-x-weekly-tournaments-flippins/200030991329903",
-"source": "Flippins Bar/Arcade (via AllEvents)",
-"multi": false
 },
 {
 "date": "2026-12-28",
