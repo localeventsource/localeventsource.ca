@@ -1360,21 +1360,6 @@
 {
 "date": "2026-12-31",
 "time": "15:00",
-"title": "New Years Eve Kickoff at Market Square - Free Live Music From Austin Eatman",
-"venue": "Austin Eatman Band",
-"address": "1 Market Sq, Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"music",
-"markets"
-],
-"url": "https://www.facebook.com/events/2600931873718108/",
-"source": "Austin Eatman Band (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "15:00",
 "title": "New Years Eve Kickoff at Market Square ft. Austin Eatman",
 "venue": "Market Square",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
@@ -3838,20 +3823,6 @@
 {
 "date": "2027-01-22",
 "time": "19:30",
-"title": "SOLD OUT Stevie Ray Vaughan Tribute - Saint John",
-"venue": "Water Street Dinner Theatre",
-"address": "110 Water St, Saint John, NB E2L 5G1",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/1023565400468948/",
-"source": "Water Street Dinner Theatre (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-22",
-"time": "19:30",
 "title": "Stevie Ray Vaughan Tribute (winter blues series)",
 "venue": "Water Street Dinner Theatre",
 "address": "110 Water Street, Saint John, NB E2L 5G1",
@@ -5332,20 +5303,6 @@
 {
 "date": "2027-02-11",
 "time": "19:30",
-"title": "Dee Hernandez: Ella Fitzgerald Tribute",
-"venue": "Dee Hernandez",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/1445983067621672/",
-"source": "Dee Hernandez (Facebook) + Saint John Theatre Company (Showpass)",
-"multi": false
-},
-{
-"date": "2027-02-11",
-"time": "19:30",
 "title": "Mid-Winter Jazz Fest BMO Studio",
 "venue": "Saint John Theatre Company",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
@@ -5518,35 +5475,6 @@
 {
 "date": "2027-02-12",
 "time": "19:30",
-"title": "Karine live @ BMO",
-"venue": "The BMO Studio Theatre",
-"address": "112 Princess Street, Saint John, NB, Canada E2L 1K4",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/1099441479342366/",
-"source": "Karine Jazz (Facebook) + Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-02-12",
-"time": "19:30",
-"title": "Karine Live @ the BMO Studio Theatre",
-"venue": "Karine Jazz",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
-"town": "Saint John",
-"types": [
-"theatre",
-"arts"
-],
-"url": "https://www.facebook.com/events/1768879401245354/",
-"source": "Karine Jazz (Facebook)",
-"multi": false
-},
-{
-"date": "2027-02-12",
-"time": "19:30",
 "title": "Mid-Winter Jazz Fest: Karine",
 "venue": "BMO Studio Theatre",
 "address": "112 Princess St, Saint John, NB",
@@ -5640,20 +5568,6 @@
 ],
 "url": "https://www.showpass.com/mike-biggar-jazz-blues-revue/",
 "source": "Saint John Theatre Company (Showpass)",
-"multi": false
-},
-{
-"date": "2027-02-13",
-"time": "19:30",
-"title": "The Mike Biggar Jazz and Blues Revue",
-"venue": "The Mike Biggar Jazz & Blues Revue",
-"address": "112 Princess St, Saint John, NB E2L 1K4",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/1016296688218600/",
-"source": "The Mike Biggar Jazz & Blues Revue (Facebook)",
 "multi": false
 },
 {
@@ -8409,20 +8323,6 @@
 ],
 "url": "https://www.eventbrite.ca/e/st-malachys-memorial-high-school-presents-grease-the-musical-friday-7pm-tickets-2004389028541",
 "source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-19",
-"time": "19:30",
-"title": "Campbell & Johnston - Saint John",
-"venue": "Water Street Dinner Theatre",
-"address": "110 Water St, Saint John, NB, Canada E2L 5G1",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/1611877430287293/",
-"source": "Water Street Dinner Theatre (Facebook)",
 "multi": false
 },
 {
