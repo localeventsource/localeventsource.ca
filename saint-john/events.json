@@ -87,6 +87,20 @@
 },
 {
 "date": "2026-12-23",
+"time": "18:30",
+"title": "Annual Christmas Skate - Summit Centre",
+"venue": "Town of Hampton",
+"address": "",
+"town": "Hampton",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/2186017488972059/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-23",
 "time": "19:00",
 "title": "35+ Party Night with DJ Jason (90s and 2000s)",
 "venue": "Five & Dime",
@@ -184,6 +198,20 @@
 "url": "https://yoursaintjohn.ca/events/hampton-free-holiday-skates/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": true
+},
+{
+"date": "2026-12-24",
+"time": "09:00",
+"title": "Christmas Eve Roller Skate Party - Field House",
+"venue": "Town of Hampton",
+"address": "808 Main St, Hampton, NB E5N 6E1",
+"town": "Hampton",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/29515022118155551/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
 },
 {
 "date": "2026-12-24",
@@ -531,6 +559,20 @@
 },
 {
 "date": "2026-12-26",
+"time": "14:00",
+"title": "Free Boxing Day All-Ages Community Skate",
+"venue": "Stu Hurley Arena and Charles Gorman Arena",
+"address": "Charles Gorman Arena, 80 University Ave, Saint John, NB E2K 5B4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/1151586041024459/",
+"source": "City of Saint John (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-26",
 "time": "16:30",
 "title": "Holiday Dreamland Light Display",
 "venue": "Quispamsis Arts & Culture Park",
@@ -588,6 +630,20 @@
 },
 {
 "date": "2026-12-26",
+"time": "21:00",
+"title": "90s & 2000s BOXING DAY Pajama Party",
+"venue": "Kent Theatre",
+"address": "24 Coburg St, Saint John, NB, Canada E2L 3J5",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1089102174121779/",
+"source": "CLUB Rewind Productions (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-26",
 "time": "22:00",
 "title": "Bollywood New Year Party 2026",
 "venue": "Callie's Pub",
@@ -598,6 +654,22 @@
 ],
 "url": "https://www.instagram.com/p/DgmPnLGxnt9/",
 "source": "@bollywoodnightsj (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "22:00",
+"title": "Boxing Day dance party with DJ Mike Redblue",
+"venue": "Five & Dime",
+"address": "40 Grannan St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife",
+"arts"
+],
+"url": "https://www.instagram.com/p/DhNmsR2IfHZ/",
+"source": "mike.redblue (Instagram)",
 "multi": false
 },
 {
@@ -628,22 +700,6 @@
 ],
 "url": "https://www.instagram.com/p/DhBTlYXnru_/",
 "source": "thecountryclubsj (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "22:00",
-"title": "Santa Club with Mike Redblue",
-"venue": "Five & Dime",
-"address": "40 Grannan St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"music",
-"family",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhNmsR2IfHZ/",
-"source": "mike.redblue (Instagram)",
 "multi": false
 },
 {
@@ -981,6 +1037,20 @@
 {
 "date": "2026-12-29",
 "time": "18:00",
+"title": "Battletech at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1593104115441231/",
+"source": "Heroes' Beacon (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "18:00",
 "title": "Bingo at Exhibition Park",
 "venue": "Exhibition Park",
 "address": "Saint John",
@@ -1004,6 +1074,20 @@
 ],
 "url": "https://www.instagram.com/p/DgIAy7oiRvF/",
 "source": "@drinkfoghorn (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "18:00",
+"title": "SJ Reversal (Guilty Gear Strive + Street Figher 6)",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/938901195977889/",
+"source": "Heroes' Beacon (Facebook)",
 "multi": false
 },
 {
@@ -1186,7 +1270,7 @@
 "community"
 ],
 "url": "https://www.facebook.com/events/1808363153588317/",
-"source": "Town of Quispamsis (Facebook)",
+"source": "Quispamsis Recreation (Facebook)",
 "multi": false
 },
 {
@@ -1277,15 +1361,15 @@
 "date": "2026-12-31",
 "time": "15:00",
 "title": "New Years Eve Kickoff at Market Square - Free Live Music From Austin Eatman",
-"venue": "Market Square",
-"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"venue": "Austin Eatman Band",
+"address": "1 Market Sq, Saint John, NB E2L 4Z6",
 "town": "Saint John",
 "types": [
 "music",
 "markets"
 ],
 "url": "https://www.facebook.com/events/2600931873718108/",
-"source": "Market Square (Facebook)",
+"source": "Austin Eatman Band (Facebook)",
 "multi": false
 },
 {
@@ -1347,6 +1431,20 @@
 {
 "date": "2026-12-31",
 "time": "17:00",
+"title": "Free New Year's Eve Celebration on the Saint John Waterfront",
+"venue": "The Boardwalk SJ",
+"address": "One Market Square, Saint John, NB, Canada E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1919302022418323/",
+"source": "City of Saint John (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "17:00",
 "title": "New Year’s Eve festivities on the waterfront",
 "venue": "Your Saint John community calendar (Country 94 / K100)",
 "address": "1 Market Square, Saint John, NB",
@@ -1370,6 +1468,20 @@
 ],
 "url": "https://www.eventbrite.com/e/ship-happens-tickets-2002952810775",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "20:00",
+"title": "NEW YEAR'S EVE with What the Funk",
+"venue": "Kent Theatre",
+"address": "24 Coburg St, Saint John, NB, Canada E2L 3J5",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1747765546448828/",
+"source": "CLUB Rewind Productions (Facebook)",
 "multi": false
 },
 {
@@ -2587,7 +2699,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-12/",
-"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass) + Discover Saint John",
+"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + James Mullinger (Facebook) + Saint John Theatre Company (Showpass) + Discover Saint John",
 "multi": false
 },
 {
@@ -2645,6 +2757,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "18:30",
+"title": "Kick Off to Midweek Makers",
+"venue": "Town of Hampton",
+"address": "657 Main St, Hampton, NB E5N",
+"town": "Hampton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1691986715954907/",
+"source": "Town of Hampton (Facebook)",
 "multi": false
 },
 {
@@ -2729,6 +2855,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "18:00",
+"title": "Apres Ski Party at Hampton Brewing Co.",
+"venue": "Town of Hampton",
+"address": "64 Robertson Rd, Hampton, NB E5N 0R2",
+"town": "Hampton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1110289248712300/",
+"source": "Town of Hampton (Facebook)",
 "multi": false
 },
 {
@@ -2864,6 +3004,34 @@
 },
 {
 "date": "2027-01-15",
+"time": "17:30",
+"title": "Free Retro Glow Skate",
+"venue": "Town of Hampton",
+"address": "808 Main St, Hampton, NB E5N 6E1",
+"town": "Hampton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1856790525204889/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "18:30",
+"title": "Astronomy Event at Dutch Point Park - Hosted by Sunday Night Astronomy Show",
+"venue": "Town of Hampton",
+"address": "56 Dutch Point Rd, Hampton, NB E5N 5Y8",
+"town": "Hampton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1474700104190376/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-15",
 "time": "19:00",
 "title": "LIVE JAZZ FRIDAY'S",
 "venue": "Trinity Galleries",
@@ -2935,6 +3103,35 @@
 {
 "date": "2027-01-16",
 "time": "10:00",
+"title": "Children's Astronomy Talk",
+"venue": "Town of Hampton",
+"address": "1075 Main St, Hampton, NB E5N 6G1",
+"town": "Hampton",
+"types": [
+"family",
+"community"
+],
+"url": "https://www.facebook.com/events/1195562026141679/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "10:00",
+"title": "Genealogy Workshop",
+"venue": "Town of Hampton",
+"address": "27 Centennial Rd, Hampton, NB E5N 6N3",
+"town": "Hampton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/3000091527029042/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "10:00",
 "title": "Painting Floral Watercolors with Svitlana Goncharova",
 "venue": "La Belle Cabane",
 "address": "1013 Route 845, Kingston, NB",
@@ -2944,6 +3141,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/painting-floral-watercolors-svitlana-goncharova-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "10:00",
+"title": "Snowsuit Scoot Fun Run",
+"venue": "Town of Hampton",
+"address": "808 Main St, Hampton, NB E5N 6E1",
+"town": "Hampton",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/1480579877614953/",
+"source": "Town of Hampton (Facebook)",
 "multi": false
 },
 {
@@ -2962,6 +3173,20 @@
 },
 {
 "date": "2027-01-16",
+"time": "12:00",
+"title": "3rd Annual Cookie Crawl",
+"venue": "Town of Hampton",
+"address": "808 Main St, Hampton, NB E5N 6E1",
+"town": "Hampton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2386078262232688/",
+"source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
 "time": "13:00",
 "title": "Elias Hardy, the Loyalists' Friend, by Don Leblanc",
 "venue": "Stone Church",
@@ -2972,6 +3197,20 @@
 ],
 "url": "https://www.facebook.com/events/1470493671293272/",
 "source": "Loyalist House (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "14:00",
+"title": "Community Bonfire",
+"venue": "Town of Hampton",
+"address": "808 Main St, Hampton, NB E5N 6E1",
+"town": "Hampton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1614343654050296/",
+"source": "Town of Hampton (Facebook)",
 "multi": false
 },
 {
@@ -3028,6 +3267,20 @@
 ],
 "url": "https://www.eventbrite.com/e/ship-happens-tickets-2004818261388",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "19:00",
+"title": "REVIVAL feat Ken Lawrence Sr Debut",
+"venue": "Kent Theatre",
+"address": "24 Coburg St, Saint John, NB, Canada E2L 3J5",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1896608721695598/",
+"source": "CLUB Rewind Productions (Facebook)",
 "multi": false
 },
 {
@@ -3370,20 +3623,6 @@
 {
 "date": "2027-01-21",
 "time": "18:30",
-"title": "Creative Night at Chroma",
-"venue": "Chroma NB",
-"address": "200 Carmarthen Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/creative-night-at-chroma-tickets-2006213000089",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-21",
-"time": "18:30",
 "title": "January Creative Night",
 "venue": "Chroma NB",
 "address": "200 Carmarthen St, Saint John, NB E2L 2P7",
@@ -3538,6 +3777,20 @@
 ],
 "url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-01-22/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "17:00",
+"title": "Réception de l'exposition photo « La Joie Queer » / Queer Joy Photo Exhibit Reception",
+"venue": "Chroma NB",
+"address": "67 Ragged Point Rd, Saint John, NB E2K 5C3",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1045436451209216/",
+"source": "Chroma NB (Facebook)",
 "multi": false
 },
 {
@@ -5080,14 +5333,14 @@
 "date": "2027-02-11",
 "time": "19:30",
 "title": "Dee Hernandez: Ella Fitzgerald Tribute",
-"venue": "Saint John Theatre Company",
+"venue": "Dee Hernandez",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "music"
 ],
 "url": "https://www.facebook.com/events/1445983067621672/",
-"source": "Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass)",
+"source": "Dee Hernandez (Facebook) + Saint John Theatre Company (Showpass)",
 "multi": false
 },
 {
@@ -5251,8 +5504,36 @@
 {
 "date": "2027-02-12",
 "time": "19:30",
-"title": "Karine Live @ the BMO Studio Theatre",
+"title": "Karine",
 "venue": "Saint John Theatre Company",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/karine/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "19:30",
+"title": "Karine live @ BMO",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess Street, Saint John, NB, Canada E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1099441479342366/",
+"source": "Karine Jazz (Facebook) + Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "19:30",
+"title": "Karine Live @ the BMO Studio Theatre",
+"venue": "Karine Jazz",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
@@ -5260,7 +5541,7 @@
 "arts"
 ],
 "url": "https://www.facebook.com/events/1768879401245354/",
-"source": "Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass)",
+"source": "Karine Jazz (Facebook)",
 "multi": false
 },
 {
@@ -5275,20 +5556,6 @@
 ],
 "url": "https://www.showpass.com/karine/",
 "source": "Showpass (Saint John Theatre Company)",
-"multi": false
-},
-{
-"date": "2027-02-12",
-"time": "19:30",
-"title": "We Were Here",
-"venue": "The BMO Studio Theatre",
-"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://uptownsj.com/event/we-were-here/2027-02-12/",
-"source": "Uptown Saint John",
 "multi": false
 },
 {
@@ -5364,15 +5631,29 @@
 {
 "date": "2027-02-13",
 "time": "19:30",
-"title": "The Mike Biggar Jazz and Blues Revue",
+"title": "Mike Biggar Jazz & Blues Revue (sold out)",
 "venue": "Saint John Theatre Company",
 "address": "112 Princess St, Saint John, NB E2L 1K4",
 "town": "Saint John",
 "types": [
 "music"
 ],
+"url": "https://www.showpass.com/mike-biggar-jazz-blues-revue/",
+"source": "Saint John Theatre Company (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "19:30",
+"title": "The Mike Biggar Jazz and Blues Revue",
+"venue": "The Mike Biggar Jazz & Blues Revue",
+"address": "112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"music"
+],
 "url": "https://www.facebook.com/events/1016296688218600/",
-"source": "Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass)",
+"source": "The Mike Biggar Jazz & Blues Revue (Facebook)",
 "multi": false
 },
 {
@@ -6116,7 +6397,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-02-24/",
-"source": "Uptown Saint John + Saint John Theatre Company (Facebook) + Saint John Theatre Company (Showpass) + Discover Saint John",
+"source": "Uptown Saint John + Atlantic Repertory Company (Facebook) + Saint John Theatre Company (Showpass) + Discover Saint John",
 "multi": false
 },
 {
@@ -7935,14 +8216,14 @@
 "date": "2027-03-17",
 "time": "19:30",
 "title": "Murder on the Orient Express",
-"venue": "",
-"address": "12 Kings Square South, Saint John, NB",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
 "town": "Saint John",
 "types": [
-"community"
+"theatre"
 ],
-"url": "https://www.discoversaintjohn.com/event/murder-orient-express",
-"source": "Discover Saint John",
+"url": "https://www.facebook.com/events/1677450790825968/",
+"source": "Saint John Theatre Company (Facebook) + Discover Saint John",
 "multi": false
 },
 {
@@ -9791,6 +10072,20 @@
 {
 "date": "2027-04-07",
 "time": "19:30",
+"title": "A Taste of Ireland - Saint John, NB",
+"venue": "Imperial Theatre",
+"address": "12 King Square South, Saint John, NB E2L 5B8",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1748537123725100/",
+"source": "Imperial Theatre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-04-07",
+"time": "19:30",
 "title": "LADY DAY AT EMERSON'S BAR & GRILL",
 "venue": "The BMO Studio Theatre",
 "address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
@@ -11096,6 +11391,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-04-24/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-04-24",
+"time": "19:00",
+"title": "BRIAN PATAFIE: Funny as Puck",
+"venue": "Kent Theatre",
+"address": "24 Coburg St, Saint John, NB, Canada E2L 3J5",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/920065857833188/",
+"source": "CLUB Rewind Productions (Facebook)",
 "multi": false
 },
 {

@@ -45,6 +45,21 @@
 },
 {
 "date": "2026-12-23",
+"time": "12:00",
+"title": "Marché de Dieppe Market - special Christmas market",
+"venue": "Marché de Dieppe Market",
+"address": "333 Acadie Ave, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DfPmBDyEUl-/",
+"source": "@osealavender (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-23",
 "time": "12:30",
 "title": "Seniors Walking Soccer",
 "venue": "Moncton SportsDome",
@@ -144,6 +159,20 @@
 },
 {
 "date": "2026-12-23",
+"time": "17:00",
+"title": "Wild Lights at the Magnetic Hill Zoo / Zoo en Lumières au Zoo de Magnetic Hill",
+"venue": "Magnetic Hill Zoo",
+"address": "112 Chemin Mountain, Moncton, NB E1C",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/1654262132905458/",
+"source": "Magnetic Hill Zoo (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-23",
 "time": "18:00",
 "title": "Dragon Ball Super Masters Locals @ Comic Hunter MONCTON - Weekly",
 "venue": "The Comic Hunter",
@@ -216,29 +245,15 @@
 {
 "date": "2026-12-23",
 "time": "18:30",
-"title": "Bingo Night & Happy Hour at Tait House – Every Wednesday",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/bingo-night-happy-hour-at-tait-house-every-wednesday-tickets-1985955573581",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:30",
 "title": "RLC Weekly Wednesday Night",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "community"
 ],
 "url": "https://www.facebook.com/events/1477119863847091/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -313,6 +328,20 @@
 },
 {
 "date": "2026-12-23",
+"time": "20:30",
+"title": "SimBang Gabi Celebrations at Our Lady of Mercy Church",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1466750988205090/",
+"source": "olol.liturgy (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-23",
 "time": "21:00",
 "title": "Calactus Employee Benefit Show",
 "venue": "Xeroz Arcade Bar",
@@ -354,21 +383,6 @@
 "multi": false
 },
 {
-"date": "2026-12-23",
-"time": "",
-"title": "Marché de Dieppe Market - special Christmas market",
-"venue": "Marché de Dieppe Market",
-"address": "333 Acadie Ave, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DfPmBDyEUl-/",
-"source": "@osealavender (Instagram, T825 deep read)",
-"multi": false
-},
-{
 "date": "2026-12-24",
 "time": "08:00",
 "title": "Patinage public de Noël • Christmas Public Skate",
@@ -394,6 +408,20 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Uplands Baptist Church (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-24",
+"time": "13:00",
+"title": "THURSDAY NOON CONFESSIONS AND 1PM MASSES AT OUR LADY OF MERCY CHURCH",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1554042102763308/",
+"source": "olol.liturgy (Facebook)",
 "multi": false
 },
 {
@@ -654,6 +682,20 @@
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
 "source": "Riverfront Trail (gazebo) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "11:00",
+"title": "Holy SUNDAY Mass at Our Lady of Mercy Catholic Church",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1717196122689183/",
+"source": "olol.liturgy (Facebook)",
 "multi": false
 },
 {
@@ -1230,20 +1272,6 @@
 },
 {
 "date": "2026-12-30",
-"time": "18:30",
-"title": "Bingo Night & Happy Hour at Tait House – Every Wednesday",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/bingo-night-happy-hour-at-tait-house-every-wednesday-tickets-1985955574584",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-30",
 "time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
@@ -1500,14 +1528,14 @@
 "date": "2026-12-31",
 "time": "20:00",
 "title": "RLC New Year's Eve Dance",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "arts"
 ],
 "url": "https://www.facebook.com/events/2186686435307439/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -1563,7 +1591,21 @@
 "nightlife"
 ],
 "url": "https://www.facebook.com/events/1647070853042613/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"source": "Goth Nights NB (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
+"title": "New Year Eve party with BAREBONES",
+"venue": "Igloo Pub and Steakhouse",
+"address": "300 Elmwood Drive, Moncton, NB, Canada E1A 6V2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1202644695448866/",
+"source": "Barebones (Facebook)",
 "multi": false
 },
 {
@@ -1733,6 +1775,20 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/new-years-day-moncton",
 "source": "City of Moncton + Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "13:00",
+"title": "New Year's Day Levee",
+"venue": "Royal Canadian Legion Shediac Branch 33",
+"address": "386 Rue Main, Shediac, NB E4P 2G1",
+"town": "Shediac",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1940468030653801/",
+"source": "Royal Canadian Legion Shediac Branch 33 (Facebook)",
 "multi": false
 },
 {
@@ -1991,6 +2047,20 @@
 {
 "date": "2027-01-03",
 "time": "12:00",
+"title": "Digimon TCG Locals @ Comic Hunter MONCTON - Bi-weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2732433867155308/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "12:00",
 "title": "Game Time (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
 "address": "644 Main Street, Moncton, NB",
@@ -2146,6 +2216,34 @@
 },
 {
 "date": "2027-01-04",
+"time": "18:00",
+"title": "Flesh and Blood Armory @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/894483356693751/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-04",
+"time": "18:00",
+"title": "Star Wars Unlimited Weekly Play @ The Comic Hunter",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/3161719694020652/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-04",
 "time": "22:00",
 "title": "Karaoke with Ruben Sterckel at The Furnace Room",
 "venue": "The Furnace Room",
@@ -2245,6 +2343,20 @@
 {
 "date": "2027-01-05",
 "time": "18:00",
+"title": "MTG: Standard Showdown @ The Comic Hunter (MONCTON) - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/3719771534853329/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "18:00",
 "title": "Newcomer Social",
 "venue": "Biblio Moncton Library",
 "address": "50 Downing St, Moncton, NB E1C",
@@ -2268,6 +2380,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "18:00",
+"title": "Tabletop Tuesdays @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/26046634671661705/",
+"source": "The Comic Hunter (Facebook)",
 "multi": false
 },
 {
@@ -2330,14 +2456,14 @@
 "date": "2027-01-05",
 "time": "19:00",
 "title": "Bi-Weekly Tuesday Night Crib",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "community"
 ],
 "url": "https://www.facebook.com/events/1143563655106470/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -2917,6 +3043,20 @@
 },
 {
 "date": "2027-01-08",
+"time": "21:30",
+"title": "Blackhorse @ GRADY’S - COUNTRY NIGHT",
+"venue": "Grady's Pub",
+"address": "3145 Main Street, Salisbury, NB, Canada E4J 2K3",
+"town": "Salisbury",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/2198521154074693/",
+"source": "Blackhorse (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-08",
 "time": "",
 "title": "Fun Friday (learn to curl)",
 "venue": "Curl Moncton",
@@ -3003,14 +3143,14 @@
 "date": "2027-01-09",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/1187847554185586/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -3169,6 +3309,20 @@
 },
 {
 "date": "2027-01-09",
+"time": "17:00",
+"title": "GIRLS' FUN NIGHT",
+"venue": "arttimemoncton",
+"address": "525 Main St, Moncton, NB E1C 1C4",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1527528712578622/",
+"source": "arttimemoncton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "19:00",
 "title": "(Men's Ice Hockey) StFX vs. Moncton",
 "venue": "Université de Moncton Aigles Bleus (home games)",
@@ -3228,14 +3382,14 @@
 "date": "2027-01-10",
 "time": "10:00",
 "title": "RLC Monthly Community Markets",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "markets"
 ],
 "url": "https://www.facebook.com/events/1182989017522358/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -4679,20 +4833,6 @@
 },
 {
 "date": "2027-01-18",
-"time": "11:00",
-"title": "Moncton Healthcare Job Fair - Moncton Career Fair",
-"venue": "Moncton",
-"address": "Job Fair, Moncton, NB",
-"town": "Moncton",
-"types": [
-"markets"
-],
-"url": "https://www.eventbrite.com/e/moncton-healthcare-job-fair-moncton-career-fair-registration-2006103498567",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-18",
 "time": "18:30",
 "title": "SENB Youth Group",
 "venue": "St. Paul's United Church (Riverview)",
@@ -5254,16 +5394,30 @@
 {
 "date": "2027-01-21",
 "time": "19:30",
-"title": "Luc LeBlanc : À Moitié Fou",
+"title": "HubCap Comedy Festival - St. Louis Bar & Grill Dieppe",
+"venue": "St. Louis Bar & Grill",
+"address": "500 Kennedy St, Dieppe, NB E1A 5Y7",
+"town": "Dieppe",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1146073908252918/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "19:30",
+"title": "Luc LeBlanc – À Moitié FOU Présenté par Festival de l'humour HubCap",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/luc-leblanc-a-moitie-fou",
-"source": "Capitol Theatre",
-"multi": false
+"url": "https://www.facebook.com/events/1184561024094957/",
+"source": "HubCap Comedy Festival (Facebook) + Capitol Theatre",
+"multi": true
 },
 {
 "date": "2027-01-21",
@@ -5451,6 +5605,20 @@
 {
 "date": "2027-01-22",
 "time": "19:00",
+"title": "Festival de l'humour HubCap- Maison de Jeunes à Dieppe",
+"venue": "Maison de Jeunes Dieppe Youth House",
+"address": "505 Rue Champlain, Dieppe, NB, Canada E1A 1P2",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1603605241142801/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:00",
 "title": "Maison des jeunes à Dieppe",
 "venue": "Maison des jeunes à Dieppe",
 "address": "505 Champlain St, Dieppe, NB E1A 1P2",
@@ -5493,15 +5661,29 @@
 {
 "date": "2027-01-22",
 "time": "19:30",
-"title": "Le Gala des Rendez-vous de la Francophonie",
+"title": "Le Gala des Rendez-vous de la Francophonie Festival de l'humour HubCap",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/le-gala-des-rendez-vous-de-la-francophonie-2027",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/1200161219069930/",
+"source": "HubCap Comedy Festival (Facebook) + Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "20:00",
+"title": "Festival de l'humour HubCap - Pump House Shediac",
+"venue": "HubCap Comedy Festival",
+"address": "607 Rue Main, Shediac, NB E4P 2C6",
+"town": "Shediac",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1694801155487868/",
+"source": "HubCap Comedy Festival (Facebook)",
 "multi": false
 },
 {
@@ -5773,6 +5955,20 @@
 },
 {
 "date": "2027-01-23",
+"time": "19:00",
+"title": "Festival de l'humour HubCap - Club D'Âge d'or de Pré d'en Haut",
+"venue": "Club d'âge d'or de Pré d'en Haut",
+"address": "1027 Rue Principale, Memramcook, NB E4K 2S3",
+"town": "Memramcook",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1188244154147265/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "19:30",
 "title": "Boozy Broadway: Drunk Disney",
 "venue": "Capitol Theatre",
@@ -5872,6 +6068,20 @@
 {
 "date": "2027-01-23",
 "time": "20:00",
+"title": "Festival de l'humour HubCap - Flying Boats Brewing Co.",
+"venue": "Flying Boats Brewing",
+"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
+"town": "Dieppe",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1703214504550565/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "20:00",
 "title": "Flying Boats Brewing Company",
 "venue": "Flying Boats Brewing Company",
 "address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
@@ -5924,6 +6134,20 @@
 ],
 "url": "https://www.tickettailor.com/events/tideandboargastropubinc/2561180",
 "source": "Tide & Boar",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "20:30",
+"title": "Festival de l'humour HubCap - Hilton Garden Inn: MONK10",
+"venue": "Monk10",
+"address": "40 Highfield St, Moncton, NB, Canada E1C 5N3",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1175149428433526/",
+"source": "HubCap Comedy Festival (Facebook)",
 "multi": false
 },
 {
@@ -6192,6 +6416,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-25",
+"time": "18:30",
+"title": "Rotary Trivia Night",
+"venue": "Igloo Pub and Steakhouse",
+"address": "300 Elmwood Dr, Moncton, NB E1A 6V2",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/2205674843358024/",
+"source": "Greater Moncton Sunrise Rotary Club (Facebook)",
 "multi": false
 },
 {
@@ -6472,7 +6710,7 @@
 "arts"
 ],
 "url": "https://www.facebook.com/events/2182305859027199/",
-"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
+"source": "Avenir Centre (Facebook) + Broadway in Moncton (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -6701,6 +6939,21 @@
 },
 {
 "date": "2027-01-27",
+"time": "19:00",
+"title": "HubCap Comedy Festival - Open Mic Stand-up Comedy Contest",
+"venue": "Gallagher's Irish Pub",
+"address": "759 Rue Main, Moncton, NB E1C 1E5",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.facebook.com/events/3779677258853184/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-27",
 "time": "19:30",
 "title": "Riverdance",
 "venue": "Avenir Centre",
@@ -6799,6 +7052,20 @@
 },
 {
 "date": "2027-01-28",
+"time": "18:00",
+"title": "HubCap Comedy Festival - Gallagher's Irish Pub",
+"venue": "Gallagher's Irish Pub",
+"address": "759 Rue Main, Moncton, NB E1C 1E5",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/2236149563922563/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": true
+},
+{
+"date": "2027-01-28",
 "time": "19:00",
 "title": "HubCap Comedy Festival - Riverview Lions Club",
 "venue": "Riverview Lions Club",
@@ -6808,7 +7075,21 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/1170197982549424/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "19:00",
+"title": "HubCap Comedy Festival - Salisbury Lions Club",
+"venue": "Salisbury Lions Club",
+"address": "59 Peter St, Salisbury, NB E4J 2N8",
+"town": "Salisbury",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1451621033359979/",
+"source": "HubCap Comedy Festival (Facebook)",
 "multi": false
 },
 {
@@ -6878,7 +7159,21 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/2507419270084322/",
-"source": "Capitol Theatre (Facebook)",
+"source": "HubCap Comedy Festival (Facebook) + Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "20:30",
+"title": "HubCap Comedy Festival - St. Louis Bar & Grill Moncton",
+"venue": "St. Louis Bar & Grill Moncton & Dieppe",
+"address": "1405 Chemin Mountain, Moncton, NB E1C 2T9",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1042759271550510/",
+"source": "HubCap Comedy Festival (Facebook)",
 "multi": false
 },
 {
@@ -7068,6 +7363,20 @@
 {
 "date": "2027-01-29",
 "time": "19:00",
+"title": "Cheers Beverage Room - HubCap Comedy Festival",
+"venue": "Cheers Beverage Room",
+"address": "63 Brandon St, Moncton, NB E1C 7E7",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/3662709183912823/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": true
+},
+{
+"date": "2027-01-29",
+"time": "19:00",
 "title": "Gallagher's Irish Pub",
 "venue": "Gallagher's Irish Pub",
 "address": "751 Main St, Moncton, NB E1C 1E5",
@@ -7095,6 +7404,20 @@
 },
 {
 "date": "2027-01-29",
+"time": "19:30",
+"title": "Jon Dore Comedy Special - A HubCap Comedy Spotlight",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331, avenue Acadie, Dieppe, NB, Canada E1A 0G3",
+"town": "Dieppe",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/2111699889348144/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-29",
 "time": "20:00",
 "title": "Flying Boats Brewing Co.",
 "venue": "Flying Boats Brewing Company",
@@ -7106,6 +7429,50 @@
 "url": "https://www.showpass.com/flying-boats-brewing-co/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
+},
+{
+"date": "2027-01-29",
+"time": "20:00",
+"title": "HubCap Comedy Festival - Flying Boats Brewing",
+"venue": "Flying Boats Brewing",
+"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
+"town": "Dieppe",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.facebook.com/events/1995672335139990/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "20:00",
+"title": "HubCap Comedy Festival - St. James' Gate Event Room",
+"venue": "St. James' Gate Moncton",
+"address": "9 Church St, Moncton, NB E4W 1S3",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1550147893619744/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": true
+},
+{
+"date": "2027-01-29",
+"time": "20:00",
+"title": "HubCap Comedy Festival - Tire Shack Brewing Co.",
+"venue": "Tire Shack Brewing Co.",
+"address": "190 John St, Moncton, NB E1C 2H9",
+"town": "Moncton",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.facebook.com/events/1933311921164986/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": true
 },
 {
 "date": "2027-01-29",
@@ -7166,6 +7533,20 @@
 {
 "date": "2027-01-29",
 "time": "20:30",
+"title": "HubCap Comedy Festival - Igloo Beverage Room",
+"venue": "Igloo Pub and Steakhouse",
+"address": "300 Elmwood Dr, Moncton, NB E1A 6V2",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/903611836164019/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": true
+},
+{
+"date": "2027-01-29",
+"time": "20:30",
 "title": "Igloo Beverage Room",
 "venue": "Igloo Beverage Room",
 "address": "300 Elmwood Dr, Moncton, NB E1A 6V2",
@@ -7189,6 +7570,50 @@
 ],
 "url": "https://www.showpass.com/holy-whale-beer-hall/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "21:00",
+"title": "HubCap Comedy Festival - Holy Whale Beer Hall and Garden",
+"venue": "Holy Whale Beer Hall and Garden",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.facebook.com/events/1845675586688482/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": true
+},
+{
+"date": "2027-01-29",
+"time": "21:00",
+"title": "HubCap Comedy Festival - Noteworthy Brewing Co.",
+"venue": "Noteworthy Brewing Company",
+"address": "24 Rideout St, Moncton, NB E1E 1E2",
+"town": "Moncton",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.facebook.com/events/1040112281754861/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": true
+},
+{
+"date": "2027-01-29",
+"time": "21:00",
+"title": "HubCap Comedy Festival - Pump House Shediac",
+"venue": "HubCap Comedy Festival",
+"address": "607 Rue Main, Shediac, NB E4P 2C6",
+"town": "Shediac",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1420828299898354/",
+"source": "HubCap Comedy Festival (Facebook)",
 "multi": false
 },
 {
@@ -7244,7 +7669,7 @@
 "nightlife"
 ],
 "url": "https://www.facebook.com/events/1168478692246499/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"source": "RadioZead (Facebook)",
 "multi": false
 },
 {
@@ -7376,6 +7801,20 @@
 {
 "date": "2027-01-30",
 "time": "14:00",
+"title": "Créer en français, gagner en audience",
+"venue": "224 St. George St bureau 101, Moncton, NB E1C 0V1",
+"address": "224 St. George St bureau, moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/billets-creer-en-francais-gagner-en-audience-2007733529032",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "14:00",
 "title": "Dungeons & Dragons (EN)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -7460,6 +7899,21 @@
 {
 "date": "2027-01-30",
 "time": "19:00",
+"title": "HubCap Comedy Festival - Magnetic Hill Winery",
+"venue": "Magnetic Hill Winery",
+"address": "860 Front Mountain Rd, Moncton, NB E1G 3H3",
+"town": "Moncton",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.facebook.com/events/1045187721211572/",
+"source": "HubCap Comedy Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "19:00",
 "title": "Magnetic Hill Winery",
 "venue": "Magnetic Hill Winery",
 "address": "860 Front Mountain Rd, Moncton, NB E1G 3H3",
@@ -7509,8 +7963,8 @@
 "types": [
 "theatre"
 ],
-"url": "https://www.capitol.nb.ca/en/tickets-events/shaun-majumder-born-again-new-canadian",
-"source": "Capitol Theatre",
+"url": "https://www.facebook.com/events/1165578819436163/",
+"source": "HubCap Comedy Festival (Facebook) + Capitol Theatre",
 "multi": false
 },
 {
@@ -7596,6 +8050,20 @@
 ],
 "url": "https://www.showpass.com/chris-rock-tavern-best-of-the-fest/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "22:00",
+"title": "HubCap Comedy Festival - Chris Rock Tavern",
+"venue": "Chris Rock Tavern",
+"address": "48 Albert St, Moncton, NB E1C 1A9",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1208330674865569/",
+"source": "HubCap Comedy Festival (Facebook)",
 "multi": false
 },
 {
@@ -8500,6 +8968,20 @@
 {
 "date": "2027-02-06",
 "time": "10:00",
+"title": "Ateliers de dessin | Drawing workshops",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1202508295456964/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "10:00",
 "title": "Book Club: Historical Fiction (EN)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -8626,6 +9108,20 @@
 },
 {
 "date": "2027-02-06",
+"time": "18:45",
+"title": "IHW Wrestling: Winter Carnival",
+"venue": "Coverdale Rec Center",
+"address": "50 Runnymeade Rd, Riverview, NB, Canada E1B 4M7",
+"town": "Riverview",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/28874447498900270/",
+"source": "IHW Wrestling (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-06",
 "time": "19:00",
 "title": "(Men's Ice Hockey) StFX vs. Moncton",
 "venue": "Université de Moncton Aigles Bleus (home games)",
@@ -8665,6 +9161,20 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "21:00",
+"title": "Blackhorse LIVE @ Igloo Pub and Steakhouse",
+"venue": "Igloo Pub and Steakhouse",
+"address": "300 Elmwood Dr, Moncton, NB E1A 6V2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1664526598534047/",
+"source": "Blackhorse (Facebook)",
 "multi": false
 },
 {
@@ -9668,14 +10178,14 @@
 "date": "2027-02-13",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/1926838778304420/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -9951,14 +10461,14 @@
 "date": "2027-02-14",
 "time": "10:00",
 "title": "RLC Monthly Community Market",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "markets"
 ],
 "url": "https://www.facebook.com/events/1174849484936554/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -10017,6 +10527,20 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "15:00",
+"title": "Art en Boîte 2027! 🎂 🎟️",
+"venue": "Atelier d'estampe Imago",
+"address": "140 Botsford St, Moncton, NB E1C 4X5",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1772393924461369/",
+"source": "Atelier d'estampe Imago (Facebook)",
 "multi": false
 },
 {
@@ -14291,14 +14815,14 @@
 "date": "2027-03-13",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/2381248676050510/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -14475,14 +14999,14 @@
 "date": "2027-03-14",
 "time": "10:00",
 "title": "RLC Monthly Community Market",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "markets"
 ],
 "url": "https://www.facebook.com/events/1523300452944665/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -15529,14 +16053,14 @@
 "date": "2027-03-20",
 "time": "21:00",
 "title": "Gothic Horror Picture Show - Moncton",
-"venue": "Xeroz Arcade Bar",
+"venue": "Alexander Flexman & the Black Moon",
 "address": "Moncton, NB",
 "town": "Moncton",
 "types": [
-"nightlife"
+"community"
 ],
 "url": "https://www.facebook.com/events/1191654456850102/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"source": "Alexander Flexman & the Black Moon (Facebook)",
 "multi": false
 },
 {
@@ -17763,14 +18287,14 @@
 "date": "2027-04-08",
 "time": "20:00",
 "title": "Sami Party - Thu Apr 8 at Tide & Boar Ballroom",
-"venue": "Tide & Boar Gastropub and Ballroom",
+"venue": "Sami Landri",
 "address": "700 Rue Main, Moncton, NB E1C 1E4",
 "town": "Moncton",
 "types": [
-"food"
+"community"
 ],
 "url": "https://www.facebook.com/events/1147930888112388/",
-"source": "Tide & Boar Gastropub and Ballroom (Facebook)",
+"source": "Sami Landri (Facebook)",
 "multi": false
 },
 {
@@ -17903,14 +18427,14 @@
 "date": "2027-04-10",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/1053067283718261/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -18085,14 +18609,14 @@
 "date": "2027-04-11",
 "time": "10:00",
 "title": "RLC Monthly Community Market",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "markets"
 ],
 "url": "https://www.facebook.com/events/29729724246662374/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -19626,7 +20150,7 @@
 "music"
 ],
 "url": "https://www.songkick.com/concerts/43484752-rock-orchestra-by-candlelight-at-avenir-centre?utm_medium=organic&utm_source=microformat",
-"source": "Songkick (Moncton metro) + Avenir Centre (Facebook) + Tourism Southeast NB",
+"source": "Songkick (Moncton metro) + Broadway in Moncton (Facebook) + Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -20823,14 +21347,14 @@
 "date": "2027-05-08",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/3095931197280781/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
@@ -22217,7 +22741,7 @@
 "community"
 ],
 "url": "https://www.facebook.com/events/1798291881408482/",
-"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
+"source": "Avenir Centre (Facebook) + Broadway in Moncton (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -23926,7 +24450,7 @@
 "nightlife"
 ],
 "url": "https://www.facebook.com/events/1999416094798205/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"source": "Katrine Noel (Facebook)",
 "multi": false
 },
 {
@@ -24045,14 +24569,14 @@
 "date": "2027-06-12",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "Riverview Lions Club (Lions Community Centre)",
+"venue": "100064529896584",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/1160895830239886/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"source": "100064529896584 (Facebook)",
 "multi": false
 },
 {
