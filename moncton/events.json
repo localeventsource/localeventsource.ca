@@ -129,20 +129,6 @@
 },
 {
 "date": "2026-12-23",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-23",
 "time": "18:00",
 "title": "Dragon Ball Super Masters Locals @ Comic Hunter MONCTON - Weekly",
 "venue": "The Comic Hunter",
@@ -595,6 +581,20 @@
 ],
 "url": "https://www.songkick.com/concerts/43584561-cat-sass-at-gallaghers?utm_medium=organic&utm_source=microformat",
 "source": "Songkick (Moncton metro)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "",
+"title": "Don Allain live at Route 6",
+"venue": "Route 6 Spicy Bar & Grill",
+"address": "1905 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/Route6grill/posts/pfbid0nV6euK7xavQjQficXysKt8EkZsjb4ZM7UsAp5vBJ2NhdH3GA8byN68HTU1gyHevGl",
+"source": "Route 6 Spicy Bar & Grill (Facebook)",
 "multi": false
 },
 {
@@ -1563,6 +1563,20 @@
 {
 "date": "2026-12-31",
 "time": "",
+"title": "New Year's Eve Bash with 2Thirsty Duo",
+"venue": "Route 6 Spicy Bar & Grill",
+"address": "1905 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/Route6grill/posts/pfbid0nV6euK7xavQjQficXysKt8EkZsjb4ZM7UsAp5vBJ2NhdH3GA8byN68HTU1gyHevGl",
+"source": "Route 6 Spicy Bar & Grill (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
 "title": "New Year's Eve Family Fun Fest",
 "venue": "Avenir Centre",
 "address": "150 Canada St, Moncton, NB",
@@ -2205,6 +2219,20 @@
 ],
 "url": "https://www.facebook.com/events/1143563655106470/",
 "source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
 "multi": false
 },
 {
@@ -3459,6 +3487,20 @@
 },
 {
 "date": "2027-01-12",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-12",
 "time": "19:15",
 "title": "Moncton Cares Yoga ($4 drop-in)",
 "venue": "Crossman Community Centre",
@@ -4696,6 +4738,20 @@
 ],
 "url": "https://www.facebook.com/events/1932973497876251/",
 "source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
 "multi": false
 },
 {
@@ -6228,6 +6284,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-26",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
 "multi": false
 },
 {
@@ -7777,6 +7847,20 @@
 },
 {
 "date": "2027-02-02",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-02",
 "time": "19:15",
 "title": "Moncton Cares Yoga ($4 drop-in)",
 "venue": "Crossman Community Centre",
@@ -8799,6 +8883,20 @@
 ],
 "url": "https://www.facebook.com/events/29768897936074980/",
 "source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
 "multi": false
 },
 {
@@ -9872,6 +9970,20 @@
 "multi": false
 },
 {
+"date": "2027-02-14",
+"time": "",
+"title": "Super Bowl Party for Riverview High School Football",
+"venue": "Five Bridges Neighborhood Bar and Grill",
+"address": "121 Pine Glen Rd, Riverview, NB E1B 1V5",
+"town": "Riverview",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/reel/2071891843456662/",
+"source": "Five Bridges (Facebook)",
+"multi": false
+},
+{
 "date": "2027-02-15",
 "time": "10:00",
 "title": "Sensory Monday (EN/FR)",
@@ -10065,6 +10177,20 @@
 ],
 "url": "https://www.facebook.com/events/2090273831626203/",
 "source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
 "multi": false
 },
 {
@@ -11282,6 +11408,20 @@
 },
 {
 "date": "2027-02-23",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-23",
 "time": "19:15",
 "title": "Moncton Cares Yoga ($4 drop-in)",
 "venue": "Crossman Community Centre",
@@ -12329,6 +12469,20 @@
 },
 {
 "date": "2027-03-02",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-02",
 "time": "19:15",
 "title": "Moncton Cares Yoga ($4 drop-in)",
 "venue": "Crossman Community Centre",
@@ -13371,6 +13525,20 @@
 {
 "date": "2027-03-09",
 "time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "19:00",
 "title": "One Fell Swoop Circus : By A Thread",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -14407,6 +14575,20 @@
 ],
 "url": "https://www.facebook.com/events/1653194432436393/",
 "source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
 "multi": false
 },
 {
@@ -15536,6 +15718,20 @@
 },
 {
 "date": "2027-03-23",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-23",
 "time": "19:15",
 "title": "Moncton Cares Yoga ($4 drop-in)",
 "venue": "Crossman Community Centre",
@@ -16353,6 +16549,20 @@
 },
 {
 "date": "2027-03-30",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-30",
 "time": "19:15",
 "title": "Moncton Cares Yoga ($4 drop-in)",
 "venue": "Crossman Community Centre",
@@ -17108,6 +17318,20 @@
 "multi": false
 },
 {
+"date": "2027-04-06",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-04-07",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -17259,20 +17483,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2027-04-07",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -17893,6 +18103,20 @@
 },
 {
 "date": "2027-04-13",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-13",
 "time": "19:30",
 "title": "Ensemble de jazz | Université de Moncton",
 "venue": "Centre des arts et de la culture de Dieppe",
@@ -18085,20 +18309,6 @@
 ],
 "url": "https://ca.shop.runningroom.com/en_ca/runclub",
 "source": "Running Room Moncton (Landing at the Bend) (weekly)",
-"multi": false
-},
-{
-"date": "2027-04-14",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -18625,6 +18835,20 @@
 "multi": false
 },
 {
+"date": "2027-04-20",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-04-21",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -18776,20 +19000,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2027-04-21",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -19370,6 +19580,20 @@
 "multi": false
 },
 {
+"date": "2027-04-27",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-04-28",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -19549,20 +19773,6 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/a-whole-new-world",
 "source": "Capitol Theatre",
-"multi": false
-},
-{
-"date": "2027-04-28",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -20084,6 +20294,20 @@
 "multi": false
 },
 {
+"date": "2027-05-04",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-05-05",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -20235,20 +20459,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2027-05-05",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -20799,6 +21009,20 @@
 "multi": false
 },
 {
+"date": "2027-05-11",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-05-12",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -20950,20 +21174,6 @@
 ],
 "url": "https://ca.shop.runningroom.com/en_ca/runclub",
 "source": "Running Room Moncton (Landing at the Bend) (weekly)",
-"multi": false
-},
-{
-"date": "2027-05-12",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -21359,6 +21569,20 @@
 "multi": false
 },
 {
+"date": "2027-05-18",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-05-19",
 "time": "09:00",
 "title": "La culture d'entreprise positive",
@@ -21538,20 +21762,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2027-05-19",
-"time": "19:00",
-"title": "Cribbage and Euchre - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {
@@ -22084,6 +22294,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-05-25",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
 "multi": false
 },
 {
@@ -22759,6 +22983,20 @@
 "multi": false
 },
 {
+"date": "2027-06-01",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-06-02",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -23306,6 +23544,20 @@
 "multi": false
 },
 {
+"date": "2027-06-08",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-06-09",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -23824,6 +24076,20 @@
 "multi": false
 },
 {
+"date": "2027-06-15",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-06-16",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -24315,6 +24581,20 @@
 "multi": false
 },
 {
+"date": "2027-06-22",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-06-23",
 "time": "10:15",
 "title": "Toddler Time (FR)",
@@ -24340,6 +24620,48 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "12:30",
+"title": "Seniors Walking Soccer",
+"venue": "Moncton SportsDome",
+"address": "125 Russ Howard Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/media/3903",
+"source": "Moncton SportsDome (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "13:00",
+"title": "200s card game - Legion Branch 6",
+"venue": "Royal Canadian Legion Branch #6",
+"address": "100 War Veterans Ave, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.royalcanadianlegionbranch6moncton.com",
+"source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "13:00",
+"title": "Casual Bridge and Games ($5) - Codiac Bridge Club",
+"venue": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor)",
+"address": "429 Coverdale Rd, Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://bridgewebs.com/moncton",
+"source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
 "multi": false
 },
 {
@@ -24385,6 +24707,34 @@
 "multi": false
 },
 {
+"date": "2027-06-23",
+"time": "18:00",
+"title": "Running Room Moncton Free Run Club",
+"venue": "Running Room Moncton (Landing at the Bend)",
+"address": "300 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://ca.shop.runningroom.com/en_ca/runclub",
+"source": "Running Room Moncton (Landing at the Bend) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "19:00",
+"title": "Cribbage and Euchre - Legion Branch 6",
+"venue": "Royal Canadian Legion Branch #6",
+"address": "100 War Veterans Ave, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.royalcanadianlegionbranch6moncton.com",
+"source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
 "date": "2027-06-24",
 "time": "19:30",
 "title": "Jacques Surette",
@@ -24414,21 +24764,21 @@
 },
 {
 "date": "2027-07-22",
-"time": "",
-"title": "Foo Fighters in Moncton",
-"venue": "Moncton (venue TBA)",
-"address": "Moncton, NB",
+"time": "17:30",
+"title": "Foo Fighters: Take Cover Tour 2027, with Cage The Elephant and Les Shirley",
+"venue": "Croix-Bleue Medavie Stadium",
+"address": "30 Antonine-Maillet Avenue, Moncton, NB E1A 3E9",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://www.instagram.com/p/DgfoaLKlqNS",
-"source": "pump_house_brewery (Instagram)",
+"url": "https://www.livenation.com/event/1Ad7Z_9Gklj3FBV/foo-fighters-take-cover-tour-2027",
+"source": "Live Nation",
 "multi": false
 },
 {
 "date": "2027-08-06",
-"time": "",
+"time": "20:00",
 "title": "The Doobie Brothers: Walk This World Tour",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -24436,13 +24786,27 @@
 "types": [
 "community"
 ],
-"url": "https://www.instagram.com/p/DgP2OcHlJOU/",
-"source": "Avenir Centre (Instagram)",
+"url": "https://www.livenation.com/event/1AsZk4VGkdPERjo/the-doobie-brothers-walk-this-world-tour",
+"source": "Live Nation",
+"multi": false
+},
+{
+"date": "2027-10-08",
+"time": "20:00",
+"title": "Charlotte Cardin: Midnight, mon amour Tour",
+"venue": "Avenir Centre",
+"address": "150 Canada Street, Moncton, NB E1C 0V2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.livenation.com/event/1AsZk4fGkdKMloR/charlotte-cardin-midnight-mon-amour-tour",
+"source": "Live Nation",
 "multi": false
 },
 {
 "date": "2027-10-12",
-"time": "",
+"time": "19:30",
 "title": "Matchbox Twenty with Sam Roberts Band at Avenir Centre",
 "venue": "Avenir Centre",
 "address": "150 Canada St, Moncton, NB",
