@@ -88,6 +88,21 @@
 {
 "date": "2026-12-23",
 "time": "19:00",
+"title": "35+ Party Night with DJ Jason (90s and 2000s)",
+"venue": "Five & Dime",
+"address": "40 Grannan St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhOg4o0DTSq/",
+"source": "fiveanddimesj (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "19:00",
 "title": "Kick Off Christmas East Coast Style",
 "venue": "Saint John Ale House",
 "address": "1 Market Square, Saint John",
@@ -111,6 +126,21 @@
 ],
 "url": "https://www.instagram.com/p/Df0fF2TCWwQ/",
 "source": "@wasteddaybrew (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "19:30",
+"title": "Tibb's Eve with Farriage at The Warehouse Lounge (no cover)",
+"venue": "The Warehouse Lounge",
+"address": "7 Bridge St, Apohaqui, NB",
+"town": "",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhQHFW4p3-U/",
+"source": "thewarehouse.nb (Instagram)",
 "multi": false
 },
 {
@@ -442,6 +472,22 @@
 },
 {
 "date": "2026-12-25",
+"time": "22:00",
+"title": "Christmas night DJs Rossy and Jayteecruz at Crave",
+"venue": "Crave Lounge & Bar",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhQ0VZuBJE9/",
+"source": "crave.lounge (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-25",
 "time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
@@ -454,6 +500,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John (Town of Hampton contact)",
 "multi": true
+},
+{
+"date": "2026-12-26",
+"time": "10:00",
+"title": "Boxing Day pop-up fitness classes at the Regional Y (CycleFit, then Cardio and Core)",
+"venue": "Saint John Regional Y",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"markets"
+],
+"url": "https://www.instagram.com/p/DhN22qjpK2G/",
+"source": "swnb.ymca (Instagram)",
+"multi": false
 },
 {
 "date": "2026-12-26",
@@ -538,6 +598,52 @@
 ],
 "url": "https://www.instagram.com/p/DgmPnLGxnt9/",
 "source": "@bollywoodnightsj (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "22:00",
+"title": "Boxing Day DJs Rossy and Jayteecruz at Crave",
+"venue": "Crave Lounge & Bar",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhQ0VZuBJE9/",
+"source": "crave.lounge (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "22:00",
+"title": "Boxing Day with DJ Luisss at The Country Club",
+"venue": "The Country Club on the Boardwalk",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhBTlYXnru_/",
+"source": "thecountryclubsj (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "22:00",
+"title": "Santa Club with Mike Redblue",
+"venue": "Five & Dime",
+"address": "40 Grannan St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"family",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhNmsR2IfHZ/",
+"source": "mike.redblue (Instagram)",
 "multi": false
 },
 {
@@ -1269,6 +1375,21 @@
 {
 "date": "2026-12-31",
 "time": "21:00",
+"title": "New Year's Eve jam: Tooth and the Fang, The Beachy Keens, Offside + open mic",
+"venue": "Harmony House SJ",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhN5lXkMLvH/",
+"source": "musicsaintjohn (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
 "title": "Sarahtonein at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
 "address": "46 Princess Street, Saint John, NB E2L 1K2",
@@ -1322,6 +1443,64 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2026-12-31",
+"time": "",
+"title": "New Year's Eve with DJ J-Demi at the Saint John Ale House",
+"venue": "Saint John Ale House",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhD9aVZNky8/",
+"source": "sjah_nb (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
+"title": "New Year's Eve with Hilary Ladd at The Warehouse Lounge",
+"venue": "The Warehouse Lounge",
+"address": "7 Bridge St, Apohaqui, NB",
+"town": "",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhBGrq7BMqT/",
+"source": "thehilary.ladd (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
+"title": "New Year's Eve with The Last Call and Felix at The Country Club (free)",
+"venue": "The Country Club on the Boardwalk",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhNlg7BRyR_/",
+"source": "thelastcall.band (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
+"title": "Uptown Countdown 2027: CHIPS, Groovy Tuesday, Today Jr., JetsetR, DEEN",
+"venue": "Wasted Day Brewing",
+"address": "36 Water St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhRlzIsR1s1/",
+"source": "thebandchips (Instagram)",
+"multi": false
 },
 {
 "date": "2027-01-01",
@@ -3176,6 +3355,20 @@
 },
 {
 "date": "2027-01-21",
+"time": "16:00",
+"title": "Teen Book Club: I Must Betray You",
+"venue": "Saint John Free Public Library, Main Branch",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhGVppmjpe7/",
+"source": "saintjohnfpl (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-21",
 "time": "18:30",
 "title": "Creative Night at Chroma",
 "venue": "Chroma NB",
@@ -3657,6 +3850,20 @@
 },
 {
 "date": "2027-01-25",
+"time": "18:00",
+"title": "Robbie Burns Day four-course dinner with Scotch pairings",
+"venue": "Saint John Ale House",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/DhQzQRStcB6/",
+"source": "sjah_nb (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-25",
 "time": "19:00",
 "title": "Retro Film: The Crow",
 "venue": "Imperial Theatre",
@@ -4093,6 +4300,22 @@
 ],
 "url": "https://www.instagram.com/p/Dgk-9PWDb2R/",
 "source": "@vitossjnb (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "",
+"title": "90s and 2000s Retro Dance Party with DJ Molex",
+"venue": "Callie's Pub",
+"address": "2 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife",
+"arts"
+],
+"url": "https://www.instagram.com/p/DhDrfQbBUHh/",
+"source": "djmolex (Instagram)",
 "multi": false
 },
 {
@@ -4753,6 +4976,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "19:00",
+"title": "Moulin Rouge drag-along (18+)",
+"venue": "Kent Theatre",
+"address": "24 Coburg St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgyZe6fA2mb/",
+"source": "dragdiamonde (Instagram)",
 "multi": false
 },
 {

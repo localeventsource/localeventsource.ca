@@ -184,6 +184,20 @@
 {
 "date": "2026-12-23",
 "time": "",
+"title": "Jim Lahey live at O'Hickey's (no cover)",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhMh1OHPsz8/",
+"source": "ohickeyspub (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "",
 "title": "Still Here: Preserving Our Legacy",
 "venue": "Beaverbrook Art Gallery",
 "address": "703 Queen Street, Fredericton, NB",
@@ -194,6 +208,21 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
 "source": "Tourism Fredericton",
 "multi": true
+},
+{
+"date": "2026-12-23",
+"time": "",
+"title": "Tibb's Eve Karaoke at Monarch",
+"venue": "Monarch Nightclub",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhEkRSVDRDJ/",
+"source": "monarchnightclubfredericton (Instagram)",
+"multi": false
 },
 {
 "date": "2026-12-24",
@@ -253,6 +282,50 @@
 "multi": false
 },
 {
+"date": "2026-12-24",
+"time": "",
+"title": "Lee Howe live at O'Hickey's (no cover)",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhMh1OHPsz8/",
+"source": "ohickeyspub (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-25",
+"time": "",
+"title": "Anthony Gray live at O'Hickey's (no cover)",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhMh1OHPsz8/",
+"source": "ohickeyspub (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-25",
+"time": "",
+"title": "DJ Malik TC at The Hideout (Christmas night)",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhRYIIBxTiF/",
+"source": "thehideout.fredericton (Instagram)",
+"multi": false
+},
+{
 "date": "2026-12-26",
 "time": "09:00",
 "title": "Bill Thorpe Walking Bridge parkrun (free 5k)",
@@ -284,15 +357,30 @@
 {
 "date": "2026-12-26",
 "time": "17:00",
-"title": "Dave Beattie & Jay Pennell at Dolan's Pub",
+"title": "Old Souls at Dolan's Pub (Boxing Day, free)",
 "venue": "Dolan's Pub",
-"address": "",
-"town": "",
+"address": "349 King Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
 "types": [
-"food"
+"music"
 ],
-"url": "https://www.instagram.com/p/Dg8qQoNpi9T/",
+"url": "https://www.instagram.com/p/DhFu0vtsWhq/",
 "source": "dolanspubfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "20:00",
+"title": "Boxing Day Karaoke at Speedbumps",
+"venue": "Speedbumps Sports Bar",
+"address": "102 Main St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhQK9wXJNU1/",
+"source": "speedbumpssportsbar (Instagram)",
 "multi": false
 },
 {
@@ -350,6 +438,64 @@
 "url": "https://www.eventbrite.ca/e/decembizzy-fredericton-boxing-day-takeover-tickets-2005582909471",
 "source": "Eventbrite + Klub Khrome (Facebook, via AllEvents)",
 "multi": true
+},
+{
+"date": "2026-12-26",
+"time": "22:15",
+"title": "The Mix at Dolan's Pub (Boxing Day, country and rock)",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhFu0vtsWhq/",
+"source": "dolanspubfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "",
+"title": "Acoustic Rewind live at O'Hickey's (no cover)",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhMh1OHPsz8/",
+"source": "ohickeyspub (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "",
+"title": "DJ Enzo at The Hideout (Boxing Day)",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhRYIIBxTiF/",
+"source": "thehideout.fredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "",
+"title": "Ugly Sweater Karaoke at Monarch",
+"venue": "Monarch Nightclub",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhEkRSVDRDJ/",
+"source": "monarchnightclubfredericton (Instagram)",
+"multi": false
 },
 {
 "date": "2026-12-27",
@@ -435,6 +581,21 @@
 ],
 "url": "https://www.lunarrogue.com/calendar/buck-dodge-and-the-mainlanders-jr54l-ngadh-het2t",
 "source": "Lunar Rogue Pub + The Lunar Rogue Pub (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "15:30",
+"title": "Open Mic at O'Hickey's (no cover)",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhMh1OHPsz8/",
+"source": "ohickeyspub (Instagram)",
 "multi": false
 },
 {
@@ -692,6 +853,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "16:00",
+"title": "Family New Year's Eve at Kingswood (early countdowns all night)",
+"venue": "Kingswood Entertainment Centre",
+"address": "31 Kingswood Park, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"family"
+],
+"url": "https://www.instagram.com/p/DhOm6SDBw0y/",
+"source": "kingswoodentertainment (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "18:00",
 "title": "AIC New Year's Eve 2026: Welcome 2027",
 "venue": "Mantra Restaurant & Bar",
@@ -786,6 +961,21 @@
 ],
 "url": "https://www.instagram.com/p/DgvUxeSFlv0/",
 "source": "speedbumpssportsbar (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "20:30",
+"title": "New Year's Eve at Crabbe Mountain with DJ Zak (19+)",
+"venue": "Crabbe Mountain",
+"address": "Central Hainesville, NB",
+"town": "",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhB1zYBvCg-/",
+"source": "crabbemtn (Instagram)",
 "multi": false
 },
 {
@@ -1039,6 +1229,22 @@
 ],
 "url": "https://www.eventbrite.ca/e/culturefest-new-year-family-potluck-tickets-2006816360757",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "",
+"title": "Holiday Over Karaoke at Monarch",
+"venue": "Monarch Nightclub",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhEkRSVDRDJ/",
+"source": "monarchnightclubfredericton (Instagram)",
 "multi": false
 },
 {
@@ -4049,6 +4255,20 @@
 "multi": false
 },
 {
+"date": "2027-01-30",
+"time": "",
+"title": "A Taste of Italy cooking class: ravioli",
+"venue": "UNB Art Centre",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhD_IfajbYw/",
+"source": "unb.art.centre (Instagram)",
+"multi": false
+},
+{
 "date": "2027-01-31",
 "time": "13:00",
 "title": "Dog Man Party at the Library",
@@ -4495,6 +4715,22 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/highwaymen-show-great-outlaws-tribute",
 "source": "Tourism Fredericton + Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "",
+"title": "90s and 2000s Retro Dance Party with DJ Molex",
+"venue": "Monarch Nightclub",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife",
+"arts"
+],
+"url": "https://www.instagram.com/p/DhQuaO5NqeO/",
+"source": "djmolex (Instagram)",
 "multi": false
 },
 {
@@ -5746,6 +5982,20 @@
 ],
 "url": "https://www.facebook.com/events/1010882131948141/",
 "source": "Centre communautaire Sainte-Anne (Facebook) + Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "",
+"title": "A Taste of Italy cooking class: pizza capricciosa",
+"venue": "UNB Art Centre",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhD_IfajbYw/",
+"source": "unb.art.centre (Instagram)",
 "multi": false
 },
 {
@@ -8576,6 +8826,20 @@
 ],
 "url": "https://www.instagram.com/p/Dgvfoz3Tkm5/",
 "source": "theatrenewbrunswick (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-16",
+"time": "",
+"title": "NBCCD Fashion Show 2027",
+"venue": "Fredericton Convention Centre",
+"address": "670 Queen St, Fredericton, NB E3B 1C2",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhBi3aryIhS/",
+"source": "nbccdlive (Instagram)",
 "multi": false
 },
 {

@@ -115,6 +115,21 @@
 },
 {
 "date": "2026-12-23",
+"time": "16:00",
+"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
+"venue": "Tire Shack Brewing Co.",
+"address": "190 John St, Moncton, NB E1C 2H9",
+"town": "Moncton",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
+"source": "tireshackbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-23",
 "time": "17:00",
 "title": "Wild Lights",
 "venue": "Magnetic Hill Zoo",
@@ -238,6 +253,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3113/1798066800000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "19:00",
+"title": "Daryn Hudson at Gallagher's Irish Pub",
+"venue": "Gallagher's Irish Pub",
+"address": "751 Main St, Moncton, NB E1C 1E5",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhNvF3zhH93/",
+"source": "gallaghersirishpubmoncton (Instagram)",
 "multi": false
 },
 {
@@ -454,20 +483,6 @@
 },
 {
 "date": "2026-12-26",
-"time": "08:00",
-"title": "Saturday Mornings at the Market",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"markets"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/saturday-mornings-at-market",
-"source": "City of Moncton + Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2026-12-26",
 "time": "12:00",
 "title": "Christmas Letter from Six Saints",
 "venue": "St. George's Anglican Church (Parish of Six Saints)",
@@ -494,6 +509,35 @@
 ],
 "url": "https://www.moncton.ca/en/publicskating",
 "source": "City of Moncton (own page)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "16:00",
+"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
+"venue": "Tire Shack Brewing Co.",
+"address": "190 John St, Moncton, NB E1C 2H9",
+"town": "Moncton",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
+"source": "tireshackbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "17:00",
+"title": "Carey Beck at Gallagher's Irish Pub",
+"venue": "Gallagher's Irish Pub",
+"address": "751 Main St, Moncton, NB E1C 1E5",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhNvF3zhH93/",
+"source": "gallaghersirishpubmoncton (Instagram)",
 "multi": false
 },
 {
@@ -591,7 +635,7 @@
 "address": "1905 Main St, Moncton, NB",
 "town": "Moncton",
 "types": [
-"nightlife"
+"music"
 ],
 "url": "https://www.facebook.com/Route6grill/posts/pfbid0nV6euK7xavQjQficXysKt8EkZsjb4ZM7UsAp5vBJ2NhdH3GA8byN68HTU1gyHevGl",
 "source": "Route 6 Spicy Bar & Grill (Facebook)",
@@ -668,6 +712,21 @@
 ],
 "url": "",
 "source": "City of Dieppe (regular schedule PDF)",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "16:00",
+"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
+"venue": "Tire Shack Brewing Co.",
+"address": "190 John St, Moncton, NB E1C 2H9",
+"town": "Moncton",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
+"source": "tireshackbrewing (Instagram)",
 "multi": false
 },
 {
@@ -831,6 +890,21 @@
 },
 {
 "date": "2026-12-28",
+"time": "13:30",
+"title": "Holiday public skate, Byron Dobson Arena",
+"venue": "Byron Dobson Arena",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"sports",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhQINXDpWPc/",
+"source": "townofriverview (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-28",
 "time": "14:00",
 "title": "Beyond the Paycheque: Building Financial Confidence",
 "venue": "331 Elmwood Dr suite 200",
@@ -869,6 +943,21 @@
 ],
 "url": "https://www.facebook.com/events/1035477782261670/",
 "source": "Capitol Theatre (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-28",
+"time": "16:00",
+"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
+"venue": "Tire Shack Brewing Co.",
+"address": "190 John St, Moncton, NB E1C 2H9",
+"town": "Moncton",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
+"source": "tireshackbrewing (Instagram)",
 "multi": false
 },
 {
@@ -967,6 +1056,36 @@
 ],
 "url": "https://bridgewebs.com/moncton",
 "source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "14:00",
+"title": "Holiday public skate, Byron Dobson Arena",
+"venue": "Byron Dobson Arena",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"sports",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhQINXDpWPc/",
+"source": "townofriverview (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "16:00",
+"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
+"venue": "Tire Shack Brewing Co.",
+"address": "190 John St, Moncton, NB E1C 2H9",
+"town": "Moncton",
+"types": [
+"markets",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
+"source": "tireshackbrewing (Instagram)",
 "multi": false
 },
 {
@@ -1464,6 +1583,20 @@
 {
 "date": "2026-12-31",
 "time": "21:00",
+"title": "New Year's Eve with Crushed Ice at Gallagher's (no cover)",
+"venue": "Gallagher's Irish Pub",
+"address": "751 Main St, Moncton, NB E1C 1E5",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhOXJM_htyl/",
+"source": "gallaghersirishpubmoncton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
 "title": "New Years Eve 2027 - With Station 11 - The Mainlanders - Everythingjax - Httphil - Tania Maillet",
 "venue": "Tide & Boar",
 "address": "700 Main Street, Moncton, NB E1C 1E4",
@@ -1568,7 +1701,7 @@
 "address": "1905 Main St, Moncton, NB",
 "town": "Moncton",
 "types": [
-"nightlife"
+"music"
 ],
 "url": "https://www.facebook.com/Route6grill/posts/pfbid0nV6euK7xavQjQficXysKt8EkZsjb4ZM7UsAp5vBJ2NhdH3GA8byN68HTU1gyHevGl",
 "source": "Route 6 Spicy Bar & Grill (Facebook)",
@@ -1627,20 +1760,6 @@
 "community"
 ],
 "url": "https://tourism.nbse.ca/riverviews-new-years-day-levee",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"title": "Dieppe Market",
-"venue": "",
-"address": "232 Gauvin Road, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"markets"
-],
-"url": "https://tourism.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -3231,6 +3350,20 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "18:30",
+"title": "Alien to the Ignorant, Pitrun, EYE-V and Give Freely (all ages, $15 or PWYC)",
+"venue": "Gunningsville Court",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhN5fFJx4pk/",
+"source": "genyrators (Instagram)",
 "multi": false
 },
 {
@@ -8380,6 +8513,21 @@
 },
 {
 "date": "2027-02-06",
+"time": "10:00",
+"title": "Couture (sewing) class with Guylaine Joly, Saturdays in February",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 avenue Acadie, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"arts",
+"community"
+],
+"url": "https://www.instagram.com/p/DhQN6QAnl7x/",
+"source": "centredesartsdieppe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-02-06",
 "time": "10:30",
 "title": "Storytime (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
@@ -8887,6 +9035,20 @@
 },
 {
 "date": "2027-02-09",
+"time": "18:30",
+"title": "Try the potter's wheel workshop (tour du potier)",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 avenue Acadie, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhQ3G2KGmQi/",
+"source": "centredesartsdieppe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-02-09",
 "time": "19:00",
 "title": "Line Dancing with Jennifer (drop-in, 19+)",
 "venue": "Holy Whale Beer Hall",
@@ -8939,6 +9101,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/soupfest-2027-tickets-2005635117627",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "",
+"title": "Tout ça (theatre, French)",
+"venue": "Théâtre l'Escaouette",
+"address": "170 rue Botsford, Moncton, NB E1C 4X6",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/DhDV8KJtzMU/",
+"source": "escaouette (Instagram)",
 "multi": false
 },
 {
@@ -9135,6 +9311,20 @@
 ],
 "url": "https://www.facebook.com/events/2673179919867047/",
 "source": "Riverview Arts Centre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "",
+"title": "Tout ça (theatre, French)",
+"venue": "Théâtre l'Escaouette",
+"address": "170 rue Botsford, Moncton, NB E1C 4X6",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/DhDV8KJtzMU/",
+"source": "escaouette (Instagram)",
 "multi": false
 },
 {
@@ -9888,6 +10078,20 @@
 {
 "date": "2027-02-14",
 "time": "19:00",
+"title": "Moulin Rouge drag-along (18+)",
+"venue": "Gunningsville Court",
+"address": "Riverview, NB",
+"town": "Riverview",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DgyZe6fA2mb/",
+"source": "dragdiamonde (Instagram)",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "19:00",
 "title": "Simple Plan @ Avenir Centre",
 "venue": "Avenir Centre",
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
@@ -9977,7 +10181,7 @@
 "address": "121 Pine Glen Rd, Riverview, NB E1B 1V5",
 "town": "Riverview",
 "types": [
-"nightlife"
+"sports"
 ],
 "url": "https://www.facebook.com/reel/2071891843456662/",
 "source": "Five Bridges (Facebook)",
@@ -23810,6 +24014,20 @@
 "multi": false
 },
 {
+"date": "2027-06-11",
+"time": "",
+"title": "Festival of Nature 2027 (Jun 11-13)",
+"venue": "Sackville",
+"address": "Sackville, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhBFu7pxjh5/",
+"source": "nature.nb (Instagram)",
+"multi": false
+},
+{
 "date": "2027-06-12",
 "time": "08:00",
 "title": "Dieppe Market",
@@ -24770,7 +24988,7 @@
 "address": "30 Antonine-Maillet Avenue, Moncton, NB E1A 3E9",
 "town": "Moncton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.livenation.com/event/1Ad7Z_9Gklj3FBV/foo-fighters-take-cover-tour-2027",
 "source": "Live Nation",
@@ -24784,7 +25002,7 @@
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
 "town": "Moncton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.livenation.com/event/1AsZk4VGkdPERjo/the-doobie-brothers-walk-this-world-tour",
 "source": "Live Nation",
@@ -24798,7 +25016,7 @@
 "address": "150 Canada Street, Moncton, NB E1C 0V2",
 "town": "Moncton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.livenation.com/event/1AsZk4fGkdKMloR/charlotte-cardin-midnight-mon-amour-tour",
 "source": "Live Nation",

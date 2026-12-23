@@ -30,6 +30,21 @@
 {
 "date": "2026-12-23",
 "time": "19:00",
+"title": "A Community Christmas Eve (The Point Church, free tickets online)",
+"venue": "JMH (James M. Hill school)",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhNr2L9FeVA/",
+"source": "thepointchurchca (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-23",
+"time": "19:00",
 "title": "Christmas Eve at James M. Hill",
 "venue": "James M Hill High School Theater",
 "address": "128 Henderson Street, Miramichi, NB",
@@ -101,6 +116,21 @@
 {
 "date": "2026-12-24",
 "time": "18:00",
+"title": "A Community Christmas Eve, 6 PM service (The Point Church)",
+"venue": "JMH (James M. Hill school)",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhNr2L9FeVA/",
+"source": "thepointchurchca (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-24",
+"time": "18:00",
 "title": "Christmas Eve at James M. Hill",
 "venue": "James M Hill High School Theater",
 "address": "128 Henderson Street, Miramichi, NB",
@@ -110,6 +140,22 @@
 ],
 "url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387317423",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-25",
+"time": "22:00",
+"title": "Santa's Karaoke at The Classic Bar",
+"venue": "The Classic Bar",
+"address": "20 Fountainhead Lane, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music",
+"nightlife",
+"family"
+],
+"url": "https://www.instagram.com/p/DhN0t2SRwAA/",
+"source": "theclassicbar.miramichi (Instagram)",
 "multi": false
 },
 {
@@ -140,6 +186,20 @@
 ],
 "url": "https://www.eventbrite.com/e/laugh-your-family-away-at-apero-lounge-tickets-2005518725495",
 "source": "Eventbrite + AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "22:00",
+"title": "Boxing Day Bash with Monkey Town at The Classic Bar",
+"venue": "The Classic Bar",
+"address": "20 Fountainhead Lane, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhN0t2SRwAA/",
+"source": "theclassicbar.miramichi (Instagram)",
 "multi": false
 },
 {
