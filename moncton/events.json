@@ -1,20 +1,6 @@
 [
 {
-"date": "2026-12-22",
-"time": "08:30",
-"title": "Greater Moncton Walking Group (Mapleton Park)",
-"venue": "Mapleton Lodge parking lot, Mapleton Park",
-"address": "600 Mapleton Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Mapleton Lodge parking lot, Mapleton Park (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
+"date": "2026-12-23",
 "time": "08:30",
 "title": "Winter Break Kids Art Camp",
 "venue": "arttimemoncton",
@@ -29,7 +15,7 @@
 "multi": true
 },
 {
-"date": "2026-12-22",
+"date": "2026-12-23",
 "time": "10:00",
 "title": "Moncton Market Food Court",
 "venue": "Moncton Market",
@@ -41,315 +27,6 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
 "source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "10:15",
-"title": "Songs and Rhymes – program offered by Parle-Moi (FR) (1-5)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "11:15",
-"title": "Songs and Rhymes – program offered by Parle-Moi (FR) (0-12 months)",
-"venue": "Moncton Public Library (kids & family calendar)",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "13:00",
-"title": "Casual Bridge ($5) - Codiac Bridge Club",
-"venue": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor)",
-"address": "429 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://bridgewebs.com/moncton",
-"source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "16:45",
-"title": "English Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://tourism.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-22",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "17:30",
-"title": "Moncton Chess Club (EN)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "17:30",
-"title": "Spanish Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "18:00",
-"title": "Family Holiday Pajama Storytime",
-"venue": "Fundy Albert Public Library",
-"address": "2849 Main St, Hillsborough, NB E4H 2X7",
-"town": "Hillsborough",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3128/1797976800000",
-"source": "Connecting Albert County (Hillsborough community calendar)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "18:00",
-"title": "Let's Speak French (FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "18:00",
-"title": "Moncton Cares Dance Fitness ($4 drop-in)",
-"venue": "Crossman Community Centre",
-"address": "99 Wynwood Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Crossman Community Centre (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "18:00",
-"title": "MTG: Standard Showdown @ The Comic Hunter (MONCTON) - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/3719771518186664/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "18:00",
-"title": "RESCHEDULED: Zine Workshop (EN)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "18:00",
-"title": "Tabletop Tuesdays @ Comic Hunter MONCTON - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/26046634668328372/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "18:30",
-"title": "Bingo Night at the Legion",
-"venue": "Royal Canadian Legion",
-"address": "31 Legion St, Hillsborough, NB E4H 2W7",
-"town": "Hillsborough",
-"types": [
-"community"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3112/1797978600000",
-"source": "Connecting Albert County (Hillsborough community calendar)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "18:30",
-"title": "Clinton Fernandes at Gallagher's Irish Pub",
-"venue": "Gallagher's Irish Pub",
-"address": "Downtown Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DfkF7zrII9-/",
-"source": "@gallaghersirishpubmoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "19:00",
-"title": "Bi-Weekly Tuesday Night Crib",
-"venue": "Riverview Lions Club (Lions Community Centre)",
-"address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1824777432146898/",
-"source": "Riverview Lions Club (Lions Community Centre) (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "19:15",
-"title": "Moncton Cares Yoga ($4 drop-in)",
-"venue": "Crossman Community Centre",
-"address": "99 Wynwood Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Crossman Community Centre (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "19:30",
-"title": "Noël avec Les Muses, les frères Belivo & Roland Gauvin",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.capitol.nb.ca/en/tickets-events/noel-avec-les-muses-les-freres-belivo-roland-gauvin-2026",
-"source": "Capitol Theatre",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-22",
-"time": "",
-"title": "Elm City String Quartet Holiday Classics at Mt. A Chapel",
-"venue": "Mount Allison University Chapel",
-"address": "",
-"town": "",
-"types": [
-"holiday"
-],
-"url": "https://www.instagram.com/p/Dgu9Pj_HG3m/",
-"source": "elmcitysq (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
 "multi": false
 },
 {
@@ -435,6 +112,20 @@
 "url": "https://www.instagram.com/p/DgqPL6XCcDK/",
 "source": "@ymcagreatermoncton (Instagram, T825 deep read)",
 "multi": false
+},
+{
+"date": "2026-12-23",
+"time": "17:00",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://tourism.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-23",
@@ -622,6 +313,20 @@
 {
 "date": "2026-12-23",
 "time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-23",
+"time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
 "address": "359 Coverdale Rd, Riverview, NB",
@@ -674,20 +379,6 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Uplands Baptist Church (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "16:00",
-"title": "Beyond the Paycheque: Building Financial Confidence",
-"venue": "331 Elmwood Dr suite 200",
-"address": "331 Elmwood Drive, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/beyond-the-paycheque-building-financial-confidence-tickets-2007693813241",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -773,21 +464,6 @@
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
 "source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "",
-"title": "Muriel's Christmas Tea",
-"venue": "Lutz Mountain Heritage Museum",
-"address": "3143 Mountain Rd, Moncton, NB E1G 2X1",
-"town": "Moncton",
-"types": [
-"food",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1128589129776310/",
-"source": "Lutz Mountain Heritage Museum (Facebook)",
 "multi": false
 },
 {
@@ -1151,6 +827,20 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/dufflebag-theatre-three-musketeers",
 "source": "City of Moncton + Capitol Theatre",
+"multi": false
+},
+{
+"date": "2026-12-28",
+"time": "14:00",
+"title": "Beyond the Paycheque: Building Financial Confidence",
+"venue": "331 Elmwood Dr suite 200",
+"address": "331 Elmwood Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/beyond-the-paycheque-building-financial-confidence-tickets-2007693813241",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2082,20 +1772,6 @@
 },
 {
 "date": "2027-01-02",
-"time": "14:00",
-"title": "Dungeons & Dragons (EN)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2027-01-02",
 "time": "15:45",
 "title": "Sledge Hockey",
 "venue": "UNIplex",
@@ -2711,6 +2387,20 @@
 ],
 "url": "https://ca.shop.runningroom.com/en_ca/runclub",
 "source": "Running Room Moncton (Landing at the Bend) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "18:00",
+"title": "Vision Board with Kim Eagles",
+"venue": "Loft 331 Office Space & Coworking",
+"address": "331 Elmwood Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/vision-board-with-kim-eagles-tickets-2007706459065",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4430,6 +4120,20 @@
 },
 {
 "date": "2027-01-16",
+"time": "13:00",
+"title": "Forum Ouvert 2027 : Briser le silence ensemble",
+"venue": "377 High St",
+"address": "377 High Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/forum-ouvert-2027-briser-le-silence-ensemble-tickets-2007724891196",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-16",
 "time": "14:00",
 "title": "Chinese Conversation Circle",
 "venue": "Moncton Public Library",
@@ -4468,6 +4172,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "15:00",
+"title": "The secrets of the enchanted forest await you in Dieppe with CODAC NB",
+"venue": "Dieppe Public Library",
+"address": "333 Acadie Ave., Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-16-1500-The-secrets-of-the-enchanted-forest-await-you-in-D",
+"source": "City of Dieppe",
 "multi": false
 },
 {
@@ -4611,6 +4329,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/return-to-her-moncton-tickets-2002893938687",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "13:00",
+"title": "Drawing Class w/ Sara (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -5346,6 +5078,20 @@
 },
 {
 "date": "2027-01-21",
+"time": "19:30",
+"title": "St Louis Bar & Grill Dieppe",
+"venue": "St. Louis Bar & Grill Moncton",
+"address": "1405 Mountain Rd, Moncton, NB E1C 2T9",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.showpass.com/st-louis-bar-grill-dieppe/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-21",
 "time": "20:30",
 "title": "Jam with Tim at the Igloo (open jam)",
 "venue": "Igloo Beverage Room",
@@ -5389,7 +5135,7 @@
 {
 "date": "2027-01-22",
 "time": "14:30",
-"title": "Craft Challenge Winter(EN/FR)",
+"title": "Craft Challenge Winter (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
@@ -5516,6 +5262,20 @@
 {
 "date": "2027-01-22",
 "time": "19:00",
+"title": "Maison des jeunes à Dieppe",
+"venue": "Maison des jeunes à Dieppe",
+"address": "505 Champlain St, Dieppe, NB E1A 1P2",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.showpass.com/maison-des-jeunes-a-dieppe/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:00",
 "title": "Shuffleboard - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -5553,6 +5313,20 @@
 ],
 "url": "https://www.capitol.nb.ca/en/tickets-events/le-gala-des-rendez-vous-de-la-francophonie-2027",
 "source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "20:00",
+"title": "Pump House Brewery: Shediac",
+"venue": "Pump House Brewery: Shediac",
+"address": "607 Main St, Shediac, NB E4P 2C6",
+"town": "Shediac",
+"types": [
+"food"
+],
+"url": "https://www.showpass.com/pump-house-brewery-shediac/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -5796,6 +5570,20 @@
 },
 {
 "date": "2027-01-23",
+"time": "19:00",
+"title": "Club d'âge d'or de Pré d'en Haut",
+"venue": "Club d'âge d'or de Pré d'en Haut",
+"address": "1027 Rue Principale, Memramcook, NB E4K 2S3",
+"town": "Memramcook",
+"types": [
+"community"
+],
+"url": "https://www.showpass.com/club-dage-dor-de-pre-den-haut-2/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "19:30",
 "title": "Boozy Broadway: Drunk Disney",
 "venue": "Capitol Theatre",
@@ -5895,6 +5683,20 @@
 {
 "date": "2027-01-23",
 "time": "20:00",
+"title": "Flying Boats Brewing Company",
+"venue": "Flying Boats Brewing Company",
+"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
+"town": "Dieppe",
+"types": [
+"food"
+],
+"url": "https://www.showpass.com/flying-boats-brewing-company-2/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -5933,6 +5735,20 @@
 ],
 "url": "https://www.tickettailor.com/events/tideandboargastropubinc/2561180",
 "source": "Tide & Boar",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "20:30",
+"title": "Hilton Garden Inn: Monk10",
+"venue": "Hilton Canvas Hotel",
+"address": "55 Queen St, Moncton, NB E1C 1K2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.showpass.com/hilton-garden-inn-monk10-2/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -7778,6 +7594,20 @@
 "multi": false
 },
 {
+"date": "2027-02-01",
+"time": "10:30",
+"title": "French for Job Seekers (FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
 "date": "2027-02-02",
 "time": "10:15",
 "title": "Toddler Time (EN)",
@@ -8983,6 +8813,20 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Crossman Community Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "",
+"title": "Soupfest",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/soupfest",
+"source": "City of Moncton",
 "multi": false
 },
 {
@@ -17124,6 +16968,20 @@
 "multi": false
 },
 {
+"date": "2027-04-05",
+"time": "10:30",
+"title": "French for Job Seekers (FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
 "date": "2027-04-06",
 "time": "10:15",
 "title": "Toddler Time (EN)",
@@ -20101,6 +19959,20 @@
 },
 {
 "date": "2027-05-03",
+"time": "10:30",
+"title": "French for Job Seekers (FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-05-03",
 "time": "18:30",
 "title": "SENB Youth Group",
 "venue": "St. Paul's United Church (Riverview)",
@@ -21680,6 +21552,20 @@
 ],
 "url": "https://www.royalcanadianlegionbranch6moncton.com",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-19",
+"time": "19:00",
+"title": "Dart Night at the Legion",
+"venue": "Royal Canadian Legion",
+"address": "31 Legion St, Hillsborough, NB E4H 2W7",
+"town": "Hillsborough",
+"types": [
+"community"
+],
+"url": "https://tockify.com/connecting.albert.county/detail/3113/1810764000000",
+"source": "Connecting Albert County (Hillsborough community calendar)",
 "multi": false
 },
 {
@@ -23322,6 +23208,20 @@
 "multi": false
 },
 {
+"date": "2027-06-07",
+"time": "10:30",
+"title": "French for Job Seekers (FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
 "date": "2027-06-08",
 "time": "10:15",
 "title": "Toddler Time (EN)",
@@ -24482,6 +24382,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-24",
+"time": "19:30",
+"title": "Jacques Surette",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Avenue Acadie, Dieppe, NB E1A 0G3",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2555815254938148/",
+"source": "Centre des arts et de la culture de Dieppe (Facebook)",
 "multi": false
 },
 {

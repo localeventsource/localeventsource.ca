@@ -1,61 +1,5 @@
 [
 {
-"date": "2026-12-22",
-"time": "13:00",
-"title": "Chasse à l'As de pique",
-"venue": "Royal Canadian Legion Branch 61 Neguac",
-"address": "916 rue Principale, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "13:00",
-"title": "Senior Carpet Bowling",
-"venue": "French Fort Cove Eco Centre (main lobby)",
-"address": "21 Cove Rd, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "17:30",
-"title": "Sensory Friendly Swim",
-"venue": "Golden Hawk Pool",
-"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "Golden Hawk Pool (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-22",
-"time": "19:00",
-"title": "Bingo at Royal Canadian Legion Branch 3",
-"venue": "Royal Canadian Legion Branch 3",
-"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "http://chathamnblegion3.com/",
-"source": "Royal Canadian Legion Branch 3 (own page)",
-"multi": false
-},
-{
 "date": "2026-12-23",
 "time": "10:00",
 "title": "Do Drop In Weekly Community Social",
@@ -397,20 +341,6 @@
 },
 {
 "date": "2026-12-31",
-"time": "09:00",
-"title": "New Years Eve Rager",
-"venue": "The Kinsmen Club of the Miramichi",
-"address": "100 Newcastle Boulevard, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://miramichi.tickit.ca/events/38262-new-years-eve-rager",
-"source": "Tickit",
-"multi": false
-},
-{
-"date": "2026-12-31",
 "time": "16:00",
 "title": "New Year's Eve Dinner at 1809 Restaurant & Bar",
 "venue": "1809 Restaurant & Bar (Rodd Miramichi River)",
@@ -490,7 +420,7 @@
 "music",
 "nightlife"
 ],
-"url": "https://miramichi.tickit.ca/events/38262-new-years-eve-rager",
+"url": "https://miramichi.tickit.ca/events/38262-new-years-eve-rager#tickets",
 "source": "Tickit",
 "multi": false
 },
@@ -776,6 +706,20 @@
 },
 {
 "date": "2027-01-08",
+"time": "10:00",
+"title": "Songs & Rhymes for children ages 16 mos.-5 years.",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://allevents.in/miramichi/songs-and-rhymes-for-children-ages-16-mos-5-years/200031293394535",
+"source": "AllEvents",
+"multi": true
+},
+{
+"date": "2027-01-08",
 "time": "19:00",
 "title": "Cornhole Night",
 "venue": "Loggieville Community Center",
@@ -786,20 +730,6 @@
 ],
 "url": "https://rewind959.ca/happening",
 "source": "Loggieville Community Center (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-08",
-"time": "19:00",
-"title": "Next Stop Comedy at Flo's Hideaway",
-"venue": "Enclosure Campground & Flo's Hideaway",
-"address": "8 Enclosure Road, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"theatre"
-],
-"url": "https://allevents.in/miramichi/next-stop-comedy-at-flos-hideaway/200031078624930",
-"source": "AllEvents",
 "multi": false
 },
 {
@@ -899,6 +829,20 @@
 "url": "http://chathamnblegion3.com/",
 "source": "Royal Canadian Legion Branch 3 (own page)",
 "multi": false
+},
+{
+"date": "2027-01-14",
+"time": "10:00",
+"title": "Songs and Rhymes",
+"venue": "King Street Elementary School",
+"address": "101 King Street, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/songs-and-rhymes/200031360051530",
+"source": "AllEvents",
+"multi": true
 },
 {
 "date": "2027-01-14",
@@ -1112,20 +1056,6 @@
 },
 {
 "date": "2027-01-23",
-"time": "12:00",
-"title": "Memorial Dart Shoot",
-"venue": "Chatham Head Rec",
-"address": "181 McFarlane Ave., Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://allevents.in/miramichi/memorial-dart-shoot/200031215386820",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2027-01-23",
 "time": "19:00",
 "title": "Miramichi Timberwolves vs. Grand Falls Rapids",
 "venue": "Miramichi Civic Centre",
@@ -1335,6 +1265,20 @@
 "multi": false
 },
 {
+"date": "2027-01-29",
+"time": "20:00",
+"title": "Checked Out at the Rodd- Stand Up Comedy feat. Brad Rice and guests",
+"venue": "Rodd Miramichi River",
+"address": "1809 Water Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.com/e/checked-out-at-the-rodd-stand-up-comedy-feat-brad-rice-and-guests-tickets-2007714426897",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2027-01-30",
 "time": "19:00",
 "title": "Miramichi Timberwolves vs. West Kent Steamers",
@@ -1526,8 +1470,8 @@
 "types": [
 "music"
 ],
-"url": "https://allevents.in/miramichi/guns-n-roses-tribute-nice-boys/100002005980774496",
-"source": "AllEvents + New Maritime Beer Co. (Facebook)",
+"url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
+"source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {
