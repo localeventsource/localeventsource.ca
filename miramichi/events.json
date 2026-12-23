@@ -1495,6 +1495,20 @@
 {
 "date": "2027-02-06",
 "time": "19:30",
+"title": "HubCap Comedy Festival: Luc LeBlanc: À Moitié Fou",
+"venue": "Carrefour Communautaire Beausoleil",
+"address": "300 Beaverbrook Rd, Miramichi, NB E1V 4Z8",
+"town": "Miramichi",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/luc-leblanc-a-moitie-fou-miramichi/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "19:30",
 "title": "Luc LeBlanc: Half Crazy",
 "venue": "Carrefour communautaire Beausoleil",
 "address": "200 Beaverbrook Road, Miramichi, NB, NB E1V",
@@ -1504,20 +1518,6 @@
 ],
 "url": "https://www.discovermiramichi.com/events/luc-leblanc-half-crazy",
 "source": "Discover Miramichi",
-"multi": false
-},
-{
-"date": "2027-02-06",
-"time": "19:30",
-"title": "Luc LeBlanc: À Moitié Fou",
-"venue": "Carrefour Communautaire Beausoleil",
-"address": "300 Beaverbrook Rd, Miramichi, NB E1V 4Z8",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.showpass.com/luc-leblanc-a-moitie-fou-miramichi/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {

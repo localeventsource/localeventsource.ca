@@ -5394,15 +5394,15 @@
 {
 "date": "2027-01-21",
 "time": "19:30",
-"title": "HubCap Comedy Festival - St. Louis Bar & Grill Dieppe",
-"venue": "St. Louis Bar & Grill",
-"address": "500 Kennedy St, Dieppe, NB E1A 5Y7",
-"town": "Dieppe",
+"title": "HubCap Comedy Festival: St Louis Bar & Grill Dieppe",
+"venue": "St. Louis Bar & Grill Moncton",
+"address": "1405 Mountain Rd, Moncton, NB E1C 2T9",
+"town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.facebook.com/events/1146073908252918/",
-"source": "HubCap Comedy Festival (Facebook)",
+"url": "https://www.showpass.com/st-louis-bar-grill-dieppe/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -5418,20 +5418,6 @@
 "url": "https://www.facebook.com/events/1184561024094957/",
 "source": "HubCap Comedy Festival (Facebook) + Capitol Theatre",
 "multi": true
-},
-{
-"date": "2027-01-21",
-"time": "19:30",
-"title": "St Louis Bar & Grill Dieppe",
-"venue": "St. Louis Bar & Grill Moncton",
-"address": "1405 Mountain Rd, Moncton, NB E1C 2T9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.showpass.com/st-louis-bar-grill-dieppe/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
 },
 {
 "date": "2027-01-21",
@@ -5605,26 +5591,12 @@
 {
 "date": "2027-01-22",
 "time": "19:00",
-"title": "Festival de l'humour HubCap- Maison de Jeunes à Dieppe",
-"venue": "Maison de Jeunes Dieppe Youth House",
-"address": "505 Rue Champlain, Dieppe, NB, Canada E1A 1P2",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1603605241142801/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-22",
-"time": "19:00",
-"title": "Maison des jeunes à Dieppe",
+"title": "HubCap Comedy Festival: Maison des jeunes à Dieppe",
 "venue": "Maison des jeunes à Dieppe",
 "address": "505 Champlain St, Dieppe, NB E1A 1P2",
 "town": "Dieppe",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://www.showpass.com/maison-des-jeunes-a-dieppe/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -5675,25 +5647,12 @@
 {
 "date": "2027-01-22",
 "time": "20:00",
-"title": "Festival de l'humour HubCap - Pump House Shediac",
-"venue": "HubCap Comedy Festival",
-"address": "607 Rue Main, Shediac, NB E4P 2C6",
-"town": "Shediac",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1694801155487868/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-22",
-"time": "20:00",
-"title": "Pump House Brewery: Shediac",
+"title": "HubCap Comedy Festival: Pump House Brewery: Shediac",
 "venue": "Pump House Brewery: Shediac",
 "address": "607 Main St, Shediac, NB E4P 2C6",
 "town": "Shediac",
 "types": [
+"theatre",
 "food"
 ],
 "url": "https://www.showpass.com/pump-house-brewery-shediac/",
@@ -5942,29 +5901,15 @@
 {
 "date": "2027-01-23",
 "time": "19:00",
-"title": "Club d'âge d'or de Pré d'en Haut",
+"title": "HubCap Comedy Festival: Club d'âge d'or de Pré d'en Haut",
 "venue": "Club d'âge d'or de Pré d'en Haut",
 "address": "1027 Rue Principale, Memramcook, NB E4K 2S3",
 "town": "Memramcook",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://www.showpass.com/club-dage-dor-de-pre-den-haut-2/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
-},
-{
-"date": "2027-01-23",
-"time": "19:00",
-"title": "Festival de l'humour HubCap - Club D'Âge d'or de Pré d'en Haut",
-"venue": "Club d'âge d'or de Pré d'en Haut",
-"address": "1027 Rue Principale, Memramcook, NB E4K 2S3",
-"town": "Memramcook",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1188244154147265/",
-"source": "HubCap Comedy Festival (Facebook)",
 "multi": false
 },
 {
@@ -6068,25 +6013,12 @@
 {
 "date": "2027-01-23",
 "time": "20:00",
-"title": "Festival de l'humour HubCap - Flying Boats Brewing Co.",
-"venue": "Flying Boats Brewing",
-"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
-"town": "Dieppe",
-"types": [
-"food"
-],
-"url": "https://www.facebook.com/events/1703214504550565/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-23",
-"time": "20:00",
-"title": "Flying Boats Brewing Company",
+"title": "HubCap Comedy Festival: Flying Boats Brewing Company",
 "venue": "Flying Boats Brewing Company",
 "address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
 "town": "Dieppe",
 "types": [
+"theatre",
 "food"
 ],
 "url": "https://www.showpass.com/flying-boats-brewing-company-2/",
@@ -6139,26 +6071,12 @@
 {
 "date": "2027-01-23",
 "time": "20:30",
-"title": "Festival de l'humour HubCap - Hilton Garden Inn: MONK10",
-"venue": "Monk10",
-"address": "40 Highfield St, Moncton, NB, Canada E1C 5N3",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1175149428433526/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-23",
-"time": "20:30",
-"title": "Hilton Garden Inn: Monk10",
+"title": "HubCap Comedy Festival: Hilton Garden Inn: Monk10",
 "venue": "Hilton Canvas Hotel",
 "address": "55 Queen St, Moncton, NB E1C 1K2",
 "town": "Moncton",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://www.showpass.com/hilton-garden-inn-monk10-2/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -6926,30 +6844,16 @@
 {
 "date": "2027-01-27",
 "time": "19:00",
-"title": "Gallagher's Irish Pub - Open Mic Contest",
+"title": "HubCap Comedy Festival: Gallagher's Irish Pub - Open Mic Contest",
 "venue": "Gallagher's Irish Pub",
 "address": "751 Main St, Moncton, NB E1C 1E5",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.showpass.com/gallaghers-irish-pub-open-mic-contest/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
-},
-{
-"date": "2027-01-27",
-"time": "19:00",
-"title": "HubCap Comedy Festival - Open Mic Stand-up Comedy Contest",
-"venue": "Gallagher's Irish Pub",
-"address": "759 Rue Main, Moncton, NB E1C 1E5",
 "town": "Moncton",
 "types": [
 "theatre",
 "nightlife"
 ],
-"url": "https://www.facebook.com/events/3779677258853184/",
-"source": "HubCap Comedy Festival (Facebook)",
+"url": "https://www.showpass.com/gallaghers-irish-pub-open-mic-contest/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -7039,12 +6943,12 @@
 {
 "date": "2027-01-28",
 "time": "18:00",
-"title": "Gallagher's Irish Pub",
+"title": "HubCap Comedy Festival: Gallagher's Irish Pub",
 "venue": "Gallagher's Irish Pub",
 "address": "751 Main St, Moncton, NB E1C 1E5",
 "town": "Moncton",
 "types": [
-"food"
+"theatre"
 ],
 "url": "https://www.showpass.com/gallaghers-irish-pub/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -7052,44 +6956,30 @@
 },
 {
 "date": "2027-01-28",
-"time": "18:00",
-"title": "HubCap Comedy Festival - Gallagher's Irish Pub",
-"venue": "Gallagher's Irish Pub",
-"address": "759 Rue Main, Moncton, NB E1C 1E5",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/2236149563922563/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": true
-},
-{
-"date": "2027-01-28",
 "time": "19:00",
-"title": "HubCap Comedy Festival - Riverview Lions Club",
+"title": "HubCap Comedy Festival: Riverview Lions Club",
 "venue": "Riverview Lions Club",
-"address": "701 Chemin Coverdale, Riverview, NB E1B 3K9",
+"address": "701 Coverdale Rd, Riverview, NB E1B 3L1",
 "town": "Riverview",
 "types": [
 "theatre"
 ],
-"url": "https://www.facebook.com/events/1170197982549424/",
-"source": "HubCap Comedy Festival (Facebook)",
+"url": "https://www.showpass.com/riverview-lions-club/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
 "date": "2027-01-28",
 "time": "19:00",
-"title": "HubCap Comedy Festival - Salisbury Lions Club",
-"venue": "Salisbury Lions Club",
-"address": "59 Peter St, Salisbury, NB E4J 2N8",
+"title": "HubCap Comedy Festival: Salisbury Lion's Club",
+"venue": "Salisbury Lion's Club",
+"address": "63 Peter Street, Salisbury, NB E4J 2N9",
 "town": "Salisbury",
 "types": [
 "theatre"
 ],
-"url": "https://www.facebook.com/events/1451621033359979/",
-"source": "HubCap Comedy Festival (Facebook)",
+"url": "https://www.showpass.com/salisbury-lions-club/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -7104,34 +6994,6 @@
 ],
 "url": "https://www.facebook.com/events/1696278354774000/",
 "source": "Avenir Centre (Facebook) + Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-01-28",
-"time": "19:00",
-"title": "Riverview Lions Club",
-"venue": "Riverview Lions Club",
-"address": "701 Coverdale Rd, Riverview, NB E1B 3L1",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://www.showpass.com/riverview-lions-club/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
-},
-{
-"date": "2027-01-28",
-"time": "19:00",
-"title": "Salisbury Lion's Club",
-"venue": "Salisbury Lion's Club",
-"address": "63 Peter Street, Salisbury, NB E4J 2N9",
-"town": "Salisbury",
-"types": [
-"community"
-],
-"url": "https://www.showpass.com/salisbury-lions-club/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -7165,15 +7027,15 @@
 {
 "date": "2027-01-28",
 "time": "20:30",
-"title": "HubCap Comedy Festival - St. Louis Bar & Grill Moncton",
-"venue": "St. Louis Bar & Grill Moncton & Dieppe",
-"address": "1405 Chemin Mountain, Moncton, NB E1C 2T9",
+"title": "HubCap Comedy Festival: St. Louis Bar & Grill Moncton",
+"venue": "St. Louis Bar & Grill Moncton",
+"address": "1405 Mountain Rd, Moncton, NB E1C 2T9",
 "town": "Moncton",
 "types": [
 "theatre"
 ],
-"url": "https://www.facebook.com/events/1042759271550510/",
-"source": "HubCap Comedy Festival (Facebook)",
+"url": "https://www.showpass.com/st-louis-bar-grill-moncton/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -7188,20 +7050,6 @@
 ],
 "url": "https://monctonlivemusic.ca/event/jam-with-tim-at-the-igloo-88/",
 "source": "Igloo Beverage Room (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-28",
-"time": "20:30",
-"title": "St. Louis Bar & Grill Moncton",
-"venue": "St. Louis Bar & Grill Moncton",
-"address": "1405 Mountain Rd, Moncton, NB E1C 2T9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.showpass.com/st-louis-bar-grill-moncton/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -7349,12 +7197,12 @@
 {
 "date": "2027-01-29",
 "time": "19:00",
-"title": "Cheers Beverage Room (Tickets at Venue Only)",
+"title": "HubCap Comedy Festival: Cheers Beverage Room (Tickets at Venue Only)",
 "venue": "Cheers Beverage Room",
 "address": "63 Brandon St, Moncton, NB E1C 7E7",
 "town": "Moncton",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://www.showpass.com/cheers-beverage-room-tickets-at-venue-only/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -7363,26 +7211,12 @@
 {
 "date": "2027-01-29",
 "time": "19:00",
-"title": "Cheers Beverage Room - HubCap Comedy Festival",
-"venue": "Cheers Beverage Room",
-"address": "63 Brandon St, Moncton, NB E1C 7E7",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/3662709183912823/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": true
-},
-{
-"date": "2027-01-29",
-"time": "19:00",
-"title": "Gallagher's Irish Pub",
+"title": "HubCap Comedy Festival: Gallagher's Irish Pub",
 "venue": "Gallagher's Irish Pub",
 "address": "751 Main St, Moncton, NB E1C 1E5",
 "town": "Moncton",
 "types": [
-"food"
+"theatre"
 ],
 "url": "https://www.showpass.com/gallaghers-irish-pub-2/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -7419,11 +7253,12 @@
 {
 "date": "2027-01-29",
 "time": "20:00",
-"title": "Flying Boats Brewing Co.",
+"title": "HubCap Comedy Festival: Flying Boats Brewing Co.",
 "venue": "Flying Boats Brewing Company",
 "address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
 "town": "Dieppe",
 "types": [
+"theatre",
 "food"
 ],
 "url": "https://www.showpass.com/flying-boats-brewing-co/",
@@ -7433,60 +7268,31 @@
 {
 "date": "2027-01-29",
 "time": "20:00",
-"title": "HubCap Comedy Festival - Flying Boats Brewing",
-"venue": "Flying Boats Brewing",
-"address": "700 Malenfant Blvd, Dieppe, NB E1A 5V8",
-"town": "Dieppe",
+"title": "HubCap Comedy Festival: St. James' Gate Event Room - Dark & Dirty Show",
+"venue": "St James' Gate Event Room",
+"address": "14 Church St, Moncton, NB E1C 4Y9",
+"town": "Moncton",
 "types": [
-"theatre",
-"food"
+"theatre"
 ],
-"url": "https://www.facebook.com/events/1995672335139990/",
-"source": "HubCap Comedy Festival (Facebook)",
+"url": "https://www.showpass.com/st-james-gate-event-room-dark-dirty-show/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
 "date": "2027-01-29",
 "time": "20:00",
-"title": "HubCap Comedy Festival - St. James' Gate Event Room",
-"venue": "St. James' Gate Moncton",
-"address": "9 Church St, Moncton, NB E4W 1S3",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/1550147893619744/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": true
-},
-{
-"date": "2027-01-29",
-"time": "20:00",
-"title": "HubCap Comedy Festival - Tire Shack Brewing Co.",
-"venue": "Tire Shack Brewing Co.",
+"title": "HubCap Comedy Festival: Tire Shack Brewing Co.",
+"venue": "Tire Shack Brewing Event Room",
 "address": "190 John St, Moncton, NB E1C 2H9",
 "town": "Moncton",
 "types": [
 "theatre",
 "food"
 ],
-"url": "https://www.facebook.com/events/1933311921164986/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": true
-},
-{
-"date": "2027-01-29",
-"time": "20:00",
-"title": "St. James' Gate Event Room - Dark & Dirty Show",
-"venue": "St James' Gate Event Room",
-"address": "14 Church St, Moncton, NB E1C 4Y9",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.showpass.com/st-james-gate-event-room-dark-dirty-show/",
+"url": "https://www.showpass.com/tire-shack-brewing-co/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
+"multi": true
 },
 {
 "date": "2027-01-29",
@@ -7518,41 +7324,13 @@
 },
 {
 "date": "2027-01-29",
-"time": "20:00",
-"title": "Tire Shack Brewing Co.",
-"venue": "Tire Shack Brewing Event Room",
-"address": "190 John St, Moncton, NB E1C 2H9",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.showpass.com/tire-shack-brewing-co/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": true
-},
-{
-"date": "2027-01-29",
 "time": "20:30",
-"title": "HubCap Comedy Festival - Igloo Beverage Room",
-"venue": "Igloo Pub and Steakhouse",
-"address": "300 Elmwood Dr, Moncton, NB E1A 6V2",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/903611836164019/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": true
-},
-{
-"date": "2027-01-29",
-"time": "20:30",
-"title": "Igloo Beverage Room",
+"title": "HubCap Comedy Festival: Igloo Beverage Room",
 "venue": "Igloo Beverage Room",
 "address": "300 Elmwood Dr, Moncton, NB E1A 6V2",
 "town": "Moncton",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://www.showpass.com/igloo-beverage-room/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -7561,11 +7339,12 @@
 {
 "date": "2027-01-29",
 "time": "21:00",
-"title": "Holy Whale Beer Hall",
+"title": "HubCap Comedy Festival: Holy Whale Beer Hall",
 "venue": "Holy Whale Beer Hall",
 "address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
 "town": "Riverview",
 "types": [
+"theatre",
 "food"
 ],
 "url": "https://www.showpass.com/holy-whale-beer-hall/",
@@ -7575,22 +7354,7 @@
 {
 "date": "2027-01-29",
 "time": "21:00",
-"title": "HubCap Comedy Festival - Holy Whale Beer Hall and Garden",
-"venue": "Holy Whale Beer Hall and Garden",
-"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
-"town": "Riverview",
-"types": [
-"theatre",
-"food"
-],
-"url": "https://www.facebook.com/events/1845675586688482/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": true
-},
-{
-"date": "2027-01-29",
-"time": "21:00",
-"title": "HubCap Comedy Festival - Noteworthy Brewing Co.",
+"title": "HubCap Comedy Festival: Noteworthy Brewing Co.",
 "venue": "Noteworthy Brewing Company",
 "address": "24 Rideout St, Moncton, NB E1E 1E2",
 "town": "Moncton",
@@ -7598,22 +7362,23 @@
 "theatre",
 "food"
 ],
-"url": "https://www.facebook.com/events/1040112281754861/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": true
+"url": "https://www.showpass.com/noteworthy-brewing-co/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
 },
 {
 "date": "2027-01-29",
 "time": "21:00",
-"title": "HubCap Comedy Festival - Pump House Shediac",
-"venue": "HubCap Comedy Festival",
-"address": "607 Rue Main, Shediac, NB E4P 2C6",
+"title": "HubCap Comedy Festival: Pump House Brewpub Shediac",
+"venue": "Pump House Brewery: Shediac",
+"address": "607 Main St, Shediac, NB E4P 2C6",
 "town": "Shediac",
 "types": [
-"theatre"
+"theatre",
+"food"
 ],
-"url": "https://www.facebook.com/events/1420828299898354/",
-"source": "HubCap Comedy Festival (Facebook)",
+"url": "https://www.showpass.com/pump-house-brewpub-shediac/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -7628,34 +7393,6 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-29",
-"time": "21:00",
-"title": "Noteworthy Brewing Co.",
-"venue": "Noteworthy Brewing Company",
-"address": "24 Rideout St, Moncton, NB E1E 1E2",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.showpass.com/noteworthy-brewing-co/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
-},
-{
-"date": "2027-01-29",
-"time": "21:00",
-"title": "Pump House Brewpub Shediac",
-"venue": "Pump House Brewery: Shediac",
-"address": "607 Main St, Shediac, NB E4P 2C6",
-"town": "Shediac",
-"types": [
-"food"
-],
-"url": "https://www.showpass.com/pump-house-brewpub-shediac/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
@@ -7829,6 +7566,21 @@
 {
 "date": "2027-01-30",
 "time": "15:00",
+"title": "HubCap Comedy Festival: Pump House Brewpub Shediac",
+"venue": "Pump House Brewery: Shediac",
+"address": "607 Main St, Shediac, NB E4P 2C6",
+"town": "Shediac",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.showpass.com/pump-house-brewpub-shediac-2/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "15:00",
 "title": "Portuguese Storytime: Winter",
 "venue": "Moncton Public Library (kids & family calendar)",
 "address": "644 Main Street, Moncton, NB",
@@ -7842,26 +7594,13 @@
 },
 {
 "date": "2027-01-30",
-"time": "15:00",
-"title": "Pump House Brewpub Shediac",
-"venue": "Pump House Brewery: Shediac",
-"address": "607 Main St, Shediac, NB E4P 2C6",
-"town": "Shediac",
-"types": [
-"food"
-],
-"url": "https://www.showpass.com/pump-house-brewpub-shediac-2/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
-},
-{
-"date": "2027-01-30",
 "time": "18:00",
-"title": "Tire Shack Brewing Co.",
+"title": "HubCap Comedy Festival: Tire Shack Brewing Co.",
 "venue": "Tire Shack Brewing Event Room",
 "address": "190 John St, Moncton, NB E1C 2H9",
 "town": "Moncton",
 "types": [
+"theatre",
 "food"
 ],
 "url": "https://www.showpass.com/tire-shack-brewing-co-2/",
@@ -7871,12 +7610,12 @@
 {
 "date": "2027-01-30",
 "time": "19:00",
-"title": "Cheers Beverage Room (Tickets at Venue Only)",
+"title": "HubCap Comedy Festival: Cheers Beverage Room (Tickets at Venue Only)",
 "venue": "Cheers Beverage Room",
 "address": "63 Brandon St, Moncton, NB E1C 7E7",
 "town": "Moncton",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://www.showpass.com/cheers-beverage-room-tickets-at-venue-only-2/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -7885,12 +7624,12 @@
 {
 "date": "2027-01-30",
 "time": "19:00",
-"title": "Gallagher's Irish Pub",
+"title": "HubCap Comedy Festival: Gallagher's Irish Pub",
 "venue": "Gallagher's Irish Pub",
 "address": "751 Main St, Moncton, NB E1C 1E5",
 "town": "Moncton",
 "types": [
-"food"
+"theatre"
 ],
 "url": "https://www.showpass.com/gallaghers-irish-pub-3/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -7899,26 +7638,12 @@
 {
 "date": "2027-01-30",
 "time": "19:00",
-"title": "HubCap Comedy Festival - Magnetic Hill Winery",
+"title": "HubCap Comedy Festival: Magnetic Hill Winery",
 "venue": "Magnetic Hill Winery",
 "address": "860 Front Mountain Rd, Moncton, NB E1G 3H3",
 "town": "Moncton",
 "types": [
 "theatre",
-"food"
-],
-"url": "https://www.facebook.com/events/1045187721211572/",
-"source": "HubCap Comedy Festival (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-30",
-"time": "19:00",
-"title": "Magnetic Hill Winery",
-"venue": "Magnetic Hill Winery",
-"address": "860 Front Mountain Rd, Moncton, NB E1G 3H3",
-"town": "Moncton",
-"types": [
 "food"
 ],
 "url": "https://www.showpass.com/magnetic-hill-winery/",
@@ -7970,6 +7695,20 @@
 {
 "date": "2027-01-30",
 "time": "20:00",
+"title": "HubCap Comedy Festival: St. James' Gate Event Room",
+"venue": "St James' Gate Event Room",
+"address": "14 Church St, Moncton, NB E1C 4Y9",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/st-james-gate-event-room-2/",
+"source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -7984,27 +7723,13 @@
 },
 {
 "date": "2027-01-30",
-"time": "20:00",
-"title": "St. James' Gate Event Room",
-"venue": "St James' Gate Event Room",
-"address": "14 Church St, Moncton, NB E1C 4Y9",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.showpass.com/st-james-gate-event-room-2/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
-},
-{
-"date": "2027-01-30",
 "time": "20:30",
-"title": "Igloo Beverage Room",
+"title": "HubCap Comedy Festival: Igloo Beverage Room",
 "venue": "Igloo Beverage Room",
 "address": "300 Elmwood Dr, Moncton, NB E1A 6V2",
 "town": "Moncton",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://www.showpass.com/igloo-beverage-room-2/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
@@ -8013,11 +7738,12 @@
 {
 "date": "2027-01-30",
 "time": "21:00",
-"title": "Holy Whale Beer Hall",
+"title": "HubCap Comedy Festival: Holy Whale Beer Hall",
 "venue": "Holy Whale Beer Hall",
 "address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
 "town": "Riverview",
 "types": [
+"theatre",
 "food"
 ],
 "url": "https://www.showpass.com/holy-whale-beer-hall-2/",
@@ -8027,11 +7753,12 @@
 {
 "date": "2027-01-30",
 "time": "21:00",
-"title": "Noteworthy Brewing Co.",
+"title": "HubCap Comedy Festival: Noteworthy Brewing Co.",
 "venue": "Noteworthy Brewing Company",
 "address": "24 Rideout St, Moncton, NB E1E 1E2",
 "town": "Moncton",
 "types": [
+"theatre",
 "food"
 ],
 "url": "https://www.showpass.com/noteworthy-brewing-co-2/",
@@ -8041,29 +7768,15 @@
 {
 "date": "2027-01-30",
 "time": "22:00",
-"title": "Chris Rock Tavern - Best of the Fest",
+"title": "HubCap Comedy Festival: Chris Rock Tavern - Best of the Fest",
 "venue": "Chris Rock Tavern",
 "address": "48 Albert St, Moncton, NB E1C 5H7",
 "town": "Moncton",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://www.showpass.com/chris-rock-tavern-best-of-the-fest/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
-"multi": false
-},
-{
-"date": "2027-01-30",
-"time": "22:00",
-"title": "HubCap Comedy Festival - Chris Rock Tavern",
-"venue": "Chris Rock Tavern",
-"address": "48 Albert St, Moncton, NB E1C 1A9",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/1208330674865569/",
-"source": "HubCap Comedy Festival (Facebook)",
 "multi": false
 },
 {
@@ -9919,20 +9632,6 @@
 ],
 "url": "https://monctonlivemusic.ca/event/jam-with-tim-at-the-igloo-88/",
 "source": "Igloo Beverage Room (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-11",
-"time": "21:00",
-"title": "HCF Volunteer Training Event",
-"venue": "811 Main Street",
-"address": "811 Main St, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.showpass.com/hcf-volunteer-training-event/",
-"source": "HubCap Comedy Festival de l'humour (Showpass)",
 "multi": false
 },
 {
