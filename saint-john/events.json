@@ -3823,6 +3823,20 @@
 {
 "date": "2027-01-22",
 "time": "19:30",
+"title": "SOLD OUT Stevie Ray Vaughan Tribute - Saint John",
+"venue": "Water Street Dinner Theatre",
+"address": "110 Water St, Saint John, NB E2L 5G1",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/1023565400468948/",
+"source": "Water Street Dinner Theatre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:30",
 "title": "Stevie Ray Vaughan Tribute (winter blues series)",
 "venue": "Water Street Dinner Theatre",
 "address": "110 Water Street, Saint John, NB E2L 5G1",
