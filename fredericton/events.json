@@ -357,21 +357,6 @@
 {
 "date": "2026-12-26",
 "time": "17:00",
-"title": "Koliada 2026: Ukrainian Christmas Carols at Your Doorstep | Коляда 2026",
-"venue": "Ukrainian Association of Fredericton",
-"address": "82 Rue Westmoreland, Fredericton, NB E3B",
-"town": "Fredericton",
-"types": [
-"music",
-"holiday"
-],
-"url": "https://www.facebook.com/events/992359497030693/",
-"source": "Ukrainian Association of Fredericton (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "17:00",
 "title": "Old Souls at Dolan's Pub (Boxing Day, free)",
 "venue": "Dolan's Pub",
 "address": "349 King Street, Fredericton, NB E3B 1B2",
@@ -618,8 +603,8 @@
 "time": "17:00",
 "title": "Beyblade X Weekly Tournaments @ Flippins",
 "venue": "Flippins Bar/Arcade",
-"address": "",
-"town": "",
+"address": "375 King St, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
 "types": [
 "community"
 ],
@@ -1952,6 +1937,20 @@
 },
 {
 "date": "2027-01-12",
+"time": "18:30",
+"title": "Negative Space Floral Paint Night",
+"venue": "The Art Hatchery (Our Home Studio)",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://thearthatchery.ca/calendar/",
+"source": "The Art Hatchery (own page)",
+"multi": false
+},
+{
+"date": "2027-01-12",
 "time": "19:30",
 "title": "Trivia Tuesdays",
 "venue": "Dolan's Pub",
@@ -2288,6 +2287,34 @@
 "multi": false
 },
 {
+"date": "2027-01-16",
+"time": "",
+"title": "Grand Ole Country Jam",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider (own page)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "",
+"title": "The Department of Improvised Comedy",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider (own page)",
+"multi": false
+},
+{
 "date": "2027-01-17",
 "time": "14:00",
 "title": "Open Mic with Derek Gullison (alternate Sundays)",
@@ -2299,6 +2326,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "14:30",
+"title": "Quartet x2 Double Take: Saint John String Quartet and Elm City String Quartet",
+"venue": "Memorial Hall, UNB",
+"address": "UNB Fredericton campus, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://unb.ca/musicunb",
+"source": "UNB Centre for Musical Arts (own page)",
 "multi": false
 },
 {
@@ -2440,6 +2481,20 @@
 ],
 "url": "https://www.facebook.com/events/2241783839918617/",
 "source": "dogearedbooksandmore (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "18:30",
+"title": "Picaroons Evening Paint & Sip",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://thearthatchery.ca/calendar/",
+"source": "The Art Hatchery (own page)",
 "multi": false
 },
 {

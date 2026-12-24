@@ -204,20 +204,6 @@
 },
 {
 "date": "2026-12-27",
-"time": "19:00",
-"title": "St. Raphael's Parish Community Card Party",
-"venue": "Father AA McKinnon Memorial Hall",
-"address": "105 Main Street, Blackville, NB",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/community-card-party/",
-"source": "Father AA McKinnon Memorial Hall (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-27",
 "time": "",
 "title": "Annual Ivan Matchett Tournament (hockey)",
 "venue": "Miramichi Civic Centre and Lord Beaverbrook Arena",
@@ -454,6 +440,20 @@
 "url": "https://www.discovermiramichi.com/events/new-years-eve-at-rodd-miramichi",
 "source": "Discover Miramichi",
 "multi": true
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
+"title": "New Year's Eve Masquerade Dance",
+"venue": "Loggieville Community Hall",
+"address": "Loggieville, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"arts"
+],
+"url": "https://mightymiramichi.com/events",
+"source": "Mighty Miramichi community calendar (listing)",
+"multi": false
 },
 {
 "date": "2026-12-31",

@@ -617,15 +617,29 @@
 "date": "2026-12-26",
 "time": "20:00",
 "title": "🌴 2026 GRAND YEAR-END GALA ✨ CARIBBEAN GLOW NIGHT",
-"venue": "",
+"venue": "Crowne Plaza Moncton Downtown",
 "address": "Crowne Plaza Hotel, 1005 Main St, Moncton, NB E1C 1G9",
 "town": "Moncton",
 "types": [
 "nightlife"
 ],
-"url": "https://tourism.nbse.ca/2026-grand-year-end-gala-caribbean-glow-night",
-"source": "Tourism Southeast NB",
-"multi": true
+"url": "https://www.instagram.com/p/DhOFmC7inDh/",
+"source": "Tourism Southeast NB + Caribbean Events NB (own Instagram post, via Apify)",
+"multi": false
+},
+{
+"date": "2026-12-26",
+"time": "21:00",
+"title": "Cat Sass @ Gallagher's",
+"venue": "Gallagher's Irish Pub",
+"address": "751 Main St, Moncton, NB E1C 1E5",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.songkick.com/concerts/43584561-cat-sass-at-gallaghers?utm_medium=organic&utm_source=microformat",
+"source": "Songkick (Moncton metro) + Gallagher's Irish Pub (own Instagram post, via Apify)",
+"multi": false
 },
 {
 "date": "2026-12-26",
@@ -639,20 +653,6 @@
 ],
 "url": "https://www.facebook.com/events/3820941544711919/",
 "source": "Xeroz Arcade Bar (own page) + Xeroz Arcade Bar (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "",
-"title": "Cat Sass @ Gallagher's",
-"venue": "Gallagher's",
-"address": "Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.songkick.com/concerts/43584561-cat-sass-at-gallaghers?utm_medium=organic&utm_source=microformat",
-"source": "Songkick (Moncton metro)",
 "multi": false
 },
 {
@@ -686,20 +686,6 @@
 },
 {
 "date": "2026-12-27",
-"time": "11:00",
-"title": "Holy SUNDAY Mass at Our Lady of Mercy Catholic Church",
-"venue": "olol.liturgy",
-"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1717196122689183/",
-"source": "olol.liturgy (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-27",
 "time": "11:45",
 "title": "Public Skating - Greenfoot Energy 4-Plex",
 "venue": "Greenfoot Energy 4-Plex",
@@ -711,6 +697,20 @@
 ],
 "url": "https://www.moncton.ca/en/publicskating",
 "source": "City of Moncton (own page)",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "11:45",
+"title": "Public Swim with Wibit inflatable - Dieppe Aquatic Centre",
+"venue": "Dieppe Aquatic and Sports Centre",
+"address": "111 Aquatique St, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"family"
+],
+"url": "https://www.dieppe.ca/media/pdjlx0rg/horaire-du-casd_fetes-2026_fr.pdf",
+"source": "City of Dieppe (own holiday schedule PDF)",
 "multi": false
 },
 {
@@ -744,20 +744,6 @@
 },
 {
 "date": "2026-12-27",
-"time": "15:15",
-"title": "Public Swim - Dieppe Aquatic Centre",
-"venue": "Dieppe Aquatic and Sports Centre",
-"address": "Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"family"
-],
-"url": "",
-"source": "City of Dieppe (regular schedule PDF)",
-"multi": false
-},
-{
-"date": "2026-12-27",
 "time": "16:00",
 "title": "Pop-up Christmas Rooftop Bar at Tire Shack",
 "venue": "Tire Shack Brewing Co.",
@@ -782,7 +768,7 @@
 "community"
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
-"source": "Gallagher's Irish Pub (weekly)",
+"source": "Gallagher's Irish Pub (weekly) + own Instagram post, via Apify",
 "multi": false
 },
 {
@@ -1751,6 +1737,20 @@
 },
 {
 "date": "2027-01-01",
+"time": "12:00",
+"title": "New Year's Levee 2027 (live music, moose milk) - Legion Branch 6",
+"venue": "Royal Canadian Legion Branch #6",
+"address": "100 War Veterans Ave, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.royalcanadianlegionbranch6moncton.com",
+"source": "Royal Canadian Legion Branch 6 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "13:00",
 "title": "New Year's Day in Moncton!",
 "venue": "Crossman Community Centre",
@@ -1803,6 +1803,20 @@
 ],
 "url": "https://tourism.nbse.ca/riverviews-new-years-day-levee",
 "source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "14:00",
+"title": "New Year's Levee at Cheers",
+"venue": "Cheers Beverage Room",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {
@@ -3039,6 +3053,20 @@
 ],
 "url": "https://www.facebook.com/events/2198521154074693/",
 "source": "Blackhorse (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "22:00",
+"title": "Randomz at Hub City Pub",
+"venue": "Hub City Pub (Casino New Brunswick)",
+"address": "21 Casino Drive, Moncton, NB E1G 0R7",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {

@@ -559,20 +559,6 @@
 },
 {
 "date": "2026-12-26",
-"time": "14:00",
-"title": "Free Boxing Day All-Ages Community Skate",
-"venue": "Stu Hurley Arena and Charles Gorman Arena",
-"address": "Charles Gorman Arena, 80 University Ave, Saint John, NB E2K 5B4",
-"town": "Saint John",
-"types": [
-"sports"
-],
-"url": "https://www.facebook.com/events/1151586041024459/",
-"source": "City of Saint John (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-26",
 "time": "16:30",
 "title": "Holiday Dreamland Light Display",
 "venue": "Quispamsis Arts & Culture Park",
@@ -585,20 +571,6 @@
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
 "source": "Discover Saint John + Town of Quispamsis",
 "multi": true
-},
-{
-"date": "2026-12-26",
-"time": "20:00",
-"title": "Boxing Day Pajama Party",
-"venue": "Kent Theatre",
-"address": "24 Coburg St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://yoursaintjohn.ca/events/boxing-day-pajama-party/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
 },
 {
 "date": "2026-12-26",
@@ -631,15 +603,15 @@
 {
 "date": "2026-12-26",
 "time": "21:00",
-"title": "90s & 2000s BOXING DAY Pajama Party",
+"title": "Boxing Day Pajama Party",
 "venue": "Kent Theatre",
-"address": "24 Coburg St, Saint John, NB, Canada E2L 3J5",
+"address": "24 Coburg St, Saint John, NB",
 "town": "Saint John",
 "types": [
-"theatre"
+"nightlife"
 ],
 "url": "https://www.facebook.com/events/1089102174121779/",
-"source": "CLUB Rewind Productions (Facebook)",
+"source": "CLUB Rewind Productions (own Facebook event, via Apify) + Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -774,6 +746,21 @@
 ],
 "url": "https://heroesbeacon.com/events/pokemon/",
 "source": "Heroes' Beacon (own page)",
+"multi": false
+},
+{
+"date": "2026-12-27",
+"time": "12:30",
+"title": "Community Celebration for the Holidays!",
+"venue": "18 Charlotte Street",
+"address": "18 Charlotte St, Saint John, NB E2L 2H4",
+"town": "Saint John",
+"types": [
+"community",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1488880070049930/",
+"source": "Greek - Canadian Community of New Brunswick (own Facebook event, via Apify)",
 "multi": false
 },
 {
