@@ -1,6 +1,20 @@
 [
 {
-"date": "2026-12-23",
+"date": "2026-12-24",
+"time": "08:00",
+"title": "Patinage public de Noël • Christmas Public Skate",
+"venue": "Eugene Leblanc Arena",
+"address": "450 Centrale St, Memramcook, NB E4K 3S5",
+"town": "Memramcook",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/2047742689259338/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-24",
 "time": "08:30",
 "title": "Winter Break Kids Art Camp",
 "venue": "arttimemoncton",
@@ -15,7 +29,7 @@
 "multi": true
 },
 {
-"date": "2026-12-23",
+"date": "2026-12-24",
 "time": "10:00",
 "title": "Moncton Market Food Court",
 "venue": "Moncton Market",
@@ -27,373 +41,6 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
 "source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "11:00",
-"title": "NO FACILITATOR - English Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "12:00",
-"title": "Marché de Dieppe Market - special Christmas market",
-"venue": "Marché de Dieppe Market",
-"address": "333 Acadie Ave, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DfPmBDyEUl-/",
-"source": "@osealavender (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "12:30",
-"title": "Seniors Walking Soccer",
-"venue": "Moncton SportsDome",
-"address": "125 Russ Howard Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Moncton SportsDome (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "13:00",
-"title": "200s card game - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "13:00",
-"title": "Casual Bridge and Games ($5) - Codiac Bridge Club",
-"venue": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor)",
-"address": "429 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://bridgewebs.com/moncton",
-"source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "13:00",
-"title": "Free Oyster Day",
-"venue": "Tide & Boar Gastropub and Ballroom",
-"address": "700 Rue Main, Moncton, NB E1C 1E4",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.facebook.com/events/1706056671036657/",
-"source": "Tide & Boar Gastropub and Ballroom (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "14:30",
-"title": "Cozy Corner: Holiday Fun at the Y",
-"venue": "YMCA Vaughan Harvey",
-"address": "30 War Veterans Ave, Moncton",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgqPL6XCcDK/",
-"source": "@ymcagreatermoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "16:00",
-"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
-"venue": "Tire Shack Brewing Co.",
-"address": "190 John St, Moncton, NB E1C 2H9",
-"town": "Moncton",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
-"source": "tireshackbrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://tourism.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-23",
-"time": "17:00",
-"title": "Wild Lights at the Magnetic Hill Zoo / Zoo en Lumières au Zoo de Magnetic Hill",
-"venue": "Magnetic Hill Zoo",
-"address": "112 Chemin Mountain, Moncton, NB E1C",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/1654262132905458/",
-"source": "Magnetic Hill Zoo (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:00",
-"title": "Dragon Ball Super Masters Locals @ Comic Hunter MONCTON - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1819133032836194/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:00",
-"title": "French Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:00",
-"title": "Murder Mystery Game & Dinner Package",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"sports",
-"food"
-],
-"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-2001005956682",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:00",
-"title": "One Piece TCG Locals @ Comic Hunter MONCTON - Weekly",
-"venue": "The Comic Hunter",
-"address": "321 St George St, Moncton, NB E1C 1W8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/25865194289813642/",
-"source": "The Comic Hunter (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:00",
-"title": "Running Room Moncton Free Run Club",
-"venue": "Running Room Moncton (Landing at the Bend)",
-"address": "300 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://ca.shop.runningroom.com/en_ca/runclub",
-"source": "Running Room Moncton (Landing at the Bend) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:30",
-"title": "RLC Weekly Wednesday Night",
-"venue": "100064529896584",
-"address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1477119863847091/",
-"source": "100064529896584 (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"title": "Dart Night at the Legion",
-"venue": "Royal Canadian Legion",
-"address": "31 Legion St, Hillsborough, NB E4H 2W7",
-"town": "Hillsborough",
-"types": [
-"community"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3113/1798066800000",
-"source": "Connecting Albert County (Hillsborough community calendar)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"title": "Daryn Hudson at Gallagher's Irish Pub",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB E1C 1E5",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhNvF3zhH93/",
-"source": "gallaghersirishpubmoncton (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "20:00",
-"title": "!!Calactus Employee Benefit Show!!",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.facebook.com/events/2620093675084758/",
-"source": "Xeroz Arcade Bar (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "20:00",
-"title": "Tibb's Eve Party: Marty Surette and Ben Melanson at CAVOK Brewing",
-"venue": "CAVOK Brewing Co.",
-"address": "",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/Dg8QnpAP4hY/",
-"source": "cavokbrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "20:00",
-"title": "Trivia Night at Third Glass",
-"venue": "Third Glass",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/Df5AVKutO9-/",
-"source": "@thirdglassbar (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "20:30",
-"title": "SimBang Gabi Celebrations at Our Lady of Mercy Church",
-"venue": "olol.liturgy",
-"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1466750988205090/",
-"source": "olol.liturgy (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "21:00",
-"title": "Calactus Employee Benefit Show",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "",
-"source": "Xeroz Arcade Bar",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-23",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "08:00",
-"title": "Patinage public de Noël • Christmas Public Skate",
-"venue": "Eugene Leblanc Arena",
-"address": "450 Centrale St, Memramcook, NB E4K 3S5",
-"town": "Memramcook",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/2047742689259338/",
-"source": "Village of Memramcook (Facebook)",
 "multi": false
 },
 {
@@ -451,6 +98,20 @@
 "url": "https://monctonlivemusic.ca/event/jam-with-tim-at-the-igloo-88/",
 "source": "Igloo Beverage Room (weekly)",
 "multi": false
+},
+{
+"date": "2026-12-24",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-24",
@@ -1244,6 +905,20 @@
 },
 {
 "date": "2026-12-30",
+"time": "18:30",
+"title": "Bingo Night & Happy Hour at Tait House – Every Wednesday",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/bingo-night-happy-hour-at-tait-house-every-wednesday-tickets-1985955574584",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-30",
 "time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
@@ -1424,6 +1099,20 @@
 "url": "https://monctonlivemusic.ca/events/",
 "source": "Moncton Live Music (listing)",
 "multi": false
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"title": "NUIT DE LA TRAVERSÉE",
+"venue": "Crowne Plaza Moncton Downtown by IHG",
+"address": "1005 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/billets-nuit-de-la-traversee-2007378887289",
+"source": "Eventbrite",
+"multi": true
 },
 {
 "date": "2026-12-31",
@@ -2175,7 +1864,7 @@
 {
 "date": "2027-01-04",
 "time": "10:00",
-"title": "Creat-ABILITY Mornings (EN/FR)",
+"title": "Create-Ability Mornings (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
@@ -5731,6 +5420,20 @@
 },
 {
 "date": "2027-01-23",
+"time": "09:00",
+"title": "The Bridge Conference 2027",
+"venue": "Crandall University",
+"address": "333 Gorge Road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/the-bridge-conference-2027-tickets-2007762851737",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "10:00",
 "title": "Book Club: Mystery (EN)",
 "venue": "Moncton Public Library",
@@ -6080,6 +5783,20 @@
 ],
 "url": "https://www.showpass.com/hilton-garden-inn-monk10-2/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "",
+"title": "Moncton Tidal Blast Cheerleading Championship",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-tidal-blast-cheerleading-championship",
+"source": "City of Moncton",
 "multi": false
 },
 {
@@ -7892,20 +7609,6 @@
 "url": "https://www.xerozarcadebar.com/",
 "source": "Xeroz Arcade Bar (weekly)",
 "multi": false
-},
-{
-"date": "2027-01-31",
-"time": "19:00",
-"title": "NUIT DE LA TRAVERSÉE",
-"venue": "Crowne Plaza Moncton Downtown by IHG",
-"address": "1005 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/billets-nuit-de-la-traversee-2007378887289",
-"source": "Eventbrite",
-"multi": true
 },
 {
 "date": "2027-01-31",
@@ -9832,6 +9535,20 @@
 "multi": false
 },
 {
+"date": "2027-02-12",
+"time": "",
+"title": "Volleyball NB East Coast Open",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/volleyball-nb-east-coast-open",
+"source": "City of Moncton",
+"multi": true
+},
+{
 "date": "2027-02-13",
 "time": "08:00",
 "title": "Dieppe Market",
@@ -9904,14 +9621,14 @@
 {
 "date": "2027-02-13",
 "time": "10:00",
-"title": "2026 PolarFest",
+"title": "2027 PolarFest",
 "venue": "",
 "address": "Centennial Park, 801 St. George blvd, Moncton, NB",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/2026-polarfest",
+"url": "https://tourism.nbse.ca/2027-polarfest",
 "source": "Tourism Southeast NB",
 "multi": true
 },
@@ -11206,7 +10923,7 @@
 "markets"
 ],
 "url": "https://k945.ca/event/the-moncton-medieval-market/",
-"source": "K94.5 community calendar",
+"source": "K94.5 community calendar + City of Moncton",
 "multi": false
 },
 {
@@ -11449,6 +11166,20 @@
 ],
 "url": "",
 "source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "",
+"title": "Fight League Atlantic",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/fight-league-atlantic-0",
+"source": "City of Moncton",
 "multi": false
 },
 {
@@ -12274,6 +12005,20 @@
 {
 "date": "2027-02-26",
 "time": "19:00",
+"title": "Paddling Film Festival 2027 - Moncton, NB",
+"venue": "Centre des Arts et de la Culture de Dieppe - Dieppe Arts and Culture Center",
+"address": "331 Acadie Avenue, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.ca/e/paddling-film-festival-2027-moncton-nb-tickets-2005469157235",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "19:00",
 "title": "Shuffleboard - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -12525,6 +12270,20 @@
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
+},
+{
+"date": "2027-02-27",
+"time": "",
+"title": "Varsity Cheer - Atlantic Showdown 2027",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/varsity-cheer-atlantic-showdown-2027",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2027-02-28",
@@ -17507,6 +17266,20 @@
 "multi": false
 },
 {
+"date": "2027-04-03",
+"time": "",
+"title": "Moncton Multiples Consignment Sale",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-multiples-consignment-sale",
+"source": "City of Moncton",
+"multi": false
+},
+{
 "date": "2027-04-04",
 "time": "13:00",
 "title": "Drop-in Drawing Sessions (EN/FR)",
@@ -18223,6 +17996,20 @@
 {
 "date": "2027-04-10",
 "time": "20:00",
+"title": "Russell Peters Live",
+"venue": "",
+"address": "Casino, NB, 21 Casino Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://tourism.nbse.ca/russell-peters-live",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-04-10",
+"time": "20:00",
 "title": "The Great Canadian Comedy Caravan Tour",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -18753,6 +18540,20 @@
 "multi": false
 },
 {
+"date": "2027-04-14",
+"time": "",
+"title": "Kent Pro Show",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/kent-pro-show",
+"source": "City of Moncton",
+"multi": false
+},
+{
 "date": "2027-04-15",
 "time": "09:00",
 "title": "Pleine conscience et qualité de vie au travail",
@@ -19046,7 +18847,7 @@
 "community"
 ],
 "url": "https://www.facebook.com/events/1139399035763872/",
-"source": "Avenir Centre (Facebook)",
+"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -19470,6 +19271,20 @@
 "url": "https://www.songkick.com/concerts/43583423-john-muirhead-at-holy-whale-beer-hall?utm_medium=organic&utm_source=microformat",
 "source": "Songkick (Moncton metro)",
 "multi": false
+},
+{
+"date": "2027-04-22",
+"time": "",
+"title": "Moncton Rock & Gem Show",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-rock-gem-show",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2027-04-23",
@@ -20287,6 +20102,20 @@
 "multi": false
 },
 {
+"date": "2027-04-30",
+"time": "",
+"title": "2027 Volleyball Youth Nationals",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/2027-volleyball-youth-nationals",
+"source": "City of Moncton",
+"multi": true
+},
+{
 "date": "2027-05-01",
 "time": "08:00",
 "title": "Dieppe Market",
@@ -20999,6 +20828,20 @@
 "url": "https://tourism.nbse.ca/queen-its-kinda-magic-0",
 "source": "Tourism Southeast NB",
 "multi": false
+},
+{
+"date": "2027-05-07",
+"time": "",
+"title": "Atlantic Truck Show",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr., Moncton, NB E1C 3T1",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/atlantic-truck-show",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2027-05-08",
@@ -22263,6 +22106,20 @@
 },
 {
 "date": "2027-05-21",
+"time": "18:00",
+"title": "Legion Cards",
+"venue": "Royal Canadian Legion",
+"address": "31 Legion St, Hillsborough, NB E4H 2W7",
+"town": "Hillsborough",
+"types": [
+"community"
+],
+"url": "https://tockify.com/connecting.albert.county/detail/2868/1810933200000",
+"source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-05-21",
 "time": "20:00",
 "title": "Mario Tessier",
 "venue": "Capitol Theatre",
@@ -22287,6 +22144,20 @@
 ],
 "url": "https://tourism.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-05-22",
+"time": "08:00",
+"title": "Karaoke at the Legion",
+"venue": "Royal Canadian Legion",
+"address": "31 Legion St, Hillsborough, NB E4H 2W7",
+"town": "Hillsborough",
+"types": [
+"nightlife"
+],
+"url": "https://tockify.com/connecting.albert.county/detail/3114/1810983600000",
+"source": "Connecting Albert County (Hillsborough community calendar)",
 "multi": false
 },
 {
@@ -25173,6 +25044,20 @@
 ],
 "url": "https://www.facebook.com/events/2555815254938148/",
 "source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-06-25",
+"time": "16:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
 "multi": false
 },
 {

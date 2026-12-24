@@ -1,90 +1,5 @@
 [
 {
-"date": "2026-12-23",
-"time": "10:00",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-23",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:00",
-"title": "Sonny Newman live at Riverside Pub",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"nightlife"
-],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
-"source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"title": "A Community Christmas Eve (The Point Church, free tickets online)",
-"venue": "JMH (James M. Hill school)",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhNr2L9FeVA/",
-"source": "thepointchurchca (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"title": "Christmas Eve at James M. Hill",
-"venue": "James M Hill High School Theater",
-"address": "128 Henderson Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387306390",
-"source": "Eventbrite + AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"title": "Crib",
-"venue": "Club d'âge d'or de Neguac",
-"address": "135 rue Fair Isle, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:30",
-"title": "Cribbage – Sunny Corner",
-"venue": "Sunny Corner Legion",
-"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-23",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
 "date": "2026-12-24",
 "time": "16:30",
 "title": "A Community Christmas Eve (The Point Church)",
@@ -141,6 +56,34 @@
 "url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387317423",
 "source": "Eventbrite",
 "multi": false
+},
+{
+"date": "2026-12-24",
+"time": "18:00",
+"title": "Christmas Eve-Service of Song",
+"venue": "302 Big Ferry Rd , Miramichi, NB, Canada, New Brunswick E1V 6Y3",
+"address": "18814 HWY-8, Miramichi, NB E1V, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"holiday"
+],
+"url": "https://allevents.in/miramichi/christmas-eve-service-of-song/200031364939035",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-24",
+"time": "19:00",
+"title": "Christmas Eve at James M. Hill",
+"venue": "James M Hill High School Theater",
+"address": "128 Henderson Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"holiday"
+],
+"url": "https://allevents.in/miramichi/christmas-eve-at-james-m-hill/100002004387294354",
+"source": "AllEvents",
+"multi": true
 },
 {
 "date": "2026-12-25",
@@ -541,6 +484,20 @@
 "multi": false
 },
 {
+"date": "2027-01-01",
+"time": "14:00",
+"title": "New Year's Day Levee at the Legion",
+"venue": "Royal Canadian Legion Doaktown Br23",
+"address": "8 Dr Hamilton Dr, Doaktown, NB E9C 1B8, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/new-years-day-levee-at-the-legion/200031362482008",
+"source": "AllEvents",
+"multi": false
+},
+{
 "date": "2027-01-02",
 "time": "18:00",
 "title": "Shane Dougthwright live at Riverside Pub",
@@ -751,6 +708,34 @@
 "multi": false
 },
 {
+"date": "2027-01-07",
+"time": "",
+"title": "Cribbage – Quarryville",
+"venue": "Knights of Columbus Hall",
+"address": "3677 Route 108, Quarryville",
+"town": "Quarryville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2027-01-07",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "",
+"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
+"venue": "Miramichi Folklore Park",
+"address": "46 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2027-01-07",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
 "date": "2027-01-08",
 "time": "10:00",
 "title": "Parent & Littles Swim",
@@ -763,20 +748,6 @@
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "Golden Hawk Pool (weekly)",
 "multi": false
-},
-{
-"date": "2027-01-08",
-"time": "10:00",
-"title": "Songs & Rhymes for children ages 16 mos.-5 years.",
-"venue": "Max Aitken Academy",
-"address": "58 Crocker Crescent, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family"
-],
-"url": "https://allevents.in/miramichi/songs-and-rhymes-for-children-ages-16-mos-5-years/200031293394535",
-"source": "AllEvents",
-"multi": true
 },
 {
 "date": "2027-01-08",
@@ -902,7 +873,7 @@
 ],
 "url": "https://allevents.in/miramichi/songs-and-rhymes/200031360051530",
 "source": "AllEvents",
-"multi": true
+"multi": false
 },
 {
 "date": "2027-01-14",
@@ -1937,7 +1908,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/greater-miramichi-regional-housing-and-construction-forum-2027-tickets-2003914848255",
-"source": "Eventbrite + AllEvents",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2728,14 +2699,14 @@
 "date": "2027-04-23",
 "time": "20:00",
 "title": "John Muirhead - The Never Ending Road Tour",
-"venue": "New Maritime Beer Company",
-"address": "55 Newcastle Boulevard, Miramichi, NB",
+"venue": "New Maritime Beer Co.",
+"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.eventbrite.ca/e/john-muirhead-the-never-ending-road-tour-tickets-2005970869871",
-"source": "Eventbrite + New Maritime Beer Co. (Facebook)",
+"url": "https://www.facebook.com/events/1478371023626753/",
+"source": "New Maritime Beer Co. (Facebook)",
 "multi": false
 },
 {

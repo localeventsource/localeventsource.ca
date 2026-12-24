@@ -1,205 +1,5 @@
 [
 {
-"date": "2026-12-23",
-"time": "06:00",
-"title": "Magic the Gathering: Commander",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/groups/HeroesBeaconMTG/",
-"source": "Heroes' Beacon",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-23",
-"time": "16:00",
-"title": "After School Special",
-"venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/after-school-special/2026-12-23/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "16:00",
-"title": "Gingerbread Trail 2026 in Uptown Saint John",
-"venue": "Uptown Saint John",
-"address": "17 Canterbury St, Saint John, NB E2L 2C3",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1332310249021993/",
-"source": "Uptown Saint John (Facebook)",
-"multi": true
-},
-{
-"date": "2026-12-23",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:00",
-"title": "MTG: Commander at Heroes' Beacon",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1877388139559453/",
-"source": "Heroes' Beacon (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "18:30",
-"title": "Annual Christmas Skate - Summit Centre",
-"venue": "Town of Hampton",
-"address": "",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/2186017488972059/",
-"source": "Town of Hampton (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"title": "35+ Party Night with DJ Jason (90s and 2000s)",
-"venue": "Five & Dime",
-"address": "40 Grannan St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhOg4o0DTSq/",
-"source": "fiveanddimesj (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"title": "Kick Off Christmas East Coast Style",
-"venue": "Saint John Ale House",
-"address": "1 Market Square, Saint John",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://www.instagram.com/p/DgX5z3uicWw/",
-"source": "@sjah_nb (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:00",
-"title": "The Wednesday Unwind (free live jazz) at Wasted Day",
-"venue": "Wasted Day Brewing",
-"address": "36 Water Street, Saint John",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/Df0fF2TCWwQ/",
-"source": "@wasteddaybrew (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "19:30",
-"title": "Tibb's Eve with Farriage at The Warehouse Lounge (no cover)",
-"venue": "The Warehouse Lounge",
-"address": "7 Bridge St, Apohaqui, NB",
-"town": "",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhQHFW4p3-U/",
-"source": "thewarehouse.nb (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "20:00",
-"title": "Open Mic Night at O’Leary’s Pub",
-"venue": "O’Leary’s Pub",
-"address": "46 Princess Street, Saint John, NB E2L 1K2",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/open-mic-night-at-olearys-pub-2/2026-12-23/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-23",
-"time": "",
-"title": "#BeccaToldMeTo Blood Donation",
-"venue": "405 University Av",
-"address": "405 University Av, Saint John, NB, E2L-1R7",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://yoursaintjohn.ca/events/beccatoldmeto-blood-donation/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": true
-},
-{
-"date": "2026-12-23",
-"time": "",
-"title": "Hampton - Free Holiday Skates",
-"venue": "Your Saint John community calendar (Country 94 / K100)",
-"address": "",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://yoursaintjohn.ca/events/hampton-free-holiday-skates/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": true
-},
-{
 "date": "2026-12-24",
 "time": "09:00",
 "title": "Christmas Eve Roller Skate Party - Field House",
@@ -226,7 +26,7 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
 "source": "Discover Saint John",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-24",
@@ -297,20 +97,6 @@
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
 "multi": false
-},
-{
-"date": "2026-12-24",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
 },
 {
 "date": "2026-12-24",
@@ -414,6 +200,20 @@
 {
 "date": "2026-12-24",
 "time": "",
+"title": "#BeccaToldMeTo Blood Donation",
+"venue": "405 University Av",
+"address": "405 University Av, Saint John, NB, E2L-1R7",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/beccatoldmeto-blood-donation/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": true
+},
+{
+"date": "2026-12-24",
+"time": "",
 "title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
 "venue": "Beer Bread",
 "address": "7 Market Square, Saint John, NB E2l 1e8",
@@ -424,48 +224,6 @@
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2026-12-24/",
 "source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "",
-"title": "Carnegie Colours",
-"venue": "Saint John Arts Centre",
-"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
-"town": "Saint John",
-"types": [
-"arts"
-],
-"url": "https://yoursaintjohn.ca/events/carnegie-colours/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-24",
-"time": "",
-"title": "Fibre Fest 2026 (Fibre-Related Arts Gathering)",
-"venue": "Community Centrum (rear entrance)",
-"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
-"town": "Grand Bay-Westfield",
-"types": [
-"arts"
-],
-"url": "https://grandbaywestfield.ca/eventscalendar/fibre-fest-2026-fibre-related-arts-gathering/",
-"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -939,6 +697,20 @@
 },
 {
 "date": "2026-12-28",
+"time": "16:30",
+"title": "Holiday Dreamland Light Display",
+"venue": "Quispamsis Arts & Culture Park",
+"address": "12 Landing Court, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"holiday"
+],
+"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
+"source": "Discover Saint John",
+"multi": true
+},
+{
+"date": "2026-12-28",
 "time": "18:00",
 "title": "Smash Bros Melee",
 "venue": "Heroes' Beacon",
@@ -1024,15 +796,15 @@
 {
 "date": "2026-12-29",
 "time": "18:00",
-"title": "Battletech at Heroes' Beacon",
+"title": "Battletech",
 "venue": "Heroes' Beacon",
 "address": "25 Charlotte Street, Saint John, NB E2L 2H3",
 "town": "Saint John",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1593104115441231/",
-"source": "Heroes' Beacon (Facebook)",
+"url": "https://www.facebook.com/events/856765956362409/856765969695741/",
+"source": "Heroes' Beacon + Heroes' Beacon (Facebook)",
 "multi": false
 },
 {
@@ -1901,13 +1673,13 @@
 "time": "18:30",
 "title": "The Biblio Cup Book Club meeting - Deep Deceit",
 "venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Unit 132, Saint John, NB, Canada E2L 4Z6",
+"address": "1 Market Square, Unit 132, Saint John, NB",
 "town": "Saint John",
 "types": [
 "arts"
 ],
-"url": "https://www.facebook.com/events/1758571759232903/",
-"source": "The Write Cup Bookstore Cafe (Facebook)",
+"url": "https://allevents.in/saint-john/the-biblio-cup-book-club-meeting-deep-deceit/200031306446043",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents) + The Write Cup Bookstore Cafe (Facebook)",
 "multi": false
 },
 {
@@ -2423,15 +2195,15 @@
 {
 "date": "2027-01-09",
 "time": "20:00",
-"title": "Next Stop Comedy at Chopshaven! - Saint John, NB",
+"title": "Next Stop Comedy at Chopshaven",
 "venue": "Chopshaven",
-"address": "535 Westmorland Rd, Saint John, NB",
+"address": "535 Westmorland Rd, Saint John, NB E2J 3T3",
 "town": "Saint John",
 "types": [
 "theatre"
 ],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-chopshaven-saint-john-nb-tickets-2004166307376",
-"source": "Eventbrite + Your Saint John community calendar (Country 94 / K100)",
+"url": "https://yoursaintjohn.ca/events/next-stop-comedy-at-chopshaven/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -3041,7 +2813,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/james-mullinger-unplanned-unscripted-off-the-cuff-3/2027-01-15/",
-"source": "Uptown Saint John + Saint John Theatre Company (Showpass) + Discover Saint John",
+"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Saint John Theatre Company (Showpass) + Discover Saint John",
 "multi": false
 },
 {
@@ -3590,6 +3362,20 @@
 ],
 "url": "https://www.instagram.com/p/DhGVppmjpe7/",
 "source": "saintjohnfpl (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "18:30",
+"title": "Creative Night at Chroma",
+"venue": "Chroma NB",
+"address": "200 Carmarthen Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/creative-night-at-chroma-tickets-2006213000089",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -15089,6 +14875,63 @@
 "food"
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-06-24/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-25",
+"time": "16:30",
+"title": "MIX Live Music and Cocktails Friday",
+"venue": "MIX Resto | Bar",
+"address": "39 King Street, Saint John, NB E2L 4W3",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-06-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-25",
+"time": "19:00",
+"title": "LIVE JAZZ FRIDAY'S",
+"venue": "Trinity Galleries",
+"address": "128 Germain St., Saint John, NB E2L 2E7",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://uptownsj.com/event/live-jazz-fridays/2027-06-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-25",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-25",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-25/",
 "source": "Uptown Saint John",
 "multi": false
 },
