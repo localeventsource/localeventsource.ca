@@ -1,91 +1,5 @@
 [
 {
-"date": "2026-12-24",
-"time": "16:30",
-"title": "A Community Christmas Eve (The Point Church)",
-"venue": "The Point Church",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.instagram.com/p/Df7g3Q3pV9b/",
-"source": "@thepointchurchca (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "16:30",
-"title": "Christmas Eve at James M. Hill",
-"venue": "James M Hill High School Theater",
-"address": "128 Henderson Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387316420",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "18:00",
-"title": "A Community Christmas Eve, 6 PM service (The Point Church)",
-"venue": "JMH (James M. Hill school)",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhNr2L9FeVA/",
-"source": "thepointchurchca (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "18:00",
-"title": "Christmas Eve at James M. Hill",
-"venue": "James M Hill High School Theater",
-"address": "128 Henderson Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://www.eventbrite.com/e/christmas-eve-at-james-m-hill-tickets-2004387317423",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "18:00",
-"title": "Christmas Eve-Service of Song",
-"venue": "302 Big Ferry Rd , Miramichi, NB, Canada, New Brunswick E1V 6Y3",
-"address": "18814 HWY-8, Miramichi, NB E1V, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://allevents.in/miramichi/christmas-eve-service-of-song/200031364939035",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "19:00",
-"title": "Christmas Eve at James M. Hill",
-"venue": "James M Hill High School Theater",
-"address": "128 Henderson Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"holiday"
-],
-"url": "https://allevents.in/miramichi/christmas-eve-at-james-m-hill/100002004387294354",
-"source": "AllEvents",
-"multi": true
-},
-{
 "date": "2026-12-25",
 "time": "22:00",
 "title": "Christmas Night Karaoke at The Classic Bar",
@@ -430,15 +344,15 @@
 "date": "2026-12-31",
 "time": "21:00",
 "title": "New Year's Eve Rager",
-"venue": "New Maritime Beer Co.",
-"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
+"venue": "Kinsmen Club of the Miramichi",
+"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1710400663914269/",
-"source": "New Maritime Beer Co. (Facebook) + Discover Miramichi",
-"multi": false
+"url": "https://www.discovermiramichi.com/events/new-years-eve-ranger",
+"source": "Discover Miramichi",
+"multi": true
 },
 {
 "date": "2026-12-31",
@@ -1334,7 +1248,7 @@
 "theatre"
 ],
 "url": "https://www.eventbrite.com/e/checked-out-at-the-rodd-stand-up-comedy-feat-brad-rice-and-guests-tickets-2007714426897",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -1530,7 +1444,7 @@
 "music"
 ],
 "url": "https://www.eventbrite.ca/e/guns-n-roses-tribute-nice-boys-tickets-2005980774496",
-"source": "Eventbrite + AllEvents + New Maritime Beer Co. (Facebook)",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -1870,20 +1784,6 @@
 "multi": false
 },
 {
-"date": "2027-02-20",
-"time": "20:00",
-"title": "Jeff Martin of The Tea Party live in Miramichi",
-"venue": "New Maritime Beer Co.",
-"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
-"town": "Miramichi",
-"types": [
-"food"
-],
-"url": "https://www.facebook.com/events/1146900197780045/",
-"source": "New Maritime Beer Co. (Facebook)",
-"multi": false
-},
-{
 "date": "2027-02-21",
 "time": "14:00",
 "title": "Miramichi Timberwolves vs. Amherst Ramblers",
@@ -1936,7 +1836,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/greater-miramichi-regional-housing-and-construction-forum-2027-tickets-2003914848255",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -2727,14 +2627,14 @@
 "date": "2027-04-23",
 "time": "20:00",
 "title": "John Muirhead - The Never Ending Road Tour",
-"venue": "New Maritime Beer Co.",
-"address": "55 Newcastle Blvd, Miramichi, NB E1V 2B2",
+"venue": "New Maritime Beer Company",
+"address": "55 Newcastle Boulevard, Miramichi, NB",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1478371023626753/",
-"source": "New Maritime Beer Co. (Facebook)",
+"url": "https://www.eventbrite.ca/e/john-muirhead-the-never-ending-road-tour-tickets-2005970869871",
+"source": "Eventbrite",
 "multi": false
 },
 {

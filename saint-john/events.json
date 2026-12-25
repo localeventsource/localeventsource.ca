@@ -1,232 +1,5 @@
 [
 {
-"date": "2026-12-24",
-"time": "09:00",
-"title": "Christmas Eve Roller Skate Party - Field House",
-"venue": "Town of Hampton",
-"address": "808 Main St, Hampton, NB E5N 6E1",
-"town": "Hampton",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/29515022118155551/",
-"source": "Town of Hampton (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "09:00",
-"title": "The Gingerbread Trail",
-"venue": "Uptown Saint John",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/gingerbread-trail-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "09:30",
-"title": "Canadian Blood Services | Donate with SJA Therapy Dogs",
-"venue": "Canadian Blood Services",
-"address": "405 University Ave, Saint John, NB E2K 0H6, Saint John",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://yoursaintjohn.ca/events/canadian-blood-services-donate-with-sja-therapy-dogs/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "10:00",
-"title": "Christmas Eve Community Skate (free)",
-"venue": "Stewart Hurley Arena",
-"address": "1500 Hickey Road, Saint John, NB",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://saintjohn.ca/en/event-calendar-list",
-"source": "City of Saint John (own page)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "13:00",
-"title": "Yip Cider Tour",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "16:00",
-"title": "After School Special",
-"venue": "The Mars Hotel Cocktail Lounge",
-"address": "60 Water Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/after-school-special/2026-12-24/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "16:30",
-"title": "TRINITY's Family Christmas Eve Service",
-"venue": "Trinity Anglican Church",
-"address": "115 Charlotte Street, Saint John, NB E2L 2J2",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1758832812508654/",
-"source": "Trinity Anglican Church (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "18:00",
-"title": "Between the Panels",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/491477354833005/",
-"source": "Heroes' Beacon",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "18:00",
-"title": "Board Game Night",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://heroesbeacon.com/events/board-game-night/",
-"source": "Heroes' Beacon",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "18:00",
-"title": "Disney Lorcana",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://heroesbeacon.com/events/disney-lorcana/",
-"source": "Heroes' Beacon",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "19:00",
-"title": "Christmas Eve Service at St. Luke's",
-"venue": "St. Luke's Anglican Church",
-"address": "Parish Of Portland, 375 Main Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://yoursaintjohn.ca/events/christmas-eve-service-at-st-lukes/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "21:00",
-"title": "Sarahtonein at O’Leary’s Pub",
-"venue": "O’Leary’s Pub",
-"address": "46 Princess Street, Saint John, NB E2L 1K2",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://uptownsj.com/event/sarahtonein-at-olearys-pub/2026-12-24/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "23:00",
-"title": "TRINITY's Candlelight Christmas Eve Service",
-"venue": "Trinity Anglican Church",
-"address": "115 Charlotte Street, Saint John, NB E2L 2J2",
-"town": "Saint John",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/2244227406140774/",
-"source": "Trinity Anglican Church (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "",
-"title": "#BeccaToldMeTo Blood Donation",
-"venue": "405 University Av",
-"address": "405 University Av, Saint John, NB, E2L-1R7",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://yoursaintjohn.ca/events/beccatoldmeto-blood-donation/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": true
-},
-{
-"date": "2026-12-24",
-"time": "",
-"title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
-"venue": "Beer Bread",
-"address": "7 Market Square, Saint John, NB E2l 1e8",
-"town": "Saint John",
-"types": [
-"music",
-"food"
-],
-"url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2026-12-24/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
 "date": "2026-12-25",
 "time": "10:30",
 "title": "TRINITY's Christmas Day Service",
@@ -879,6 +652,34 @@
 "multi": true
 },
 {
+"date": "2026-12-29",
+"time": "",
+"title": "SJ Reversal – Weekly Street Fighter 6 and Guilty Gear STRIVE tournaments",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/sj-reversal-weekly-street-fighter-6-and-guilty-gear-strive-tournaments/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "06:00",
+"title": "Magic the Gathering: Commander",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/groups/HeroesBeaconMTG/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
 "date": "2026-12-30",
 "time": "16:00",
 "title": "After School Special",
@@ -1198,6 +999,20 @@
 ],
 "url": "https://www.eventbrite.com/e/ship-happens-tickets-2002952810775",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "18:00",
+"title": "Board Game Night",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://heroesbeacon.com/events/board-game-night/",
+"source": "Heroes' Beacon",
 "multi": false
 },
 {
@@ -3016,6 +2831,20 @@
 {
 "date": "2027-01-16",
 "time": "19:00",
+"title": "Saint John Flames Home Game",
+"venue": "Lord Beaverbrook Rink",
+"address": "536 Main St, Saint John, NB E2K 1J4, Saint John, NB E2K 1J4",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://yoursaintjohn.ca/events/saint-john-flames-home-game-11/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "19:00",
 "title": "Saint John Flames Vs Dalhousie Marauders",
 "venue": "Lord Beaverbrook Rink",
 "address": "536 Main Street, Saint John, NB",
@@ -3376,6 +3205,20 @@
 ],
 "url": "https://www.facebook.com/events/1806930440534598/",
 "source": "Chroma NB (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "19:00",
+"title": "15FirstDates Saint John Speed Dating (Age 30-40)",
+"venue": "Five and Dime",
+"address": "40 Grannan Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/15firstdates-saint-john-speed-dating-age-30-40-tickets-2007886195662",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -14918,6 +14761,62 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/we-were-here/2027-06-25/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-06-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-06-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-26/",
 "source": "Uptown Saint John",
 "multi": false
 },

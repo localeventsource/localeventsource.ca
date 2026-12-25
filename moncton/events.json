@@ -1,133 +1,5 @@
 [
 {
-"date": "2026-12-24",
-"time": "08:00",
-"title": "Patinage public de Noël • Christmas Public Skate",
-"venue": "Eugene Leblanc Arena",
-"address": "450 Centrale St, Memramcook, NB E4K 3S5",
-"town": "Memramcook",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/2047742689259338/",
-"source": "Village of Memramcook (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "08:30",
-"title": "Winter Break Kids Art Camp",
-"venue": "arttimemoncton",
-"address": "525 Main St, Moncton, NB E1C 1C4",
-"town": "Moncton",
-"types": [
-"family",
-"arts"
-],
-"url": "https://www.facebook.com/events/1679267387262422/",
-"source": "arttimemoncton (Facebook)",
-"multi": true
-},
-{
-"date": "2026-12-24",
-"time": "10:00",
-"title": "Moncton Market Food Court",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"markets",
-"food"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "10:00",
-"title": "Morning Mingle (drop-in social)",
-"venue": "Uplands Baptist Church",
-"address": "398 Salisbury Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Uplands Baptist Church (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "13:00",
-"title": "THURSDAY NOON CONFESSIONS AND 1PM MASSES AT OUR LADY OF MERCY CHURCH",
-"venue": "olol.liturgy",
-"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1554042102763308/",
-"source": "olol.liturgy (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "18:00",
-"title": "Chris Colepaugh at Holy Whale (Fox n Hound)",
-"venue": "Holy Whale (Fox n Hound)",
-"address": "720 Coverdale Road, Riverview, NB E1B 3L8",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://monctonlivemusic.ca/events/",
-"source": "Moncton Live Music (listing)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "20:30",
-"title": "Jam with Tim at the Igloo (open jam)",
-"venue": "Igloo Beverage Room",
-"address": "300 Elmwood Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://monctonlivemusic.ca/event/jam-with-tim-at-the-igloo-88/",
-"source": "Igloo Beverage Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-24",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-24",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
 "date": "2026-12-25",
 "time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
@@ -1821,7 +1693,7 @@
 {
 "date": "2027-01-04",
 "time": "10:00",
-"title": "Create-Ability Mornings (EN/FR)",
+"title": "Creat-ABILITY Mornings (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
@@ -4447,6 +4319,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-18",
+"time": "11:00",
+"title": "Moncton Healthcare Job Fair - Moncton Career Fair",
+"venue": "Moncton",
+"address": "Job Fair, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://www.eventbrite.com/e/moncton-healthcare-job-fair-moncton-career-fair-registration-2006103498567",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -24945,6 +24831,118 @@
 ],
 "url": "https://tourism.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "08:00",
+"title": "Dieppe Market",
+"venue": "",
+"address": "232 Gauvin Road, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/dieppe-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://tourism.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "10:00",
+"title": "Book Club: Mystery (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "10:00",
+"title": "Creative Writer's Circle (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "14:00",
+"title": "Chinese Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "14:00",
+"title": "Dungeons & Dragons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "14:00",
+"title": "Origami Club (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
