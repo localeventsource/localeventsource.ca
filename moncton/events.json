@@ -129,34 +129,6 @@
 },
 {
 "date": "2026-12-25",
-"time": "18:30",
-"title": "Fun on Ice",
-"venue": "Place 1604",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"family"
-],
-"url": "https://calendrier-calendar.dieppe.ca/default/Detail/2026-12-25-1830-Fun-on-Ice",
-"source": "City of Dieppe (own calendar)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "19:00",
-"title": "Friday Nights with Amine Saasaai",
-"venue": "6 Gordon Street",
-"address": "6 Gordon St, Moncton, NB E1C 1L7",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/3055271724680071/",
-"source": "LOLI Café & Lounge (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-25",
 "time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
@@ -172,17 +144,16 @@
 },
 {
 "date": "2026-12-26",
-"time": "12:00",
-"title": "Christmas Letter from Six Saints",
-"venue": "St. George's Anglican Church (Parish of Six Saints)",
-"address": "Moncton, NB",
+"time": "14:00",
+"title": "Public Swim ($3) - Greater Moncton YMCA",
+"venue": "Greater Moncton YMCA",
+"address": "30 War Veterans Ave, Moncton, NB E1C 0B3",
 "town": "Moncton",
 "types": [
-"community",
-"holiday"
+"family"
 ],
-"url": "https://www.facebook.com/events/1022519673553094/",
-"source": "St. George's Anglican Church (Parish of Six Saints) (Facebook)",
+"url": "https://moncton.ymca.ca/wp-content/uploads/2026/12/VH-Program-Schedule-Holiday-2026-V2.pdf",
+"source": "YMCA of Greater Moncton (own holiday schedule PDF)",
 "multi": false
 },
 {
@@ -336,7 +307,7 @@
 "time": "11:45",
 "title": "Public Skating - Greenfoot Energy 4-Plex",
 "venue": "Greenfoot Energy 4-Plex",
-"address": "Moncton, NB",
+"address": "55 Russ Howard Drive, Moncton, NB",
 "town": "Moncton",
 "types": [
 "family",
@@ -362,6 +333,20 @@
 },
 {
 "date": "2026-12-27",
+"time": "14:00",
+"title": "Public Swim ($3) - Greater Moncton YMCA",
+"venue": "Greater Moncton YMCA",
+"address": "30 War Veterans Ave, Moncton, NB E1C 0B3",
+"town": "Moncton",
+"types": [
+"family"
+],
+"url": "https://moncton.ymca.ca/wp-content/uploads/2026/12/VH-Program-Schedule-Holiday-2026-V2.pdf",
+"source": "YMCA of Greater Moncton (own holiday schedule PDF)",
+"multi": false
+},
+{
+"date": "2026-12-27",
 "time": "14:30",
 "title": "Public Skating - Kay Arena",
 "venue": "Crossman Community Centre",
@@ -373,20 +358,6 @@
 ],
 "url": "https://www.moncton.ca/en/publicskating",
 "source": "City of Moncton (own page)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "14:30",
-"title": "Public Swim ($3) - Greater Moncton YMCA",
-"venue": "Greater Moncton YMCA",
-"address": "30 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "",
-"source": "Greater Moncton YMCA (weekly list)",
 "multi": false
 },
 {
@@ -1524,20 +1495,6 @@
 },
 {
 "date": "2027-01-01",
-"time": "18:30",
-"title": "Fun on Ice",
-"venue": "Place 1604",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-01-1830-Fun-on-Ice",
-"source": "City of Dieppe",
-"multi": false
-},
-{
-"date": "2027-01-01",
 "time": "22:00",
 "title": "01 : 01 NEW ERA ( Indian New Years Party )",
 "venue": "COSMO Dance Nightclub",
@@ -2630,20 +2587,6 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-08-1830-Fun-on-Ice",
 "source": "City of Dieppe",
-"multi": false
-},
-{
-"date": "2027-01-08",
-"time": "18:30",
-"title": "Plaisirs sur glace / Fun on Ice",
-"venue": "City of Dieppe",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/4523656061230359/",
-"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -3956,20 +3899,6 @@
 },
 {
 "date": "2027-01-15",
-"time": "18:30",
-"title": "Plaisirs sur glace / Fun on Ice",
-"venue": "City of Dieppe",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1418273393444962/",
-"source": "City of Dieppe (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-15",
 "time": "19:00",
 "title": "(Women's Ice Hockey) Mount Allison vs. Moncton",
 "venue": "Université de Moncton Aigles Bleus (home games)",
@@ -4971,6 +4900,20 @@
 {
 "date": "2027-01-20",
 "time": "19:30",
+"title": "Concours Stand-up HubCap : L'Acadie juste pour rire",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Acadie Avenue, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://centredesartsdieppe.ca/fr/programmation/spectacle/concours-stand-up-hubcap-l-acadie-juste-pour-rire",
+"source": "Centre des arts et de la culture de Dieppe (own page)",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "19:30",
 "title": "Savage Society : Little Red Warrior & His Lawyer",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -5247,20 +5190,6 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-22-1830-Fun-on-Ice",
 "source": "City of Dieppe",
-"multi": false
-},
-{
-"date": "2027-01-22",
-"time": "18:30",
-"title": "Plaisirs sur glace / Fun on Ice",
-"venue": "City of Dieppe",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/4724459694547818/",
-"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -8257,20 +8186,6 @@
 },
 {
 "date": "2027-02-05",
-"time": "18:30",
-"title": "Plaisirs sur glace / Fun on Ice",
-"venue": "City of Dieppe",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/3051264805209826/",
-"source": "City of Dieppe (Facebook)",
-"multi": false
-},
-{
-"date": "2027-02-05",
 "time": "19:00",
 "title": "(Men's Ice Hockey) Dalhousie vs. Moncton",
 "venue": "Université de Moncton Aigles Bleus (home games)",
@@ -9462,20 +9377,6 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-02-12-1830-Fun-on-Ice",
 "source": "City of Dieppe",
-"multi": false
-},
-{
-"date": "2027-02-12",
-"time": "18:30",
-"title": "Plaisirs sur glace / Fun on Ice",
-"venue": "City of Dieppe",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1175132795051891/",
-"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -11971,20 +11872,6 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-02-26-1830-Fun-on-Ice",
 "source": "City of Dieppe",
-"multi": false
-},
-{
-"date": "2027-02-26",
-"time": "18:30",
-"title": "Plaisirs sur glace / Fun on Ice",
-"venue": "City of Dieppe",
-"address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
-"town": "Dieppe",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/2619910845192915/",
-"source": "City of Dieppe (Facebook)",
 "multi": false
 },
 {

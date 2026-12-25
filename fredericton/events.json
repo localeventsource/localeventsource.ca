@@ -331,20 +331,6 @@
 },
 {
 "date": "2026-12-27",
-"time": "11:00",
-"title": "Beaverbrook Highlights Drop-in Tour (English)",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
-"source": "Beaverbrook Art Gallery (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-27",
 "time": "13:00",
 "title": "Christmas Roller Night | Sunday December 27th 2026",
 "venue": "Capital Exhibit Center",
@@ -370,20 +356,6 @@
 ],
 "url": "https://www.facebook.com/events/3209432932779957/",
 "source": "Fredericton Playhouse (Facebook) + Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "14:00",
-"title": "Kitchen Party (every other Sunday)",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
 "multi": false
 },
 {
@@ -698,20 +670,6 @@
 },
 {
 "date": "2026-12-31",
-"time": "18:30",
-"title": "Karaoke Night",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-31",
 "time": "19:00",
 "title": "Pre-New Year’s Eve with Stuck in the Middle",
 "venue": "Lunar Rogue Pub",
@@ -925,6 +883,20 @@
 {
 "date": "2026-12-31",
 "time": "",
+"title": "New Year's Eve Karaoke with Leon Morris (ticketed)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider (own page)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
 "title": "THE CLOCK",
 "venue": "Beaverbrook Art Gallery",
 "address": "703 Queen Street, Fredericton, NB",
@@ -935,6 +907,20 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/clock",
 "source": "Tourism Fredericton",
 "multi": true
+},
+{
+"date": "2027-01-01",
+"time": "",
+"title": "New Year's Day parkrun (free 5k)",
+"venue": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse)",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/billthorpewalkingbridge/news/",
+"source": "Bill Thorpe Walking Bridge parkrun (own page)",
+"multi": false
 },
 {
 "date": "2027-01-02",
@@ -1458,6 +1444,35 @@
 },
 {
 "date": "2027-01-09",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -1525,6 +1540,20 @@
 ],
 "url": "https://www.instagram.com/p/DguxBFRB2vE",
 "source": "thecaplive (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -1894,6 +1923,20 @@
 },
 {
 "date": "2027-01-14",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-14",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -2049,6 +2092,21 @@
 },
 {
 "date": "2027-01-16",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-16",
 "time": "10:00",
 "title": "Mind, Body & Bloom 🌿 Wellness Event at Scott's Nursery",
 "venue": "scottsnursery",
@@ -2059,6 +2117,20 @@
 ],
 "url": "https://www.facebook.com/events/2664374957333459/",
 "source": "scottsnursery (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -2115,6 +2187,20 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider (own page)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -2424,6 +2510,20 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -2862,6 +2962,21 @@
 },
 {
 "date": "2027-01-23",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "10:00",
 "title": "Discovery Day - 12 Neighbours",
 "venue": "12 Neighbours",
@@ -2914,6 +3029,20 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/rounding-frosty-diy-sip-sample",
 "source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -3309,6 +3438,20 @@
 ],
 "url": "https://www.showpass.com/shivering-songs-2027-alan-jeffries-bluegrass-brunch/",
 "source": "Capital Arts Support Inc. (Showpass) + Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -3762,6 +3905,20 @@
 },
 {
 "date": "2027-01-28",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-28",
 "time": "18:30",
 "title": "Beaverbrook Book Club | Club de lecture Beaverbrook",
 "venue": "Beaverbrook Art Gallery",
@@ -4045,6 +4202,35 @@
 },
 {
 "date": "2027-01-30",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-30",
 "time": "11:00",
 "title": "Black Boys Code Maritimes - Artificial Intelligence Unleashed",
 "venue": "University of New Brunswick: Brydone Jack Observatory Museum",
@@ -4195,6 +4381,20 @@
 ],
 "url": "https://www.instagram.com/p/DhD_IfajbYw/",
 "source": "unb.art.centre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-31",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -4480,6 +4680,20 @@
 },
 {
 "date": "2027-02-04",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-04",
 "time": "18:00",
 "title": "Quartermain Earth Science Café: Adventures in Forensic Geochemistry",
 "venue": "Quartermain Earth Science Centre",
@@ -4707,6 +4921,21 @@
 },
 {
 "date": "2027-02-06",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-06",
 "time": "10:00",
 "title": "The Art of Traditional Persian Design: An Introduction to Patterns and Motifs",
 "venue": "Charlotte Street Arts Centre",
@@ -4745,6 +4974,20 @@
 ],
 "url": "https://allevents.in/fredericton/winter-wonderslam-2027-a-frostival-event/200031076681507",
 "source": "Capital City Rollers (Facebook, via AllEvents) + Capital City Rollers (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -5015,6 +5258,20 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/art-hatchery-frostival-morning-paint-sip",
 "source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-02-07",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -5314,6 +5571,20 @@
 },
 {
 "date": "2027-02-11",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-11",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -5426,6 +5697,21 @@
 },
 {
 "date": "2027-02-13",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-13",
 "time": "10:00",
 "title": "Beginner Rug Hooking",
 "venue": "Charlotte Street Arts Centre",
@@ -5436,6 +5722,20 @@
 ],
 "url": "https://www.charlottestreetarts.ca/events/2027/2/13/beginner-rug-hooking",
 "source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -5534,6 +5834,20 @@
 ],
 "url": "https://www.frederictonconventions.ca/en/events/the-new-brunswick-drag-awards/",
 "source": "Fredericton Convention Centre",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -5748,6 +6062,20 @@
 },
 {
 "date": "2027-02-18",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-18",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -5874,6 +6202,21 @@
 },
 {
 "date": "2027-02-20",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-20",
 "time": "10:00",
 "title": "Discovery Day - 12 Neighbours",
 "venue": "12 Neighbours",
@@ -5884,6 +6227,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/discovery-day-12-neighbours-tickets-2005909750060",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -5954,6 +6311,20 @@
 ],
 "url": "https://www.facebook.com/events/1550340156903297/",
 "source": "Chinese Cultural Association of New Brunswick (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-21",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -6168,6 +6539,20 @@
 },
 {
 "date": "2027-02-25",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-25",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -6266,6 +6651,21 @@
 },
 {
 "date": "2027-02-27",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-27",
 "time": "10:00",
 "title": "Wet on Wet Oil Painting",
 "venue": "Charlotte Street Arts Centre",
@@ -6276,6 +6676,20 @@
 ],
 "url": "https://www.charlottestreetarts.ca/events/2027/2/27/wet-on-wet-oil-painting",
 "source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -6333,6 +6747,20 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/yfc-burger-battle-2027",
 "source": "Tourism Fredericton",
 "multi": true
+},
+{
+"date": "2027-02-28",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
 },
 {
 "date": "2027-02-28",
@@ -6532,6 +6960,20 @@
 },
 {
 "date": "2027-03-04",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-04",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -6644,6 +7086,35 @@
 },
 {
 "date": "2027-03-06",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-06",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-06",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -6724,6 +7195,20 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/forever-seger-silver-bullet-experience",
 "source": "Tourism Fredericton + Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-03-07",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -7008,6 +7493,20 @@
 },
 {
 "date": "2027-03-11",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-11",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -7165,6 +7664,21 @@
 {
 "date": "2027-03-13",
 "time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "09:00",
 "title": "Girls STEM Up 2027 Conference - Branch and Bloom",
 "venue": "Fredericton Convention Centre",
 "address": "670 Queen Street, Fredericton, NB",
@@ -7188,6 +7702,20 @@
 ],
 "url": "https://www.charlottestreetarts.ca/events/2027/3/13/an-introduction-to-creative-sketchbooking",
 "source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -7258,6 +7786,20 @@
 ],
 "url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/cours-de-secourisme-de-base-rcr-2",
 "source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-03-14",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -7528,6 +8070,20 @@
 },
 {
 "date": "2027-03-18",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-18",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -7654,6 +8210,35 @@
 },
 {
 "date": "2027-03-20",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-20",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -7748,6 +8333,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/opportunity-bridal-wedding-dress-sale-fredericton-tickets-2004929610436",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-21",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -7934,6 +8533,20 @@
 },
 {
 "date": "2027-03-25",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-25",
 "time": "18:30",
 "title": "Karaoke Night",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -8046,6 +8659,35 @@
 },
 {
 "date": "2027-03-27",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-27",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -8098,6 +8740,20 @@
 ],
 "url": "https://www.instagram.com/p/DgapBZfGGBi/",
 "source": "@unbreds (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -8298,6 +8954,20 @@
 },
 {
 "date": "2027-04-01",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-01",
 "time": "19:30",
 "title": "The Grapes of Wrath: Acoustic Duo with Special Guest Kylie Fox",
 "venue": "Charlotte Street Arts Centre",
@@ -8312,6 +8982,35 @@
 },
 {
 "date": "2027-04-03",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-03",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-03",
 "time": "19:00",
 "title": "Concert: Red Dirt Skinners",
 "venue": "Charlotte Street Arts Centre",
@@ -8322,6 +9021,20 @@
 ],
 "url": "https://www.charlottestreetarts.ca/events/2027/4/3/concert-red-dirt-skinners",
 "source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-04-04",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -8493,6 +9206,20 @@
 "multi": false
 },
 {
+"date": "2027-04-08",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
 "date": "2027-04-09",
 "time": "17:00",
 "title": "5 à 7 avec Jonathan Sonier",
@@ -8533,6 +9260,49 @@
 "url": "https://www.facebook.com/FrederictonHomeShow",
 "source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
 "multi": true
+},
+{
+"date": "2027-04-10",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-10",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-11",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
 },
 {
 "date": "2027-04-11",
@@ -8704,6 +9474,20 @@
 },
 {
 "date": "2027-04-15",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-15",
 "time": "19:00",
 "title": "An Evening with James Mullinger",
 "venue": "Charlotte Street Arts Centre",
@@ -8774,6 +9558,21 @@
 },
 {
 "date": "2027-04-17",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-17",
 "time": "10:00",
 "title": "Journée familiale",
 "venue": "Gymnase Michel-LeBlanc du CCSA",
@@ -8784,6 +9583,20 @@
 ],
 "url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/journee-familiale-17-avril-2027",
 "source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-04-17",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -8812,6 +9625,20 @@
 ],
 "url": "https://www.instagram.com/p/Dgvfoz3Tkm5/",
 "source": "theatrenewbrunswick (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-18",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -8929,6 +9756,20 @@
 },
 {
 "date": "2027-04-22",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-22",
 "time": "19:30",
 "title": "Garrett Mason Live",
 "venue": "",
@@ -8999,6 +9840,35 @@
 },
 {
 "date": "2027-04-24",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-24",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-24",
 "time": "18:30",
 "title": "GLOB by Les Foutoukours",
 "venue": "Fredericton Playhouse",
@@ -9023,6 +9893,20 @@
 ],
 "url": "https://theplayhouse.ca/en/schedule-and-tickets/six-teen-edition-1",
 "source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-04-25",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -9125,6 +10009,20 @@
 },
 {
 "date": "2027-04-29",
+"time": "17:00",
+"title": "Open Studio - Adults 16+ (drop-in art)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-29",
 "time": "18:30",
 "title": "Trivia : Sports",
 "venue": "Centre communautaire Sainte-Anne",
@@ -9167,6 +10065,21 @@
 },
 {
 "date": "2027-05-01",
+"time": "09:00",
+"title": "Family Open Studio (drop-in art, all ages)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"family",
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-05-01",
 "time": "10:00",
 "title": "Unearthing the Truth (writers intensive)",
 "venue": "Charlotte Street Arts Centre",
@@ -9177,6 +10090,20 @@
 ],
 "url": "https://www.charlottestreetarts.ca/events/2027/5/1/unearthing-the-truth-writers-intensive",
 "source": "Charlotte Street Arts Centre",
+"multi": false
+},
+{
+"date": "2027-05-01",
+"time": "11:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -10105,6 +11032,76 @@
 },
 {
 "date": "2027-06-16",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-23",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-23",
 "time": "20:00",
 "title": "Open Mic Night (hosted by Travis Flynn)",
 "venue": "The Cap (Wilser's Room)",
