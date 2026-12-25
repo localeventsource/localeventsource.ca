@@ -380,7 +380,7 @@
 "types": [
 "nightlife"
 ],
-"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"url": "https://www.riverside-pub.ca/",
 "source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
 "multi": false
 },
@@ -480,20 +480,6 @@
 "nightlife"
 ],
 "url": "https://www.discovermiramichi.com/events/a-classic-new-years",
-"source": "Discover Miramichi",
-"multi": true
-},
-{
-"date": "2026-12-31",
-"time": "22:00",
-"title": "Crossover - Rock.Pop.Country",
-"venue": "Riverside Pub",
-"address": "2546 King George Highway, Miramichi, NB E1V 0M6",
-"town": "Miramichi",
-"types": [
-"food"
-],
-"url": "https://www.discovermiramichi.com/events/crossover-rockpopcountry",
 "source": "Discover Miramichi",
 "multi": true
 },
