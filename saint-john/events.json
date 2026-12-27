@@ -1,212 +1,5 @@
 [
 {
-"date": "2026-12-25",
-"time": "10:30",
-"title": "TRINITY's Christmas Day Service",
-"venue": "Trinity Anglican Church",
-"address": "115 Charlotte Street, Saint John, NB E2L 2J2",
-"town": "Saint John",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1673512770932854/",
-"source": "Trinity Anglican Church (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John + Town of Quispamsis",
-"multi": true
-},
-{
-"date": "2026-12-25",
-"time": "22:00",
-"title": "Christmas night DJs Rossy and Jayteecruz at Crave",
-"venue": "Crave Lounge & Bar",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"music",
-"nightlife",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhQ0VZuBJE9/",
-"source": "crave.lounge (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John (Town of Hampton contact)",
-"multi": true
-},
-{
-"date": "2026-12-26",
-"time": "10:00",
-"title": "Boxing Day pop-up fitness classes at the Regional Y (CycleFit, then Cardio and Core)",
-"venue": "Saint John Regional Y",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"markets"
-],
-"url": "https://www.instagram.com/p/DhN22qjpK2G/",
-"source": "swnb.ymca (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "14:00",
-"title": "Boxing Day Community Skate (free)",
-"venue": "Stewart Hurley Arena",
-"address": "1500 Hickey Road, Saint John, NB",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://saintjohn.ca/en/event-calendar-list",
-"source": "City of Saint John (own page)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John + Town of Quispamsis",
-"multi": true
-},
-{
-"date": "2026-12-26",
-"time": "20:00",
-"title": "Our Sisters and Brothers (Jerry Garcia Band tribute) at Royal Kennebecasis Yacht Club",
-"venue": "Royal Kennebecasis Yacht Club",
-"address": "Rothesay",
-"town": "Rothesay",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DgjAGqkpd7v/",
-"source": "@__jhools__ (Instagram, T825 deep read) + AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "21:00",
-"title": "Boxing Day Pajama Party",
-"venue": "Kent Theatre",
-"address": "24 Coburg St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://www.facebook.com/events/1089102174121779/",
-"source": "CLUB Rewind Productions (own Facebook event, via Apify) + Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "22:00",
-"title": "Bollywood New Year Party 2026",
-"venue": "Callie's Pub",
-"address": "2 Princess St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/DgmPnLGxnt9/",
-"source": "@bollywoodnightsj (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "22:00",
-"title": "Boxing Day dance party with DJ Mike Redblue",
-"venue": "Five & Dime",
-"address": "40 Grannan St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"music",
-"nightlife",
-"arts"
-],
-"url": "https://www.instagram.com/p/DhNmsR2IfHZ/",
-"source": "mike.redblue (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "22:00",
-"title": "Boxing Day DJs Rossy and Jayteecruz at Crave",
-"venue": "Crave Lounge & Bar",
-"address": "Saint John, NB",
-"town": "Saint John",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhQ0VZuBJE9/",
-"source": "crave.lounge (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "22:00",
-"title": "Boxing Day with DJ Luisss at The Country Club",
-"venue": "The Country Club on the Boardwalk",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhBTlYXnru_/",
-"source": "thecountryclubsj (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John (Town of Hampton contact)",
-"multi": true
-},
-{
 "date": "2026-12-27",
 "time": "10:00",
 "title": "Saint John Writes",
@@ -1161,58 +954,30 @@
 },
 {
 "date": "2027-01-01",
-"time": "09:00",
-"title": "Canadian Blood Services | New Year, New Tradition!",
-"venue": "Canadian Blood Services",
-"address": "405 University Ave, Saint John, NB E2K 0H6, Saint John",
-"town": "Saint John",
+"time": "10:00",
+"title": "Drift Into the New Year: 1st Annual New Year's Day Brunch",
+"venue": "Drifter Brew Co.",
+"address": "141 Hampton Rd, Rothesay, NB E2E 2N6",
+"town": "Rothesay",
 "types": [
-"community"
+"food"
 ],
-"url": "https://yoursaintjohn.ca/events/canadian-blood-services-new-year-new-tradition/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
+"url": "https://www.facebook.com/events/1677373397217032/",
+"source": "Drifter Brew Co. (own Facebook event, via Apify)",
 "multi": false
 },
 {
 "date": "2027-01-01",
 "time": "12:00",
 "title": "New Year's Day Skate 2027",
-"venue": "Town of Rothesay",
+"venue": "Rothesay Common",
 "address": "24 Gondola Point Rd, Rothesay, NB E2E 5J6",
 "town": "Rothesay",
 "types": [
-"community"
+"family"
 ],
 "url": "https://www.facebook.com/events/3527591664295133/",
 "source": "Town of Rothesay (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "Yip Cider Tour",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "16:00",
-"title": "Moosehead Brewery Tour",
-"venue": "Moosehead Breweries",
-"address": "89 Main Street West, Saint John, NB",
-"town": "Saint John",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
-"source": "Discover Saint John",
 "multi": false
 },
 {
@@ -1223,40 +988,12 @@
 "address": "12 Landing Court, Quispamsis, NB",
 "town": "Quispamsis",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
+"source": "Discover Saint John + Town of Quispamsis",
 "multi": true
-},
-{
-"date": "2027-01-01",
-"time": "16:30",
-"title": "MIX Live Music and Cocktails Friday",
-"venue": "MIX Resto | Bar",
-"address": "39 King Street, Saint John, NB E2L 4W3",
-"town": "Saint John",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-01-01/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "19:00",
-"title": "LIVE JAZZ FRIDAY'S",
-"venue": "Trinity Galleries",
-"address": "128 Germain St., Saint John, NB E2L 2E7",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://uptownsj.com/event/live-jazz-fridays/2027-01-01/",
-"source": "Uptown Saint John",
-"multi": false
 },
 {
 "date": "2027-01-01",
@@ -1266,11 +1003,42 @@
 "address": "625 Main Street, Hampton, NB",
 "town": "Hampton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
+"source": "Discover Saint John (Town of Hampton contact)",
 "multi": true
+},
+{
+"date": "2027-01-02",
+"time": "09:00",
+"title": "The Sacred Reset: A Day to Refill Your Cup (workshop)",
+"venue": "Oh My Soul and Journey",
+"address": "30 O'Brien St, Saint John, NB E2M 4N8",
+"town": "Saint John",
+"types": [
+"community",
+"arts"
+],
+"url": "https://www.facebook.com/events/1405119888313313/",
+"source": "Oh My Soul and Journey (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "10:00",
+"title": "Open House & Studio Tour - Balance & Beyond Wellness",
+"venue": "Balance & Beyond Wellness",
+"address": "6 Dann Dr, Hampton, NB E5N 6M1",
+"town": "Hampton",
+"types": [
+"community",
+"arts"
+],
+"url": "https://www.facebook.com/events/1720445059812751/",
+"source": "Balance & Beyond Wellness (own Facebook event, via Apify)",
+"multi": false
 },
 {
 "date": "2027-01-02",
@@ -1283,7 +1051,7 @@
 "food"
 ],
 "url": "https://uptownsj.com/event/the-saturday-bakery/2027-01-02/",
-"source": "Uptown Saint John",
+"source": "Uptown Saint John + East Coast Bistro (own page)",
 "multi": false
 },
 {
@@ -1302,12 +1070,28 @@
 },
 {
 "date": "2027-01-02",
+"time": "13:00",
+"title": "Kids Snowman Dot Art Party",
+"venue": "Mo’Cha Bubble Tea Rothesay",
+"address": "82 Hampton Road, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"family",
+"arts"
+],
+"url": "https://www.facebook.com/events/1180661644484313/",
+"source": "Henna Station By Munira  (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-02",
 "time": "13:30",
 "title": "Saint John Sea Dog's Pre Game Fan Fest",
 "venue": "Market Square",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
 "town": "Saint John",
 "types": [
+"family",
 "sports"
 ],
 "url": "https://marketsquaresj.com/event/saint-john-sea-dogs-pre-game-fan-fest/",
@@ -1317,7 +1101,7 @@
 {
 "date": "2027-01-02",
 "time": "16:00",
-"title": "Saint John Sea Dogs vs. Charlottetown Islanders, 4:00 PM",
+"title": "Saint John Sea Dogs vs. Charlottetown Islanders",
 "venue": "TD Station",
 "address": "99 Station Street, Saint John, NB E2L 4X4",
 "town": "Saint John",
@@ -1325,7 +1109,7 @@
 "sports"
 ],
 "url": "https://yoursaintjohn.ca/events/saint-john-sea-dogs-vs-charlottetown-islanders-400-pm/",
-"source": "Your Saint John community calendar (Country 94 / K100) + Discover Saint John",
+"source": "Your Saint John community calendar (Country 94 / K100) + Discover Saint John + Saint John Sea Dogs (team)",
 "multi": false
 },
 {
@@ -1336,10 +1120,11 @@
 "address": "12 Landing Court, Quispamsis, NB",
 "town": "Quispamsis",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
+"source": "Discover Saint John + Town of Quispamsis",
 "multi": true
 },
 {
@@ -1350,6 +1135,7 @@
 "address": "46 Princess Street, Saint John, NB E2L 1K2",
 "town": "Saint John",
 "types": [
+"music",
 "nightlife"
 ],
 "url": "",
@@ -1375,13 +1161,13 @@
 "time": "19:30",
 "title": "Pull-Ups & Punchlines",
 "venue": "Five and Dime",
-"address": "Saint John, NB",
+"address": "40 Grannan Street, Saint John, NB E2L 0E9",
 "town": "Saint John",
 "types": [
-"community"
+"theatre"
 ],
 "url": "https://uptownsj.com/event/pull-ups-punchlines/",
-"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Discover Saint John",
+"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Discover Saint John + Jump Comedy (organizer tickets)",
 "multi": false
 },
 {
@@ -1406,11 +1192,26 @@
 "address": "625 Main Street, Hampton, NB",
 "town": "Hampton",
 "types": [
+"community",
 "holiday"
 ],
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
+"source": "Discover Saint John (Town of Hampton contact)",
 "multi": true
+},
+{
+"date": "2027-01-03",
+"time": "08:00",
+"title": "Classical Ashtanga Sun Salutations & Trataka",
+"venue": "Cove Yoga",
+"address": "35 Duke St, Saint John, NB E2L 1M9",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.coveyoga.ca/",
+"source": "Cove Yoga (own page) via AllEvents",
+"multi": false
 },
 {
 "date": "2027-01-03",
@@ -1434,6 +1235,7 @@
 "address": "Saint John",
 "town": "Saint John",
 "types": [
+"nightlife",
 "arts"
 ],
 "url": "https://www.instagram.com/p/Df98te6BzEk/",

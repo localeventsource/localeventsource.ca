@@ -1,207 +1,5 @@
 [
 {
-"date": "2026-12-25",
-"time": "",
-"title": "Anthony Gray live at O'Hickey's (no cover)",
-"venue": "O'Hickey's Irish Pub",
-"address": "514 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhMh1OHPsz8/",
-"source": "ohickeyspub (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-25",
-"time": "",
-"title": "DJ Malik TC at The Hideout (Christmas night)",
-"venue": "The Hideout",
-"address": "466 Queen St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"nightlife",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhRYIIBxTiF/",
-"source": "thehideout.fredericton (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "09:00",
-"title": "Bill Thorpe Walking Bridge parkrun (free 5k)",
-"venue": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse)",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"community",
-"sports"
-],
-"url": "https://www.parkrun.ca/billthorpewalkingbridge/",
-"source": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "13:00",
-"title": "Boxing Day Karaoke",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider (own page)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "17:00",
-"title": "Old Souls at Dolan's Pub (Boxing Day, free)",
-"venue": "Dolan's Pub",
-"address": "349 King Street, Fredericton, NB E3B 1B2",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhFu0vtsWhq/",
-"source": "dolanspubfreddy (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "20:00",
-"title": "Boxing Day Karaoke at Speedbumps",
-"venue": "Speedbumps Sports Bar",
-"address": "102 Main St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhQK9wXJNU1/",
-"source": "speedbumpssportsbar (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "20:00",
-"title": "Keith Hallett, Live @ the Rogue!",
-"venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://allevents.in/fredericton/keith-hallett-live-the-rogue/200031278470529",
-"source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "20:00",
-"title": "World Juniors Watch: Canada vs Switzerland at Speedbumps Sports Bar",
-"venue": "Speedbumps Sports Bar",
-"address": "",
-"town": "",
-"types": [
-"sports"
-],
-"url": "https://www.instagram.com/p/DgvUxeSFlv0/",
-"source": "speedbumpssportsbar (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "21:00",
-"title": "Waylon Napadogan",
-"venue": "The Cap",
-"address": "362 Queen Street, Fredericton",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.thecaplive.com/events-list/waylon-napadogan-1",
-"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass) (own page)",
-"multi": true
-},
-{
-"date": "2026-12-26",
-"time": "22:00",
-"title": "DECEMBIZZY FREDERICTON : Boxing Day Takeover",
-"venue": "Klub Khrome",
-"address": "375 King Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/decembizzy-fredericton-boxing-day-takeover-tickets-2005582909471",
-"source": "Eventbrite + Klub Khrome (Facebook, via AllEvents)",
-"multi": true
-},
-{
-"date": "2026-12-26",
-"time": "22:15",
-"title": "The Mix at Dolan's Pub (Boxing Day, country and rock)",
-"venue": "Dolan's Pub",
-"address": "349 King Street, Fredericton, NB E3B 1B2",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhFu0vtsWhq/",
-"source": "dolanspubfreddy (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "",
-"title": "Acoustic Rewind live at O'Hickey's (no cover)",
-"venue": "O'Hickey's Irish Pub",
-"address": "514 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhMh1OHPsz8/",
-"source": "ohickeyspub (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "",
-"title": "DJ Enzo at The Hideout (Boxing Day)",
-"venue": "The Hideout",
-"address": "466 Queen St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhRYIIBxTiF/",
-"source": "thehideout.fredericton (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "",
-"title": "Ugly Sweater Karaoke at Monarch",
-"venue": "Monarch Nightclub",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhEkRSVDRDJ/",
-"source": "monarchnightclubfredericton (Instagram)",
-"multi": false
-},
-{
 "date": "2026-12-27",
 "time": "10:30",
 "title": "Widowed Brunch Date - The Brass Rail in the Fredericton Inn",
@@ -797,6 +595,20 @@
 },
 {
 "date": "2027-01-01",
+"time": "12:00",
+"title": "18th Annual Snow Bowl and Chili Cook-Off (weather permitting)",
+"venue": "Fredericton Loyalist Rugby Club",
+"address": "20 Cityview Avenue, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://allevents.in/fredericton/18-annual-snow-bowl-and-chilli-cook-off/200031341626658",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "",
 "title": "New Year's Day parkrun (free 5k)",
 "venue": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse)",
@@ -810,6 +622,20 @@
 "multi": false
 },
 {
+"date": "2027-01-01",
+"time": "",
+"title": "The Clock - open around the clock for New Year's Day",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen St, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1188460687165838/",
+"source": "Beaverbrook Art Gallery (Facebook + newsletter) + Tourism Fredericton",
+"multi": true
+},
+{
 "date": "2027-01-02",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -820,7 +646,7 @@
 "markets"
 ],
 "url": "https://frederictonfarmersmarket.ca/",
-"source": "Fredericton Boyce Farmers Market (weekly)",
+"source": "Fredericton Boyce Farmers Market (own page)",
 "multi": false
 },
 {
@@ -839,6 +665,35 @@
 },
 {
 "date": "2027-01-02",
+"time": "12:00",
+"title": "CultureFest - New Year Family Potluck",
+"venue": "The Cultural Centre (Fredericton Intercultural Centre, Inc.)",
+"address": "28 Saunders Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"family"
+],
+"url": "https://www.eventbrite.ca/e/culturefest-new-year-family-potluck-tickets-2006816360757",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "13:00",
+"title": "Free Public Skate",
+"venue": "York Arena",
+"address": "891 Barker Street, Fredericton, NB E3A 3K4",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "York Arena (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -853,16 +708,72 @@
 },
 {
 "date": "2027-01-02",
-"time": "19:00",
-"title": "The CAP's Kitchen Party (pay what you can)",
-"venue": "The Cap (Wilser's Room)",
-"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"time": "16:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
-"community"
+"food"
 ],
-"url": "https://www.thecaplive.com/events-list",
-"source": "The Cap (Wilser's Room) (weekly)",
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "17:45",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"title": "High school hockey: LJR vs. FHS",
+"venue": "Lady Beaverbrook Rink",
+"address": "411 University Avenue, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://allevents.in/fredericton/ssnb-hockey-ljr-vs-fhs/200031079298904",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"title": "Senior hockey: Fredericton vs. Bouctouche",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://beausejourseniorhockeyleague.ca/schedule.php",
+"source": "Beausejour Senior Hockey League (own page)",
 "multi": false
 },
 {
@@ -873,25 +784,11 @@
 "address": "362 Queen Street, Fredericton",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.thecaplive.com/events-list/monteith-pitrun-trash-oyster-set-upon",
 "source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
 "multi": true
-},
-{
-"date": "2027-01-02",
-"time": "",
-"title": "CultureFest - New Year Family Potluck",
-"venue": "The Cultural Centre (Fredericton Intercultural Centre, Inc.)",
-"address": "28 Saunders Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"family"
-],
-"url": "https://www.eventbrite.ca/e/culturefest-new-year-family-potluck-tickets-2006816360757",
-"source": "Eventbrite",
-"multi": false
 },
 {
 "date": "2027-01-02",
@@ -901,26 +798,11 @@
 "address": "Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"music",
 "nightlife",
 "holiday"
 ],
 "url": "https://www.instagram.com/p/DhEkRSVDRDJ/",
 "source": "monarchnightclubfredericton (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-02",
-"time": "",
-"title": "Saturday Market",
-"venue": "Fredericton Boyce Farmers Market",
-"address": "",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
-"source": "Fredericton Boyce Farmers Market",
 "multi": false
 },
 {
@@ -931,10 +813,39 @@
 "address": "715 Priestman Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
+"arts",
 "community"
 ],
 "url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/les-evasions-litteraires-club-de-lecture-03-january-2027",
 "source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "12:00",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "13:00",
+"title": "Free Public Skate",
+"venue": "York Arena",
+"address": "891 Barker Street, Fredericton, NB E3A 3K4",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "York Arena (own page, weekly)",
 "multi": false
 },
 {
@@ -945,10 +856,53 @@
 "address": "38 Main Street, Fredericton, NB E3A 1B8",
 "town": "Fredericton",
 "types": [
+"music",
 "nightlife"
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "15:00",
+"title": "STU Tommies women's hockey vs. Mount Allison",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.gotommies.ca/composite",
+"source": "STU Tommies (own calendar)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "15:45",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -1206,7 +1160,7 @@
 {
 "date": "2027-01-07",
 "time": "18:30",
-"title": "Karaoke Night",
+"title": "Lala's Classic Rock Karaoke Birthday",
 "venue": "York County Cider - Ed's Garage & Tap Room",
 "address": "38 Main Street, Fredericton, NB E3A 1B8",
 "town": "Fredericton",
@@ -1214,7 +1168,7 @@
 "nightlife"
 ],
 "url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"source": "York County Cider (own page)",
 "multi": false
 },
 {
@@ -1248,20 +1202,6 @@
 {
 "date": "2027-01-08",
 "time": "19:00",
-"title": "Friday Live Music ($10 cover)",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-08",
-"time": "19:00",
 "title": "Muffins for The Street Ministry",
 "venue": "Brunswick Street Baptist Church",
 "address": "161 York Street, Fredericton, NB",
@@ -1271,6 +1211,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864958684",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "19:00",
+"title": "Timothy Stevenson live ($10 cover)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider (own page)",
 "multi": false
 },
 {

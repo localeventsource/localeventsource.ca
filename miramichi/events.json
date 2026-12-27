@@ -1,79 +1,5 @@
 [
 {
-"date": "2026-12-25",
-"time": "22:00",
-"title": "Christmas Night Karaoke at The Classic Bar",
-"venue": "The Classic Bar",
-"address": "20 Fountainhead Lane, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music",
-"nightlife",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhN0t2SRwAA/",
-"source": "theclassicbar.miramichi (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "16:00",
-"title": "Boxing Day Buffet at 1809 Restaurant",
-"venue": "1809 Restaurant & Bar (Rodd Miramichi River)",
-"address": "1809 Water St, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/Dg-vVVJm5bd/",
-"source": "1809restaurant (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "18:00",
-"title": "Cook n with Ross live at Riverside Pub",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.riverside-pub.ca/",
-"source": "Riverside Pub & Coasters Lounge (own page) + Mighty Miramichi calendar",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "20:00",
-"title": "Laugh Your Family Away at Apero Lounge",
-"venue": "APÉRO",
-"address": "122 Newcastle Boulevard, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"theatre",
-"nightlife",
-"family"
-],
-"url": "https://www.eventbrite.com/e/laugh-your-family-away-at-apero-lounge-tickets-2005518725495",
-"source": "Eventbrite + AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-26",
-"time": "22:00",
-"title": "Boxing Day Bash with Monkey Town at The Classic Bar",
-"venue": "The Classic Bar",
-"address": "20 Fountainhead Lane, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhN0t2SRwAA/",
-"source": "theclassicbar.miramichi (Instagram)",
-"multi": false
-},
-{
 "date": "2026-12-27",
 "time": "",
 "title": "Annual Ivan Matchett Tournament (hockey)",
@@ -412,17 +338,17 @@
 "multi": false
 },
 {
-"date": "2027-01-01",
-"time": "14:00",
-"title": "New Year's Day Levee at the Legion",
-"venue": "Royal Canadian Legion Doaktown Br23",
-"address": "8 Dr Hamilton Dr, Doaktown, NB E9C 1B8, Miramichi, NB",
+"date": "2027-01-02",
+"time": "12:05",
+"title": "Public Swim - MVHS Pool",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
 "town": "Miramichi",
 "types": [
-"community"
+"family"
 ],
-"url": "https://allevents.in/miramichi/new-years-day-levee-at-the-legion/200031362482008",
-"source": "AllEvents",
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -433,10 +359,38 @@
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
 "town": "Miramichi",
 "types": [
-"nightlife"
+"music"
 ],
 "url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
 "source": "Riverside Pub & Coasters Lounge (weekly) + Mighty Miramichi calendar",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "18:30",
+"title": "Public Swim - Golden Hawk Pool",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"title": "Bingo at Riverside Pub (early bird 6:30 PM)",
+"venue": "Riverside Pub & Coasters Lounge",
+"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
+"town": "Miramichi",
+"types": [
+"nightlife"
+],
+"url": "https://www.riverside-pub.ca/events/bingo/",
+"source": "Riverside Pub & Coasters Lounge (own page)",
 "multi": false
 },
 {
@@ -451,6 +405,34 @@
 ],
 "url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
 "source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"title": "Public Swim - Golden Hawk Pool",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "14:00",
+"title": "Public Swim - MVHS Pool",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (own page, weekly)",
 "multi": false
 },
 {
@@ -675,6 +657,20 @@
 ],
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "Golden Hawk Pool (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:00",
+"title": "Club KidsPoint: The Great Escape",
+"venue": "The Point Church",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.thepointchurch.ca/events",
+"source": "The Point Church (own page)",
 "multi": false
 },
 {
@@ -1001,6 +997,20 @@
 },
 {
 "date": "2027-01-22",
+"time": "18:30",
+"title": "Robbie Burns Night",
+"venue": "Miramichi Curling Club",
+"address": "21 Cove Road, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.highlandsociety.com/calendarofevents/",
+"source": "Highland Society of NB at Miramichi (own page)",
+"multi": false
+},
+{
+"date": "2027-01-22",
 "time": "19:00",
 "title": "Cornhole Night",
 "venue": "Loggieville Community Center",
@@ -1039,6 +1049,20 @@
 ],
 "url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
 "source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "19:00",
+"title": "Sonny Newman live at O'Donaghue's Irish Pub",
+"venue": "O'Donaghue's Irish Pub",
+"address": "Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"food"
+],
+"url": "https://www.mightymiramichi.com/Community/Calendar/default.aspx",
+"source": "Mighty Miramichi calendar",
 "multi": false
 },
 {
