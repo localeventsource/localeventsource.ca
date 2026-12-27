@@ -1394,7 +1394,7 @@
 {
 "date": "2027-01-02",
 "time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
+"title": "Wild Lights",
 "venue": "Magnetic Hill Zoo",
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
 "town": "Moncton",
@@ -1404,7 +1404,7 @@
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
 "source": "Magnetic Hill Zoo (weekly)",
-"multi": false
+"multi": true
 },
 {
 "date": "2027-01-02",

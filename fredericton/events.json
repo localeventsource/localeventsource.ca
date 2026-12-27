@@ -681,7 +681,7 @@
 {
 "date": "2027-01-02",
 "time": "13:00",
-"title": "Free Public Skate",
+"title": "Free Public Skate - York Arena",
 "venue": "York Arena",
 "address": "891 Barker Street, Fredericton, NB E3A 3K4",
 "town": "Fredericton",
@@ -723,7 +723,7 @@
 {
 "date": "2027-01-02",
 "time": "17:45",
-"title": "Free Public Skate",
+"title": "Free Public Skate - Grant-Harvey Centre",
 "venue": "Grant-Harvey Centre",
 "address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
 "town": "Fredericton",
@@ -732,6 +732,20 @@
 ],
 "url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
 "source": "Grant-Harvey Centre (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "17:45",
+"title": "Free Public Skate - Willie O'Ree Place",
+"venue": "Willie O'Ree Place",
+"address": "605 Cliffe Street, Fredericton, NB E3A 5V2",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Willie O'Ree Place (own page, weekly)",
 "multi": false
 },
 {
@@ -837,7 +851,7 @@
 {
 "date": "2027-01-03",
 "time": "13:00",
-"title": "Free Public Skate",
+"title": "Free Public Skate - York Arena",
 "venue": "York Arena",
 "address": "891 Barker Street, Fredericton, NB E3A 3K4",
 "town": "Fredericton",
@@ -880,7 +894,7 @@
 {
 "date": "2027-01-03",
 "time": "15:45",
-"title": "Free Public Skate",
+"title": "Free Public Skate - Grant-Harvey Centre",
 "venue": "Grant-Harvey Centre",
 "address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
 "town": "Fredericton",
