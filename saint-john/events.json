@@ -1,182 +1,5 @@
 [
 {
-"date": "2026-12-27",
-"time": "10:00",
-"title": "Saint John Writes",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community",
-"arts"
-],
-"url": "https://www.discoversaintjohn.com/event/saint-john-writes-0",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "10:30",
-"title": "Service of Lessons & Carols",
-"venue": "St. Luke's Anglican Church",
-"address": "Parish Of Portland, 375 Main Street, Saint John, NB",
-"town": "Saint John",
-"types": [
-"community",
-"music",
-"holiday"
-],
-"url": "https://yoursaintjohn.ca/events/service-of-lessons-carols/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "11:00",
-"title": "Champagne Wishes & Caviar Dreams!",
-"venue": "Acadian Sturgeon & Caviar",
-"address": "20 Carters Wharf Road, Carters Point, NB E5S 1S5",
-"town": "",
-"types": [
-"food"
-],
-"url": "https://allevents.in/rothesay/champagne-wishes-and-caviar-dreams/200031216507424",
-"source": "Acadian Sturgeon and Caviar Inc (own event) via AllEvents + Imperial Theatre (tickets)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "12:00",
-"title": "Pokemon",
-"venue": "Heroes' Beacon",
-"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
-"town": "Saint John",
-"types": [
-"family"
-],
-"url": "https://heroesbeacon.com/events/pokemon/",
-"source": "Heroes' Beacon (own page)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "12:30",
-"title": "Community Celebration for the Holidays!",
-"venue": "18 Charlotte Street",
-"address": "18 Charlotte St, Saint John, NB E2L 2H4",
-"town": "Saint John",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1488880070049930/",
-"source": "Greek - Canadian Community of New Brunswick (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "14:00",
-"title": "Christmas Dog Agility Fund Raising Event",
-"venue": "ABC Dog Training",
-"address": "1250 Latimore Lake Rd, Saint John, NB",
-"town": "Saint John",
-"types": [
-"family",
-"holiday"
-],
-"url": "https://www.facebook.com/events/1508467831218947/",
-"source": "ABC Dog Training Caroline Bird Cpdt - Ka (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "14:30",
-"title": "Texas Hold'em Special Tournament",
-"venue": "Royal Canadian Legion Kennebecasis Branch 58",
-"address": "8 River Road, Rothesay, NB E2E 2C4",
-"town": "Rothesay",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/texas-holdem-special-tournament/",
-"source": "Town of Rothesay (organizer: River Valley Chase the Ace)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John + Town of Quispamsis",
-"multi": true
-},
-{
-"date": "2026-12-27",
-"time": "17:00",
-"title": "Early Sunday Karaoke",
-"venue": "R-Bar",
-"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
-"town": "Saint John",
-"types": [
-"nightlife"
-],
-"url": "https://uptownsj.com/event/early-sunday-karaoke/2026-12-27/",
-"source": "Uptown Saint John",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Bingo at Exhibition Park",
-"venue": "Exhibition Park",
-"address": "Saint John",
-"town": "Saint John",
-"types": [
-"nightlife",
-"arts"
-],
-"url": "https://www.instagram.com/p/Df98te6BzEk/",
-"source": "@area506fest (Instagram, T825 deep read) + Exhibition Park (own page)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Saint John Voices",
-"venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"arts",
-"music"
-],
-"url": "https://www.discoversaintjohn.com/event/saint-john-voices-2",
-"source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John (Town of Hampton contact)",
-"multi": true
-},
-{
 "date": "2026-12-28",
 "time": "06:00",
 "title": "Magic the Gathering: Commander",
@@ -249,20 +72,6 @@
 },
 {
 "date": "2026-12-28",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John",
-"multi": true
-},
-{
-"date": "2026-12-28",
 "time": "18:00",
 "title": "Smash Bros Melee",
 "venue": "Heroes' Beacon",
@@ -278,15 +87,15 @@
 {
 "date": "2026-12-28",
 "time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
+"title": "#BeccaToldMeTo Blood Donation",
+"venue": "405 University Av",
+"address": "405 University Av, Saint John, NB, E2L-1R7",
+"town": "Saint John",
 "types": [
-"holiday"
+"community"
 ],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John",
+"url": "https://yoursaintjohn.ca/events/beccatoldmeto-blood-donation/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": true
 },
 {
@@ -517,6 +326,20 @@
 {
 "date": "2026-12-30",
 "time": "18:00",
+"title": "MTG: Commander at Heroes' Beacon",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1877388202892780/",
+"source": "Heroes' Beacon (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "18:00",
 "title": "Open Mic Night",
 "venue": "Kingston Creek Cider Orchard and Taproom",
 "address": "198 NB-850, Kingston, NB",
@@ -609,7 +432,7 @@
 "community"
 ],
 "url": "https://www.facebook.com/events/1808363153588317/",
-"source": "Quispamsis Recreation (Facebook)",
+"source": "Town of Quispamsis (Facebook)",
 "multi": false
 },
 {
@@ -806,6 +629,34 @@
 ],
 "url": "https://heroesbeacon.com/events/board-game-night/",
 "source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "18:00",
+"title": "Disney Lorcana",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/disney-lorcana/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "20:00",
+"title": "Acromantula/Goalie Fight/Mr. Jack New Years Eve at Callies!",
+"venue": "Callie's Pub",
+"address": "2 Princess Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://allevents.in/saint-john/acromantula-goalie-fight-mr-jack-new-years-eve-at-callies/200031387492613",
+"source": "Callie's Pub (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -2795,7 +2646,7 @@
 "food"
 ],
 "url": "https://uptownsj.com/event/bad-words-for-sistema-nb-saint-john-2/",
-"source": "Uptown Saint John + Discover Saint John",
+"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Discover Saint John",
 "multi": false
 },
 {
@@ -2808,8 +2659,22 @@
 "types": [
 "theatre"
 ],
-"url": "https://www.facebook.com/events/1409294907899512/",
-"source": "Imperial Theatre (Facebook) + Discover Saint John",
+"url": "https://yoursaintjohn.ca/events/zuppa-the-final-recordings-of-an-almost-extinct-bird/",
+"source": "Your Saint John community calendar (Country 94 / K100) + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "20:00",
+"title": "Revival",
+"venue": "Kent Theatre",
+"address": "24 Coburg St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://yoursaintjohn.ca/events/revival/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -2949,7 +2814,7 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/little-red-warrior-his-lawyer/",
-"source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Imperial Theatre (Facebook) + Discover Saint John",
 "multi": false
 },
 {
@@ -5217,7 +5082,7 @@
 "time": "19:00",
 "title": "SET UPON LIVE IN SAINT JOHN W/ TURBO & MONTEITH",
 "venue": "Callie's Pub",
-"address": "2 Princess Street, Saint John, NB, Canada E2L 2B4, Saint John, NB",
+"address": "2 Princess Street, Saint John, NB",
 "town": "Saint John",
 "types": [
 "food"
@@ -5364,20 +5229,6 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
-"multi": false
-},
-{
-"date": "2027-02-17",
-"time": "17:30",
-"title": "Works and Utilities Committee Meeting",
-"venue": "",
-"address": "",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.rothesay.ca/event/works-and-utilities-committee-meeting-2-2/2027-02-17/",
-"source": "Town of Rothesay",
 "multi": false
 },
 {
@@ -10627,6 +10478,20 @@
 },
 {
 "date": "2027-04-20",
+"time": "15:00",
+"title": "THE ATLANTIC CUP IS COMING TO SAINT JOHN!",
+"venue": "Lord Beaverbrook Rink",
+"address": "536 Main Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.eventbrite.ca/e/the-atlantic-cup-is-coming-to-saint-john-tickets-2007963440704",
+"source": "Eventbrite",
+"multi": true
+},
+{
+"date": "2027-04-20",
 "time": "18:30",
 "title": "Parks and Recreation Committee meeting",
 "venue": "",
@@ -14913,6 +14778,118 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/we-were-here/2027-06-26/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-27",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-06-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-27",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-27",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-27/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-28",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-28",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-28/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-29",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-06-29/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-29",
+"time": "19:30",
+"title": "RIVER VALLEY CHASE THE ACE",
+"venue": "",
+"address": "",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.rothesay.ca/event/river-valley-chase-the-ace/2027-06-29/",
+"source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-06-29",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-06-29/",
 "source": "Uptown Saint John",
 "multi": false
 },

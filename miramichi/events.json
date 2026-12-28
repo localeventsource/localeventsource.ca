@@ -1,34 +1,5 @@
 [
 {
-"date": "2026-12-27",
-"time": "",
-"title": "Annual Ivan Matchett Tournament (hockey)",
-"venue": "Miramichi Civic Centre and Lord Beaverbrook Arena",
-"address": "Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"sports"
-],
-"url": "https://www.miramichi.org/public-skating-schedule",
-"source": "City of Miramichi (own page, skating schedule images)",
-"multi": true
-},
-{
-"date": "2026-12-27",
-"time": "",
-"title": "Christmas Bird Count - New Jersey/Neguac",
-"venue": "Neguac area",
-"address": "Neguac, NB",
-"town": "Neguac",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://miramichinaturalistclub.com/events/",
-"source": "Nature Miramichi (own page)",
-"multi": false
-},
-{
 "date": "2026-12-28",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
@@ -96,6 +67,20 @@
 ],
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "18:00",
+"title": "Silent Book Club Miramichi December Meeting",
+"venue": "CaliCo. Café",
+"address": "1 Allan Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"arts"
+],
+"url": "https://www.eventbrite.com/e/silent-book-club-miramichi-december-meeting-tickets-2007908961756",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -171,6 +156,20 @@
 {
 "date": "2026-12-30",
 "time": "19:00",
+"title": "Annual Get Together",
+"venue": "Three Dog Distilling Company",
+"address": "279 Newcastle Blvd, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"food"
+],
+"url": "https://allevents.in/miramichi/annual-get-together/200031319497251",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
 "address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
@@ -223,20 +222,6 @@
 "url": "https://www.mightymiramichi.com/events/4A570849-3984-4132-A50E-B049295EE3AB",
 "source": "Mighty Miramichi calendar",
 "multi": false
-},
-{
-"date": "2026-12-30",
-"time": "21:00",
-"title": "Annual Get Together",
-"venue": "Three Dog Distilling Company",
-"address": "279 Newcastle Blvd, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"food"
-],
-"url": "https://allevents.in/miramichi/annual-get-together/200031319497251",
-"source": "AllEvents",
-"multi": true
 },
 {
 "date": "2026-12-31",
@@ -292,7 +277,7 @@
 ],
 "url": "https://www.discovermiramichi.com/events/new-years-eve-at-rodd-miramichi",
 "source": "Discover Miramichi",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -311,16 +296,16 @@
 {
 "date": "2026-12-31",
 "time": "21:00",
-"title": "New Year's Eve Rager",
-"venue": "Kinsmen Club of the Miramichi",
-"address": "100 Newcastle Boulevard, Miramichi, NB E1V 3M2",
+"title": "New Years Eve Rager",
+"venue": "Beaver Brook Kin Centre",
+"address": "100 Newcastle Blvd, Miramichi, NB, Miramichi, NB",
 "town": "Miramichi",
 "types": [
 "community"
 ],
-"url": "https://www.discovermiramichi.com/events/new-years-eve-ranger",
-"source": "Discover Miramichi",
-"multi": true
+"url": "https://allevents.in/miramichi/new-years-eve-rager/200031380109127",
+"source": "AllEvents + Discover Miramichi",
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -349,7 +334,21 @@
 ],
 "url": "https://allevents.in/miramichi/new-years-eve-with-jeff-hogan/200031074706406",
 "source": "AllEvents",
-"multi": true
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
+"title": "New Year’s Eve party",
+"venue": "46 Memory lane, Renous, NB, Canada",
+"address": "46 Memory Ln, Renous, NB E9E 2E3, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/new-years-eve-party/200031387287505",
+"source": "AllEvents",
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -363,7 +362,7 @@
 ],
 "url": "https://www.discovermiramichi.com/events/a-classic-new-years",
 "source": "Discover Miramichi",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -969,6 +968,20 @@
 },
 {
 "date": "2027-01-15",
+"time": "09:00",
+"title": "2027 Miramichi Timber Ship Cashspiel | Miramichi Curling Club",
+"venue": "Miramichi Curling",
+"address": "21 Cove Road, Miramichi, NB E1V 5P4",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.discovermiramichi.com/events/2027-miramichi-timber-ship-cashspiel-miramichi-curling-club",
+"source": "Discover Miramichi",
+"multi": true
+},
+{
+"date": "2027-01-15",
 "time": "19:00",
 "title": "Cornhole Night",
 "venue": "Loggieville Community Center",
@@ -1063,6 +1076,20 @@
 ],
 "url": "https://www.discovermiramichi.com/events/a-little-lavender-linen-a-creative-nordic-spa-experience",
 "source": "Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "15:00",
+"title": "Lavender & Linen : Creative Spa Experience at Rejuv Nordic Spa",
+"venue": "Rejuv Nordic Spa",
+"address": "179 Kenna Road, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/lavender-and-linen-creative-spa-experience-at-rejuv-nordic-spa/200031268420600",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1524,7 +1551,7 @@
 "theatre"
 ],
 "url": "https://www.eventbrite.com/e/checked-out-at-the-rodd-stand-up-comedy-feat-brad-rice-and-guests-tickets-2007714426897",
-"source": "Eventbrite + AllEvents",
+"source": "Eventbrite + AllEvents + Discover Miramichi",
 "multi": false
 },
 {
@@ -2308,7 +2335,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/greater-miramichi-regional-housing-and-construction-forum-2027-tickets-2003914848255",
-"source": "Eventbrite + AllEvents",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2827,7 +2854,7 @@
 ],
 "url": "https://www.discovermiramichi.com/events/bobcaygeon-tragically-hip-tribute",
 "source": "Discover Miramichi",
-"multi": true
+"multi": false
 },
 {
 "date": "2027-03-14",
@@ -3401,20 +3428,6 @@
 ],
 "url": "https://www.facebook.com/events/1501916954386376/",
 "source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook) + Discover Miramichi",
-"multi": false
-},
-{
-"date": "2027-04-23",
-"time": "20:00",
-"title": "John Muirhead - The Never Ending Road Tour",
-"venue": "New Maritime Beer Company",
-"address": "55 Newcastle Boulevard, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/john-muirhead-the-never-ending-road-tour-tickets-2005970869871",
-"source": "Eventbrite",
 "multi": false
 },
 {

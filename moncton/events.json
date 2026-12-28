@@ -1,209 +1,5 @@
 [
 {
-"date": "2026-12-27",
-"time": "11:45",
-"title": "Public Skating - Greenfoot Energy 4-Plex",
-"venue": "Greenfoot Energy 4-Plex",
-"address": "55 Russ Howard Drive, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family",
-"sports"
-],
-"url": "https://www.moncton.ca/en/publicskating",
-"source": "City of Moncton (own page)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "11:45",
-"title": "Public Swim with Wibit inflatable - Dieppe Aquatic Centre",
-"venue": "Dieppe Aquatic and Sports Centre",
-"address": "111 Aquatique St, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"family"
-],
-"url": "https://www.dieppe.ca/media/pdjlx0rg/horaire-du-casd_fetes-2026_fr.pdf",
-"source": "City of Dieppe (own holiday schedule PDF)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "14:00",
-"title": "Public Swim ($3) - Greater Moncton YMCA",
-"venue": "Greater Moncton YMCA",
-"address": "30 War Veterans Ave, Moncton, NB E1C 0B3",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "https://moncton.ymca.ca/wp-content/uploads/2026/12/VH-Program-Schedule-Holiday-2026-V2.pdf",
-"source": "YMCA of Greater Moncton (own holiday schedule PDF)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "14:30",
-"title": "Public Skating - Kay Arena",
-"venue": "Crossman Community Centre",
-"address": "99 Wynwood Drive, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family",
-"sports"
-],
-"url": "https://www.moncton.ca/en/publicskating",
-"source": "City of Moncton (own page)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "16:00",
-"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
-"venue": "Tire Shack Brewing Co.",
-"address": "190 John St, Moncton, NB E1C 2H9",
-"town": "Moncton",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
-"source": "tireshackbrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "16:30",
-"title": "Sunday Seisiun (Acadian & Irish trad session) - Gallagher's",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.gallaghersirishpub.ca/live-music-events",
-"source": "Gallagher's Irish Pub (weekly) + own Instagram post, via Apify",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly) + Tourism Southeast NB + Magnetic Hill Zoo (own page: open Dec 26-31)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "17:30",
-"title": "Public Skating - Family (Shediac)",
-"venue": "Festival Arena",
-"address": "Shediac, NB",
-"town": "Shediac",
-"types": [
-"family",
-"sports"
-],
-"url": "https://shediac.ca/en/community-life/calendar-of-activities",
-"source": "Town of Shediac (own page)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "18:00",
-"title": "Murder Mystery Game & Dinner Package",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"theatre",
-"sports",
-"food"
-],
-"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492625973",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "19:00",
-"title": "Table 27: Moncton | Dinner with New Friends",
-"venue": "Restaurant of the Week",
-"address": "Wyse Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.eventbrite.com/e/table-27-moncton-dinner-with-new-friends-tickets-1985666296345",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "20:00",
-"title": "Chris Colepaugh at St. James Gate",
-"venue": "St. James Gate",
-"address": "14 Church Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://monctonlivemusic.ca/events/",
-"source": "Moncton Live Music (listing)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "21:00",
-"title": "Tim's Open Jam - Moncton Dart Club",
-"venue": "Moncton Dart Club",
-"address": "28 Eaton St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://monctonlivemusic.ca/event/tims-jam-moncton-dart-club-155/",
-"source": "Moncton Dart Club (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-27",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
 "date": "2026-12-28",
 "time": "10:00",
 "title": "Creat-ABILITY Mornings (EN/FR)",
@@ -215,6 +11,21 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2026-12-28",
+"time": "10:00",
+"title": "Moncton Market Food Court",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"markets",
+"food"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
+"source": "City of Moncton",
 "multi": false
 },
 {
@@ -244,20 +55,6 @@
 ],
 "url": "https://www.instagram.com/p/DhQINXDpWPc/",
 "source": "townofriverview (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "14:00",
-"title": "Beyond the Paycheque: Building Financial Confidence",
-"venue": "331 Elmwood Dr suite 200",
-"address": "331 Elmwood Drive, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/beyond-the-paycheque-building-financial-confidence-tickets-2007693813241",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -306,6 +103,20 @@
 {
 "date": "2026-12-28",
 "time": "17:00",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-28",
+"time": "17:00",
 "title": "Wild Lights at Magnetic Hill Zoo",
 "venue": "Magnetic Hill Zoo",
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
@@ -315,6 +126,21 @@
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
 "source": "Magnetic Hill Zoo (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-28",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-2001005957685",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -358,6 +184,20 @@
 "url": "https://lutzmtnheritage.ca/events/card-club/",
 "source": "Lutz Mountain Heritage Museum",
 "multi": false
+},
+{
+"date": "2026-12-28",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-28",
@@ -723,7 +563,7 @@
 ],
 "url": "https://www.eventbrite.com/e/new-years-eve-2027-at-tait-house-tickets-2005095763404",
 "source": "Eventbrite",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -771,20 +611,6 @@
 {
 "date": "2026-12-31",
 "time": "19:00",
-"title": "NUIT DE LA TRAVERSÉE",
-"venue": "Crowne Plaza Moncton Downtown by IHG",
-"address": "1005 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/billets-nuit-de-la-traversee-2007378887289",
-"source": "Eventbrite",
-"multi": true
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
 "title": "Shediac's Most Exclusive New Year's Eve Party!",
 "venue": "Shediac",
 "address": "Main Street, Shediac, NB",
@@ -794,7 +620,7 @@
 ],
 "url": "https://www.eventbrite.com/e/shediacs-most-exclusive-new-years-eve-party-tickets-2005659286918",
 "source": "Eventbrite",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -836,7 +662,7 @@
 ],
 "url": "https://www.eventbrite.ca/e/midnight-fever-new-years-eve-at-the-furnace-room-tickets-2006092207796",
 "source": "Eventbrite + The Furnace Room (Facebook, via AllEvents)",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -879,7 +705,7 @@
 ],
 "url": "https://www.eventbrite.ca/e/sunday-sermon-new-years-eve-party-tickets-2002818986503",
 "source": "Eventbrite",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -926,20 +752,6 @@
 {
 "date": "2026-12-31",
 "time": "21:00",
-"title": "New Year's Eve Goth Night at Xeroz Arcade/Bar",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.showpass.com/xeroz-goth-night/",
-"source": "Xeroz Arcade/Bar (Showpass)",
-"multi": true
-},
-{
-"date": "2026-12-31",
-"time": "21:00",
 "title": "New Year's Eve with Crushed Ice at Gallagher's (no cover)",
 "venue": "Gallagher's Irish Pub",
 "address": "751 Main St, Moncton, NB E1C 1E5",
@@ -963,6 +775,20 @@
 ],
 "url": "https://www.tickettailor.com/events/tideandboargastropubinc/2530285",
 "source": "Tide & Boar + Tide & Boar Gastropub and Ballroom (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
+"title": "NUIT DE LA TRAVERSÉE",
+"venue": "Crowne Plaza Moncton Downtown by IHG",
+"address": "1005 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/billets-nuit-de-la-traversee-2007378887289",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -992,7 +818,7 @@
 ],
 "url": "https://www.eventbrite.com/e/nye-dance-party-with-dj-lu-tickets-2006471320733",
 "source": "Eventbrite",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -1006,7 +832,7 @@
 ],
 "url": "https://www.eventbrite.ca/e/nye-at-the-igloo-tickets-2005042814031",
 "source": "Eventbrite + Igloo Beverage Room (Facebook, via AllEvents)",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -1020,7 +846,7 @@
 ],
 "url": "https://www.eventbrite.ca/e/nye-2027-at-boulevard-tickets-2004587552331",
 "source": "Eventbrite",
-"multi": true
+"multi": false
 },
 {
 "date": "2026-12-31",
@@ -1919,7 +1745,7 @@
 {
 "date": "2027-01-04",
 "time": "10:00",
-"title": "Creat-ABILITY Mornings (EN/FR)",
+"title": "Create-Ability Mornings (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
@@ -2741,6 +2567,20 @@
 ],
 "url": "https://www.facebook.com/events/1712265793900794/",
 "source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "20:00",
+"title": "MiC CLUB Comedy Show 19+",
+"venue": "Kegler's Stage",
+"address": "936 Mountain Rd, Moncton, NB E1C 2S2",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.showpass.com/httpswwwfacebookcomshare1ndkhn55bp/",
+"source": "Skov & Tay Productions (Showpass)",
 "multi": false
 },
 {
@@ -5391,6 +5231,20 @@
 },
 {
 "date": "2027-01-22",
+"time": "20:00",
+"title": "Pissfits + Concrete to Leather - Double Tribute Show",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB E1C 1V9",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/1726504252410019/",
+"source": "Xeroz Arcade Bar (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-22",
 "time": "21:00",
 "title": "Jock Jamz (rotating Moncton musicians) - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -5626,6 +5480,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "18:00",
+"title": "MAKOM – Awakening Night",
+"venue": "Coverdale Centre",
+"address": "50 Runneymeade Road, Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/makom-awakening-night-tickets-2007910098155",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -6134,21 +6002,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2027-01-26",
-"time": "11:00",
-"title": "Moncton Technology Job Fair - Moncton Career Fair",
-"venue": "Moncton",
-"address": "Job Fair, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife",
-"markets"
-],
-"url": "https://www.eventbrite.com/e/moncton-technology-job-fair-moncton-career-fair-registration-2007163576288",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -7164,7 +7017,7 @@
 "nightlife"
 ],
 "url": "https://www.facebook.com/events/1168478692246499/",
-"source": "RadioZead (Facebook)",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -8560,7 +8413,7 @@
 "sports"
 ],
 "url": "https://www.facebook.com/events/28874447498900270/",
-"source": "IHW Wrestling (Facebook)",
+"source": "Town of Riverview (Facebook)",
 "multi": false
 },
 {
@@ -9348,6 +9201,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "20:30",
+"title": "DUDE THIS ONE TIME Comedy Tour • Xeroz Arcade Bar",
+"venue": "Xeroz Arcade/Bar",
+"address": "234 St. George St, Moncton, NB, Canada E1C 1V9",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1472185901644164/",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -15510,14 +15377,14 @@
 "date": "2027-03-20",
 "time": "21:00",
 "title": "Gothic Horror Picture Show - Moncton",
-"venue": "Alexander Flexman & the Black Moon",
+"venue": "Xeroz Arcade Bar",
 "address": "Moncton, NB",
 "town": "Moncton",
 "types": [
-"community"
+"nightlife"
 ],
 "url": "https://www.facebook.com/events/1191654456850102/",
-"source": "Alexander Flexman & the Black Moon (Facebook)",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -24005,7 +23872,7 @@
 "nightlife"
 ],
 "url": "https://www.facebook.com/events/1999416094798205/",
-"source": "Katrine Noel (Facebook)",
+"source": "Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -25166,6 +25033,174 @@
 "town": "Moncton",
 "types": [
 "community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-27",
+"time": "12:00",
+"title": "Book Club: Sunday Afternoon (FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-27",
+"time": "13:00",
+"title": "Drop-in Drawing Sessions (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-27",
+"time": "15:00",
+"title": "English Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-27",
+"time": "15:00",
+"title": "French Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-27",
+"time": "19:30",
+"title": "Anticipation",
+"venue": "Capitol Theatre",
+"address": "811 Main Street, Moncton, NB E1C 1G1",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.capitol.nb.ca/en/tickets-events/anticipation",
+"source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-06-28",
+"time": "13:30",
+"title": "Social Issues Film Series (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-28",
+"time": "15:00",
+"title": "Book Club: Monday Afternoon (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-28",
+"time": "19:30",
+"title": "Hollywood Hits",
+"venue": "Capitol Theatre",
+"address": "811 Main Street, Moncton, NB E1C 1G1",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.capitol.nb.ca/en/tickets-events/hollywood-hits-2027",
+"source": "Capitol Theatre",
+"multi": false
+},
+{
+"date": "2027-06-29",
+"time": "16:45",
+"title": "English Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-29",
+"time": "17:30",
+"title": "Moncton Chess Club (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-29",
+"time": "17:30",
+"title": "Spanish Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-29",
+"time": "18:00",
+"title": "Zine Workshop (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
 ],
 "url": "",
 "source": "Moncton Public Library",
