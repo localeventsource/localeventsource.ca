@@ -1012,6 +1012,34 @@
 },
 {
 "date": "2027-01-02",
+"time": "08:00",
+"title": "Saint John Senior Open (volleyball tournament)",
+"venue": "G. Forbes Elliot Athletics Centre (UNB Saint John)",
+"address": "100 Tucker Park Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://allevents.in/saint-john/saint-john-senior-open/200031093463624",
+"source": "AllEvents",
+"multi": true
+},
+{
+"date": "2027-01-02",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly) + parkrun Canada (own page)",
+"multi": false
+},
+{
+"date": "2027-01-02",
 "time": "09:00",
 "title": "The Sacred Reset: A Day to Refill Your Cup (workshop)",
 "venue": "Oh My Soul and Journey",
@@ -1023,6 +1051,20 @@
 ],
 "url": "https://www.facebook.com/events/1405119888313313/",
 "source": "Oh My Soul and Journey (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "10:00",
+"title": "Dungeons and Dragons",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/groups/725739594128413",
+"source": "Heroes' Beacon",
 "multi": false
 },
 {
@@ -1215,6 +1257,20 @@
 },
 {
 "date": "2027-01-03",
+"time": "13:00",
+"title": "Memory Café - Saint John",
+"venue": "St. Mark's United Church",
+"address": "50 Dexter Dr, Saint John, NB E2M 4M4",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1519480146728529/",
+"source": "Alzheimer Society of New Brunswick (own Facebook event, via Apify) + Alzheimer Society of NB (own calendar)",
+"multi": false
+},
+{
+"date": "2027-01-03",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
 "venue": "R-Bar",
@@ -1241,6 +1297,20 @@
 "url": "https://www.instagram.com/p/Df98te6BzEk/",
 "source": "@area506fest (Instagram, T825 deep read)",
 "multi": false
+},
+{
+"date": "2027-01-03",
+"time": "",
+"title": "Saint John Senior Open (volleyball tournament)",
+"venue": "G. Forbes Elliot Athletics Centre (UNB Saint John)",
+"address": "100 Tucker Park Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://allevents.in/saint-john/saint-john-senior-open/200031093463624",
+"source": "AllEvents",
+"multi": true
 },
 {
 "date": "2027-01-04",
@@ -1713,6 +1783,20 @@
 },
 {
 "date": "2027-01-09",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "10:00",
 "title": "The Saturday Bakery",
 "venue": "East Coast Bistro",
@@ -1935,6 +2019,20 @@
 ],
 "url": "https://www.instagram.com/p/Df98te6BzEk/",
 "source": "@area506fest (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-11",
+"time": "14:00",
+"title": "Memory Café - Grand Bay-Westfield",
+"venue": "River Valley Room",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://alzheimer.ca/nb/en/whats-happening/events/memory-cafe-grand-bay-westfield-7",
+"source": "Alzheimer Society of New Brunswick (own calendar)",
 "multi": false
 },
 {
@@ -2322,6 +2420,20 @@
 },
 {
 "date": "2027-01-15",
+"time": "10:00",
+"title": "Music Café - Saint John (free)",
+"venue": "St. Mark's United Church",
+"address": "50 Dexter Dr, Saint John, NB E2M 4M4",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://alzheimer.ca/nb/en/whats-happening/events/music-cafe-new-saint-john",
+"source": "Alzheimer Society of New Brunswick (own calendar)",
+"multi": false
+},
+{
+"date": "2027-01-15",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -2445,6 +2557,20 @@
 ],
 "url": "https://www.instagram.com/p/DgvxJFvojbG/",
 "source": "therangerthinband (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
 "multi": false
 },
 {
@@ -2726,6 +2852,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/return-to-her-saint-john-tickets-2002894091143",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "14:00",
+"title": "Memory Café - Quispamsis",
+"venue": "Jubilee Hall",
+"address": "19 Shannex Drive, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"community"
+],
+"url": "https://alzheimer.ca/nb/en/whats-happening/events/memory-cafe-quispamsis-13",
+"source": "Alzheimer Society of New Brunswick (own calendar)",
 "multi": false
 },
 {
@@ -3236,6 +3376,20 @@
 ],
 "url": "https://www.facebook.com/events/1023565400468948/",
 "source": "Water Street Dinner Theatre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
 "multi": false
 },
 {
@@ -3862,6 +4016,20 @@
 },
 {
 "date": "2027-01-30",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-30",
 "time": "10:00",
 "title": "The Saturday Bakery",
 "venue": "East Coast Bistro",
@@ -4310,6 +4478,20 @@
 ],
 "url": "https://www.instagram.com/p/DgvXJcIjmGk/",
 "source": "sjtheatreco (Instagram)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
 "multi": false
 },
 {
@@ -4892,6 +5074,20 @@
 },
 {
 "date": "2027-02-13",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-13",
 "time": "10:00",
 "title": "The Saturday Bakery",
 "venue": "East Coast Bistro",
@@ -5394,6 +5590,20 @@
 ],
 "url": "https://uptownsj.com/event/we-were-here/2027-02-19/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
 "multi": false
 },
 {
@@ -5928,6 +6138,20 @@
 ],
 "url": "https://uptownsj.com/event/we-were-here/2027-02-26/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-27",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
 "multi": false
 },
 {
@@ -6550,6 +6774,20 @@
 },
 {
 "date": "2027-03-06",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-06",
 "time": "10:00",
 "title": "The Saturday Bakery",
 "venue": "East Coast Bistro",
@@ -7150,6 +7388,20 @@
 ],
 "url": "https://uptownsj.com/event/we-were-here/2027-03-12/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
 "multi": false
 },
 {
@@ -7788,6 +8040,20 @@
 },
 {
 "date": "2027-03-20",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-20",
 "time": "10:00",
 "title": "The Saturday Bakery",
 "venue": "East Coast Bistro",
@@ -8347,6 +8613,20 @@
 ],
 "url": "https://uptownsj.com/event/we-were-here/2027-03-26/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "09:00",
+"title": "Fort La Tour parkrun (free 5k)",
+"venue": "Fort La Tour",
+"address": "Fort La Tour, Harbour Passage, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.parkrun.ca/fortlatour/",
+"source": "Fort La Tour (weekly)",
 "multi": false
 },
 {
@@ -14578,6 +14858,20 @@
 ],
 "url": "https://uptownsj.com/event/the-saturday-bakery/2027-06-26/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-06-26",
+"time": "17:00",
+"title": "Matt Currie + Open Mic at O'Leary's Pub",
+"venue": "O’Leary’s Pub",
+"address": "46 Princess Street, Saint John, NB E2L 1K2",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "O’Leary’s Pub (weekly)",
 "multi": false
 },
 {

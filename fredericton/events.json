@@ -617,8 +617,8 @@
 "types": [
 "sports"
 ],
-"url": "https://www.parkrun.ca/billthorpewalkingbridge/news/",
-"source": "Bill Thorpe Walking Bridge parkrun (own page)",
+"url": "https://www.parkrun.ca/special-events/",
+"source": "parkrun Canada (own special-events page)",
 "multi": false
 },
 {
@@ -802,7 +802,7 @@
 ],
 "url": "https://www.thecaplive.com/events-list/monteith-pitrun-trash-oyster-set-upon",
 "source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
-"multi": true
+"multi": false
 },
 {
 "date": "2027-01-02",
@@ -818,6 +818,20 @@
 "url": "https://www.instagram.com/p/DhEkRSVDRDJ/",
 "source": "monarchnightclubfredericton (Instagram)",
 "multi": false
+},
+{
+"date": "2027-01-02",
+"time": "",
+"title": "Quilli’s Family Fun Factory – Inflatable Games",
+"venue": "Capital Exhibit Centre",
+"address": "361 Smythe Street, Fredericton, NB E3B 4Y9",
+"town": "Fredericton",
+"types": [
+"family"
+],
+"url": "https://www.quilli.ca/",
+"source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
+"multi": true
 },
 {
 "date": "2027-01-03",
@@ -918,6 +932,20 @@
 "url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
 "source": "Fredericton Indoor Pool (own page, weekly)",
 "multi": false
+},
+{
+"date": "2027-01-03",
+"time": "",
+"title": "Quilli’s Family Fun Factory – Inflatable Games",
+"venue": "Capital Exhibit Centre",
+"address": "361 Smythe Street, Fredericton, NB E3B 4Y9",
+"town": "Fredericton",
+"types": [
+"family"
+],
+"url": "https://www.quilli.ca/",
+"source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
+"multi": true
 },
 {
 "date": "2027-01-04",
@@ -1071,6 +1099,20 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "14:00",
+"title": "Memory Café - Oromocto",
+"venue": "Fay Tidd Public Library",
+"address": "54 Miramichi Road, Oromocto, NB",
+"town": "Oromocto",
+"types": [
+"community"
+],
+"url": "https://alzheimer.ca/nb/en/whats-happening/events/memory-cafe-oromocto-3",
+"source": "Alzheimer Society of New Brunswick (own calendar)",
 "multi": false
 },
 {
@@ -1666,6 +1708,20 @@
 },
 {
 "date": "2027-01-13",
+"time": "14:00",
+"title": "Memory Café - Fredericton",
+"venue": "Shannex",
+"address": "610 Cliffe Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://alzheimer.ca/nb/en/whats-happening/events/memory-cafe-fredericton-18",
+"source": "Alzheimer Society of New Brunswick (own calendar)",
+"multi": false
+},
+{
+"date": "2027-01-13",
 "time": "18:30",
 "title": "The Other Side of the Glass - A Dry January Tasting Experience",
 "venue": "Lunar Rogue Pub",
@@ -2056,6 +2112,20 @@
 ],
 "url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
 "source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "14:00",
+"title": "Memory Café - Fredericton",
+"venue": "Nashwaaksis United Church",
+"address": "46 Main Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://alzheimer.ca/nb/en/whats-happening/events/memory-cafe-fredericton-19",
+"source": "Alzheimer Society of New Brunswick (own calendar)",
 "multi": false
 },
 {

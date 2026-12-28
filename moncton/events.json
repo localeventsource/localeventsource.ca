@@ -679,7 +679,7 @@
 "types": [
 "family"
 ],
-"url": "https://tourism.nbse.ca/new-years-eve-family-fun-fest-moncton",
+"url": "https://www.nbse.ca/new-years-eve-family-fun-fest-moncton",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -1131,7 +1131,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/riverviews-new-years-day-levee",
+"url": "https://www.nbse.ca/riverviews-new-years-day-levee",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -1174,7 +1174,7 @@
 "community",
 "holiday"
 ],
-"url": "https://tourism.nbse.ca/wild-lights",
+"url": "https://www.nbse.ca/wild-lights",
 "source": "Tourism Southeast NB + Magnetic Hill Zoo (own page)",
 "multi": true
 },
@@ -1206,7 +1206,7 @@
 ],
 "url": "https://www.eventbrite.ca/e/01-01-new-era-indian-new-years-party-tickets-2005947761754",
 "source": "Eventbrite",
-"multi": true
+"multi": false
 },
 {
 "date": "2027-01-01",
@@ -1233,7 +1233,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -1261,8 +1261,22 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB + City of Moncton",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "09:30",
+"title": "Parents & Tots Public Skating - Moncton Coliseum",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/publicskating",
+"source": "City of Moncton (own page, weekly)",
 "multi": false
 },
 {
@@ -1484,6 +1498,20 @@
 },
 {
 "date": "2027-01-02",
+"time": "19:15",
+"title": "Adult Skate - Greenfoot Energy 4-Plex",
+"venue": "Greenfoot Energy 4-Plex",
+"address": "55 Russ Howard Dr, Moncton, NB E1C 0L7",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/publicskating",
+"source": "City of Moncton (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
 "time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
@@ -1552,6 +1580,20 @@
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
 "source": "Riverfront Trail (gazebo) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "09:45",
+"title": "Parents & Tots Public Skating - Greenfoot Energy 4-Plex",
+"venue": "Greenfoot Energy 4-Plex",
+"address": "55 Russ Howard Dr, Moncton, NB E1C 0L7",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/publicskating",
+"source": "City of Moncton (own page, weekly)",
 "multi": false
 },
 {
@@ -2570,7 +2612,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -2795,7 +2837,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -2851,7 +2893,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -3892,7 +3934,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -4019,7 +4061,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -4061,7 +4103,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -4963,7 +5005,7 @@
 "types": [
 "theatre"
 ],
-"url": "https://tourism.nbse.ca/hubcap-comedy-festival",
+"url": "https://www.nbse.ca/hubcap-comedy-festival",
 "source": "Tourism Southeast NB + City of Moncton",
 "multi": true
 },
@@ -5201,7 +5243,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -5371,7 +5413,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -5413,7 +5455,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -5680,7 +5722,7 @@
 "types": [
 "music"
 ],
-"url": "https://tourism.nbse.ca/thane-dunns-elvis-concert-experience",
+"url": "https://www.nbse.ca/thane-dunns-elvis-concert-experience",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -5708,7 +5750,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/2nd-annual-elvis-birthday-experience-feed-nb-fundraiser-0",
+"url": "https://www.nbse.ca/2nd-annual-elvis-birthday-experience-feed-nb-fundraiser-0",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -6806,7 +6848,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/riverview-winter-carnival-1",
+"url": "https://www.nbse.ca/riverview-winter-carnival-1",
 "source": "Tourism Southeast NB",
 "multi": true
 },
@@ -6849,7 +6891,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -7149,7 +7191,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -7191,7 +7233,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -8207,7 +8249,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -8320,7 +8362,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -8362,7 +8404,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -8688,7 +8730,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/tom-cochrane",
+"url": "https://www.nbse.ca/tom-cochrane",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -9388,7 +9430,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -9402,7 +9444,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/barbegazi-x-polarfest",
+"url": "https://www.nbse.ca/barbegazi-x-polarfest",
 "source": "Tourism Southeast NB + City of Moncton",
 "multi": true
 },
@@ -9529,7 +9571,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -9585,7 +9627,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -9599,7 +9641,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/2027-polarfest",
+"url": "https://www.nbse.ca/2027-polarfest",
 "source": "Tourism Southeast NB",
 "multi": true
 },
@@ -9740,7 +9782,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/sinatra-friends",
+"url": "https://www.nbse.ca/sinatra-friends",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -10668,7 +10710,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -10809,7 +10851,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -10851,7 +10893,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -11078,7 +11120,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/honeymoon-suite-headpins",
+"url": "https://www.nbse.ca/honeymoon-suite-headpins",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -11897,7 +11939,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -12011,7 +12053,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -12053,7 +12095,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -12109,7 +12151,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/cannabis-expo-0",
+"url": "https://www.nbse.ca/cannabis-expo-0",
 "source": "Tourism Southeast NB + City of Moncton",
 "multi": false
 },
@@ -12310,7 +12352,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/be-blippi-tour",
+"url": "https://www.nbse.ca/be-blippi-tour",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -12984,7 +13026,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -13097,7 +13139,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -13139,7 +13181,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -13294,7 +13336,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/theory-deadman-northern-chaos-tour",
+"url": "https://www.nbse.ca/theory-deadman-northern-chaos-tour",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -13436,7 +13478,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/moncton-wildcats",
+"url": "https://www.nbse.ca/moncton-wildcats",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -14095,7 +14137,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -14194,7 +14236,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -14250,7 +14292,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -15122,7 +15164,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/greater-moncton-home-show",
+"url": "https://www.nbse.ca/greater-moncton-home-show",
 "source": "Tourism Southeast NB",
 "multi": true
 },
@@ -15136,7 +15178,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -15235,7 +15277,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -15277,7 +15319,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -16149,7 +16191,7 @@
 "types": [
 "food"
 ],
-"url": "https://tourism.nbse.ca/april-wine-0",
+"url": "https://www.nbse.ca/april-wine-0",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -16191,7 +16233,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -16262,7 +16304,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -16304,7 +16346,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -16431,7 +16473,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/gerry-dee-new-stuff-tour",
+"url": "https://www.nbse.ca/gerry-dee-new-stuff-tour",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -16756,7 +16798,7 @@
 "types": [
 "family"
 ],
-"url": "https://tourism.nbse.ca/rankin-family-together-again-tour",
+"url": "https://www.nbse.ca/rankin-family-together-again-tour",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -17008,7 +17050,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -17078,7 +17120,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -17106,7 +17148,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -17736,7 +17778,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/moncton-boat-sportsmen-show",
+"url": "https://www.nbse.ca/moncton-boat-sportsmen-show",
 "source": "Tourism Southeast NB + City of Moncton",
 "multi": true
 },
@@ -17764,7 +17806,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -17820,7 +17862,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -17862,7 +17904,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -17960,7 +18002,7 @@
 "types": [
 "music"
 ],
-"url": "https://tourism.nbse.ca/russell-peters-live",
+"url": "https://www.nbse.ca/russell-peters-live",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -18620,7 +18662,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/radical-speed-sport-0",
+"url": "https://www.nbse.ca/radical-speed-sport-0",
 "source": "Tourism Southeast NB + City of Moncton",
 "multi": true
 },
@@ -18634,7 +18676,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -18691,7 +18733,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -18719,7 +18761,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -19253,7 +19295,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/2027-frye-festival",
+"url": "https://www.nbse.ca/2027-frye-festival",
 "source": "Tourism Southeast NB",
 "multi": true
 },
@@ -19267,7 +19309,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -19310,7 +19352,7 @@
 "music",
 "holiday"
 ],
-"url": "https://tourism.nbse.ca/sweet-caroline-tour-tribute-neil-diamond",
+"url": "https://www.nbse.ca/sweet-caroline-tour-tribute-neil-diamond",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -19338,7 +19380,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -19366,7 +19408,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20026,7 +20068,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20054,7 +20096,7 @@
 "types": [
 "music"
 ],
-"url": "https://tourism.nbse.ca/rumours-ultimate-fleetwood-mac-tribute-show-0",
+"url": "https://www.nbse.ca/rumours-ultimate-fleetwood-mac-tribute-show-0",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20082,7 +20124,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20110,7 +20152,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20152,7 +20194,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/moncton-taco-week-0",
+"url": "https://www.nbse.ca/moncton-taco-week-0",
 "source": "Tourism Southeast NB + City of Moncton",
 "multi": true
 },
@@ -20222,7 +20264,7 @@
 "types": [
 "music"
 ],
-"url": "https://tourism.nbse.ca/country-boys-tribute-show",
+"url": "https://www.nbse.ca/country-boys-tribute-show",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20740,7 +20782,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20782,7 +20824,7 @@
 "types": [
 "theatre"
 ],
-"url": "https://tourism.nbse.ca/queen-its-kinda-magic-0",
+"url": "https://www.nbse.ca/queen-its-kinda-magic-0",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20810,7 +20852,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20852,7 +20894,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -20936,7 +20978,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/melly-dunns-ultimate-80s-show",
+"url": "https://www.nbse.ca/melly-dunns-ultimate-80s-show",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -21469,7 +21511,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -21511,7 +21553,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -21539,7 +21581,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -22001,7 +22043,7 @@
 "types": [
 "theatre"
 ],
-"url": "https://tourism.nbse.ca/bianca-del-rio-it-gets-bitter-world-comedy-tour",
+"url": "https://www.nbse.ca/bianca-del-rio-it-gets-bitter-world-comedy-tour",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -22057,7 +22099,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -22099,7 +22141,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -22127,7 +22169,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -22365,7 +22407,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/women-roots",
+"url": "https://www.nbse.ca/women-roots",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -22631,7 +22673,7 @@
 "types": [
 "music"
 ],
-"url": "https://tourism.nbse.ca/east-coast-music-awards-festival",
+"url": "https://www.nbse.ca/east-coast-music-awards-festival",
 "source": "Tourism Southeast NB + City of Moncton",
 "multi": true
 },
@@ -22869,7 +22911,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -22883,7 +22925,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/shediac-mascarade",
+"url": "https://www.nbse.ca/shediac-mascarade",
 "source": "Tourism Southeast NB",
 "multi": true
 },
@@ -22911,7 +22953,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -22925,7 +22967,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -23443,7 +23485,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -23472,7 +23514,7 @@
 "types": [
 "community"
 ],
-"url": "https://tourism.nbse.ca/ccr-reborn-creedence-experience",
+"url": "https://www.nbse.ca/ccr-reborn-creedence-experience",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -23500,7 +23542,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -23514,7 +23556,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -24046,7 +24088,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -24074,7 +24116,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -24102,7 +24144,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -24550,7 +24592,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -24564,7 +24606,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -24578,7 +24620,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -25013,7 +25055,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -25027,7 +25069,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/dieppe-market",
+"url": "https://www.nbse.ca/dieppe-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
@@ -25041,7 +25083,7 @@
 "types": [
 "markets"
 ],
-"url": "https://tourism.nbse.ca/moncton-market",
+"url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
 "multi": false
 },
