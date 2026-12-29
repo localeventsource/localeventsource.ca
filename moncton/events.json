@@ -1248,6 +1248,21 @@
 },
 {
 "date": "2027-01-02",
+"time": "17:30",
+"title": "HELP! - McSweeney's Dinner Theatre (doors 4:45 PM)",
+"venue": "McSweeney's Dinner Theatre",
+"address": "700 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.mcsweeneytheatreco.com/calendar.html",
+"source": "McSweeney's Dinner Theatre (own page)",
+"multi": false
+},
+{
+"date": "2027-01-02",
 "time": "18:00",
 "title": "Lamb Class with Chef Marcel (sold out, waitlist)",
 "venue": "Brix Experience",
@@ -2360,6 +2375,21 @@
 },
 {
 "date": "2027-01-07",
+"time": "18:30",
+"title": "HELP! - McSweeney's Dinner Theatre (doors 5:45 PM)",
+"venue": "McSweeney's Dinner Theatre",
+"address": "700 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.mcsweeneytheatreco.com/calendar.html",
+"source": "McSweeney's Dinner Theatre (own page)",
+"multi": false
+},
+{
+"date": "2027-01-07",
 "time": "20:30",
 "title": "Jam with Tim at the Igloo (open jam)",
 "venue": "Igloo Beverage Room",
@@ -2511,6 +2541,21 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-08-1830-Fun-on-Ice",
 "source": "City of Dieppe",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:30",
+"title": "HELP! - McSweeney's Dinner Theatre (doors 5:45 PM)",
+"venue": "McSweeney's Dinner Theatre",
+"address": "700 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.mcsweeneytheatreco.com/calendar.html",
+"source": "McSweeney's Dinner Theatre (own page)",
 "multi": false
 },
 {
@@ -2889,6 +2934,21 @@
 ],
 "url": "https://www.facebook.com/events/1527528712578622/",
 "source": "arttimemoncton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "17:30",
+"title": "HELP! - McSweeney's Dinner Theatre (doors 4:45 PM)",
+"venue": "McSweeney's Dinner Theatre",
+"address": "700 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.mcsweeneytheatreco.com/calendar.html",
+"source": "McSweeney's Dinner Theatre (own page)",
 "multi": false
 },
 {
@@ -4071,6 +4131,21 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-16-1500-The-secrets-of-the-enchanted-forest-await-you-in-D",
 "source": "City of Dieppe",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "17:30",
+"title": "HELP! - McSweeney's Dinner Theatre (doors 4:45 PM)",
+"venue": "McSweeney's Dinner Theatre",
+"address": "700 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"food"
+],
+"url": "https://www.mcsweeneytheatreco.com/calendar.html",
+"source": "McSweeney's Dinner Theatre (own page)",
 "multi": false
 },
 {

@@ -535,6 +535,20 @@
 },
 {
 "date": "2027-01-01",
+"time": "15:00",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (own page)",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "",
 "title": "New Year's Day parkrun (free 5k)",
 "venue": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse)",
@@ -644,20 +658,6 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (own page, weekly)",
-"multi": false
-},
-{
-"date": "2027-01-02",
-"time": "17:45",
-"title": "Free Public Skate - Grant-Harvey Centre",
-"venue": "Grant-Harvey Centre",
-"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
-"source": "Grant-Harvey Centre (own page, weekly)",
 "multi": false
 },
 {
@@ -777,6 +777,20 @@
 {
 "date": "2027-01-03",
 "time": "12:00",
+"title": "No War with Cuba! (rally)",
+"venue": "Outside MP David Myles's office",
+"address": "77 Westmorland St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1736846074670984/",
+"source": "Conseil de la paix NB Peace Council (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "12:00",
 "title": "Public Swim",
 "venue": "Fredericton Indoor Pool",
 "address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
@@ -833,7 +847,7 @@
 },
 {
 "date": "2027-01-03",
-"time": "15:45",
+"time": "16:15",
 "title": "Free Public Skate - Grant-Harvey Centre",
 "venue": "Grant-Harvey Centre",
 "address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
@@ -872,20 +886,6 @@
 "url": "https://www.quilli.ca/",
 "source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
 "multi": true
-},
-{
-"date": "2027-01-03",
-"time": "",
-"title": "Student Athletes Appreciation @ The Rogue!",
-"venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"food"
-],
-"url": "https://allevents.in/fredericton/student-athletes-appreciation-the-rogue/200031278823521",
-"source": "The Lunar Rogue Pub (Facebook, via AllEvents)",
-"multi": false
 },
 {
 "date": "2027-01-04",
