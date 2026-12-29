@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-28",
+"date": "2026-12-29",
 "time": "07:30",
 "title": "Downtown Dollar Deals",
 "venue": "",
@@ -11,48 +11,6 @@
 ],
 "url": "https://www.downtownfredericton.ca/event/downtown-dollar-deals/",
 "source": "Downtown Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-28",
-"time": "20:00",
-"title": "World Juniors Watch: Canada vs Latvia at Speedbumps Sports Bar",
-"venue": "Speedbumps Sports Bar",
-"address": "",
-"town": "",
-"types": [
-"sports"
-],
-"url": "https://www.instagram.com/p/DgvUxeSFlv0/",
-"source": "speedbumpssportsbar (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "",
-"title": "Beaverbrook Art Gallery Exhibits",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
-"source": "Tourism Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-28",
-"time": "",
-"title": "Still Here: Preserving Our Legacy",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
-"source": "Tourism Fredericton",
 "multi": true
 },
 {
@@ -124,6 +82,34 @@
 "url": "https://www.instagram.com/p/DgvUxeSFlv0/",
 "source": "speedbumpssportsbar (Instagram)",
 "multi": false
+},
+{
+"date": "2026-12-29",
+"time": "",
+"title": "Beaverbrook Art Gallery Exhibits",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
+"date": "2026-12-29",
+"time": "",
+"title": "Still Here: Preserving Our Legacy",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
+"source": "Tourism Fredericton",
+"multi": true
 },
 {
 "date": "2026-12-30",
@@ -4047,7 +4033,7 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/1920375882009538/",
-"source": "Fredericton Playhouse (Facebook)",
+"source": "Fredericton Playhouse (Facebook) + Tourism Fredericton",
 "multi": false
 },
 {
@@ -4218,20 +4204,20 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/4204124753055168/",
-"source": "Theatre New Brunswick (Facebook)",
+"source": "Theatre New Brunswick (Facebook) + Tourism Fredericton",
 "multi": false
 },
 {
 "date": "2027-01-30",
 "time": "15:00",
-"title": "STU Women’s Hockey vs Moncton",
-"venue": "Grant-Harvey Center",
-"address": "600 Knowledge Park Drive, Fredericton, NB",
+"title": "Fredericton Ukulele Club",
+"venue": "York County Cider",
+"address": "38 Main Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"sports"
+"food"
 ],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/stu-womens-hockey-vs-moncton",
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/fredericton-ukulele-club",
 "source": "Tourism Fredericton",
 "multi": false
 },
@@ -4700,21 +4686,6 @@
 },
 {
 "date": "2027-02-05",
-"time": "18:30",
-"title": "Officers' Square Skating Party: DJ Skate",
-"venue": "Officers' Square",
-"address": "575 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"sports",
-"nightlife"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/officers-square-skating-party-dj-skate-0",
-"source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2027-02-05",
 "time": "19:00",
 "title": "Friday Live Music ($10 cover)",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -5043,6 +5014,20 @@
 {
 "date": "2027-02-06",
 "time": "19:00",
+"title": "Fredericton's GUNS N' HOSES Hockey Game",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/frederictons-guns-n-hoses-hockey-game",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "19:00",
 "title": "FROSTival Winter Wonderland Dance",
 "venue": "The Grand Bella",
 "address": "400 George Street, Fredericton, NB",
@@ -5251,6 +5236,21 @@
 ],
 "url": "https://www.instagram.com/p/DgUzmncGXpp/",
 "source": "@beaverbrook_ag (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-02-08",
+"time": "19:15",
+"title": "Beginner block - class 5 + social dancing",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte St, Fredericton, NB E3B 1M5, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts",
+"community"
+],
+"url": "https://allevents.in/fredericton/beginner-block-class-5-social-dancing/200031261089632",
+"source": "Fredericton Swing Dance (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -7666,6 +7666,20 @@
 "community"
 ],
 "url": "https://www.eventbrite.com/e/international-womens-day-her-wellness-era-body-mind-money-tickets-2004831250238",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "18:30",
+"title": "Paddling Film Festival 2027 - Fredericton, NB",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"theatre"
+],
+"url": "https://www.eventbrite.ca/e/paddling-film-festival-2027-fredericton-nb-tickets-2005470038872",
 "source": "Eventbrite",
 "multi": false
 },

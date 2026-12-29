@@ -1,47 +1,5 @@
 [
 {
-"date": "2026-12-28",
-"time": "19:00",
-"title": "Bingo at Riverside Pub (early bird 6:30 PM)",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"nightlife"
-],
-"url": "https://www.riverside-pub.ca/events/bingo/",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "19:00",
-"title": "North & South Esk Lions Club Bingo",
-"venue": "North & South Esk Lions Club",
-"address": "1762 Hwy 425, Sunny Corner, NB",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2026-12-28",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "19:00",
-"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
-"venue": "White Rapids CWL Hall",
-"address": "1481 Route 118, White Rapids, NB",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
-"source": "White Rapids CWL Hall (weekly)",
-"multi": false
-},
-{
 "date": "2026-12-29",
 "time": "13:00",
 "title": "Chasse à l'As de pique",
@@ -136,7 +94,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/plan-your-year-in-advance-tickets-2006034445026",
-"source": "Eventbrite + AllEvents",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -660,6 +618,20 @@
 },
 {
 "date": "2027-01-07",
+"time": "10:00",
+"title": "Songs & Rhymes for children newborn-16 months",
+"venue": "King Street Elementary School",
+"address": "101 King Street, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://allevents.in/miramichi/songs-and-rhymes-for-children-newborn-16-months/200031291919230",
+"source": "AllEvents",
+"multi": true
+},
+{
+"date": "2027-01-07",
 "time": "18:00",
 "title": "SideQuest After Hours Free Drop-in Night",
 "venue": "SideQuest",
@@ -810,6 +782,20 @@
 ],
 "url": "https://beausejourseniorhockeyleague.ca/schedule.php",
 "source": "Beausejour Senior Hockey League schedule",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "",
+"title": "Victory Baptist Gospel Jam",
+"venue": "Victory Baptist Fellowship",
+"address": "55 Route 420, South Esk, NB",
+"town": "South Esk",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-01-08",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -3428,6 +3414,20 @@
 ],
 "url": "https://www.facebook.com/events/1501916954386376/",
 "source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook) + Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-04-23",
+"time": "20:00",
+"title": "John Muirhead - The Never Ending Road Tour",
+"venue": "New Maritime Beer Company",
+"address": "55 Newcastle Boulevard, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/john-muirhead-the-never-ending-road-tour-tickets-2005970869871",
+"source": "Eventbrite",
 "multi": false
 },
 {

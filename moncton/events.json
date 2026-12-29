@@ -1,219 +1,5 @@
 [
 {
-"date": "2026-12-28",
-"time": "10:00",
-"title": "Creat-ABILITY Mornings (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "10:00",
-"title": "Moncton Market Food Court",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"markets",
-"food"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "13:00",
-"title": "Dufflebag Theatre - The Three Musketeers",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/dufflebag-theatre-three-musketeers",
-"source": "City of Moncton + Capitol Theatre",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "13:30",
-"title": "Holiday public skate, Byron Dobson Arena",
-"venue": "Byron Dobson Arena",
-"address": "Riverview, NB",
-"town": "Riverview",
-"types": [
-"sports",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhQINXDpWPc/",
-"source": "townofriverview (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "15:00",
-"title": "Book Club: Monday Afternoon (EN)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "15:00",
-"title": "Dufflebag Theatre : The Three Musketeers",
-"venue": "Capitol Theatre",
-"address": "811 Main Street, Moncton, NB E1C 1G1",
-"town": "Moncton",
-"types": [
-"theatre"
-],
-"url": "https://www.facebook.com/events/1035477782261670/",
-"source": "Capitol Theatre (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "16:00",
-"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
-"venue": "Tire Shack Brewing Co.",
-"address": "190 John St, Moncton, NB E1C 2H9",
-"town": "Moncton",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
-"source": "tireshackbrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-28",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "18:00",
-"title": "Murder Mystery Game & Dinner Package",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"sports",
-"food"
-],
-"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-2001005957685",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "19:00",
-"title": "Moncton Wildcats vs. Newfoundland Regiment",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.facebook.com/events/1603408784531782/",
-"source": "Avenir Centre (Facebook) + Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "22:00",
-"title": "Karaoke with Ruben Sterckel at The Furnace Room",
-"venue": "The Furnace Room",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DgNdsOygehZ/",
-"source": "@thefurnaceroommoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "",
-"title": "Card Club",
-"venue": "Lutz Mountain Heritage Museum",
-"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
-"town": "Moncton",
-"types": [
-"arts"
-],
-"url": "https://lutzmtnheritage.ca/events/card-club/",
-"source": "Lutz Mountain Heritage Museum",
-"multi": false
-},
-{
-"date": "2026-12-28",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-28",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
 "date": "2026-12-29",
 "time": "08:30",
 "title": "Greater Moncton Walking Group (Mapleton Park)",
@@ -225,6 +11,21 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Mapleton Lodge parking lot, Mapleton Park (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-29",
+"time": "10:00",
+"title": "Moncton Market Food Court",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"markets",
+"food"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
+"source": "City of Moncton",
 "multi": false
 },
 {
@@ -274,6 +75,20 @@
 {
 "date": "2026-12-29",
 "time": "17:00",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-29",
+"time": "17:00",
 "title": "Wild Lights at Magnetic Hill Zoo",
 "venue": "Magnetic Hill Zoo",
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
@@ -312,6 +127,20 @@
 "url": "https://www.instagram.com/p/DfkF7zrII9-/",
 "source": "@gallaghersirishpubmoncton (Instagram, T825 deep read)",
 "multi": false
+},
+{
+"date": "2026-12-29",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-29",
@@ -2794,6 +2623,20 @@
 ],
 "url": "https://www.facebook.com/events/1128604503323633/",
 "source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
+"title": "Ravensburger CreArt Painting Party! at Staples Store 242",
+"venue": "Staples",
+"address": "233 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/ravensburger-creart-painting-party-at-staples-store-242-tickets-2008047320591",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -10066,6 +9909,20 @@
 ],
 "url": "https://www.instagram.com/p/Df42USDhtyW/",
 "source": "@moncton (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "",
+"title": "SIMPLE PLAN: BIGGER THAN YOU THINK! Canada Tour",
+"venue": "--TBD--",
+"address": "Moncton",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.avenircentre.com/event/simple-plan%3a-bigger-than-you-think!-canada-tour/tm_1aszkfygkdcttvt/",
+"source": "Avenir Centre",
 "multi": false
 },
 {
@@ -22523,6 +22380,20 @@
 },
 {
 "date": "2027-05-25",
+"time": "18:30",
+"title": "Bingo Night at the Legion",
+"venue": "Royal Canadian Legion",
+"address": "31 Legion St, Hillsborough, NB E4H 2W7",
+"town": "Hillsborough",
+"types": [
+"community"
+],
+"url": "https://tockify.com/connecting.albert.county/detail/3112/1811280600000",
+"source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-05-25",
 "time": "19:00",
 "title": "Line Dancing with Jennifer (drop-in, 19+)",
 "venue": "Holy Whale Beer Hall",
@@ -25276,6 +25147,76 @@
 "town": "Moncton",
 "types": [
 "arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "11:00",
+"title": "English Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "14:30",
+"title": "Tech & Connect (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "15:30",
+"title": "Art Journal Club (EN/FR)",
+"venue": "Moncton Public Library (kids & family calendar)",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "17:00",
+"title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "18:00",
+"title": "French Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
 ],
 "url": "",
 "source": "Moncton Public Library",
