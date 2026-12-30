@@ -44,6 +44,20 @@
 {
 "date": "2026-12-30",
 "time": "19:00",
+"title": "Bennett Buell at O'Hickey's",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "19:00",
 "title": "Trivia Night (weekly themes)",
 "venue": "The Cap (Wilser's Room)",
 "address": "362 Queen Street, Fredericton, NB E3B 1B2",
@@ -169,6 +183,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "17:00",
+"title": "Flippins New Year's Party: pinball and Guitar Hero tournaments (no cover)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhdG3KVNJ40/",
+"source": "flippinsnb (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "18:00",
 "title": "AIC New Year's Eve 2026: Welcome 2027",
 "venue": "Mantra Restaurant & Bar",
@@ -179,6 +207,35 @@
 ],
 "url": "https://www.zeffy.com/en-CA/organizations/association-of-indo-canadians-aic-fredericton",
 "source": "Association of Indo-Canadians Fredericton (Zeffy)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"title": "Gin & Jazz New Year's Eve: Kelly Waterhouse and René Rossignol",
+"venue": "Southside Shake",
+"address": "620 Queen Street, Fredericton, NB E3B 1C2",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhf3YQgvqBG/",
+"source": "southsideshakefreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "19:00",
+"title": "New Year's Eve Karaoke at Union Brewing",
+"venue": "Union Brewing",
+"address": "4 Cyr St, Oromocto, NB",
+"town": "Oromocto",
+"types": [
+"nightlife",
+"food"
+],
+"url": "https://www.instagram.com/p/DhTqIBqAclk/",
+"source": "unionbrewinginc (Instagram)",
 "multi": false
 },
 {
@@ -221,6 +278,48 @@
 ],
 "url": "https://allevents.in/fredericton/new-years-eve-pre-party/200031300074722",
 "source": "The Lunar Rogue Pub (Facebook, via AllEvents) + Stuck In The Middle (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "20:00",
+"title": "New Year's Eve 2026 at The Grand Bella",
+"venue": "The Grand Bella Events Centre",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DgVE1t2RPq5/",
+"source": "@the_grandbella (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "20:00",
+"title": "New Year's Eve at The Hideout with DJ Matty LA",
+"venue": "The Hideout",
+"address": "466 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dhf2Rb8RR4C/",
+"source": "thehideout.fredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "20:00",
+"title": "New Year's Eve with Jim Lahey at O'Hickey's",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
 "multi": false
 },
 {
@@ -311,6 +410,34 @@
 {
 "date": "2026-12-31",
 "time": "21:00",
+"title": "New Year's Eve with Ella Campbell & Derrick Lyons",
+"venue": "STMR.36 BBQ and Social",
+"address": "225 Woodstock Road, Fredericton, NB E3B 2H8",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
+"title": "New Year's Eve: The Pianomen, CCR Tribute and Chris Stapleton Tribute",
+"venue": "Wolastoq Casino",
+"address": "185 Gabriel Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "21:00",
 "title": "New Years Eve at the CAP (sold out)",
 "venue": "The Cap",
 "address": "362 Queen St, Fredericton, NB E3B 1B2",
@@ -381,7 +508,7 @@
 },
 {
 "date": "2026-12-31",
-"time": "",
+"time": "21:30",
 "title": "Emo Night with Bucket (final) at Monarch Nightclub",
 "venue": "Monarch Nightclub",
 "address": "Fredericton, NB",
@@ -395,16 +522,30 @@
 },
 {
 "date": "2026-12-31",
-"time": "",
-"title": "New Year's Eve 2026 at The Grand Bella",
-"venue": "The Grand Bella Events Centre",
-"address": "Fredericton, NB",
+"time": "21:45",
+"title": "New Year's Eve with No Curfew at Dolan's",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
-"url": "https://www.instagram.com/p/DgVE1t2RPq5/",
-"source": "@the_grandbella (Instagram, T825 deep read)",
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "22:00",
+"title": "Fiesta Latina: New Year's Eve 2027",
+"venue": "The Cardinal Room",
+"address": "422 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhVapaIEZuh/",
+"source": "m.e.reyes_ (Instagram)",
 "multi": false
 },
 {
@@ -479,6 +620,35 @@
 },
 {
 "date": "2027-01-01",
+"time": "13:00",
+"title": "New Year's Day with Teacher's Pets at the Legion",
+"venue": "Royal Canadian Legion Fredericton Branch 4",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "15:00",
+"title": "New Year's Day Levee with The Fraser Family Band",
+"venue": "Speedbumps Sports Bar",
+"address": "102 Main St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"family"
+],
+"url": "https://www.instagram.com/p/DhgO1rflCxU/",
+"source": "speedbumpssportsbar (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "15:00",
 "title": "Public Swim",
 "venue": "Fredericton Indoor Pool",
@@ -489,6 +659,34 @@
 ],
 "url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
 "source": "Fredericton Indoor Pool (own page)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "20:00",
+"title": "Acoustic Ease at O'Hickey's",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "22:00",
+"title": "Southern Comfort at Dolan's",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
 "multi": false
 },
 {
@@ -662,6 +860,20 @@
 },
 {
 "date": "2027-01-02",
+"time": "20:00",
+"title": "Derrick Lyons at O'Hickey's",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-02",
 "time": "21:00",
 "title": "Monteith, Pitrun, Trash Oyster & Set Upon",
 "venue": "The Cap",
@@ -672,6 +884,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list/monteith-pitrun-trash-oyster-set-upon",
 "source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "22:00",
+"title": "Southern Comfort at Dolan's",
+"venue": "Dolan's Pub",
+"address": "349 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
 "multi": false
 },
 {
@@ -791,6 +1017,21 @@
 },
 {
 "date": "2027-01-03",
+"time": "15:30",
+"title": "Open Mic at O'Hickey's",
+"venue": "O'Hickey's Irish Pub",
+"address": "514 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
+"source": "musicinfreddy (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-03",
 "time": "16:15",
 "title": "Free Public Skate - Grant-Harvey Centre",
 "venue": "Grant-Harvey Centre",
@@ -857,6 +1098,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/bread-mondays-bake-bread-for-the-food-bank-tickets-2006495410787",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-04",
+"time": "18:30",
+"title": "Trivia at Picaroons Roundhouse",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhiwZdiz8AP/",
+"source": "picaroonsroundhouse (Instagram)",
 "multi": false
 },
 {
@@ -1095,6 +1350,20 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "13:30",
+"title": "Minds in Motion information session (Alzheimer Society of NB, free)",
+"venue": "YMCA of Fredericton, M&M Room",
+"address": "570 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhdDbZlDGmr/",
+"source": "ymcafredericton (Instagram)",
 "multi": false
 },
 {
@@ -1954,6 +2223,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "22:00",
+"title": "Drag show: Chanel Cartier, Dahlia Dior and friends",
+"venue": "Monarch Nightclub",
+"address": "474 Queen St, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhgT1KoSZEX/",
+"source": "chanelcartier_ (Instagram)",
 "multi": false
 },
 {
@@ -4448,6 +4731,20 @@
 },
 {
 "date": "2027-02-04",
+"time": "13:30",
+"title": "Minds in Motion information session (Alzheimer Society of NB, free)",
+"venue": "YMCA of Fredericton, M&M Room",
+"address": "570 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhdDbZlDGmr/",
+"source": "ymcafredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2027-02-04",
 "time": "16:00",
 "title": "Business After Hours Hosted by Opportunities NB | Networking Event",
 "venue": "Opportunities NB",
@@ -5115,6 +5412,20 @@
 {
 "date": "2027-02-07",
 "time": "",
+"title": "Sunday Supper: A Traditional Sunday Roast (reservation only)",
+"venue": "The Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dhf3wUVuKsc/",
+"source": "thelunarrogue (Instagram)",
+"multi": false
+},
+{
+"date": "2027-02-07",
+"time": "",
 "title": "Theatre New Brunswick Winter Brunch & Silent Auction",
 "venue": "Delta Hotels Fredericton",
 "address": "225 Woodstock Road, Fredericton, NB",
@@ -5168,6 +5479,20 @@
 ],
 "url": "https://allevents.in/fredericton/beginner-block-class-5-social-dancing/200031261089632",
 "source": "Fredericton Swing Dance (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "09:00",
+"title": "Art for parents and newborns (drop-in or 6 weeks)",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhVXfxehfvE/",
+"source": "charlottestreetarts (Instagram)",
 "multi": false
 },
 {
@@ -5659,6 +5984,20 @@
 ],
 "url": "https://theplayhouse.ca/en/schedule-and-tickets/classic-albums-live-performs-cars",
 "source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-02-16",
+"time": "09:00",
+"title": "Art for parents and newborns (drop-in or 6 weeks)",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhVXfxehfvE/",
+"source": "charlottestreetarts (Instagram)",
 "multi": false
 },
 {
@@ -6167,6 +6506,20 @@
 "multi": false
 },
 {
+"date": "2027-02-21",
+"time": "",
+"title": "Sunday Supper: Curry Night (reservation only)",
+"venue": "The Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dhf3wUVuKsc/",
+"source": "thelunarrogue (Instagram)",
+"multi": false
+},
+{
 "date": "2027-02-22",
 "time": "13:00",
 "title": "Mental Health Mondays: Mindful Art - Fredericton",
@@ -6207,6 +6560,20 @@
 ],
 "url": "https://allevents.in/fredericton/beginner-block-class-6-social-dancing/200031259037318",
 "source": "Fredericton Swing Dance (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2027-02-23",
+"time": "09:00",
+"title": "Art for parents and newborns (drop-in or 6 weeks)",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhVXfxehfvE/",
+"source": "charlottestreetarts (Instagram)",
 "multi": false
 },
 {
@@ -6646,6 +7013,20 @@
 },
 {
 "date": "2027-03-02",
+"time": "09:00",
+"title": "Art for parents and newborns (drop-in or 6 weeks)",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhVXfxehfvE/",
+"source": "charlottestreetarts (Instagram)",
+"multi": false
+},
+{
+"date": "2027-03-02",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
@@ -6782,6 +7163,20 @@
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-04",
+"time": "13:30",
+"title": "Minds in Motion information session (Alzheimer Society of NB, free)",
+"venue": "YMCA of Fredericton, M&M Room",
+"address": "570 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhdDbZlDGmr/",
+"source": "ymcafredericton (Instagram)",
 "multi": false
 },
 {
@@ -7105,6 +7500,20 @@
 ],
 "url": "https://theplayhouse.ca/en/schedule-and-tickets/megastars-country-2",
 "source": "Fredericton Playhouse",
+"multi": false
+},
+{
+"date": "2027-03-09",
+"time": "09:00",
+"title": "Art for parents and newborns (drop-in or 6 weeks)",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhVXfxehfvE/",
+"source": "charlottestreetarts (Instagram)",
 "multi": false
 },
 {
@@ -7668,6 +8077,34 @@
 ],
 "url": "https://www.facebook.com/events/992750803544640/",
 "source": "Fredericton Playhouse (Facebook) + Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-03-14",
+"time": "",
+"title": "Sunday Supper: A Taste of Italy (reservation only)",
+"venue": "The Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dhf3wUVuKsc/",
+"source": "thelunarrogue (Instagram)",
+"multi": false
+},
+{
+"date": "2027-03-16",
+"time": "09:00",
+"title": "Art for parents and newborns (drop-in or 6 weeks)",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhVXfxehfvE/",
+"source": "charlottestreetarts (Instagram)",
 "multi": false
 },
 {
@@ -8611,6 +9048,20 @@
 "multi": false
 },
 {
+"date": "2027-03-28",
+"time": "",
+"title": "Sunday Supper: A Traditional Easter Dinner (reservation only)",
+"venue": "The Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dhf3wUVuKsc/",
+"source": "thelunarrogue (Instagram)",
+"multi": false
+},
+{
 "date": "2027-03-30",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
@@ -8748,6 +9199,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-01",
+"time": "13:30",
+"title": "Minds in Motion information session (Alzheimer Society of NB, free)",
+"venue": "YMCA of Fredericton, M&M Room",
+"address": "570 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhdDbZlDGmr/",
+"source": "ymcafredericton (Instagram)",
 "multi": false
 },
 {
@@ -9184,6 +9649,20 @@
 ],
 "url": "https://www.instagram.com/p/DgsYg1XKKrb",
 "source": "thecaplive (Instagram)",
+"multi": false
+},
+{
+"date": "2027-04-11",
+"time": "",
+"title": "Sunday Supper: A Taste of Chinese-Canadian Classics (reservation only)",
+"venue": "The Lunar Rogue Pub",
+"address": "625 King Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.instagram.com/p/Dhf3wUVuKsc/",
+"source": "thelunarrogue (Instagram)",
 "multi": false
 },
 {
@@ -10046,6 +10525,20 @@
 },
 {
 "date": "2027-05-06",
+"time": "13:30",
+"title": "Minds in Motion information session (Alzheimer Society of NB, free)",
+"venue": "YMCA of Fredericton, M&M Room",
+"address": "570 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhdDbZlDGmr/",
+"source": "ymcafredericton (Instagram)",
+"multi": false
+},
+{
+"date": "2027-05-06",
 "time": "19:30",
 "title": "Jesus Christ Superstar",
 "venue": "Fredericton Playhouse",
@@ -10644,6 +11137,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-03",
+"time": "13:30",
+"title": "Minds in Motion information session (Alzheimer Society of NB, free)",
+"venue": "YMCA of Fredericton, M&M Room",
+"address": "570 York Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhdDbZlDGmr/",
+"source": "ymcafredericton (Instagram)",
 "multi": false
 },
 {

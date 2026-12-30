@@ -129,6 +129,37 @@
 {
 "date": "2026-12-30",
 "time": "19:00",
+"title": "2026 Wrapped Trivia at Bagtown Brewing",
+"venue": "Bagtown Brewing",
+"address": "Sackville, NB",
+"town": "",
+"types": [
+"nightlife",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgJRfYgEuI/",
+"source": "bagtownbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "19:00",
+"title": "Brett's Musical Bingo at CAVOK",
+"venue": "CAVOK Brewing Co.",
+"address": "250 Dieppe Blvd, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"nightlife",
+"music",
+"theatre"
+],
+"url": "https://www.instagram.com/p/DhgSHVYPp8a/",
+"source": "cavokbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -138,6 +169,21 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3113/1798671600000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2026-12-30",
+"time": "19:00",
+"title": "Trivia Tunes Bingo at Noteworthy Brewing",
+"venue": "Noteworthy Brewing Co.",
+"address": "24 Rideout Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife",
+"food"
+],
+"url": "https://www.instagram.com/p/DhktdVsNZFF/",
+"source": "noteworthybrewing (Instagram)",
 "multi": false
 },
 {
@@ -637,6 +683,20 @@
 {
 "date": "2027-01-01",
 "time": "13:00",
+"title": "Dorchester's 33rd Annual Polar Dip",
+"venue": "Palmer's Pond",
+"address": "5095 Hwy 106, Dorchester, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhSogOAmwqo/",
+"source": "tantramarnb (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "13:00",
 "title": "New Year's Day in Moncton!",
 "venue": "Crossman Community Centre",
 "address": "99 Wynwood Drive, Moncton, NB E1A 2M4",
@@ -679,6 +739,20 @@
 {
 "date": "2027-01-01",
 "time": "14:00",
+"title": "New Year's Day Levee with The Divorcees (doors noon)",
+"venue": "Chris Rock Tavern",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhiEpgozG8R/",
+"source": "chrisrocktavern (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "14:00",
 "title": "New Year's Levee at Cheers",
 "venue": "Cheers Beverage Room",
 "address": "Moncton, NB",
@@ -707,6 +781,20 @@
 {
 "date": "2027-01-01",
 "time": "17:00",
+"title": "Daryn Hudson at Gallagher's",
+"venue": "Gallagher's Irish Pub",
+"address": "751 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhir1Y7Bsnu/",
+"source": "gallaghersirishpubmoncton (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "17:00",
 "title": "Wild Lights",
 "venue": "Magnetic Hill Zoo",
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
@@ -718,6 +806,20 @@
 "url": "https://www.nbse.ca/wild-lights",
 "source": "Tourism Southeast NB + Magnetic Hill Zoo (own page)",
 "multi": true
+},
+{
+"date": "2027-01-01",
+"time": "18:00",
+"title": "New Year's Day Levee with Pat Russell and Andrew Long (no cover, doors noon)",
+"venue": "Noteworthy Brewing Co.",
+"address": "24 Rideout Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhinY6dhzrO/",
+"source": "noteworthybrewing (Instagram)",
+"multi": false
 },
 {
 "date": "2027-01-01",
@@ -733,6 +835,20 @@
 ],
 "url": "https://www.brixexperience.com/",
 "source": "Brix Experience (own page) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "21:00",
+"title": "Living Out Loud at Gallagher's",
+"venue": "Gallagher's Irish Pub",
+"address": "751 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/Dhir1Y7Bsnu/",
+"source": "gallaghersirishpubmoncton (Instagram)",
 "multi": false
 },
 {
@@ -860,6 +976,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "14:00",
+"title": "Come Meet the Camel at Dieppe ATV (Llama-zing Adventures)",
+"venue": "Club VTT Dieppe ATV Club",
+"address": "Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/clubvttdieppeatvclub/posts/pfbid0kqsVSwPVSd7L6fAa45WZ7iHVRcfmw5B2CYdjqc2MBgmHcNbx4nR6N3dGeU2foNqUl",
+"source": "Club VTT Dieppe ATV Club (Facebook)",
 "multi": false
 },
 {
@@ -1796,6 +1926,20 @@
 },
 {
 "date": "2027-01-06",
+"time": "10:00",
+"title": "Living Well After 60 Mini Health Expo",
+"venue": "Sackville Curling Club",
+"address": "Sackville, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhgNBK-u1js/",
+"source": "alctantramar (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-06",
 "time": "11:00",
 "title": "English Conversation Circle",
 "venue": "Moncton Public Library",
@@ -1979,6 +2123,20 @@
 {
 "date": "2027-01-06",
 "time": "",
+"title": "Beale and Inch Steal the Cash Masters Bonspiel",
+"venue": "Sackville Curling Club",
+"address": "Sackville, NB",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DhgNBK-u1js/",
+"source": "alctantramar (Instagram)",
+"multi": true
+},
+{
+"date": "2027-01-06",
+"time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
 "address": "359 Coverdale Rd, Riverview, NB",
@@ -2063,6 +2221,20 @@
 {
 "date": "2027-01-07",
 "time": "18:30",
+"title": "Canada's Drag Race semi-final viewing party with Chiquita Mère and Paolo Perfección",
+"venue": "Shediac Multipurpose Centre",
+"address": "58 Festival St, Shediac, NB",
+"town": "Shediac",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/Dhijy9CimTV/",
+"source": "queenrosebeef (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "18:30",
 "title": "HELP! - McSweeney's Dinner Theatre (doors 5:45 PM)",
 "venue": "McSweeney's Dinner Theatre",
 "address": "700 Main Street, Moncton, NB",
@@ -2091,6 +2263,21 @@
 },
 {
 "date": "2027-01-07",
+"time": "20:30",
+"title": "John McLaren at Happy Craft Brewing",
+"venue": "Happy Craft Brewing",
+"address": "800 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
+"source": "happycraftbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-07",
 "time": "22:00",
 "title": "Karaoke with Ruben Sterckel at The Furnace Room",
 "venue": "The Furnace Room",
@@ -2102,6 +2289,20 @@
 "url": "https://www.instagram.com/p/DgNdsOygehZ/",
 "source": "@thefurnaceroommoncton (Instagram, T825 deep read)",
 "multi": false
+},
+{
+"date": "2027-01-07",
+"time": "",
+"title": "Beale and Inch Steal the Cash Masters Bonspiel",
+"venue": "Sackville Curling Club",
+"address": "Sackville, NB",
+"town": "",
+"types": [
+"sports"
+],
+"url": "https://www.instagram.com/p/DhgNBK-u1js/",
+"source": "alctantramar (Instagram)",
+"multi": true
 },
 {
 "date": "2027-01-08",
@@ -2313,6 +2514,21 @@
 ],
 "url": "https://www.showpass.com/httpswwwfacebookcomshare1ndkhn55bp/",
 "source": "Skov & Tay Productions (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "20:30",
+"title": "J.-F and Pierre at Happy Craft Brewing",
+"venue": "Happy Craft Brewing",
+"address": "800 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
+"source": "happycraftbrewing (Instagram)",
 "multi": false
 },
 {
@@ -2696,6 +2912,36 @@
 "multi": false
 },
 {
+"date": "2027-01-09",
+"time": "20:30",
+"title": "Kyle Johnsen at Happy Craft Brewing",
+"venue": "Happy Craft Brewing",
+"address": "800 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
+"source": "happycraftbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "",
+"title": "Girls' Night Out: 2027 vision boards, games and karaoke",
+"venue": "Art Time Café",
+"address": "525 Main St, Moncton, NB E1C 1C4",
+"town": "Moncton",
+"types": [
+"arts",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhMTbvussSA/",
+"source": "arttimemoncton (Instagram)",
+"multi": false
+},
+{
 "date": "2027-01-10",
 "time": "10:00",
 "title": "Access Bars Class",
@@ -2909,6 +3155,20 @@
 },
 {
 "date": "2027-01-12",
+"time": "10:00",
+"title": "Make Your First Skirt: sewing course begins (morning group, 4 Tuesdays)",
+"venue": "Art Time Café",
+"address": "525 Main St, Moncton, NB E1C 1C4",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhbAehzsRzX/",
+"source": "arttimemoncton (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-12",
 "time": "10:15",
 "title": "Toddler Time (EN)",
 "venue": "Moncton Public Library (kids & family calendar)",
@@ -2975,6 +3235,20 @@
 ],
 "url": "https://www.facebook.com/events/1440097814778298/",
 "source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "17:00",
+"title": "Make Your First Skirt: sewing course begins (evening group, 4 Tuesdays)",
+"venue": "Art Time Café",
+"address": "525 Main St, Moncton, NB E1C 1C4",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhbAehzsRzX/",
+"source": "arttimemoncton (Instagram)",
 "multi": false
 },
 {
@@ -3626,6 +3900,21 @@
 },
 {
 "date": "2027-01-15",
+"time": "20:30",
+"title": "Derek and Jake at Happy Craft Brewing",
+"venue": "Happy Craft Brewing",
+"address": "800 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
+"source": "happycraftbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-15",
 "time": "21:00",
 "title": "Jock Jamz (rotating Moncton musicians) - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -3692,6 +3981,20 @@
 ],
 "url": "https://www.nbse.ca/moncton-market",
 "source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "09:00",
+"title": "Career info session for artists new to New Brunswick (in French, AAAPNB)",
+"venue": "See post for venue",
+"address": "Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhNxKVJAlNH/",
+"source": "aaapnb (Instagram)",
 "multi": false
 },
 {
@@ -3948,6 +4251,21 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "20:30",
+"title": "Paul Wiggins at Happy Craft Brewing",
+"venue": "Happy Craft Brewing",
+"address": "800 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
+"source": "happycraftbrewing (Instagram)",
 "multi": false
 },
 {
@@ -4571,6 +4889,20 @@
 },
 {
 "date": "2027-01-20",
+"time": "18:30",
+"title": "Commedia dell'arte theatre course begins (12 Wednesdays, 16+)",
+"venue": "Satellite Théâtre - La Base, Aberdeen Cultural Centre",
+"address": "140 Botsford Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/Dhan-3QRMLo/",
+"source": "satellite_theatre (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-20",
 "time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
@@ -4993,6 +5325,21 @@
 },
 {
 "date": "2027-01-22",
+"time": "20:30",
+"title": "Kathy and Moe at Happy Craft Brewing",
+"venue": "Happy Craft Brewing",
+"address": "800 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
+"source": "happycraftbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-22",
 "time": "21:00",
 "title": "Jock Jamz (rotating Moncton musicians) - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -5260,6 +5607,20 @@
 },
 {
 "date": "2027-01-23",
+"time": "18:30",
+"title": "Fierté Dieppe Pride annual general meeting",
+"venue": "Maison de jeunes de Dieppe Youth House",
+"address": "Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhTmsH1mz4X/",
+"source": "fiertedieppepride (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "19:00",
 "title": "(Women's Volleyball) Acadia vs. Moncton",
 "venue": "Université de Moncton Aigles Bleus (home games)",
@@ -5440,6 +5801,21 @@
 ],
 "url": "https://www.tickettailor.com/events/tideandboargastropubinc/2561180",
 "source": "Tide & Boar",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "20:30",
+"title": "Ben and Marty at Happy Craft Brewing",
+"venue": "Happy Craft Brewing",
+"address": "800 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
+"source": "happycraftbrewing (Instagram)",
 "multi": false
 },
 {
@@ -6707,6 +7083,21 @@
 ],
 "url": "https://www.showpass.com/igloo-beverage-room/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "20:30",
+"title": "Kathy and Moe at Happy Craft Brewing",
+"venue": "Happy Craft Brewing",
+"address": "800 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
+"source": "happycraftbrewing (Instagram)",
 "multi": false
 },
 {
@@ -8953,6 +9344,20 @@
 },
 {
 "date": "2027-02-11",
+"time": "18:00",
+"title": "Valentine's polymer clay jewellery workshop with Christa Martin",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Acadie Ave, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhSytUFD20u/",
+"source": "centredesartsdieppe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-02-11",
 "time": "20:30",
 "title": "DUDE THIS ONE TIME Comedy Tour • Xeroz Arcade Bar",
 "venue": "Xeroz Arcade/Bar",
@@ -9104,6 +9509,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/2868/1802469600000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-02-12",
+"time": "18:00",
+"title": "Valentine's Sip & Paint",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Acadie Ave, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhTb53wjex7/",
+"source": "centredesartsdieppe (Instagram)",
 "multi": false
 },
 {
@@ -11134,6 +11553,22 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-23",
+"time": "18:00",
+"title": "Light-up clay house workshop for kids",
+"venue": "Centre des arts et de la culture de Dieppe",
+"address": "331 Acadie Ave, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"family",
+"arts",
+"holiday"
+],
+"url": "https://www.instagram.com/p/DhVXgd4E0vM/",
+"source": "centredesartsdieppe (Instagram)",
 "multi": false
 },
 {
@@ -16135,6 +16570,20 @@
 ],
 "url": "https://monctonlivemusic.ca/event/tims-jam-moncton-dart-club-155/",
 "source": "Moncton Dart Club (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "",
+"title": "Basketmouth live in Moncton",
+"venue": "Venue: see post",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/DhbLRQlT5ky/",
+"source": "03eventandentertainment (Instagram)",
 "multi": false
 },
 {

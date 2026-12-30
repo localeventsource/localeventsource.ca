@@ -379,6 +379,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "19:00",
+"title": "New Year's Eve Yahtzee Tournament (register ahead)",
+"venue": "Big Tide Brewing Company",
+"address": "47 Princess St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhjBzyoK2nM/",
+"source": "bigtidebrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "20:00",
 "title": "Acromantula/Goalie Fight/Mr. Jack New Years Eve at Callies!",
 "venue": "Callie's Pub",
@@ -436,6 +450,35 @@
 },
 {
 "date": "2026-12-31",
+"time": "21:30",
+"title": "New Year's Eve with Hilary Ladd at The Warehouse Lounge",
+"venue": "The Warehouse Lounge",
+"address": "7 Bridge St, Apohaqui, NB",
+"town": "",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhBGrq7BMqT/",
+"source": "thehilary.ladd (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "22:00",
+"title": "New Year's Eve with The Last Call and Felix at The Country Club (free)",
+"venue": "The Country Club on the Boardwalk",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhNlg7BRyR_/",
+"source": "thelastcall.band (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "",
 "title": "Beer Bread's 5,6,7,10 Thursdays with Live Music",
 "venue": "Beer Bread",
@@ -480,6 +523,21 @@
 {
 "date": "2026-12-31",
 "time": "",
+"title": "New Year's Eve at Crave: Rossy Musick and DJ Jay Tee Cruz",
+"venue": "Crave Lounge & Bar",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife",
+"music"
+],
+"url": "https://www.instagram.com/p/DhVQhhyPx80/",
+"source": "crave.lounge (Instagram)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
 "title": "New Year's Eve with DJ J-Demi at the Saint John Ale House",
 "venue": "Saint John Ale House",
 "address": "1 Market Square, Saint John, NB",
@@ -490,35 +548,6 @@
 ],
 "url": "https://www.instagram.com/p/DhD9aVZNky8/",
 "source": "sjah_nb (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "",
-"title": "New Year's Eve with Hilary Ladd at The Warehouse Lounge",
-"venue": "The Warehouse Lounge",
-"address": "7 Bridge St, Apohaqui, NB",
-"town": "",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhBGrq7BMqT/",
-"source": "thehilary.ladd (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "",
-"title": "New Year's Eve with The Last Call and Felix at The Country Club (free)",
-"venue": "The Country Club on the Boardwalk",
-"address": "1 Market Square, Saint John, NB",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhNlg7BRyR_/",
-"source": "thelastcall.band (Instagram)",
 "multi": false
 },
 {
@@ -710,6 +739,21 @@
 {
 "date": "2027-01-02",
 "time": "10:00",
+"title": "Park Run Post-Run Meet-up",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"sports"
+],
+"url": "https://www.instagram.com/p/DhdF5KWjCsO/",
+"source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "10:00",
 "title": "The Saturday Bakery",
 "venue": "East Coast Bistro",
 "address": "60 Prince William Street, Saint John, NB E2L 2B1",
@@ -868,6 +912,35 @@
 },
 {
 "date": "2027-01-02",
+"time": "18:00",
+"title": "Black Suit Devil at Foghorn Brewing",
+"venue": "Foghorn Brewing Company",
+"address": "47 Clark Road, Rothesay, NB",
+"town": "Rothesay",
+"types": [
+"music",
+"food"
+],
+"url": "https://www.instagram.com/p/Dhctsq9RDkj/",
+"source": "blacksuitdevil (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "19:00",
+"title": "Karaoke at The Warehouse Lounge (Saturday this week only)",
+"venue": "The Warehouse Lounge",
+"address": "7 Bridge St, Apohaqui, NB",
+"town": "",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhYx3dZzGer/",
+"source": "thewarehouse.nb (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-02",
 "time": "19:30",
 "title": "Pull-Ups & Punchlines",
 "venue": "Five and Dime",
@@ -921,6 +994,20 @@
 ],
 "url": "https://www.coveyoga.ca/",
 "source": "Cove Yoga (own page) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "10:00",
+"title": "Saint John Writes",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhdF5KWjCsO/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -1193,6 +1280,21 @@
 },
 {
 "date": "2027-01-05",
+"time": "19:00",
+"title": "Open Mic with Black Suit Devil, feature guest Ron Savoie",
+"venue": "Hampton Brewing Co.",
+"address": "64 Robertson Road, Hampton, NB",
+"town": "Hampton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhfkWSnO_el/",
+"source": "blacksuitdevil (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-05",
 "time": "20:00",
 "title": "Open Mic Night at Wasted Day Brewing",
 "venue": "Wasted Day Brewing",
@@ -1274,6 +1376,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "17:00",
+"title": "Auditions: Murder on the Orient Express",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/DhixzbgAUF1/",
+"source": "sjtheatreco (Instagram)",
 "multi": false
 },
 {
@@ -1648,6 +1764,20 @@
 {
 "date": "2027-01-09",
 "time": "11:00",
+"title": "Auditions: Murder on the Orient Express",
+"venue": "Saint John Theatre Company",
+"address": "112 Princess Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.instagram.com/p/DhixzbgAUF1/",
+"source": "sjtheatreco (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
 "title": "Get Crafty (kids drop-in craft)",
 "venue": "Saint John Free Public Library (Market Square)",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
@@ -1727,6 +1857,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-01-09/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "18:00",
+"title": "Beginner Swing Dance lessons begin (5 weeks, register)",
+"venue": "ArtLab Studio",
+"address": "24 Coburg St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhWAIxovUS-/",
+"source": "saintjohnswingdance (Instagram)",
 "multi": false
 },
 {
@@ -1930,6 +2074,20 @@
 {
 "date": "2027-01-10",
 "time": "18:00",
+"title": "Beginner Swing Dance lessons begin (5 weeks, register)",
+"venue": "ArtLab Studio",
+"address": "24 Coburg St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhWAIxovUS-/",
+"source": "saintjohnswingdance (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
 "title": "Bingo at Exhibition Park",
 "venue": "Exhibition Park",
 "address": "Saint John",
@@ -2093,6 +2251,21 @@
 ],
 "url": "https://yoursaintjohn.ca/events/civictech-youth-night/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "19:00",
+"title": "Open Mic with Black Suit Devil, feature guest Levi Richard",
+"venue": "Hampton Brewing Co.",
+"address": "64 Robertson Road, Hampton, NB",
+"town": "Hampton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhfkWSnO_el/",
+"source": "blacksuitdevil (Instagram)",
 "multi": false
 },
 {
@@ -3196,6 +3369,21 @@
 },
 {
 "date": "2027-01-19",
+"time": "19:00",
+"title": "Open Mic with Black Suit Devil, feature guest Drake Adams",
+"venue": "Hampton Brewing Co.",
+"address": "64 Robertson Road, Hampton, NB",
+"town": "Hampton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhfkWSnO_el/",
+"source": "blacksuitdevil (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-19",
 "time": "20:00",
 "title": "Open Mic Night at Wasted Day Brewing",
 "venue": "Wasted Day Brewing",
@@ -4066,6 +4254,21 @@
 ],
 "url": "https://www.instagram.com/p/DgIAy7oiRvF/",
 "source": "@drinkfoghorn (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-26",
+"time": "19:00",
+"title": "Open Mic with Black Suit Devil, feature guest Paul Evans",
+"venue": "Hampton Brewing Co.",
+"address": "64 Robertson Road, Hampton, NB",
+"town": "Hampton",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhfkWSnO_el/",
+"source": "blacksuitdevil (Instagram)",
 "multi": false
 },
 {
@@ -5653,6 +5856,20 @@
 },
 {
 "date": "2027-02-13",
+"time": "19:00",
+"title": "Just Like Heaven: 80s night for Valentine's weekend",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhTezXRErwT/",
+"source": "yipcider (Instagram)",
+"multi": false
+},
+{
+"date": "2027-02-13",
 "time": "19:30",
 "title": "Mid-Winter Jazz Fest: Mike Biggar Jazz & Blues Revue (over 75% sold)",
 "venue": "BMO Studio Theatre",
@@ -6225,6 +6442,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/kv-sip-savour-tickets-1992641607689",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "",
+"title": "Soul Train 2027: disco, funk and soul with DJ 506",
+"venue": "Kent Theatre",
+"address": "24 Coburg St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/clubrewindnightclub/posts/pfbid02bZMaobXk4XU99m1vK4cR1enHAXYVQwPEcnbhVBaTjfBL2NysEaXBsEEw8n23SC5nl",
+"source": "CLUB Rewind Productions (Facebook)",
 "multi": false
 },
 {
@@ -8038,6 +8269,21 @@
 "url": "https://www.discoversaintjohn.com/event/saint-john-home-show",
 "source": "Discover Saint John",
 "multi": true
+},
+{
+"date": "2027-03-14",
+"time": "14:00",
+"title": "East Coast Songwriters' Round: Carleton Stone, Maggie Andrew and Logan Richard",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB",
+"town": "Long Reach",
+"types": [
+"music",
+"arts"
+],
+"url": "https://www.instagram.com/p/DhTezXRErwT/",
+"source": "yipcider (Instagram)",
+"multi": false
 },
 {
 "date": "2027-03-14",
