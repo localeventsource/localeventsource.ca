@@ -88,20 +88,6 @@
 },
 {
 "date": "2026-12-29",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
 "time": "18:30",
 "title": "Bingo Night at the Legion",
 "venue": "Royal Canadian Legion",
@@ -787,7 +773,7 @@
 "community"
 ],
 "url": "https://www.nbse.ca/riverviews-new-years-day-levee",
-"source": "Tourism Southeast NB",
+"source": "Tourism Southeast NB + Town of Riverview (own page)",
 "multi": false
 },
 {
@@ -1093,7 +1079,7 @@
 {
 "date": "2027-01-02",
 "time": "18:00",
-"title": "Lamb Class with Chef Marcel (sold out, waitlist)",
+"title": "Lamb Class with Chef Marcel",
 "venue": "Brix Experience",
 "address": "245 St George St, Moncton, NB E1C 1W2",
 "town": "Moncton",
@@ -1527,20 +1513,6 @@
 ],
 "url": "https://www.brixexperience.com/",
 "source": "Brix Experience (own page) via AllEvents",
-"multi": false
-},
-{
-"date": "2027-01-03",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
 "multi": false
 },
 {
@@ -2995,20 +2967,6 @@
 },
 {
 "date": "2027-01-10",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-10",
 "time": "21:00",
 "title": "Tim's Open Jam - Moncton Dart Club",
 "venue": "Moncton Dart Club",
@@ -4247,20 +4205,6 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-17",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
 "multi": false
 },
 {
@@ -5614,6 +5558,20 @@
 },
 {
 "date": "2027-01-23",
+"time": "21:00",
+"title": "Randomz Band at Gallagher's Irish Pub",
+"venue": "Gallagher's Irish Pub",
+"address": "751 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://monctonlivemusic.ca/events/",
+"source": "Moncton Live Music (listing)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "",
 "title": "Moncton Tidal Blast Cheerleading Championship",
 "venue": "Moncton Coliseum",
@@ -5766,20 +5724,6 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-24",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
 "multi": false
 },
 {
@@ -7410,20 +7354,6 @@
 },
 {
 "date": "2027-01-31",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-31",
 "time": "19:30",
 "title": "Damien Robitaille : Ultraviolet",
 "venue": "Capitol Theatre",
@@ -8475,20 +8405,6 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-07",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
 "multi": false
 },
 {
@@ -9802,20 +9718,6 @@
 {
 "date": "2027-02-14",
 "time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-14",
-"time": "19:00",
 "title": "Moulin Rouge drag-along (18+)",
 "venue": "Gunningsville Court",
 "address": "Riverview, NB",
@@ -11098,20 +11000,6 @@
 {
 "date": "2027-02-21",
 "time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-21",
-"time": "19:00",
 "title": "Matilda The Musical",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -12229,20 +12117,6 @@
 {
 "date": "2027-02-28",
 "time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-28",
-"time": "19:00",
 "title": "Matilda The Musical",
 "venue": "Capitol Theatre",
 "address": "811 Main Street, Moncton, NB E1C 1G1",
@@ -13251,20 +13125,6 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-07",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
 "multi": false
 },
 {
@@ -14381,20 +14241,6 @@
 },
 {
 "date": "2027-03-14",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-14",
 "time": "21:00",
 "title": "Tim's Open Jam - Moncton Dart Club",
 "venue": "Moncton Dart Club",
@@ -15436,20 +15282,6 @@
 },
 {
 "date": "2027-03-21",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-21",
 "time": "19:30",
 "title": "Steven Page @ Théâtre Capitol Theatre",
 "venue": "Capitol Theatre",
@@ -16347,20 +16179,6 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-28",
-"time": "19:00",
-"title": "CJSE Radio Bingo at Xeroz (doors 6 pm)",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St. George St, Moncton, NB E1C 1V9",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.xerozarcadebar.com/",
-"source": "Xeroz Arcade Bar (weekly)",
 "multi": false
 },
 {
@@ -25153,6 +24971,20 @@
 "multi": false
 },
 {
+"date": "2027-06-29",
+"time": "19:00",
+"title": "Line Dancing with Jennifer (drop-in, 19+)",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB E1B 3J6",
+"town": "Riverview",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
+"source": "Holy Whale Beer Hall (weekly)",
+"multi": false
+},
+{
 "date": "2027-06-30",
 "time": "11:00",
 "title": "English Conversation Circle",
@@ -25164,6 +24996,48 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "12:30",
+"title": "Seniors Walking Soccer",
+"venue": "Moncton SportsDome",
+"address": "125 Russ Howard Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/media/3903",
+"source": "Moncton SportsDome (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "13:00",
+"title": "200s card game - Legion Branch 6",
+"venue": "Royal Canadian Legion Branch #6",
+"address": "100 War Veterans Ave, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.royalcanadianlegionbranch6moncton.com",
+"source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "13:00",
+"title": "Casual Bridge and Games ($5) - Codiac Bridge Club",
+"venue": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor)",
+"address": "429 Coverdale Rd, Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://bridgewebs.com/moncton",
+"source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
 "multi": false
 },
 {
@@ -25220,6 +25094,34 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "18:00",
+"title": "Running Room Moncton Free Run Club",
+"venue": "Running Room Moncton (Landing at the Bend)",
+"address": "300 Main St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://ca.shop.runningroom.com/en_ca/runclub",
+"source": "Running Room Moncton (Landing at the Bend) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "19:00",
+"title": "Cribbage and Euchre - Legion Branch 6",
+"venue": "Royal Canadian Legion Branch #6",
+"address": "100 War Veterans Ave, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.royalcanadianlegionbranch6moncton.com",
+"source": "Royal Canadian Legion Branch #6 (weekly)",
 "multi": false
 },
 {

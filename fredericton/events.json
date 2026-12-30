@@ -507,6 +507,20 @@
 },
 {
 "date": "2027-01-01",
+"time": "11:00",
+"title": "New Year's service and Archbishop's New Year's reception",
+"venue": "Christ Church Cathedral",
+"address": "150 Church Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://cccath.ca/calendar",
+"source": "Christ Church Cathedral (own page)",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "12:00",
 "title": "18th Annual Snow Bowl and Chili Cook-Off (weather permitting)",
 "venue": "Fredericton Loyalist Rugby Club",
@@ -517,6 +531,20 @@
 ],
 "url": "https://allevents.in/fredericton/18-annual-snow-bowl-and-chilli-cook-off/200031341626658",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "13:00",
+"title": "Lieutenant-Governor's New Year's Day Levee",
+"venue": "Government House",
+"address": "51 Woodstock Road, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.gnb.ca/en/news/n-b.2026.12.lieutenant-governors-levee-welcomes-the-new-year-0683.html",
+"source": "Office of the Lieutenant-Governor (GNB news release, Dec 29)",
 "multi": false
 },
 {

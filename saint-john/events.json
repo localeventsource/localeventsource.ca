@@ -9,7 +9,7 @@
 "types": [
 "family"
 ],
-"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
 "source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
@@ -720,6 +720,34 @@
 },
 {
 "date": "2027-01-01",
+"time": "13:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB E5S 2K4",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
+"source": "Discover Saint John + Yip Cider (own page)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "15:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB E5S 2K4",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://yipcider.ca/pages/tastings-and-tours",
+"source": "Yip Cider (own page)",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "16:30",
 "title": "Holiday Dreamland Light Display",
 "venue": "Quispamsis Arts & Culture Park",
@@ -747,6 +775,20 @@
 "url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
 "source": "Discover Saint John (Town of Hampton contact)",
 "multi": true
+},
+{
+"date": "2027-01-02",
+"time": "08:00",
+"title": "Quispamsis Lions Big Breakfast",
+"venue": "Quispamsis Lions Club",
+"address": "9 Market Street, Quispamsis, NB E2E 4B1",
+"town": "Quispamsis",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1263178393336004/",
+"source": "Quispamsis Lions Club (own Facebook event, via Apify)",
+"multi": false
 },
 {
 "date": "2027-01-02",
@@ -844,8 +886,36 @@
 "types": [
 "family"
 ],
-"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_DECEMBER.png",
-"source": "Saint John Free Public Library (Market Square) (weekly)",
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly) + Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "12:00",
+"title": "Chess Club (ages 13+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "12:00",
+"title": "New Year Escalation League (Warhammer, starts today, Saturdays to Feb 20)",
+"venue": "Warhammer Saint John",
+"address": "20 Plaza Avenue, Unit 11, Saint John, NB E2M 0C3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1173499745530544/",
+"source": "Warhammer Saint John (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -861,6 +931,21 @@
 ],
 "url": "https://www.facebook.com/events/1180661644484313/",
 "source": "Henna Station By Munira  (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "13:30",
+"title": "Karaoke and Crafts (kids)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family",
+"nightlife"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -995,6 +1080,20 @@
 },
 {
 "date": "2027-01-03",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-03",
 "time": "13:00",
 "title": "Memory Café - Saint John",
 "venue": "St. Mark's United Church",
@@ -1005,6 +1104,20 @@
 ],
 "url": "https://www.facebook.com/events/1519480146728529/",
 "source": "Alzheimer Society of New Brunswick (own Facebook event, via Apify) + Alzheimer Society of NB (own calendar)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "13:30",
+"title": "Ramps! (kids program)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -1080,6 +1193,20 @@
 },
 {
 "date": "2027-01-04",
+"time": "14:00",
+"title": "Cribbage Club",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-04",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -1147,6 +1274,20 @@
 ],
 "url": "https://www.instagram.com/p/Dgv7G4oCKzE/",
 "source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "10:30",
+"title": "Pre-K Storytime",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -1288,6 +1429,20 @@
 ],
 "url": "https://www.facebook.com/events/1698470205264885/",
 "source": "chavahlindsay (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "18:00",
+"title": "Teen Origami Club (ages 13-17)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -1464,6 +1619,20 @@
 },
 {
 "date": "2027-01-08",
+"time": "10:30",
+"title": "Toddler Time",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
 "time": "13:00",
 "title": "Yip Cider Tour",
 "venue": "Yip Cider",
@@ -1592,6 +1761,20 @@
 {
 "date": "2027-01-09",
 "time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
 "title": "PRUDE's Annual General Meeting",
 "venue": "PRUDE Inc",
 "address": "1 Market Square Unit W301 (3rd floor), Saint John, NB E2L 4Z6",
@@ -1601,6 +1784,20 @@
 ],
 "url": "https://yoursaintjohn.ca/events/prudes-annual-general-meeting/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "12:00",
+"title": "Chess Club (ages 13+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -1703,6 +1900,34 @@
 },
 {
 "date": "2027-01-10",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "12:00",
+"title": "D&D One-Shot Wonders: Trial and Error (ages 15+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-10",
 "time": "12:00",
 "title": "January Teen Sew Club : Sundays",
 "venue": "chavahlindsay",
@@ -1775,6 +2000,20 @@
 },
 {
 "date": "2027-01-10",
+"time": "14:30",
+"title": "The Solvers Club (kids, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-10",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
 "venue": "R-Bar",
@@ -1799,6 +2038,20 @@
 ],
 "url": "https://www.instagram.com/p/Df98te6BzEk/",
 "source": "@area506fest (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-11",
+"time": "14:00",
+"title": "Cribbage Club",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -1831,6 +2084,20 @@
 },
 {
 "date": "2027-01-11",
+"time": "18:00",
+"title": "Bling Me 2027 - Art Workshop ($10, register)",
+"venue": "Market Square",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://marketsquaresj.com/event/bling-me-2027-art-workshop/",
+"source": "Market Square (own page)",
+"multi": false
+},
+{
+"date": "2027-01-11",
 "time": "19:00",
 "title": "Council Meeting",
 "venue": "Common Room",
@@ -1841,6 +2108,20 @@
 ],
 "url": "https://www.rothesay.ca/event/council-meeting-3-2018-02-12/2027-01-11/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "10:30",
+"title": "Pre-K Storytime",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -1982,6 +2263,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "17:30",
+"title": "Crochet and Movie Night: New Moon (ages 15+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -2214,6 +2509,20 @@
 },
 {
 "date": "2027-01-15",
+"time": "10:30",
+"title": "Toddler Time",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-15",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -2426,6 +2735,34 @@
 },
 {
 "date": "2027-01-16",
+"time": "10:30",
+"title": "Ukrainian Storytime",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-16",
 "time": "12:00",
 "title": "3rd Annual Cookie Crawl",
 "venue": "Town of Hampton",
@@ -2436,6 +2773,20 @@
 ],
 "url": "https://www.facebook.com/events/2386078262232688/",
 "source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "12:00",
+"title": "Chess Club (ages 13+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -2464,6 +2815,34 @@
 ],
 "url": "https://www.facebook.com/events/1614343654050296/",
 "source": "Town of Hampton (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "14:00",
+"title": "Movie Matinee (ages 14+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "14:30",
+"title": "Snow Science (kids)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -2650,6 +3029,34 @@
 },
 {
 "date": "2027-01-17",
+"time": "11:00",
+"title": "French Conversation Circle: Intermediate (ages 18+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "12:00",
+"title": "D&D One-Shot Wonders: Trial and Error (ages 15+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-17",
 "time": "12:00",
 "title": "RETURN TO HER - Saint John",
 "venue": "Saint John",
@@ -2674,6 +3081,20 @@
 ],
 "url": "https://alzheimer.ca/nb/en/whats-happening/events/memory-cafe-quispamsis-13",
 "source": "Alzheimer Society of New Brunswick (own calendar)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "14:30",
+"title": "The Solvers Club (kids, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -2720,6 +3141,20 @@
 },
 {
 "date": "2027-01-18",
+"time": "14:00",
+"title": "Cribbage Club",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-18",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -2758,6 +3193,20 @@
 ],
 "url": "https://uptownsj.com/event/little-red-warrior-his-lawyer/",
 "source": "Uptown Saint John + Your Saint John community calendar (Country 94 / K100) + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "10:30",
+"title": "Pre-K Storytime",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -2843,6 +3292,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "18:00",
+"title": "Adult Origami Club (ages 18+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "18:00",
+"title": "French Conversation Circle: Beginner (ages 18+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -3103,6 +3580,20 @@
 },
 {
 "date": "2027-01-22",
+"time": "10:30",
+"title": "Toddler Time",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-22",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -3230,6 +3721,48 @@
 },
 {
 "date": "2027-01-23",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "12:00",
+"title": "Chess Club (ages 13+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "14:00",
+"title": "Bye Bye AI (ages 13+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "14:00",
 "title": "Live & Local with The Partyline Band",
 "venue": "Market Square",
@@ -3244,6 +3777,20 @@
 },
 {
 "date": "2027-01-23",
+"time": "14:00",
+"title": "Scott Medford and The Instigators",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB E5S 2K4",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://yipcider.ca/",
+"source": "Yip Cider (own page)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "14:30",
 "title": "2026 Football New Brunswick Annual Awards",
 "venue": "Delta Hotels Saint John",
@@ -3254,6 +3801,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/2026-football-new-brunswick-annual-awards-tickets-2004028128078",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "14:30",
+"title": "Lego Challenge (kids)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -3342,6 +3903,20 @@
 },
 {
 "date": "2027-01-24",
+"time": "11:00",
+"title": "French Conversation Circle: Intermediate (ages 18+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-24",
 "time": "13:00",
 "title": "007: From Russia With Love | The Spy Who Loved Me",
 "venue": "Imperial Theatre",
@@ -3380,6 +3955,20 @@
 ],
 "url": "https://www.facebook.com/events/1942216040280009/",
 "source": "Symphony New Brunswick (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "14:30",
+"title": "The Solvers Club (kids, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -3440,6 +4029,20 @@
 },
 {
 "date": "2027-01-25",
+"time": "14:00",
+"title": "Cribbage Club",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-25",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -3478,6 +4081,20 @@
 ],
 "url": "https://uptownsj.com/event/retro-film-the-crow/",
 "source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-26",
+"time": "10:30",
+"title": "Pre-K Storytime",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
 "multi": false
 },
 {
@@ -3577,6 +4194,34 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "18:00",
+"title": "Crafted Evenings: Felted Earrings (ages 15+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "18:00",
+"title": "French Conversation Circle: Beginner (ages 18+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -3753,6 +4398,20 @@
 },
 {
 "date": "2027-01-29",
+"time": "10:30",
+"title": "Toddler Time",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-29",
 "time": "16:00",
 "title": "Moosehead Brewery Tour",
 "venue": "Moosehead Breweries",
@@ -3866,6 +4525,63 @@
 },
 {
 "date": "2027-01-30",
+"time": "11:00",
+"title": "Get Crafty (kids drop-in craft)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "12:00",
+"title": "Chess Club (ages 13+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "14:00",
+"title": "Hockey Day! (kids)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"sports",
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "14:00",
+"title": "Movie Matinee (ages 14+)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-30",
 "time": "16:00",
 "title": "Saint John Sea Dogs vs Chicoutimi Sagueneens",
 "venue": "TD Station",
@@ -3938,6 +4654,20 @@
 },
 {
 "date": "2027-01-31",
+"time": "11:00",
+"title": "French Conversation Circle: Intermediate (ages 18+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-31",
 "time": "13:00",
 "title": "007: GoldenEye | Casino Royale",
 "venue": "Imperial Theatre",
@@ -3948,6 +4678,20 @@
 ],
 "url": "https://uptownsj.com/event/007-goldeneye-casino-royale/",
 "source": "Uptown Saint John + Imperial Theatre (Facebook) + Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-31",
+"time": "14:00",
+"title": "Modular Origami Workshop (ages 13+, register)",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
