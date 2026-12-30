@@ -1,20 +1,6 @@
 [
 {
-"date": "2026-12-29",
-"time": "08:30",
-"title": "Greater Moncton Walking Group (Mapleton Park)",
-"venue": "Mapleton Lodge parking lot, Mapleton Park",
-"address": "600 Mapleton Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Mapleton Lodge parking lot, Mapleton Park (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
+"date": "2026-12-30",
 "time": "10:00",
 "title": "Moncton Market Food Court",
 "venue": "Moncton Market",
@@ -26,120 +12,6 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
 "source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "13:00",
-"title": "Casual Bridge ($5) - Codiac Bridge Club",
-"venue": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor)",
-"address": "429 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://bridgewebs.com/moncton",
-"source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "14:00",
-"title": "Holiday public skate, Byron Dobson Arena",
-"venue": "Byron Dobson Arena",
-"address": "Riverview, NB",
-"town": "Riverview",
-"types": [
-"sports",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhQINXDpWPc/",
-"source": "townofriverview (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "16:00",
-"title": "Pop-up Christmas Rooftop Bar at Tire Shack",
-"venue": "Tire Shack Brewing Co.",
-"address": "190 John St, Moncton, NB E1C 2H9",
-"town": "Moncton",
-"types": [
-"markets",
-"holiday"
-],
-"url": "https://www.instagram.com/p/DhOeUzIxR4_/",
-"source": "tireshackbrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-29",
-"time": "18:30",
-"title": "Bingo Night at the Legion",
-"venue": "Royal Canadian Legion",
-"address": "31 Legion St, Hillsborough, NB E4H 2W7",
-"town": "Hillsborough",
-"types": [
-"community"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3112/1798583400000",
-"source": "Connecting Albert County (Hillsborough community calendar)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "18:30",
-"title": "Clinton Fernandes at Gallagher's Irish Pub",
-"venue": "Gallagher's Irish Pub",
-"address": "Downtown Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DfkF7zrII9-/",
-"source": "@gallaghersirishpubmoncton (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-29",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
 "multi": false
 },
 {
@@ -197,6 +69,20 @@
 "url": "https://bridgewebs.com/moncton",
 "source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
 "multi": false
+},
+{
+"date": "2026-12-30",
+"time": "17:00",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-30",
@@ -285,6 +171,20 @@
 {
 "date": "2026-12-30",
 "time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-30",
+"time": "",
 "title": "Light Up Riverview (lights on the Riverfront Trail)",
 "venue": "Riverfront Trail (gazebo)",
 "address": "359 Coverdale Rd, Riverview, NB",
@@ -308,6 +208,20 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Uplands Baptist Church (weekly)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "10:30",
+"title": "NYE MINI RAVE",
+"venue": "9 Zack Rd",
+"address": "9 Zack Road, Berry Mills, NB",
+"town": "Berry Mills",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/nye-mini-rave-tickets-2007768809557",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -647,20 +561,6 @@
 ],
 "url": "https://www.eventbrite.ca/e/nye-at-the-igloo-tickets-2005042814031",
 "source": "Eventbrite + Igloo Beverage Room (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "22:30",
-"title": "NYE 2027 at Boulevard",
-"venue": "Boulevard Kitchen & Bar",
-"address": "200 Golf Street, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/nye-2027-at-boulevard-tickets-2004587552331",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1976,20 +1876,6 @@
 ],
 "url": "https://bridgewebs.com/moncton",
 "source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-06",
-"time": "14:30",
-"title": "Tech & Connect (EN/FR)",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -5120,6 +5006,20 @@
 "multi": false
 },
 {
+"date": "2027-01-22",
+"time": "21:00",
+"title": "Pissfits (Misfits Tribute) / Concrete to Leather (Idle Tribute) / Give Freely",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
 "date": "2027-01-23",
 "time": "08:00",
 "title": "Dieppe Market",
@@ -6880,6 +6780,20 @@
 ],
 "url": "https://www.facebook.com/events/1168478692246499/",
 "source": "Xeroz Arcade Bar (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "21:00",
+"title": "RADIOZEAD",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
 "multi": false
 },
 {
@@ -9054,6 +8968,20 @@
 {
 "date": "2027-02-11",
 "time": "20:30",
+"title": "Dustin Searcy and Chris Halef",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
+"date": "2027-02-11",
+"time": "20:30",
 "title": "Jam with Tim at the Igloo (open jam)",
 "venue": "Igloo Beverage Room",
 "address": "300 Elmwood Dr, Moncton, NB",
@@ -10872,6 +10800,20 @@
 "date": "2027-02-20",
 "time": "21:00",
 "title": "Mean Street / East End Rivals / The Gamma Rays",
+"venue": "Xeroz Arcade Bar",
+"address": "234 St George St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "",
+"source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
+"date": "2027-02-20",
+"time": "21:00",
+"title": "The Gamma Rays / East End Rivals",
 "venue": "Xeroz Arcade Bar",
 "address": "234 St George St, Moncton, NB",
 "town": "Moncton",
@@ -15154,15 +15096,15 @@
 {
 "date": "2027-03-20",
 "time": "21:00",
-"title": "Gothic Horror Picture Show - Moncton",
+"title": "Gothic Horror Picture Show",
 "venue": "Xeroz Arcade Bar",
-"address": "Moncton, NB",
+"address": "234 St George St, Moncton, NB",
 "town": "Moncton",
 "types": [
 "nightlife"
 ],
-"url": "https://www.facebook.com/events/1191654456850102/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"url": "",
+"source": "Xeroz Arcade Bar + Xeroz Arcade Bar (Facebook)",
 "multi": false
 },
 {
@@ -22450,6 +22392,20 @@
 },
 {
 "date": "2027-05-26",
+"time": "19:00",
+"title": "Dart Night at the Legion",
+"venue": "Royal Canadian Legion",
+"address": "31 Legion St, Hillsborough, NB E4H 2W7",
+"town": "Hillsborough",
+"types": [
+"community"
+],
+"url": "https://tockify.com/connecting.albert.county/detail/3113/1811368800000",
+"source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-05-26",
 "time": "19:30",
 "title": "Old Friends",
 "venue": "Capitol Theatre",
@@ -25122,6 +25078,20 @@
 ],
 "url": "https://www.royalcanadianlegionbranch6moncton.com",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-07-01",
+"time": "10:00",
+"title": "Senior's Card Social",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {

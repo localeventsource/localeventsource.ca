@@ -1,75 +1,5 @@
 [
 {
-"date": "2026-12-29",
-"time": "13:00",
-"title": "Chasse à l'As de pique",
-"venue": "Royal Canadian Legion Branch 61 Neguac",
-"address": "916 rue Principale, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "13:00",
-"title": "Senior Carpet Bowling",
-"venue": "French Fort Cove Eco Centre (main lobby)",
-"address": "21 Cove Rd, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.miramichi.org/recreation-calendar",
-"source": "French Fort Cove Eco Centre (main lobby) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "18:00",
-"title": "Silent Book Club Miramichi December Meeting",
-"venue": "CaliCo. Café",
-"address": "1 Allan Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"arts"
-],
-"url": "https://www.eventbrite.com/e/silent-book-club-miramichi-december-meeting-tickets-2007908961756",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "19:00",
-"title": "Bingo at Riverside Pub (early bird 6:30 PM)",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"nightlife"
-],
-"url": "https://www.riverside-pub.ca/events/bingo/",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "19:00",
-"title": "Bingo at Royal Canadian Legion Branch 3",
-"venue": "Royal Canadian Legion Branch 3",
-"address": "18 McCurdy Street, Miramichi, NB E1N 2S4",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "http://chathamnblegion3.com/",
-"source": "Royal Canadian Legion Branch 3 (own page)",
-"multi": false
-},
-{
 "date": "2026-12-30",
 "time": "10:00",
 "title": "Do Drop In Weekly Community Social",
@@ -81,20 +11,6 @@
 ],
 "url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-30",
 "source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "15:00",
-"title": "Plan your year in advance",
-"venue": "3 Renaud St",
-"address": "3 Renaud Street, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/plan-your-year-in-advance-tickets-2006034445026",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -305,7 +221,7 @@
 "community"
 ],
 "url": "https://allevents.in/miramichi/new-years-eve-party/200031387287505",
-"source": "AllEvents",
+"source": "AllEvents + Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -618,20 +534,6 @@
 },
 {
 "date": "2027-01-07",
-"time": "10:00",
-"title": "Songs & Rhymes for children newborn-16 months",
-"venue": "King Street Elementary School",
-"address": "101 King Street, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"family"
-],
-"url": "https://allevents.in/miramichi/songs-and-rhymes-for-children-newborn-16-months/200031291919230",
-"source": "AllEvents",
-"multi": true
-},
-{
-"date": "2027-01-07",
 "time": "18:00",
 "title": "SideQuest After Hours Free Drop-in Night",
 "venue": "SideQuest",
@@ -921,6 +823,20 @@
 "community"
 ],
 "url": "https://allevents.in/miramichi/songs-and-rhymes/200031360051530",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "10:15",
+"title": "Songs & Rhymes for children newborn-16 months",
+"venue": "King Street Elementary School",
+"address": "101 King Street, Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://allevents.in/miramichi/songs-and-rhymes-for-children-newborn-16-months/200031345749947",
 "source": "AllEvents",
 "multi": false
 },

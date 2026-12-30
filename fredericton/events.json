@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-29",
+"date": "2026-12-30",
 "time": "07:30",
 "title": "Downtown Dollar Deals",
 "venue": "",
@@ -11,104 +11,6 @@
 ],
 "url": "https://www.downtownfredericton.ca/event/downtown-dollar-deals/",
 "source": "Downtown Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-29",
-"time": "13:00",
-"title": "Picaroons Brewery Tour & Tasting",
-"venue": "Picaroons Roundhouse",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"food"
-],
-"url": "https://picaroons.ca/tours/",
-"source": "Picaroons Roundhouse (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "17:00",
-"title": "Social Chess Night (with Fredericton Chess Club)",
-"venue": "York County Cider - Ed's Garage & Tap Room",
-"address": "38 Main Street, Fredericton, NB E3A 1B8",
-"town": "Fredericton",
-"types": [
-"food"
-],
-"url": "https://www.yorkcountycider.net/general-7",
-"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "18:00",
-"title": "MTG Commander Night (Magic: The Gathering)",
-"venue": "The Cap (Wilser's Room)",
-"address": "362 Queen Street, Fredericton, NB E3B 1B2",
-"town": "Fredericton",
-"types": [
-"theatre"
-],
-"url": "https://www.thecaplive.com/events-list",
-"source": "The Cap (Wilser's Room) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "19:30",
-"title": "Trivia Tuesdays",
-"venue": "Dolan's Pub",
-"address": "349 King Street, Fredericton, NB E3B 1B2",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.dolanspubfredericton.ca/",
-"source": "Dolan's Pub (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "20:00",
-"title": "World Juniors Watch: Canada vs Norway at Speedbumps Sports Bar",
-"venue": "Speedbumps Sports Bar",
-"address": "",
-"town": "",
-"types": [
-"sports"
-],
-"url": "https://www.instagram.com/p/DgvUxeSFlv0/",
-"source": "speedbumpssportsbar (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-29",
-"time": "",
-"title": "Beaverbrook Art Gallery Exhibits",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
-"source": "Tourism Fredericton",
-"multi": true
-},
-{
-"date": "2026-12-29",
-"time": "",
-"title": "Still Here: Preserving Our Legacy",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
-"source": "Tourism Fredericton",
 "multi": true
 },
 {
@@ -194,6 +96,34 @@
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
 "multi": false
+},
+{
+"date": "2026-12-30",
+"time": "",
+"title": "Beaverbrook Art Gallery Exhibits",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beaverbrook-art-gallery-exhibits-0",
+"source": "Tourism Fredericton",
+"multi": true
+},
+{
+"date": "2026-12-30",
+"time": "",
+"title": "Still Here: Preserving Our Legacy",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
+"source": "Tourism Fredericton",
+"multi": true
 },
 {
 "date": "2026-12-31",
@@ -381,7 +311,7 @@
 {
 "date": "2026-12-31",
 "time": "21:00",
-"title": "New Years Eve at the CAP",
+"title": "New Years Eve at the CAP (sold out)",
 "venue": "The Cap",
 "address": "362 Queen St, Fredericton, NB E3B 1B2",
 "town": "Fredericton",
@@ -2129,13 +2059,13 @@
 "time": "16:00",
 "title": "🍽️ Sunday Suppers at The Rogue, Good Food Tastes Better Together!",
 "venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
+"address": "625 King St, Fredericton, NB E3B 1E9",
 "town": "Fredericton",
 "types": [
 "food"
 ],
-"url": "https://allevents.in/fredericton/sunday-suppers-at-the-rogue-good-food-tastes-better-together/200031303277721",
-"source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
+"url": "https://www.facebook.com/events/1895812584924860/",
+"source": "The Lunar Rogue Pub (Facebook) + The Lunar Rogue Pub (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -2827,20 +2757,6 @@
 "multi": false
 },
 {
-"date": "2027-01-22",
-"time": "",
-"title": "BMO Apex Startup Challenge-FR",
-"venue": "Fredericton",
-"address": "Fredericton",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "",
-"source": "UNB event calendar",
-"multi": false
-},
-{
 "date": "2027-01-23",
 "time": "07:00",
 "title": "Fredericton Boyce Farmers Market",
@@ -2978,20 +2894,6 @@
 "food"
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/beer-poking-trailway-brewing-co",
-"source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2027-01-23",
-"time": "13:00",
-"title": "Freddy Kilted Skate: St. Andrew Society",
-"venue": "Officers' Square",
-"address": "575 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/freddy-kilted-skate-st-andrew-society",
 "source": "Tourism Fredericton",
 "multi": false
 },
@@ -4061,7 +3963,7 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/1920375882009538/",
-"source": "Fredericton Playhouse (Facebook) + Tourism Fredericton",
+"source": "Fredericton Playhouse (Facebook)",
 "multi": false
 },
 {
@@ -4251,20 +4153,6 @@
 },
 {
 "date": "2027-01-30",
-"time": "15:00",
-"title": "UNB REDS Women’s Hockey",
-"venue": "Aitken Center",
-"address": "20 MacKay Drive, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/unb-reds-womens-hockey-0",
-"source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2027-01-30",
 "time": "18:00",
 "title": "UNB REDS Women’s Basketball",
 "venue": "Richard J. CURRIE CENTER",
@@ -4387,20 +4275,6 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/take-waltz-music-leonard-cohen",
 "source": "Tourism Fredericton",
-"multi": false
-},
-{
-"date": "2027-02-01",
-"time": "14:00",
-"title": "Education Career Fair-FR",
-"venue": "Fredericton",
-"address": "Fredericton",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "",
-"source": "UNB event calendar",
 "multi": false
 },
 {
@@ -4709,6 +4583,21 @@
 "arts"
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/frostival-gallery-hop-1",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "18:30",
+"title": "Officers' Square Skating Party: DJ Skate",
+"venue": "Officers' Square",
+"address": "575 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports",
+"nightlife"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/officers-square-skating-party-dj-skate-0",
 "source": "Tourism Fredericton",
 "multi": false
 },
@@ -5447,20 +5336,6 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-10",
-"time": "",
-"title": "UNB Fredericton Spring Career Fair-FR",
-"venue": "Fredericton",
-"address": "Fredericton",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "",
-"source": "UNB event calendar",
 "multi": false
 },
 {
@@ -11092,6 +10967,20 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/new-brunswick-highland-games-festival-2027",
 "source": "Tourism Fredericton",
 "multi": true
+},
+{
+"date": "2027-07-01",
+"time": "",
+"title": "Canada Day - Fredericton",
+"venue": "Officers' Square",
+"address": "575 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/canada-day-fredericton",
+"source": "Tourism Fredericton",
+"multi": false
 },
 {
 "date": "2027-09-15",
