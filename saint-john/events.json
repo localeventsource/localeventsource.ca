@@ -580,10 +580,24 @@
 },
 {
 "date": "2027-01-01",
+"time": "10:30",
+"title": "New Year's Day Resolution Walk/Run (3 km, free)",
+"venue": "Spooner Island trail (parking lot)",
+"address": "56 Cemetery Road, Hampton, NB",
+"town": "Hampton",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/1138549235843908/",
+"source": "Balance & Beyond Wellness (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "12:00",
 "title": "New Year's Day Skate 2027",
-"venue": "Rothesay Common",
-"address": "24 Gondola Point Rd, Rothesay, NB E2E 5J6",
+"venue": "Rothesay Arena",
+"address": "65 Hampton Road, Rothesay, NB E2E 5L6",
 "town": "Rothesay",
 "types": [
 "family"
@@ -825,6 +839,20 @@
 {
 "date": "2027-01-02",
 "time": "13:30",
+"title": "Free Public Skate - Charles Gorman Arena",
+"venue": "Charles Gorman Arena",
+"address": "80 University Avenue, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Charles%20Gorman%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "City of Saint John (own schedule)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "13:30",
 "title": "Karaoke and Crafts (kids)",
 "venue": "Saint John Free Public Library (Market Square)",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
@@ -850,6 +878,35 @@
 ],
 "url": "https://marketsquaresj.com/event/saint-john-sea-dogs-pre-game-fan-fest/",
 "source": "Market Square + Market Square (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "14:15",
+"title": "Free Public Skate - qplex",
+"venue": "qplex",
+"address": "20 Randy Jones Way, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"sports"
+],
+"url": "https://www.quispamsis.ca/recreation/qplex/public-schedules/",
+"source": "Town of Quispamsis (own holiday schedule)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "15:00",
+"title": "Board Game Day",
+"venue": "The Brundage Point Weekly Market",
+"address": "4 Ferry Road, Grand Bay-Westfield, NB",
+"town": "Grand Bay-Westfield",
+"types": [
+"community",
+"sports"
+],
+"url": "https://www.facebook.com/events/1193444866661128/",
+"source": "Soaring Spirits Greater Saint John Area - Living Widowed (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -937,6 +994,20 @@
 ],
 "url": "https://www.instagram.com/p/DhYx3dZzGer/",
 "source": "thewarehouse.nb (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "19:15",
+"title": "Free Public Skate - Stewart Hurley Arena",
+"venue": "Stewart Hurley Arena",
+"address": "1500 Hickey Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Stewart%20Hurley%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "City of Saint John (own schedule)",
 "multi": false
 },
 {
@@ -1050,6 +1121,34 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
 "source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "15:00",
+"title": "Free Public Skate - Rothesay Arena",
+"venue": "Rothesay Arena",
+"address": "65 Hampton Road, Rothesay, NB E2E 5L6",
+"town": "Rothesay",
+"types": [
+"sports"
+],
+"url": "https://www.rothesay.ca/recreation/facilities/rothesay-arena/",
+"source": "Town of Rothesay (own page)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "15:15",
+"title": "Free Public Skate - Stewart Hurley Arena",
+"venue": "Stewart Hurley Arena",
+"address": "1500 Hickey Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Stewart%20Hurley%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "City of Saint John (own schedule)",
 "multi": false
 },
 {

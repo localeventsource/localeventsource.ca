@@ -719,20 +719,6 @@
 },
 {
 "date": "2027-01-02",
-"time": "07:00",
-"title": "Fredericton Boyce Farmers Market",
-"venue": "Fredericton Boyce Farmers Market",
-"address": "665 George Street, Fredericton, NB E3B 1K4",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://frederictonfarmersmarket.ca/",
-"source": "Fredericton Boyce Farmers Market (own page)",
-"multi": false
-},
-{
-"date": "2027-01-02",
 "time": "09:00",
 "title": "Bill Thorpe Walking Bridge parkrun (free 5k)",
 "venue": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse)",
@@ -1071,6 +1057,20 @@
 "url": "https://www.quilli.ca/",
 "source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
 "multi": true
+},
+{
+"date": "2027-01-03",
+"time": "",
+"title": "Sunday Karaoke at Monarch",
+"venue": "Monarch Nightclub",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhEkRSVDRDJ/",
+"source": "monarchnightclubfredericton (Instagram)",
+"multi": false
 },
 {
 "date": "2027-01-04",
@@ -2283,6 +2283,20 @@
 },
 {
 "date": "2027-01-17",
+"time": "13:30",
+"title": "Slow Down Sunday - Watercolour Landscapes",
+"venue": "The Art Hatchery",
+"address": "Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://thearthatchery.ca/calendar/",
+"source": "The Art Hatchery (own page)",
+"multi": false
+},
+{
+"date": "2027-01-17",
 "time": "14:00",
 "title": "Memory Café - Fredericton",
 "venue": "Nashwaaksis United Church",
@@ -3037,6 +3051,20 @@
 ],
 "url": "https://www.showpass.com/shivering-songs-2027-samwoy-friends/",
 "source": "Capital Arts Support Inc. (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "",
+"title": "Extreme Torque Motorsports King of the Mountain",
+"venue": "Crabbe Mountain",
+"address": "50 Crabbe Mountain Road, Central Hainesville, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.frostival.ca/see-do/festivals-events/extreme-torque-motorsports-king-mountain",
+"source": "FROSTival (festival calendar)",
 "multi": false
 },
 {
@@ -11474,6 +11502,76 @@
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/new-brunswick-highland-games-festival-2027",
 "source": "Tourism Fredericton",
 "multi": true
+},
+{
+"date": "2027-06-30",
+"time": "13:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "18:30",
+"title": "Trivia Night (host Andrew Lawlor)",
+"venue": "York County Cider - Ed's Garage & Tap Room",
+"address": "38 Main Street, Fredericton, NB E3A 1B8",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.yorkcountycider.net/general-7",
+"source": "York County Cider - Ed's Garage & Tap Room (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "19:00",
+"title": "Trivia Night (weekly themes)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "19:00",
+"title": "Wednesday Night Pinball League (all ages)",
+"venue": "Flippins Bar Arcade",
+"address": "375 King Street, Fredericton, NB E3B 1E4",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.flippins.ca/events",
+"source": "Flippins Bar Arcade (weekly)",
+"multi": false
+},
+{
+"date": "2027-06-30",
+"time": "20:00",
+"title": "Open Mic Night (hosted by Travis Flynn)",
+"venue": "The Cap (Wilser's Room)",
+"address": "362 Queen Street, Fredericton, NB E3B 1B2",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.thecaplive.com/events-list",
+"source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
 },
 {
 "date": "2027-07-01",

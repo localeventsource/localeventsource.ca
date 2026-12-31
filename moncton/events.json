@@ -739,6 +739,20 @@
 {
 "date": "2027-01-01",
 "time": "14:00",
+"title": "New Year's Day Levee with Pier 19 (doors noon)",
+"venue": "Noteworthy Brewing Co.",
+"address": "24 Rideout Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhgQ6mMBu3e/",
+"source": "noteworthybrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "14:00",
 "title": "New Year's Day Levee with The Divorcees (doors noon)",
 "venue": "Chris Rock Tavern",
 "address": "Moncton, NB",
@@ -760,8 +774,8 @@
 "types": [
 "community"
 ],
-"url": "https://monctonlivemusic.ca/events/",
-"source": "Moncton Live Music (listing)",
+"url": "https://monctonlivemusic.ca/event/new-years-levee/",
+"source": "Years Apart (organizer's own listing on Moncton Live Music)",
 "multi": false
 },
 {
@@ -835,6 +849,20 @@
 ],
 "url": "https://www.brixexperience.com/",
 "source": "Brix Experience (own page) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "21:00",
+"title": "Fired Up at Moncton Dart Club",
+"venue": "Moncton Dart Club",
+"address": "28 Eaton St, Moncton, NB",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://monctonlivemusic.ca/event/fired-up-moncton-dart-club-2027-01-01/",
+"source": "Moncton Live Music (listing)",
 "multi": false
 },
 {
@@ -1541,8 +1569,8 @@
 "nightlife",
 "community"
 ],
-"url": "https://www.brixexperience.com/",
-"source": "Brix Experience (own page) via AllEvents",
+"url": "https://monctonlivemusic.ca/event/new-years-levee/",
+"source": "Years Apart (organizer's own listing on Moncton Live Music)",
 "multi": false
 },
 {
