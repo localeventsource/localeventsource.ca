@@ -1,6 +1,6 @@
 [
 {
-"date": "2026-12-30",
+"date": "2026-12-31",
 "time": "10:00",
 "title": "Moncton Market Food Court",
 "venue": "Moncton Market",
@@ -12,234 +12,6 @@
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
 "source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "11:00",
-"title": "NO FACILITATOR - English Conversation Circle",
-"venue": "Moncton Public Library",
-"address": "644 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "",
-"source": "Moncton Public Library",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "12:30",
-"title": "Seniors Walking Soccer",
-"venue": "Moncton SportsDome",
-"address": "125 Russ Howard Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Moncton SportsDome (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "13:00",
-"title": "200s card game - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "13:00",
-"title": "Casual Bridge and Games ($5) - Codiac Bridge Club",
-"venue": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor)",
-"address": "429 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://bridgewebs.com/moncton",
-"source": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-30",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "18:00",
-"title": "Running Room Moncton Free Run Club",
-"venue": "Running Room Moncton (Landing at the Bend)",
-"address": "300 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://ca.shop.runningroom.com/en_ca/runclub",
-"source": "Running Room Moncton (Landing at the Bend) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "18:30",
-"title": "Bingo Night & Happy Hour at Tait House – Every Wednesday",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/bingo-night-happy-hour-at-tait-house-every-wednesday-tickets-1985955574584",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"title": "2026 Wrapped Trivia at Bagtown Brewing",
-"venue": "Bagtown Brewing",
-"address": "Sackville, NB",
-"town": "",
-"types": [
-"nightlife",
-"food"
-],
-"url": "https://www.instagram.com/p/DhgJRfYgEuI/",
-"source": "bagtownbrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"title": "Brett's Musical Bingo at CAVOK",
-"venue": "CAVOK Brewing Co.",
-"address": "250 Dieppe Blvd, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"nightlife",
-"music",
-"theatre"
-],
-"url": "https://www.instagram.com/p/DhgSHVYPp8a/",
-"source": "cavokbrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"title": "Dart Night at the Legion",
-"venue": "Royal Canadian Legion",
-"address": "31 Legion St, Hillsborough, NB E4H 2W7",
-"town": "Hillsborough",
-"types": [
-"community"
-],
-"url": "https://tockify.com/connecting.albert.county/detail/3113/1798671600000",
-"source": "Connecting Albert County (Hillsborough community calendar)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"title": "Trivia Tunes Bingo at Noteworthy Brewing",
-"venue": "Noteworthy Brewing Co.",
-"address": "24 Rideout Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife",
-"food"
-],
-"url": "https://www.instagram.com/p/DhktdVsNZFF/",
-"source": "noteworthybrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "20:00",
-"title": "Trivia Night at Third Glass",
-"venue": "Third Glass",
-"address": "Moncton",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/Df5AVKutO9-/",
-"source": "@thirdglassbar (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "",
-"title": "2nd Annual Giving Season Show",
-"venue": "Working Class",
-"address": "127 Robinson Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/2nd-annual-giving-season-show-tickets-2007623726610",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-30",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
 "multi": false
 },
 {
@@ -300,6 +72,20 @@
 },
 {
 "date": "2026-12-31",
+"time": "13:00",
+"title": "THURSDAY NOON CONFESSIONS AND 1PM MASSES AT OUR LADY OF MERCY CHURCH",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1554042099429975/",
+"source": "olol.liturgy (Facebook)",
+"multi": false
+},
+{
+"date": "2026-12-31",
 "time": "14:30",
 "title": "🎉 New Year’s Eve Family Fun Fest | Fête familiale de la veille du Nouvel An 🎉",
 "venue": "City of Moncton",
@@ -343,6 +129,20 @@
 {
 "date": "2026-12-31",
 "time": "17:00",
+"title": "Wild Lights",
+"venue": "Magnetic Hill Zoo",
+"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.nbse.ca/wild-lights",
+"source": "Tourism Southeast NB + City of Moncton",
+"multi": true
+},
+{
+"date": "2026-12-31",
+"time": "17:00",
 "title": "Wild Lights at Magnetic Hill Zoo",
 "venue": "Magnetic Hill Zoo",
 "address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
@@ -352,21 +152,6 @@
 ],
 "url": "https://zoodemagnetichillzoo.ca/wild-lights",
 "source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "17:30",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-1993752723065",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -381,6 +166,20 @@
 ],
 "url": "https://monctonlivemusic.ca/events/",
 "source": "Moncton Live Music (listing)",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "18:30",
+"title": "New YEARS EVE MASS AT OUR LADY OF MERCY..MESSE",
+"venue": "olol.liturgy",
+"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2426230368194377/",
+"source": "olol.liturgy (Facebook)",
 "multi": false
 },
 {
@@ -437,21 +236,6 @@
 ],
 "url": "https://www.eventbrite.ca/e/midnight-fever-new-years-eve-at-the-furnace-room-tickets-2006092207796",
 "source": "Eventbrite + The Furnace Room (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "20:00",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-1993752724068",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -548,9 +332,9 @@
 "types": [
 "community"
 ],
-"url": "https://www.tickettailor.com/events/tideandboargastropubinc/2530285",
+"url": "https://www.tickettailor.com/events/tideandboargastropubinc/2607586",
 "source": "Tide & Boar + Tide & Boar Gastropub and Ballroom (Facebook)",
-"multi": false
+"multi": true
 },
 {
 "date": "2026-12-31",
@@ -583,21 +367,6 @@
 {
 "date": "2026-12-31",
 "time": "22:00",
-"title": "NYE - DANCE PARTY WITH DJ LU",
-"venue": "Soeur Claudette Cocktails Inc.",
-"address": "149 John St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife",
-"arts"
-],
-"url": "https://www.eventbrite.com/e/nye-dance-party-with-dj-lu-tickets-2006471320733",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "22:00",
 "title": "NYE at the Igloo!",
 "venue": "Igloo Beverage Room",
 "address": "300 Elmwood Drive, Moncton, NB",
@@ -608,6 +377,35 @@
 "url": "https://www.eventbrite.ca/e/nye-at-the-igloo-tickets-2005042814031",
 "source": "Eventbrite + Igloo Beverage Room (Facebook, via AllEvents)",
 "multi": false
+},
+{
+"date": "2026-12-31",
+"time": "22:30",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008247393013",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2026-12-31",
+"time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
 },
 {
 "date": "2026-12-31",
@@ -906,6 +704,21 @@
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
 "source": "Riverfront Trail (gazebo) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-01",
+"time": "",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008247432130",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1702,6 +1515,20 @@
 },
 {
 "date": "2027-01-05",
+"time": "11:00",
+"title": "Volunteer Onboarding",
+"venue": "Moncton Cares",
+"address": "607 St George Blvd, Moncton, NB E1E 2C2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2193712401237586/",
+"source": "Moncton Cares (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-05",
 "time": "13:00",
 "title": "Casual Bridge ($5) - Codiac Bridge Club",
 "venue": "Codiac Bridge Club (Atlantic Superstore Community Room, 2nd floor)",
@@ -2067,6 +1894,20 @@
 {
 "date": "2027-01-06",
 "time": "18:00",
+"title": "Dragon Ball Super Masters Locals @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1819133039502860/",
+"source": "The Comic Hunter (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "18:00",
 "title": "French Conversation Circle",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -2076,6 +1917,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "18:00",
+"title": "One Piece TCG Locals @ Comic Hunter MONCTON - Weekly",
+"venue": "The Comic Hunter",
+"address": "321 St George St, Moncton, NB E1C 1W8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/25865194296480308/",
+"source": "The Comic Hunter (Facebook)",
 "multi": false
 },
 {
@@ -2871,14 +2726,14 @@
 "date": "2027-01-09",
 "time": "17:00",
 "title": "GIRLS' FUN NIGHT",
-"venue": "arttimemoncton",
+"venue": "Art Time Cafe",
 "address": "525 Main St, Moncton, NB E1C 1C4",
 "town": "Moncton",
 "types": [
 "community"
 ],
 "url": "https://www.facebook.com/events/1527528712578622/",
-"source": "arttimemoncton (Facebook)",
+"source": "Art Time Cafe (Facebook)",
 "multi": false
 },
 {
@@ -3249,6 +3104,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "17:00",
+"title": "Draft it - Sew it - Wear it",
+"venue": "Art Time Cafe",
+"address": "525 Main St, Moncton, NB E1C 1C4",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/2273377723247694/",
+"source": "Art Time Cafe (Facebook)",
 "multi": false
 },
 {
@@ -4254,21 +4123,6 @@
 {
 "date": "2027-01-16",
 "time": "20:00",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-1993752729083",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-16",
-"time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -4454,6 +4308,21 @@
 "multi": false
 },
 {
+"date": "2027-01-17",
+"time": "",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248021894",
+"source": "Eventbrite",
+"multi": false
+},
+{
 "date": "2027-01-18",
 "time": "10:00",
 "title": "Sensory Monday (EN/FR)",
@@ -4479,20 +4348,6 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
-"multi": false
-},
-{
-"date": "2027-01-18",
-"time": "11:00",
-"title": "Moncton Healthcare Job Fair - Moncton Career Fair",
-"venue": "Moncton",
-"address": "Job Fair, Moncton, NB",
-"town": "Moncton",
-"types": [
-"markets"
-],
-"url": "https://www.eventbrite.com/e/moncton-healthcare-job-fair-moncton-career-fair-registration-2006103498567",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -6887,6 +6742,20 @@
 },
 {
 "date": "2027-01-29",
+"time": "14:30",
+"title": "Build a Business That Reflects Who You Are (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-29",
 "time": "15:00",
 "title": "Family Film (FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
@@ -7198,7 +7067,7 @@
 "nightlife"
 ],
 "url": "https://www.facebook.com/events/1168478692246499/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"source": "RadioZead (Facebook)",
 "multi": false
 },
 {
@@ -8374,6 +8243,20 @@
 },
 {
 "date": "2027-02-05",
+"time": "19:30",
+"title": "Winter Nights - Riverview's Got Talent",
+"venue": "Holy Whale Beer Hall",
+"address": "391 Coverdale Rd, Riverview, NB",
+"town": "Riverview",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/winter-nights-riverviews-got-talent-tickets-2008207931984",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-05",
 "time": "21:00",
 "title": "Jock Jamz (rotating Moncton musicians) - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -8594,7 +8477,7 @@
 "sports"
 ],
 "url": "https://www.facebook.com/events/28874447498900270/",
-"source": "Town of Riverview (Facebook)",
+"source": "IHW Wrestling (Facebook)",
 "multi": false
 },
 {
@@ -8836,6 +8719,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-02-09",
+"time": "09:30",
+"title": "Formation informatique gratuite pour les personnes âgées ! - Free Computer Training for Seniors!",
+"venue": "Village of Memramcook",
+"address": "407 Vallee Rte, Memramcook, NB E4K 3C6",
+"town": "Memramcook",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1807817636942422/",
+"source": "Village of Memramcook (Facebook)",
 "multi": false
 },
 {
@@ -9428,6 +9325,20 @@
 },
 {
 "date": "2027-02-12",
+"time": "09:30",
+"title": "Formation informatique gratuite pour les personnes âgées ! - Free Computer Training for Seniors!",
+"venue": "Village of Memramcook",
+"address": "407 Vallee Rte, Memramcook, NB E4K 3C6",
+"town": "Memramcook",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2329942100904521/",
+"source": "Village of Memramcook (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-12",
 "time": "10:00",
 "title": "Book Club: Friday Morning (EN)",
 "venue": "Moncton Public Library",
@@ -9821,21 +9732,6 @@
 },
 {
 "date": "2027-02-13",
-"time": "17:30",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-1993752765191",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-02-13",
 "time": "19:00",
 "title": "(Men's Ice Hockey) Acadia vs. Moncton",
 "venue": "Université de Moncton Aigles Bleus (home games)",
@@ -9879,21 +9775,6 @@
 {
 "date": "2027-02-13",
 "time": "20:00",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-1993752766194",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-02-13",
-"time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -9904,6 +9785,21 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "22:30",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248032927",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -10158,6 +10054,21 @@
 ],
 "url": "https://monctonlivemusic.ca/event/tims-jam-moncton-dart-club-155/",
 "source": "Moncton Dart Club (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-14",
+"time": "",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248058002",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -10617,6 +10528,20 @@
 "town": "Moncton",
 "types": [
 "arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-17",
+"time": "18:30",
+"title": "Talks in Spanish: Raising \"Third Culture Kids\" (SP)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"family"
 ],
 "url": "",
 "source": "Moncton Public Library",
@@ -14236,6 +14161,20 @@
 },
 {
 "date": "2027-03-12",
+"time": "18:15",
+"title": "Moncton Regional Model United Nations 2027 Edition",
+"venue": "Harrison Trimble High School",
+"address": "80 Echo Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/moncton-regional-model-united-nations-2027-edition-tickets-2006007361017",
+"source": "Eventbrite",
+"multi": true
+},
+{
+"date": "2027-03-12",
 "time": "19:00",
 "title": "Shuffleboard - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
@@ -14362,6 +14301,20 @@
 },
 {
 "date": "2027-03-13",
+"time": "09:00",
+"title": "Chateau Scoudouc Brunch",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.ca/e/chateau-scoudouc-brunch-tickets-2008220842600",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-13",
 "time": "10:00",
 "title": "Creative Writer's Circle (EN/FR)",
 "venue": "Moncton Public Library",
@@ -14404,6 +14357,20 @@
 },
 {
 "date": "2027-03-13",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220511610",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-13",
 "time": "14:00",
 "title": "Chinese Conversation Circle",
 "venue": "Moncton Public Library",
@@ -14432,6 +14399,20 @@
 },
 {
 "date": "2027-03-13",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219807504",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-13",
 "time": "15:45",
 "title": "Sledge Hockey",
 "venue": "UNIplex",
@@ -14455,21 +14436,6 @@
 "food"
 ],
 "url": "https://www.eventbrite.ca/e/maritime-spirits-festival-2027-grand-tasting-gala-tickets-2004047840037",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-03-13",
-"time": "20:00",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-1993752770206",
 "source": "Eventbrite",
 "multi": false
 },
@@ -14590,6 +14556,20 @@
 },
 {
 "date": "2027-03-14",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220512613",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-14",
 "time": "14:00",
 "title": "Duo Homard",
 "venue": "Capitol Theatre",
@@ -14632,6 +14612,20 @@
 },
 {
 "date": "2027-03-14",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219808507",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-14",
 "time": "16:30",
 "title": "Sunday Seisiun (Acadian & Irish trad session) - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -14656,6 +14650,21 @@
 ],
 "url": "https://monctonlivemusic.ca/event/tims-jam-moncton-dart-club-155/",
 "source": "Moncton Dart Club (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-14",
+"time": "",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248080068",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -14831,12 +14840,12 @@
 "time": "19:00",
 "title": "March Meeting Presentation",
 "venue": "Mapleton Lodge",
-"address": "600 Mapleton Rd, Moncton, NB E1G",
+"address": "600 Mapleton Road, Moncton, NB, Canada E1G 0N3",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1445687711010606/",
+"url": "https://www.facebook.com/events/2475784616528141/",
 "source": "Nature Moncton (Facebook)",
 "multi": false
 },
@@ -15417,6 +15426,20 @@
 },
 {
 "date": "2027-03-20",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220513616",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-20",
 "time": "14:00",
 "title": "Chinese Conversation Circle",
 "venue": "Moncton Public Library",
@@ -15469,6 +15492,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219809510",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -15567,7 +15604,21 @@
 "nightlife"
 ],
 "url": "",
-"source": "Xeroz Arcade Bar + Xeroz Arcade Bar (Facebook)",
+"source": "Xeroz Arcade Bar",
+"multi": false
+},
+{
+"date": "2027-03-20",
+"time": "21:00",
+"title": "Gothic Horror Picture Show - Moncton",
+"venue": "Alexander Flexman & the Black Moon",
+"address": "Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1191654456850102/",
+"source": "Alexander Flexman & the Black Moon (Facebook)",
 "multi": false
 },
 {
@@ -15631,6 +15682,20 @@
 },
 {
 "date": "2027-03-21",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220514619",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-21",
 "time": "14:30",
 "title": "Scholastic Chess Club (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
@@ -15669,6 +15734,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-21",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219810513",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -16444,6 +16523,20 @@
 },
 {
 "date": "2027-03-27",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220515622",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-27",
 "time": "14:00",
 "title": "Chinese Conversation Circle",
 "venue": "Moncton Public Library",
@@ -16468,6 +16561,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-03-27",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219811516",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -16570,6 +16677,34 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220516625",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-28",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219812519",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -17232,6 +17367,20 @@
 },
 {
 "date": "2027-04-03",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220517628",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-04-03",
 "time": "14:00",
 "title": "Chinese Conversation Circle",
 "venue": "Moncton Public Library",
@@ -17270,6 +17419,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-04-03",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219813522",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -17330,6 +17493,20 @@
 },
 {
 "date": "2027-04-04",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220518631",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-04-04",
 "time": "14:30",
 "title": "Scholastic Chess Club (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
@@ -17368,6 +17545,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-04-04",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219814525",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -17988,6 +18179,20 @@
 },
 {
 "date": "2027-04-10",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220519634",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-04-10",
 "time": "14:00",
 "title": "Chinese Conversation Circle",
 "venue": "Moncton Public Library",
@@ -18012,6 +18217,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-04-10",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219815528",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -18170,6 +18389,20 @@
 },
 {
 "date": "2027-04-11",
+"time": "13:30",
+"title": "Visites guidées de la sucrerie en français",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/visites-guidees-de-la-sucrerie-en-francais-tickets-2008220520637",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-04-11",
 "time": "15:00",
 "title": "English Conversation Circle",
 "venue": "Moncton Public Library",
@@ -18194,6 +18427,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-04-11",
+"time": "15:00",
+"title": "Guided tour - English",
+"venue": "2862 NB-132",
+"address": "2862, NB 132, Scoudouc, NB",
+"town": "",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/guided-tour-english-tickets-2008219816531",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -18544,6 +18791,20 @@
 ],
 "url": "https://ca.shop.runningroom.com/en_ca/runclub",
 "source": "Running Room Moncton (Landing at the Bend) (weekly)",
+"multi": false
+},
+{
+"date": "2027-04-14",
+"time": "18:30",
+"title": "Talks in Spanish: The Invisible Weight of Language & Career Reinvention (SP)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
@@ -19081,6 +19342,20 @@
 ],
 "url": "https://tockify.com/connecting.albert.county/detail/3112/1808256600000",
 "source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-04-20",
+"time": "19:00",
+"title": "April Meeting Presentation",
+"venue": "Mapleton Lodge",
+"address": "600 Mapleton Rd, Moncton, NB E1G",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1445687711010606/",
+"source": "Nature Moncton (Facebook)",
 "multi": false
 },
 {
@@ -22995,6 +23270,20 @@
 },
 {
 "date": "2027-05-28",
+"time": "18:00",
+"title": "Legion Cards",
+"venue": "Royal Canadian Legion",
+"address": "31 Legion St, Hillsborough, NB E4H 2W7",
+"town": "Hillsborough",
+"types": [
+"community"
+],
+"url": "https://tockify.com/connecting.albert.county/detail/2868/1811538000000",
+"source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-05-28",
 "time": "19:30",
 "title": "Pierre Hébert : Grandiose",
 "venue": "Capitol Theatre",
@@ -24069,7 +24358,7 @@
 "nightlife"
 ],
 "url": "https://www.facebook.com/events/1999416094798205/",
-"source": "Xeroz Arcade Bar (Facebook)",
+"source": "Katrine Noel (Facebook)",
 "multi": false
 },
 {

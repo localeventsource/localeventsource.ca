@@ -1,103 +1,5 @@
 [
 {
-"date": "2026-12-30",
-"time": "10:00",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2026-12-30",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "18:30",
-"title": "Blackville Music Jam",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/blackville-music-jam/?occurrence=2026-12-30",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"title": "Annual Get Together",
-"venue": "Three Dog Distilling Company",
-"address": "279 Newcastle Blvd, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"food"
-],
-"url": "https://allevents.in/miramichi/annual-get-together/200031319497251",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"title": "Bingo at Riverside Pub (early bird 6:30 PM)",
-"venue": "Riverside Pub & Coasters Lounge",
-"address": "2546 King George Hwy, Miramichi, NB E1V 6W5",
-"town": "Miramichi",
-"types": [
-"nightlife"
-],
-"url": "https://www.riverside-pub.ca/events/bingo/",
-"source": "Riverside Pub & Coasters Lounge (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:00",
-"title": "Crib",
-"venue": "Club d'âge d'or de Neguac",
-"address": "135 rue Fair Isle, Neguac, NB",
-"town": "Neguac",
-"types": [
-"community"
-],
-"url": "https://neguac.com/wp-content/uploads/2026/12/Calendrier-Decembre-2026.pdf",
-"source": "Village of Neguac calendar (T825 newsletter/lead)",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "19:30",
-"title": "Cribbage – Sunny Corner",
-"venue": "Sunny Corner Legion",
-"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
-"town": "Sunny Corner",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2026-12-30",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2026-12-30",
-"time": "20:00",
-"title": "New Year's Eve Eve Celebration (buffet + live music by The Toe Jammers)",
-"venue": "Tuadook Village Community Centre",
-"address": "2282 Route 420, Sillikers, NB E9E 1T4",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://www.mightymiramichi.com/events/4A570849-3984-4132-A50E-B049295EE3AB",
-"source": "Mighty Miramichi calendar",
-"multi": false
-},
-{
 "date": "2026-12-31",
 "time": "16:00",
 "title": "New Year's Eve Dinner at 1809 Restaurant & Bar",
@@ -771,6 +673,20 @@
 "multi": false
 },
 {
+"date": "2027-01-11",
+"time": "",
+"title": "North & South Esk Lions Club Bingo",
+"venue": "North & South Esk Lions Club",
+"address": "1762 Hwy 425, Sunny Corner, NB",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2027-01-11",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
 "date": "2027-01-12",
 "time": "13:00",
 "title": "Senior Carpet Bowling",
@@ -782,6 +698,20 @@
 ],
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "French Fort Cove Eco Centre (main lobby) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "18:30",
+"title": "Miramichi Irish Festival's Annual General Meeting",
+"venue": "O'Donaghue's Irish Pub",
+"address": "1696 Water St, Miramichi, NB E1N 1B3, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"food"
+],
+"url": "https://allevents.in/miramichi/miramichi-irish-festivals-annual-general-meeting/200031410978120",
+"source": "AllEvents + Canada's Irish Festival on the Miramichi (Facebook)",
 "multi": false
 },
 {
@@ -824,20 +754,6 @@
 ],
 "url": "https://www.riverside-pub.ca/events/bingo/",
 "source": "Riverside Pub & Coasters Lounge (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-14",
-"time": "10:00",
-"title": "Songs and Rhymes",
-"venue": "King Street Elementary School",
-"address": "101 King Street, Miramichi, NB, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://allevents.in/miramichi/songs-and-rhymes/200031360051530",
-"source": "AllEvents",
 "multi": false
 },
 {
@@ -950,6 +866,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/rqfd-monthly-community-breakfast/",
 "source": "Renous Quarryville Fire Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "19:00",
+"title": "Bingo 50/50",
+"venue": "714 Main St Doaktown",
+"address": "672 Main St, Doaktown, NB E9C, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/bingo-50-50/200031410674204",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1467,7 +1397,7 @@
 "theatre"
 ],
 "url": "https://www.eventbrite.com/e/checked-out-at-the-rodd-stand-up-comedy-feat-brad-rice-and-guests-tickets-2007714426897",
-"source": "Eventbrite + AllEvents + Discover Miramichi",
+"source": "Eventbrite + Discover Miramichi",
 "multi": false
 },
 {
@@ -3428,6 +3358,20 @@
 ],
 "url": "https://www.eventbrite.ca/e/steve-hill-solo-hanging-on-a-string-springtime-tour-tickets-2003454428126",
 "source": "Eventbrite + AllEvents",
+"multi": false
+},
+{
+"date": "2027-07-02",
+"time": "17:00",
+"title": "New Maritime Music Fest 2027",
+"venue": "New Maritime Beer Company",
+"address": "55 Newcastle Boulevard, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"music"
+],
+"url": "https://allevents.in/miramichi/new-maritime-music-fest-2027/100002004515916065",
+"source": "AllEvents + Eventbrite",
 "multi": false
 }
 ]
