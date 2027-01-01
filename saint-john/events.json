@@ -86,6 +86,21 @@
 },
 {
 "date": "2027-01-01",
+"time": "22:00",
+"title": "DJ Mike Redblue: No Sleep. Celebrate. (doors 10 PM, 19+)",
+"venue": "Five & Dime",
+"address": "40 Grannan St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhqQHhfo-56/",
+"source": "mike.redblue (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "",
 "title": "Explore the Lights at Hampton's Town Square",
 "venue": "Hampton Town Square",
@@ -471,6 +486,21 @@
 ],
 "url": "https://www.instagram.com/p/Dgk-9PWDb2R/",
 "source": "@vitossjnb (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "22:00",
+"title": "DJ Mike Redblue: No Sleep. Celebrate. (doors 10 PM, 19+)",
+"venue": "Five & Dime",
+"address": "40 Grannan St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhqQHhfo-56/",
+"source": "mike.redblue (Instagram)",
 "multi": false
 },
 {
@@ -1169,6 +1199,20 @@
 },
 {
 "date": "2027-01-07",
+"time": "20:30",
+"title": "ALPACAS and Adam Washburn (free show)",
+"venue": "Five & Dime",
+"address": "40 Grannan St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhqpF2xPOav/",
+"source": "fiveanddimesj (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-07",
 "time": "21:00",
 "title": "Sarahtonein at O’Leary’s Pub",
 "venue": "O’Leary’s Pub",
@@ -1733,20 +1777,6 @@
 "theatre"
 ],
 "url": "https://yoursaintjohn.ca/events/next-stop-comedy-at-chopshaven/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2027-01-09",
-"time": "20:30",
-"title": "ALPACAS and Adam Washburn",
-"venue": "Five and Dime",
-"address": "40 Grannan St, Saint John, NB E2L 0E9",
-"town": "Saint John",
-"types": [
-"music"
-],
-"url": "https://yoursaintjohn.ca/events/alpacas-and-adam-washburn/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
