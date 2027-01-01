@@ -1816,10 +1816,25 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "arts"
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "11:00",
+"title": "Dieppe Market (Friday Express Market)",
+"venue": "Dieppe Market",
+"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
+"town": "Dieppe",
+"types": [
+"markets"
+],
+"url": "https://www.nbse.ca/dieppe-market",
+"source": "Dieppe Market (own page) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -1838,20 +1853,6 @@
 },
 {
 "date": "2027-01-08",
-"time": "16:00",
-"title": "Dieppe Market",
-"venue": "",
-"address": "232 Gauvin Road, Dieppe, NB",
-"town": "Dieppe",
-"types": [
-"markets"
-],
-"url": "https://www.nbse.ca/dieppe-market",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2027-01-08",
 "time": "17:00",
 "title": "Friday Happy Hour Music with Carey Beck - Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -1863,6 +1864,34 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:00",
+"title": "Burger Fest: Slider Omakase",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.brixexperience.ca/en/calendar/",
+"source": "Brix Experience (own calendar) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:00",
+"title": "Dining in the Dark in Shediac",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.com/e/dining-in-the-dark-in-shediac-tickets-1998500842819",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1901,6 +1930,7 @@
 "address": "321 St George St, Moncton, NB E1C 1W8",
 "town": "Moncton",
 "types": [
+"community",
 "theatre"
 ],
 "url": "https://www.facebook.com/events/1076177218128066/",
@@ -1909,16 +1939,46 @@
 },
 {
 "date": "2027-01-08",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"theatre",
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492631991",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-08",
 "time": "18:30",
-"title": "Fun on Ice",
+"title": "A Beginner's Guide to Italian Wines",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.brixexperience.ca/en/calendar/",
+"source": "Brix Experience (own calendar) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:30",
+"title": "Fun on Ice / Plaisirs sur glace",
 "venue": "Place 1604",
 "address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
 "town": "Dieppe",
 "types": [
-"community"
+"family"
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-08-1830-Fun-on-Ice",
-"source": "City of Dieppe",
+"source": "City of Dieppe + City of Dieppe (Facebook)",
 "multi": false
 },
 {
@@ -1938,9 +1998,39 @@
 },
 {
 "date": "2027-01-08",
+"time": "18:30",
+"title": "Public Swim ($3) - Greater Moncton YMCA",
+"venue": "Greater Moncton YMCA",
+"address": "30 War Veterans Ave, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/media/3903",
+"source": "Greater Moncton YMCA (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:30",
+"title": "The Winter Daiquiri Deep Dive (cocktail class)",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food",
+"nightlife",
+"community"
+],
+"url": "https://www.brixexperience.ca/en/calendar/",
+"source": "Brix Experience (own calendar) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-08",
 "time": "19:00",
-"title": "(Men's Ice Hockey) Dalhousie vs. Moncton",
-"venue": "Université de Moncton Aigles Bleus (home games)",
+"title": "Aigles Bleus men's hockey: Dalhousie vs. Moncton",
+"venue": "J.-Louis-Lévesque Arena (Université de Moncton)",
 "address": "Université de Moncton, Moncton, NB",
 "town": "Moncton",
 "types": [
@@ -1962,6 +2052,34 @@
 ],
 "url": "https://www.royalcanadianlegionbranch6moncton.com",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "19:30",
+"title": "NBJHL Junior B: Moncton Vitos vs Sud-Est Knights",
+"venue": "Arena Cap Pele",
+"address": "Cap-Pelé, NB",
+"town": "Cap-Pelé",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/2435165920622370/",
+"source": "Go-T-Sports (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "20:00",
+"title": "Dining in the Dark in Shediac",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.com/e/dining-in-the-dark-in-shediac-tickets-1998500843822",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2043,7 +2161,7 @@
 "address": "3145 Main Street, Salisbury, NB, Canada E4J 2K3",
 "town": "Salisbury",
 "types": [
-"food"
+"music"
 ],
 "url": "https://www.facebook.com/events/2198521154074693/",
 "source": "Blackhorse (Facebook)",
@@ -2057,7 +2175,7 @@
 "address": "21 Casino Drive, Moncton, NB E1G 0R7",
 "town": "Moncton",
 "types": [
-"food"
+"music"
 ],
 "url": "https://monctonlivemusic.ca/events/",
 "source": "Moncton Live Music (listing)",
@@ -2081,11 +2199,11 @@
 "date": "2027-01-08",
 "time": "",
 "title": "Greater Moncton Burger Festival",
-"venue": "",
-"address": "",
-"town": "",
+"venue": "Participating restaurants",
+"address": "Greater Moncton",
+"town": "Moncton",
 "types": [
-"community"
+"food"
 ],
 "url": "https://www.moncton.ca/en/things-do/events/calendar/greater-moncton-burger-festival",
 "source": "City of Moncton",
@@ -2094,12 +2212,12 @@
 {
 "date": "2027-01-08",
 "time": "",
-"title": "jack west coast at Xeroz Arcade Bar",
+"title": "Jack West Coast at Xeroz Arcade Bar",
 "venue": "Xeroz Arcade Bar",
 "address": "",
 "town": "",
 "types": [
-"nightlife"
+"community"
 ],
 "url": "https://www.instagram.com/p/Dg0IiYLBMQu/",
 "source": "jackwestcoastmd (Instagram)",
@@ -2109,14 +2227,14 @@
 "date": "2027-01-09",
 "time": "08:00",
 "title": "Dieppe Market",
-"venue": "",
-"address": "232 Gauvin Road, Dieppe, NB",
+"venue": "Dieppe Market",
+"address": "232 Gauvin Road, Dieppe, NB E1A 1M1",
 "town": "Dieppe",
 "types": [
 "markets"
 ],
-"url": "https://www.nbse.ca/dieppe-market",
-"source": "Tourism Southeast NB",
+"url": "https://marchedieppemarket.com/",
+"source": "Dieppe Market (own page)",
 "multi": false
 },
 {
@@ -2151,34 +2269,48 @@
 "date": "2027-01-09",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "100064529896584",
-"address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
+"venue": "Riverview Lions Club",
+"address": "701 Coverdale Road, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/1187847554185586/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
 "date": "2027-01-09",
-"time": "08:00",
-"title": "The Moncton Market",
-"venue": "",
-"address": "120 Westmorland Street, Moncton, NB",
+"time": "09:30",
+"title": "Open Doubles Darts Tournament (registration closes 9:30 AM)",
+"venue": "Sunny Brae Legion Branch 54",
+"address": "164 Broadway Street, Moncton, NB E1A 3Y4",
 "town": "Moncton",
 "types": [
-"markets"
+"sports"
 ],
-"url": "https://www.nbse.ca/moncton-market",
-"source": "Tourism Southeast NB",
+"url": "https://www.facebook.com/events/29221484514141387/",
+"source": "Organizer (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "09:30",
+"title": "Parents & Tots Public Skating - Moncton Coliseum",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/publicskating",
+"source": "Moncton Coliseum (weekly)",
 "multi": false
 },
 {
 "date": "2027-01-09",
 "time": "10:00",
-"title": "Flesh and Blood Road To Nationals - Saturday, January 9th @ 10am **PAY IN STORE AT $29.95**",
+"title": "Flesh and Blood: Road To Nationals",
 "venue": "The Comic Hunter",
 "address": "321 St George St, Moncton, NB E1C 1W8",
 "town": "Moncton",
@@ -2197,6 +2329,7 @@
 "address": "233 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"family",
 "nightlife"
 ],
 "url": "https://www.eventbrite.ca/e/ravensburger-creart-painting-party-at-staples-store-242-tickets-2008047320591",
@@ -2211,6 +2344,7 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "arts"
 ],
 "url": "",
@@ -2248,7 +2382,7 @@
 {
 "date": "2027-01-09",
 "time": "11:30",
-"title": "Visual Board 2027 (EN/FR)",
+"title": "Vision Board 2027 (EN/FR, ages 13+)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
@@ -2303,16 +2437,58 @@
 },
 {
 "date": "2027-01-09",
+"time": "14:30",
+"title": "Public Skating - Kay Arena",
+"venue": "Crossman Community Centre - Kay Arena",
+"address": "99 Wynwood Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/publicskating",
+"source": "Crossman Community Centre - Kay Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "15:00",
 "title": "Pick the Ending - Could You Escape a Deserted Island (Winter Adventure) (EN)",
 "venue": "Moncton Public Library (kids & family calendar)",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
-"community"
+"family"
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "15:15",
+"title": "Public Swim with Wibit inflatable - Dieppe Aquatic Centre",
+"venue": "Dieppe Aquatic and Sports Centre",
+"address": "111 Aquatique St, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://media-003-ca.cdn.govstack.com/dieppe-ca/media/su2hn0kv/20260824-co-regular-schedule-casd_automne-2026.pdf",
+"source": "Dieppe Aquatic and Sports Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "15:45",
+"title": "Public Skating - Moncton Coliseum",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/publicskating",
+"source": "Moncton Coliseum (weekly)",
 "multi": false
 },
 {
@@ -2337,7 +2513,7 @@
 "address": "525 Main St, Moncton, NB E1C 1C4",
 "town": "Moncton",
 "types": [
-"community"
+"arts"
 ],
 "url": "https://www.facebook.com/events/1527528712578622/",
 "source": "Art Time Cafe (Facebook)",
@@ -2360,9 +2536,83 @@
 },
 {
 "date": "2027-01-09",
+"time": "18:00",
+"title": "Evening Public Swim with Wibit - Dieppe Aquatic Centre",
+"venue": "Dieppe Aquatic and Sports Centre",
+"address": "111 Aquatique St, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://media-003-ca.cdn.govstack.com/dieppe-ca/media/su2hn0kv/20260824-co-regular-schedule-casd_automne-2026.pdf",
+"source": "Dieppe Aquatic and Sports Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "18:00",
+"title": "From the Greek Island of Santorini (cooking class)",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food",
+"community"
+],
+"url": "https://www.brixexperience.ca/en/calendar/",
+"source": "Brix Experience (own calendar) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"theatre",
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492632994",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "18:15",
+"title": "Family Skating - Arthur-J.-LeBlanc Centre",
+"venue": "Arthur-J.-LeBlanc Centre (Olympic surface)",
+"address": "432 Melanson Rd, Dieppe, NB E1A 1A6",
+"town": "Dieppe",
+"types": [
+"sports",
+"family"
+],
+"url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
+"source": "Arthur-J.-LeBlanc Centre (Olympic surface) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "18:30",
+"title": "The Grape Varietal Series: A Tasting of Shiraz",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.brixexperience.ca/en/calendar/",
+"source": "Brix Experience (own calendar) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "19:00",
-"title": "(Men's Ice Hockey) StFX vs. Moncton",
-"venue": "Université de Moncton Aigles Bleus (home games)",
+"title": "Aigles Bleus men's hockey: StFX vs. Moncton",
+"venue": "J.-Louis-Lévesque Arena (Université de Moncton)",
 "address": "Université de Moncton, Moncton, NB",
 "town": "Moncton",
 "types": [
@@ -2375,7 +2625,7 @@
 {
 "date": "2027-01-09",
 "time": "19:00",
-"title": "Moncton | New Brunswick Youth Orchestra- Excellence Ignited",
+"title": "New Brunswick Youth Orchestra: Excellence Ignited (Moncton)",
 "venue": "Tidal Church",
 "address": "945 Saint George Boulevard, Moncton, NB",
 "town": "Moncton",
@@ -2418,6 +2668,20 @@
 },
 {
 "date": "2027-01-09",
+"time": "20:45",
+"title": "Adult Skating - Arthur-J.-LeBlanc Centre",
+"venue": "Arthur-J.-LeBlanc Centre (Olympic surface)",
+"address": "432 Melanson Rd, Dieppe, NB E1A 1A6",
+"town": "Dieppe",
+"types": [
+"sports"
+],
+"url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
+"source": "Arthur-J.-LeBlanc Centre (Olympic surface) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "",
 "title": "Girls' Night Out: 2027 vision boards, games and karaoke",
 "venue": "Art Time Café",
@@ -2434,29 +2698,44 @@
 {
 "date": "2027-01-10",
 "time": "10:00",
-"title": "Access Bars Class",
-"venue": "CSNN Moncton",
-"address": "1201 Mountain Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/access-bars-class-tickets-2005409448645",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-10",
-"time": "10:00",
 "title": "RLC Monthly Community Markets",
-"venue": "100064529896584",
-"address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
+"venue": "Riverview Lions Club",
+"address": "701 Coverdale Road, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "markets"
 ],
 "url": "https://www.facebook.com/events/1182989017522358/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "11:00",
+"title": "Sunday Brunch with Chef Marcel",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.brixexperience.com/events",
+"source": "Brix Experience (own page) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "11:45",
+"title": "Family Skating - UNIplex",
+"venue": "UNIplex (Dieppe COOP IGA surface)",
+"address": "450 College St, Dieppe, NB E1A 1V3",
+"town": "Dieppe",
+"types": [
+"sports",
+"family"
+],
+"url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
+"source": "UNIplex (Dieppe COOP IGA surface) (weekly)",
 "multi": false
 },
 {
@@ -2467,6 +2746,7 @@
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
+"community",
 "arts"
 ],
 "url": "",
@@ -2505,6 +2785,21 @@
 },
 {
 "date": "2027-01-10",
+"time": "13:15",
+"title": "Family Skating - Arthur-J.-LeBlanc Centre",
+"venue": "Arthur-J.-LeBlanc Centre (Olympic surface)",
+"address": "432 Melanson Rd, Dieppe, NB E1A 1A6",
+"town": "Dieppe",
+"types": [
+"sports",
+"family"
+],
+"url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
+"source": "Arthur-J.-LeBlanc Centre (Olympic surface) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
 "time": "14:00",
 "title": "New Brunswick Youth Orchestra with Rodrigo Ojeda",
 "venue": "Convocation Hall, Mount Allison University",
@@ -2519,13 +2814,55 @@
 },
 {
 "date": "2027-01-10",
+"time": "14:00",
+"title": "SSNB Hockey: LJR vs ODC",
+"venue": "Aréna J.-Louis-Lévesque",
+"address": "450 avenue Université, Moncton, NB E1A 3H6",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/2643179892852562/",
+"source": "Go-T-Sports (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "14:30",
+"title": "Public Skating - Kay Arena",
+"venue": "Crossman Community Centre - Kay Arena",
+"address": "99 Wynwood Dr, Moncton, NB",
+"town": "Moncton",
+"types": [
+"sports"
+],
+"url": "https://www.moncton.ca/en/publicskating",
+"source": "Crossman Community Centre - Kay Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "14:30",
+"title": "Public Swim ($3) - Greater Moncton YMCA",
+"venue": "Greater Moncton YMCA",
+"address": "30 War Veterans Ave, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/media/3903",
+"source": "Greater Moncton YMCA (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
 "time": "14:30",
 "title": "Scholastic Chess Club (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
 "address": "644 Main Street, Moncton, NB",
 "town": "Moncton",
 "types": [
-"community"
+"family"
 ],
 "url": "",
 "source": "Moncton Public Library (kids & family calendar)",
@@ -2561,16 +2898,89 @@
 },
 {
 "date": "2027-01-10",
+"time": "15:00",
+"title": "Jazz at the Fill Station (Karine Jazz)",
+"venue": "Pump House Fill Station",
+"address": "131 Mill Road, Moncton, NB E1A 6R1",
+"town": "Moncton",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/4683409171985887/",
+"source": "Karine Jazz (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "15:15",
+"title": "Public Swim - Dieppe Aquatic Centre",
+"venue": "Dieppe Aquatic and Sports Centre",
+"address": "111 Aquatique St, Dieppe, NB",
+"town": "Dieppe",
+"types": [
+"community"
+],
+"url": "https://media-003-ca.cdn.govstack.com/dieppe-ca/media/su2hn0kv/20260824-co-regular-schedule-casd_automne-2026.pdf",
+"source": "Dieppe Aquatic and Sports Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
 "time": "16:30",
 "title": "Sunday Seisiun (Acadian & Irish trad session) - Gallagher's",
 "venue": "Gallagher's Irish Pub",
 "address": "751 Main St, Moncton, NB",
 "town": "Moncton",
 "types": [
-"food"
+"community"
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "17:30",
+"title": "Public Skating - Family (Shediac)",
+"venue": "Festival Arena",
+"address": "84 Festival St, Shediac, NB E4P 1S4",
+"town": "Shediac",
+"types": [
+"sports",
+"family"
+],
+"url": "https://shediac.ca/en/community-life/calendar-of-activities/sports-and-recreation/public-skating-family-12-06-2026",
+"source": "Festival Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"title": "Dining in the Dark in Shediac",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.com/e/dining-in-the-dark-in-shediac-tickets-1998500846831",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "18:00",
+"title": "Murder Mystery Game & Dinner Package",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"theatre",
+"sports",
+"food"
+],
+"url": "https://www.eventbrite.com/e/murder-mystery-game-dinner-package-tickets-1988492633997",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2585,6 +2995,36 @@
 ],
 "url": "https://www.instagram.com/p/DhN5fFJx4pk/",
 "source": "genyrators (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "18:30",
+"title": "From Cork to Cocktail (cocktail class)",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food",
+"nightlife",
+"community"
+],
+"url": "https://www.brixexperience.ca/en/calendar/",
+"source": "Brix Experience (own calendar) via AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "20:00",
+"title": "Dining in the Dark in Shediac",
+"venue": "Tait House by Bower Boutique Hotels",
+"address": "293 Main Street, Shediac, NB",
+"town": "Shediac",
+"types": [
+"food"
+],
+"url": "https://www.eventbrite.com/e/dining-in-the-dark-in-shediac-tickets-1998500847834",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -3221,6 +3661,20 @@
 },
 {
 "date": "2027-01-14",
+"time": "18:00",
+"title": "Burger Fest: Burger Masterclass with Linda & Marcel",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.brixexperience.com/events",
+"source": "Brix Experience (own page)",
+"multi": false
+},
+{
+"date": "2027-01-14",
 "time": "20:30",
 "title": "Jam with Tim at the Igloo (open jam)",
 "venue": "Igloo Beverage Room",
@@ -3330,6 +3784,20 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "18:00",
+"title": "Cooking with Duck",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.brixexperience.com/events",
+"source": "Brix Experience (own page)",
 "multi": false
 },
 {
@@ -4366,6 +4834,20 @@
 {
 "date": "2027-01-20",
 "time": "18:00",
+"title": "French Bistro Classics",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.brixexperience.com/events",
+"source": "Brix Experience (own page)",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "18:00",
 "title": "French Conversation Circle",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -4994,6 +5476,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "10:00",
+"title": "Knife Sharpening Clinic with Adam Sweet",
+"venue": "Brix Experience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.brixexperience.com/events",
+"source": "Brix Experience (own page)",
 "multi": false
 },
 {

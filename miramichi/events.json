@@ -309,6 +309,20 @@
 },
 {
 "date": "2027-01-07",
+"time": "10:30",
+"title": "Storytime, songs and a craft",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-07",
 "time": "18:00",
 "title": "SideQuest After Hours Free Drop-in Night",
 "venue": "SideQuest",
@@ -385,10 +399,38 @@
 "address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
 "town": "Miramichi",
 "types": [
-"community"
+"sports"
 ],
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "Golden Hawk Pool (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "10:30",
+"title": "Storytime",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "12:00",
+"title": "Public Skating (free)",
+"venue": "Lord Beaverbrook Arena",
+"address": "101 University Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/public-skating-schedule",
+"source": "Lord Beaverbrook Arena (weekly)",
 "multi": false
 },
 {
@@ -399,10 +441,38 @@
 "address": "Miramichi, NB",
 "town": "Miramichi",
 "types": [
-"community"
+"family"
 ],
 "url": "https://www.thepointchurch.ca/events",
 "source": "The Point Church (own page)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:00",
+"title": "Public & Youth Night Swim",
+"venue": "Golden Hawk Pool",
+"address": "Golden Hawk Recreation Complex, Pollard Ave, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Golden Hawk Pool (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:05",
+"title": "Public Swim",
+"venue": "Miramichi Valley High School (MVHS) Pool",
+"address": "345 McKenna Ave, Miramichi, NB E1V 3S9",
+"town": "Miramichi",
+"types": [
+"sports"
+],
+"url": "https://www.miramichi.org/recreation-calendar",
+"source": "Miramichi Valley High School (MVHS) Pool (weekly)",
 "multi": false
 },
 {
@@ -441,10 +511,10 @@
 "address": "55 Route 420, South Esk, NB",
 "town": "South Esk",
 "types": [
-"community"
+"music"
 ],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-01-08",
-"source": "Municipality of Miramichi River Valley",
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
+"source": "Victory Baptist Fellowship (weekly)",
 "multi": false
 },
 {
@@ -459,6 +529,48 @@
 ],
 "url": "https://beausejourseniorhockeyleague.ca/schedule.php",
 "source": "Beausejour Senior Hockey League schedule",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
+"title": "Craft and project group (bring your own project)",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/newcastlepubliclibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "12:00",
+"title": "MVHS Grad Class of 2027 Bottle Drive (noon to 2 PM)",
+"venue": "Miramichi Valley High School (industrial side)",
+"address": "345 McKenna Avenue, Miramichi, NB E1V 3S9",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://rewind959.ca/happening",
+"source": "Rewind 95.9 What's Happening",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "14:00",
+"title": "LEGO Club",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -659,6 +771,34 @@
 },
 {
 "date": "2027-01-14",
+"time": "10:30",
+"title": "Storytime, songs and a craft",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "18:00",
+"title": "All Ages Craft Night: Crochet Headband (register)",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-14",
 "time": "18:00",
 "title": "SideQuest After Hours Free Drop-in Night",
 "venue": "SideQuest",
@@ -729,6 +869,20 @@
 },
 {
 "date": "2027-01-15",
+"time": "10:30",
+"title": "Storytime",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-15",
 "time": "19:00",
 "title": "Cornhole Night",
 "venue": "Loggieville Community Center",
@@ -785,6 +939,20 @@
 },
 {
 "date": "2027-01-16",
+"time": "10:00",
+"title": "Craft and project group (bring your own project)",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-16",
 "time": "11:00",
 "title": "community launch",
 "venue": "3 Renaud st, Miramichi, NB, Canada",
@@ -795,6 +963,20 @@
 ],
 "url": "https://allevents.in/miramichi/community-launch/200031410979523",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "14:00",
+"title": "TTRPG Afternoon: Root Campaign (register)",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -995,6 +1177,34 @@
 },
 {
 "date": "2027-01-20",
+"time": "15:00",
+"title": "Book Club: Atmosphere",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "18:00",
+"title": "Trivia Night",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-20",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -1019,6 +1229,34 @@
 ],
 "url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-01-20",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "10:30",
+"title": "Storytime, songs and a craft",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "18:00",
+"title": "French Conversation Circle (register)",
+"venue": "Greater Miramichi Service Commission Building",
+"address": "1773 Water Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -1079,6 +1317,20 @@
 },
 {
 "date": "2027-01-22",
+"time": "10:30",
+"title": "Storytime",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-22",
 "time": "18:30",
 "title": "Robbie Burns Night",
 "venue": "Miramichi Curling Club",
@@ -1117,6 +1369,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-01-22",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "10:00",
+"title": "Craft and project group (bring your own project)",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
 "multi": false
 },
 {
@@ -1261,6 +1527,20 @@
 },
 {
 "date": "2027-01-26",
+"time": "13:15",
+"title": "Babies in the Library with Talk with Me (ages 0-2, register)",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-26",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -1331,6 +1611,20 @@
 },
 {
 "date": "2027-01-27",
+"time": "18:00",
+"title": "Adult Craft Night (register from Jan 13)",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-27",
 "time": "18:30",
 "title": "Blackville Music Jam",
 "venue": "United Church Centre",
@@ -1369,6 +1663,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-01-27",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "10:30",
+"title": "Storytime, songs and a craft",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
 "multi": false
 },
 {
@@ -1457,6 +1765,20 @@
 },
 {
 "date": "2027-01-29",
+"time": "10:30",
+"title": "Storytime",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-29",
 "time": "19:00",
 "title": "Cornhole Night",
 "venue": "Loggieville Community Center",
@@ -1495,6 +1817,34 @@
 ],
 "url": "https://www.eventbrite.com/e/checked-out-at-the-rodd-stand-up-comedy-feat-brad-rice-and-guests-tickets-2007714426897",
 "source": "Eventbrite + AllEvents + Discover Miramichi",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "10:00",
+"title": "Craft and project group (bring your own project)",
+"venue": "Newcastle Public Library",
+"address": "100 Fountain Head Lane, Miramichi, NB E1V 4A1",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/NewcastlePublicLibrary",
+"source": "Newcastle Public Library newsletter",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "14:30",
+"title": "Stitch Series (register)",
+"venue": "Chatham Public Library",
+"address": "1780 Water Street, Miramichi, NB E1N 1B6",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/16849/public/a255459f-7db0-4820-19bd-a65c7cc6fc9c/image/Calendar_Pages/2027/JAN_ENG.jpg",
+"source": "Chatham Public Library newsletter (January calendar)",
 "multi": false
 },
 {

@@ -805,12 +805,27 @@
 },
 {
 "date": "2027-01-08",
+"time": "12:00",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://picaroons.ca/tours/",
@@ -819,16 +834,73 @@
 },
 {
 "date": "2027-01-08",
-"time": "19:00",
-"title": "Muffins for The Street Ministry",
-"venue": "Brunswick Street Baptist Church",
-"address": "161 York Street, Fredericton, NB",
+"time": "15:00",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "City of Fredericton (own schedule)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "16:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"community",
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "17:15",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:00",
+"title": "UNB REDS women's basketball vs. Acadia",
+"venue": "Richard J. Currie Center",
+"address": "15 Peter Kelly Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://goredsgo.ca/composite",
+"source": "UNB REDS (team schedule)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
 "town": "Fredericton",
 "types": [
 "community"
 ],
-"url": "https://www.eventbrite.ca/e/muffins-for-the-street-ministry-registration-1990864958684",
-"source": "Eventbrite",
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (weekly)",
 "multi": false
 },
 {
@@ -839,10 +911,38 @@
 "address": "38 Main Street, Fredericton, NB E3A 1B8",
 "town": "Fredericton",
 "types": [
-"food"
+"music"
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider (own page)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "19:00",
+"title": "UNB REDS men's hockey vs. StFX",
+"venue": "Aitken Centre",
+"address": "20 MacKay Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://goredsgo.ca/composite",
+"source": "UNB REDS (team schedule)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "20:00",
+"title": "UNB REDS men's basketball vs. Acadia",
+"venue": "Richard J. Currie Center",
+"address": "15 Peter Kelly Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://goredsgo.ca/composite",
+"source": "UNB REDS (team schedule)",
 "multi": false
 },
 {
@@ -853,10 +953,10 @@
 "address": "362 Queen Street, Fredericton",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.thecaplive.com/events-list/voodoo-sometimes-with-connor-fox",
-"source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
+"source": "The Cap (own page) + The Cap (Showpass)",
 "multi": false
 },
 {
@@ -889,12 +989,27 @@
 },
 {
 "date": "2027-01-09",
+"time": "08:00",
+"title": "Alzheimer's Awareness Month Booth",
+"venue": "Fredericton Boyce Farmers Market",
+"address": "665 George Street, Fredericton, NB E3B 1K4",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1912407786439520/",
+"source": "Alzheimer Society of New Brunswick (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "09:00",
 "title": "Bill Thorpe Walking Bridge parkrun (free 5k)",
 "venue": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse)",
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "sports"
 ],
 "url": "https://www.parkrun.ca/billthorpewalkingbridge/",
@@ -909,8 +1024,8 @@
 "address": "703 Queen Street, Fredericton, NB E3B 1C4",
 "town": "Fredericton",
 "types": [
-"family",
-"arts"
+"arts",
+"family"
 ],
 "url": "https://beaverbrookartgallery.org/program-event/open-studio-2/",
 "source": "Beaverbrook Art Gallery (weekly)",
@@ -932,16 +1047,202 @@
 },
 {
 "date": "2027-01-09",
+"time": "11:00",
+"title": "Cookie Sale & Adoption Event for Saving Paws Cat Rescue & Countrycatz",
+"venue": "Shur-Gain Feeds N' Needs",
+"address": "50 Saunders Street, Fredericton, NB E3B 1N1",
+"town": "Fredericton",
+"types": [
+"community",
+"family",
+"markets"
+],
+"url": "https://www.facebook.com/events/1585472730268627/",
+"source": "Saving paws Animal Rescue (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "12:00",
+"title": "STU Tommies women's volleyball vs. Mount Allison",
+"venue": "J.B. O'Keefe Fitness Centre (STU)",
+"address": "St. Thomas University, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.gotommies.ca/composite",
+"source": "St. Thomas Tommies (team schedule)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "13:00",
+"title": "Free Public Skate",
+"venue": "York Arena",
+"address": "891 Barker Street, Fredericton, NB E3A 3K4",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "York Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "13:00",
 "title": "Picaroons Brewery Tour & Tasting",
 "venue": "Picaroons Roundhouse",
 "address": "912 Union Street, Fredericton, NB E3A 5M5",
 "town": "Fredericton",
 "types": [
+"community",
 "food"
 ],
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "13:00",
+"title": "UNB REDS women's basketball vs. Acadia",
+"venue": "Richard J. Currie Center",
+"address": "15 Peter Kelly Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://goredsgo.ca/composite",
+"source": "UNB REDS (team schedule)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "14:00",
+"title": "Beaverbrook Highlights Drop-in Tour (English)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "15:00",
+"title": "UNB REDS men's basketball vs. Acadia",
+"venue": "Richard J. Currie Center",
+"address": "15 Peter Kelly Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://goredsgo.ca/composite",
+"source": "UNB REDS (team schedule)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "16:00",
+"title": "Picaroons Brewery Tour & Tasting",
+"venue": "Picaroons Roundhouse",
+"address": "912 Union Street, Fredericton, NB E3A 5M5",
+"town": "Fredericton",
+"types": [
+"community",
+"food"
+],
+"url": "https://picaroons.ca/tours/",
+"source": "Picaroons Roundhouse (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "16:00",
+"title": "STU Tommies women's basketball vs. UKC",
+"venue": "J.B. O'Keefe Fitness Centre (STU)",
+"address": "St. Thomas University, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.gotommies.ca/composite",
+"source": "St. Thomas Tommies (team schedule)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "17:00",
+"title": "Kirtan Concert 2027",
+"venue": "École Sainte-Anne",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/1185583607574576/",
+"source": "Iskcon Fredericton (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "17:45",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "18:00",
+"title": "STU Tommies men's basketball vs. UKC",
+"venue": "J.B. O'Keefe Fitness Centre (STU)",
+"address": "St. Thomas University, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.gotommies.ca/composite",
+"source": "St. Thomas Tommies (team schedule)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "19:00",
+"title": "Fredericton Express vs Bouctouche (BSHL senior hockey)",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://beausejourseniorhockeyleague.ca/schedule.php",
+"source": "Beausejour Senior Hockey League schedule (own page)",
 "multi": false
 },
 {
@@ -952,10 +1253,24 @@
 "address": "362 Queen Street, Fredericton, NB E3B 1B2",
 "town": "Fredericton",
 "types": [
-"community"
+"music"
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "19:00",
+"title": "UNB REDS men's hockey vs. Dalhousie",
+"venue": "Aitken Centre",
+"address": "20 MacKay Drive, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://goredsgo.ca/composite",
+"source": "UNB REDS (team schedule)",
 "multi": false
 },
 {
@@ -975,21 +1290,6 @@
 {
 "date": "2027-01-09",
 "time": "",
-"title": "Auditions: BOP jr presents The SpongeBob Musical",
-"venue": "Branch Out Productions",
-"address": "800 St Mary's St, Fredericton, NB E3G 8S8",
-"town": "Fredericton",
-"types": [
-"music",
-"theatre"
-],
-"url": "https://www.facebook.com/events/1734832494699262/",
-"source": "Branch Out Productions (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-09",
-"time": "",
 "title": "Night-Shifts Local DJs (pay what you can)",
 "venue": "The CAP",
 "address": "362 Queen St, Fredericton, NB",
@@ -999,20 +1299,6 @@
 ],
 "url": "https://www.instagram.com/p/DguxBFRB2vE",
 "source": "thecaplive (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-09",
-"time": "",
-"title": "Saturday Market",
-"venue": "Fredericton Boyce Farmers Market",
-"address": "",
-"town": "Fredericton",
-"types": [
-"markets"
-],
-"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
-"source": "Fredericton Boyce Farmers Market",
 "multi": false
 },
 {
@@ -1027,6 +1313,34 @@
 ],
 "url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
 "source": "Beaverbrook Art Gallery (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "12:00",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "12:00",
+"title": "STU Tommies women's basketball vs. UKC",
+"venue": "J.B. O'Keefe Fitness Centre (STU)",
+"address": "St. Thomas University, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.gotommies.ca/composite",
+"source": "St. Thomas Tommies (team schedule)",
 "multi": false
 },
 {
@@ -1046,15 +1360,43 @@
 {
 "date": "2027-01-10",
 "time": "13:00",
-"title": "La fabrique à histoires",
-"venue": "Salle du patrimoine",
-"address": "Fredericton, NB",
+"title": "Free Public Skate",
+"venue": "York Arena",
+"address": "891 Barker Street, Fredericton, NB E3A 3K4",
 "town": "Fredericton",
 "types": [
-"community"
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "York Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "13:00",
+"title": "La fabrique à histoires",
+"venue": "Salle du patrimoine (Centre communautaire Sainte-Anne)",
+"address": "715 Priestman Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"family"
 ],
 "url": "https://centre-sainte-anne.nb.ca/spectacles-et-activites/calendrier-communautaire/la-fabrique-a-histoires",
 "source": "Centre communautaire Sainte-Anne",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "14:00",
+"title": "Beaverbrook Highlights Drop-in Tour (French)",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://beaverbrookartgallery.org/program-event/beaverbrook-highlights-drop-in-tours/",
+"source": "Beaverbrook Art Gallery (weekly)",
 "multi": false
 },
 {
@@ -1065,7 +1407,7 @@
 "address": "38 Main Street, Fredericton, NB E3A 1B8",
 "town": "Fredericton",
 "types": [
-"food"
+"music"
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
@@ -1074,29 +1416,104 @@
 {
 "date": "2027-01-10",
 "time": "14:00",
-"title": "Tick-Tock! Art Around the Clock! | Tic-tac ! L’art au fil du temps !",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen St, Fredericton, NB E3B 1C4",
+"title": "STU Tommies men's basketball vs. UKC",
+"venue": "J.B. O'Keefe Fitness Centre (STU)",
+"address": "St. Thomas University, Fredericton, NB",
 "town": "Fredericton",
 "types": [
-"arts"
+"sports"
 ],
-"url": "https://www.facebook.com/events/1206747092259256/",
-"source": "Beaverbrook Art Gallery (Facebook)",
+"url": "https://www.gotommies.ca/composite",
+"source": "St. Thomas Tommies (team schedule)",
 "multi": false
 },
 {
 "date": "2027-01-10",
-"time": "",
-"title": "Student Athletes Appreciation @ The Rogue!",
-"venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
+"time": "14:00",
+"title": "Tick-Tock! Art Around the Clock!",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen St, Fredericton, NB E3B 1C4",
 "town": "Fredericton",
 "types": [
-"food"
+"family",
+"arts"
 ],
-"url": "https://allevents.in/fredericton/student-athletes-appreciation-the-rogue/200031278823521",
-"source": "The Lunar Rogue Pub (Facebook, via AllEvents)",
+"url": "https://www.facebook.com/events/1206747092259256/",
+"source": "Beaverbrook Art Gallery (own page) + Beaverbrook Art Gallery (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "14:30",
+"title": "Book club: January Meeting - Good Spirits & Grim Tidings",
+"venue": "88 York Street",
+"address": "88 York Street, Fredericton, NB E3B 3N5",
+"town": "Fredericton",
+"types": [
+"community",
+"arts"
+],
+"url": "https://allevents.in/fredericton/january-meeting-good-spirits-and-grim-tidings/200030894349202",
+"source": "AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "15:00",
+"title": "Found Family Fredericton meet-up",
+"venue": "Second Cup Café (Prospect Street)",
+"address": "973 Prospect Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"family"
+],
+"url": "https://www.facebook.com/events/1672130891067537/",
+"source": "Organizer (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "15:45",
+"title": "Free Public Skate",
+"venue": "Grant-Harvey Centre",
+"address": "600 Knowledge Park Drive, Fredericton, NB E3C 2N5",
+"town": "Fredericton",
+"types": [
+"sports"
+],
+"url": "https://www.fredericton.ca/recreation-leisure/facilities-rentals/arenas-outdoor-rinks",
+"source": "Grant-Harvey Centre (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "17:00",
+"title": "ElderPride Festive Winter Dinner (free, 18+)",
+"venue": "Fredericton Senior Centre",
+"address": "112 Johnston Avenue, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community",
+"food",
+"holiday"
+],
+"url": "https://www.facebook.com/events/1075397818184262/",
+"source": "ElderPride (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "18:30",
+"title": "Public Swim",
+"venue": "Fredericton Indoor Pool",
+"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
+"source": "Fredericton Indoor Pool (weekly)",
 "multi": false
 },
 {
