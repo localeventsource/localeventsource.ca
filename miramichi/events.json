@@ -1,5 +1,33 @@
 [
 {
+"date": "2027-01-01",
+"time": "",
+"title": "New Years Eve with Jeff Hogan",
+"venue": "Chatham Head Rec",
+"address": "181 McFarlane Ave., Miramichi, NB, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/new-years-eve-with-jeff-hogan/200031074706406",
+"source": "AllEvents",
+"multi": true
+},
+{
+"date": "2027-01-01",
+"time": "",
+"title": "New Year’s Eve party",
+"venue": "46 Memory lane, Renous, NB, Canada",
+"address": "46 Memory Ln, Renous, NB E9E 2E3, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/new-years-eve-party/200031387287505",
+"source": "AllEvents",
+"multi": true
+},
+{
 "date": "2027-01-02",
 "time": "12:05",
 "title": "Public Swim - MVHS Pool",
@@ -142,20 +170,6 @@
 {
 "date": "2027-01-04",
 "time": "19:00",
-"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
-"venue": "White Rapids CWL Hall",
-"address": "1481 Route 118, White Rapids, NB",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
-"source": "White Rapids CWL Hall (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-04",
-"time": "",
 "title": "North & South Esk Lions Club Bingo",
 "venue": "North & South Esk Lions Club",
 "address": "1762 Hwy 425, Sunny Corner, NB",
@@ -165,6 +179,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2027-01-04",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-04",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
 "multi": false
 },
 {
@@ -239,6 +267,20 @@
 },
 {
 "date": "2027-01-06",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2027-01-06",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-06",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -253,7 +295,7 @@
 },
 {
 "date": "2027-01-06",
-"time": "",
+"time": "19:30",
 "title": "Cribbage – Sunny Corner",
 "venue": "Sunny Corner Legion",
 "address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
@@ -262,20 +304,6 @@
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-01-06",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2027-01-06",
-"time": "",
-"title": "Do Drop In Weekly Community Social",
-"venue": "United Church Centre",
-"address": "143 Main Street, Blackville, NB E9B 1N9",
-"town": "Blackville",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2027-01-06",
 "source": "Municipality of Miramichi River Valley",
 "multi": false
 },
@@ -310,6 +338,20 @@
 {
 "date": "2027-01-07",
 "time": "19:00",
+"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
+"venue": "Miramichi Folklore Park",
+"address": "46 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2027-01-07",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "19:00",
 "title": "Miramichi Timberwolves vs. Grand Falls Rapids",
 "venue": "Miramichi Civic Centre",
 "address": "487 King George Hwy, Miramichi, NB",
@@ -323,7 +365,7 @@
 },
 {
 "date": "2027-01-07",
-"time": "",
+"time": "19:30",
 "title": "Cribbage – Quarryville",
 "venue": "Knights of Columbus Hall",
 "address": "3677 Route 108, Quarryville",
@@ -332,20 +374,6 @@
 "community"
 ],
 "url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2027-01-07",
-"source": "Municipality of Miramichi River Valley",
-"multi": false
-},
-{
-"date": "2027-01-07",
-"time": "",
-"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
-"venue": "Miramichi Folklore Park",
-"address": "46 Memory Lane, Renous, NB",
-"town": "Renous",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2027-01-07",
 "source": "Municipality of Miramichi River Valley",
 "multi": false
 },
@@ -415,8 +443,8 @@
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
-"source": "Victory Baptist Fellowship (weekly)",
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-01-08",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -431,20 +459,6 @@
 ],
 "url": "https://beausejourseniorhockeyleague.ca/schedule.php",
 "source": "Beausejour Senior Hockey League schedule",
-"multi": false
-},
-{
-"date": "2027-01-08",
-"time": "",
-"title": "Victory Baptist Gospel Jam",
-"venue": "Victory Baptist Fellowship",
-"address": "55 Route 420, South Esk, NB",
-"town": "South Esk",
-"types": [
-"community"
-],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-01-08",
-"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -492,20 +506,6 @@
 {
 "date": "2027-01-11",
 "time": "19:00",
-"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
-"venue": "White Rapids CWL Hall",
-"address": "1481 Route 118, White Rapids, NB",
-"town": "",
-"types": [
-"music"
-],
-"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
-"source": "White Rapids CWL Hall (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-11",
-"time": "",
 "title": "North & South Esk Lions Club Bingo",
 "venue": "North & South Esk Lions Club",
 "address": "1762 Hwy 425, Sunny Corner, NB",
@@ -515,6 +515,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2027-01-11",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-11",
+"time": "19:00",
+"title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
+"venue": "White Rapids CWL Hall",
+"address": "1481 Route 118, White Rapids, NB",
+"town": "",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/white-rapids-music-jam/",
+"source": "White Rapids CWL Hall (weekly)",
 "multi": false
 },
 {
@@ -575,6 +589,34 @@
 },
 {
 "date": "2027-01-13",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2027-01-13",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "18:30",
+"title": "Blackville Music Jam",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/blackville-music-jam/?occurrence=2027-01-13",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-13",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -585,6 +627,20 @@
 ],
 "url": "https://www.riverside-pub.ca/events/bingo/",
 "source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "19:30",
+"title": "Cribbage – Sunny Corner",
+"venue": "Sunny Corner Legion",
+"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-01-13",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -630,6 +686,34 @@
 "multi": false
 },
 {
+"date": "2027-01-14",
+"time": "19:00",
+"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
+"venue": "Miramichi Folklore Park",
+"address": "46 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2027-01-14",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "19:30",
+"title": "Cribbage – Quarryville",
+"venue": "Knights of Columbus Hall",
+"address": "3677 Route 108, Quarryville",
+"town": "Quarryville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2027-01-14",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
 "date": "2027-01-15",
 "time": "09:00",
 "title": "2027 Miramichi Timber Ship Cashspiel | Miramichi Curling Club",
@@ -667,8 +751,8 @@
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
-"source": "Victory Baptist Fellowship (weekly)",
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-01-15",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -697,6 +781,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/rqfd-monthly-community-breakfast/",
 "source": "Renous Quarryville Fire Hall (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "11:00",
+"title": "community launch",
+"venue": "3 Renaud st, Miramichi, NB, Canada",
+"address": "3 Renaud St, Miramichi, NB E1V 6T2, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://allevents.in/miramichi/community-launch/200031410979523",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -739,6 +837,20 @@
 ],
 "url": "https://www.themhl.ca/stats/schedule/9/46/all-months/home?league=1",
 "source": "Miramichi Timberwolves (MHL schedule)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "",
+"title": "RQFD Monthly Community Breakfast",
+"venue": "Renous Quarryville Fire Hall",
+"address": "35 Memory Lane, Renous",
+"town": "Renous",
+"types": [
+"food"
+],
+"url": "https://miramichirivervalley.com/events/rqfd-monthly-community-breakfast/?occurrence=2027-01-16&#038;time=1800086400",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -800,6 +912,20 @@
 {
 "date": "2027-01-18",
 "time": "19:00",
+"title": "North & South Esk Lions Club Bingo",
+"venue": "North & South Esk Lions Club",
+"address": "1762 Hwy 425, Sunny Corner, NB",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2027-01-18",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-18",
+"time": "19:00",
 "title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
 "venue": "White Rapids CWL Hall",
 "address": "1481 Route 118, White Rapids, NB",
@@ -855,6 +981,20 @@
 },
 {
 "date": "2027-01-20",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2027-01-20",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-20",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -865,6 +1005,20 @@
 ],
 "url": "https://www.riverside-pub.ca/events/bingo/",
 "source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "19:30",
+"title": "Cribbage – Sunny Corner",
+"venue": "Sunny Corner Legion",
+"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-01-20",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -893,6 +1047,34 @@
 ],
 "url": "http://chathamnblegion3.com/",
 "source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "19:00",
+"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
+"venue": "Miramichi Folklore Park",
+"address": "46 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2027-01-21",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "19:30",
+"title": "Cribbage – Quarryville",
+"venue": "Knights of Columbus Hall",
+"address": "3677 Route 108, Quarryville",
+"town": "Quarryville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2027-01-21",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -933,8 +1115,8 @@
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
-"source": "Victory Baptist Fellowship (weekly)",
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-01-22",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -1038,6 +1220,20 @@
 {
 "date": "2027-01-25",
 "time": "19:00",
+"title": "North & South Esk Lions Club Bingo",
+"venue": "North & South Esk Lions Club",
+"address": "1762 Hwy 425, Sunny Corner, NB",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2027-01-25",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-25",
+"time": "19:00",
 "title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
 "venue": "White Rapids CWL Hall",
 "address": "1481 Route 118, White Rapids, NB",
@@ -1121,6 +1317,34 @@
 },
 {
 "date": "2027-01-27",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2027-01-27",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "18:30",
+"title": "Blackville Music Jam",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"music"
+],
+"url": "https://miramichirivervalley.com/events/blackville-music-jam/?occurrence=2027-01-27",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-27",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -1131,6 +1355,20 @@
 ],
 "url": "https://www.riverside-pub.ca/events/bingo/",
 "source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "19:30",
+"title": "Cribbage – Sunny Corner",
+"venue": "Sunny Corner Legion",
+"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-01-27",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -1177,6 +1415,34 @@
 },
 {
 "date": "2027-01-28",
+"time": "19:00",
+"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
+"venue": "Miramichi Folklore Park",
+"address": "46 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2027-01-28",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "19:30",
+"title": "Cribbage – Quarryville",
+"venue": "Knights of Columbus Hall",
+"address": "3677 Route 108, Quarryville",
+"town": "Quarryville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2027-01-28",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-28",
 "time": "20:00",
 "title": "Ben Caplan live at New Maritime",
 "venue": "New Maritime Beer Company",
@@ -1213,8 +1479,8 @@
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
-"source": "Victory Baptist Fellowship (weekly)",
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-01-29",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -1228,7 +1494,7 @@
 "theatre"
 ],
 "url": "https://www.eventbrite.com/e/checked-out-at-the-rodd-stand-up-comedy-feat-brad-rice-and-guests-tickets-2007714426897",
-"source": "Eventbrite + Discover Miramichi",
+"source": "Eventbrite + AllEvents + Discover Miramichi",
 "multi": false
 },
 {
@@ -1304,6 +1570,20 @@
 {
 "date": "2027-02-01",
 "time": "19:00",
+"title": "North & South Esk Lions Club Bingo",
+"venue": "North & South Esk Lions Club",
+"address": "1762 Hwy 425, Sunny Corner, NB",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/north-south-esk-lions-club-bingo/?occurrence=2027-02-01",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-02-01",
+"time": "19:00",
 "title": "White Rapids Music Jam (Johnny Manderville and the Boys)",
 "venue": "White Rapids CWL Hall",
 "address": "1481 Route 118, White Rapids, NB",
@@ -1373,6 +1653,20 @@
 },
 {
 "date": "2027-02-03",
+"time": "10:00",
+"title": "Do Drop In Weekly Community Social",
+"venue": "United Church Centre",
+"address": "143 Main Street, Blackville, NB E9B 1N9",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/do-drop-in-weekly-community-social/?occurrence=2027-02-03",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-02-03",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -1383,6 +1677,20 @@
 ],
 "url": "https://www.riverside-pub.ca/events/bingo/",
 "source": "Riverside Pub & Coasters Lounge (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-03",
+"time": "19:30",
+"title": "Cribbage – Sunny Corner",
+"venue": "Sunny Corner Legion",
+"address": "26 Tozer Lane, Sunny Corner, NB E9E 1S6",
+"town": "Sunny Corner",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-02-03",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -1397,6 +1705,34 @@
 ],
 "url": "http://chathamnblegion3.com/",
 "source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "19:00",
+"title": "Miramichi Folklore Park Thursday Night Kitchen Party",
+"venue": "Miramichi Folklore Park",
+"address": "46 Memory Lane, Renous, NB",
+"town": "Renous",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/thursday-night-kitchen-party/?occurrence=2027-02-04",
+"source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "19:30",
+"title": "Cribbage – Quarryville",
+"venue": "Knights of Columbus Hall",
+"address": "3677 Route 108, Quarryville",
+"town": "Quarryville",
+"types": [
+"community"
+],
+"url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2027-02-04",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {
@@ -1423,8 +1759,8 @@
 "types": [
 "community"
 ],
-"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/",
-"source": "Victory Baptist Fellowship (weekly)",
+"url": "https://miramichirivervalley.com/events/victory-baptist-gospel-jam/?occurrence=2027-02-05",
+"source": "Municipality of Miramichi River Valley",
 "multi": false
 },
 {

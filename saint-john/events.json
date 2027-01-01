@@ -719,13 +719,13 @@
 "time": "18:30",
 "title": "The Biblio Cup Book Club meeting - Deep Deceit",
 "venue": "The Write Cup Bookstore Cafe",
-"address": "1 Market Square, Unit 132, Saint John, NB, Canada E2L 4Z6",
+"address": "1 Market Square, Unit 132, Saint John, NB",
 "town": "Saint John",
 "types": [
 "arts"
 ],
-"url": "https://www.facebook.com/events/1758571759232903/",
-"source": "The Write Cup Bookstore Cafe (Facebook)",
+"url": "https://allevents.in/saint-john/the-biblio-cup-book-club-meeting-deep-deceit/200031306446043",
+"source": "The Write Cup Bookstore Cafe (Facebook, via AllEvents) + The Write Cup Bookstore Cafe (Facebook)",
 "multi": false
 },
 {
@@ -754,6 +754,20 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
 "source": "Saint John Free Public Library (Market Square) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-05",
+"time": "12:00",
+"title": "Senior Hockey (55+)",
+"venue": "Summit Centre",
+"address": "300 William Bell Drive, Hampton, NB E5N 5S9",
+"town": "Hampton",
+"types": [
+"sports"
+],
+"url": "https://hampton.ca/event/senior-hockey-55-6/2027-01-05/",
+"source": "Town of Hampton",
 "multi": false
 },
 {
@@ -1068,6 +1082,48 @@
 },
 {
 "date": "2027-01-07",
+"time": "18:00",
+"title": "Between the Panels",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/491477354833005/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "18:00",
+"title": "Board Game Night",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://heroesbeacon.com/events/board-game-night/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "18:30",
+"title": "Write Now Saint John",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-07",
 "time": "19:00",
 "title": "Trivia Night at Wasted Day Brewing",
 "venue": "Wasted Day Brewing",
@@ -1173,13 +1229,27 @@
 "time": "13:00",
 "title": "Yip Cider Tour",
 "venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB",
+"address": "3015 Route 845, Long Reach, NB E5S 2K4",
 "town": "Long Reach",
 "types": [
 "food"
 ],
 "url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
-"source": "Discover Saint John",
+"source": "Discover Saint John + Yip Cider (own page)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "13:30",
+"title": "Free Public Skate - qplex",
+"venue": "qplex",
+"address": "20 Randy Jones Way, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"sports"
+],
+"url": "https://www.quispamsis.ca/recreation/qplex/public-schedules/",
+"source": "qplex (weekly)",
 "multi": false
 },
 {
@@ -1194,7 +1264,49 @@
 ],
 "url": "https://yoursaintjohn.ca/events/presentation-the-work-room-our-services/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": true
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "14:30",
+"title": "Free Public Skate - Charles Gorman Arena",
+"venue": "Charles Gorman Arena",
+"address": "80 University Avenue, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Charles%20Gorman%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "Charles Gorman Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "14:30",
+"title": "Free Public Skate - Peter Murray Arena",
+"venue": "Peter Murray Arena",
+"address": "711 Dever Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Peter%20Murray%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "Peter Murray Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "15:00",
+"title": "Yip Cider Tour",
+"venue": "Yip Cider",
+"address": "3015 Route 845, Long Reach, NB E5S 2K4",
+"town": "Long Reach",
+"types": [
+"food"
+],
+"url": "https://yipcider.ca/pages/tastings-and-tours",
+"source": "Yip Cider (own page)",
+"multi": false
 },
 {
 "date": "2027-01-08",
@@ -1227,16 +1339,32 @@
 },
 {
 "date": "2027-01-08",
-"time": "18:30",
-"title": "Game Night",
-"venue": "Chroma NB",
-"address": "200 Carmarthen Street, Saint John, NB",
+"time": "18:00",
+"title": "MTG: Friday Night Magic",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
 "town": "Saint John",
 "types": [
-"nightlife"
+"community",
+"theatre"
 ],
-"url": "https://www.eventbrite.ca/e/game-night-tickets-2006209348166",
-"source": "Eventbrite",
+"url": "https://heroesbeacon.com/calendar/",
+"source": "Heroes' Beacon (own page)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:00",
+"title": "New Year, New Luck intention and prosperity jars (workshop)",
+"venue": "Forget Me Not Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"community",
+"arts"
+],
+"url": "https://allevents.in/saint-john/new-year-new-luck-intention-and-prosperity-jars/200031130457808",
+"source": "AllEvents",
 "multi": false
 },
 {
@@ -1244,13 +1372,14 @@
 "time": "18:30",
 "title": "January Game Night",
 "venue": "Chroma NB",
-"address": "200 Carmarthen St, Saint John, NB E2L 2P7",
+"address": "200 Carmarthen Street, Saint John, NB E2L 2P7",
 "town": "Saint John",
 "types": [
+"community",
 "nightlife"
 ],
 "url": "https://www.facebook.com/events/1124084320665784/",
-"source": "Chroma NB (Facebook)",
+"source": "Chroma NB (Facebook) + Chroma NB (own page) + Eventbrite",
 "multi": false
 },
 {
@@ -1283,6 +1412,20 @@
 },
 {
 "date": "2027-01-09",
+"time": "08:00",
+"title": "Brick City Beatdown 2027 (ultimate frisbee tournament, free to watch)",
+"venue": "Irving Oil Field House",
+"address": "55 Majors Brook Drive, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/921803804013340/",
+"source": "Saint John Ultimate (own Facebook event, via Apify)",
+"multi": true
+},
+{
+"date": "2027-01-09",
 "time": "09:00",
 "title": "Fort La Tour parkrun (free 5k)",
 "venue": "Fort La Tour",
@@ -1307,6 +1450,50 @@
 ],
 "url": "https://yoursaintjohn.ca/events/rothesay-redhawks-bottle-drive/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
+"title": "Chocolate Factory Escape Room (register)",
+"venue": "Saint John Free Public Library, West Branch",
+"address": "621 Fairville Boulevard, Saint John, NB E2M 4X5",
+"town": "Saint John",
+"types": [
+"family",
+"food"
+],
+"url": "https://www.facebook.com/events/1481428273510278/",
+"source": "West Branch Public Library, Saint John/Biblio publique de Saint John, Ouest (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
+"title": "Dungeons and Dragons",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/calendar/",
+"source": "Heroes' Beacon (own page)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "10:00",
+"title": "Park Run Post-Run Meet-up",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community",
+"sports"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -1381,16 +1568,59 @@
 },
 {
 "date": "2027-01-09",
+"time": "13:30",
+"title": "Free Public Skate - Charles Gorman Arena",
+"venue": "Charles Gorman Arena",
+"address": "80 University Avenue, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Charles%20Gorman%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "Charles Gorman Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "14:00",
 "title": "Magical Realism Book Club",
 "venue": "Saint John Free Public Library, Main Branch",
 "address": "1 Market Square, Saint John",
 "town": "Saint John",
 "types": [
+"community",
 "arts"
 ],
 "url": "https://www.instagram.com/p/DgXpld7mpM3/",
 "source": "@saintjohnfpl (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "14:15",
+"title": "Free Public Skate - qplex",
+"venue": "qplex",
+"address": "20 Randy Jones Way, Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"sports"
+],
+"url": "https://www.quispamsis.ca/recreation/qplex/public-schedules/",
+"source": "qplex (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "17:00",
+"title": "KCA Spark the Beat 2027 (live concert with Franco)",
+"venue": "Kennebecasis Valley High School",
+"address": "Quispamsis, NB",
+"town": "Quispamsis",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/1451937409812633/",
+"source": "Kca Saint John (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1401,10 +1631,25 @@
 "address": "46 Princess Street, Saint John, NB E2L 1K2",
 "town": "Saint John",
 "types": [
+"music",
 "nightlife"
 ],
 "url": "",
 "source": "O’Leary’s Pub (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "17:00",
+"title": "Mug Painting Workshop",
+"venue": "EB Coffee",
+"address": "Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1122248653901675/",
+"source": "Henna Station By Munira (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1451,6 +1696,34 @@
 },
 {
 "date": "2027-01-09",
+"time": "19:15",
+"title": "Free Public Skate - Peter Murray Arena",
+"venue": "Peter Murray Arena",
+"address": "711 Dever Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Peter%20Murray%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "Peter Murray Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "19:15",
+"title": "Free Public Skate - Stewart Hurley Arena",
+"venue": "Stewart Hurley Arena",
+"address": "1500 Hickey Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Stewart%20Hurley%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "Stewart Hurley Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-09",
 "time": "20:00",
 "title": "Next Stop Comedy at Chopshaven",
 "venue": "Chopshaven",
@@ -1471,7 +1744,7 @@
 "address": "40 Grannan St, Saint John, NB E2L 0E9",
 "town": "Saint John",
 "types": [
-"community"
+"music"
 ],
 "url": "https://yoursaintjohn.ca/events/alpacas-and-adam-washburn/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
@@ -1489,6 +1762,20 @@
 ],
 "url": "https://www.instagram.com/p/Dgk-9PWDb2R/",
 "source": "@vitossjnb (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "10:00",
+"title": "Saint John Writes",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -1535,49 +1822,6 @@
 },
 {
 "date": "2027-01-10",
-"time": "12:00",
-"title": "January Teen Sew Club : Sundays",
-"venue": "chavahlindsay",
-"address": "686 Nerepis Rd, Grand Bay-Westfield, NB E5K 3B4",
-"town": "Grand Bay-Westfield",
-"types": [
-"arts"
-],
-"url": "https://www.facebook.com/events/961045370273098/",
-"source": "chavahlindsay (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-10",
-"time": "12:30",
-"title": "*ONE SPOT LEFT* January Kids Sew Club : Sundays",
-"venue": "chavahlindsay",
-"address": "686 Nerepis Rd, Grand Bay-Westfield, NB E5K 3B4",
-"town": "Grand Bay-Westfield",
-"types": [
-"family",
-"arts"
-],
-"url": "https://www.facebook.com/events/1635360137700051/",
-"source": "chavahlindsay (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-10",
-"time": "13:00",
-"title": "St. Mark's Memory Café",
-"venue": "St Mark’s United Church",
-"address": "50 Dexter Dr, Saint John, NB E2M 4M4",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://yoursaintjohn.ca/events/st-marks-memory-cafe/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
-"multi": false
-},
-{
-"date": "2027-01-10",
 "time": "14:00",
 "title": "Music at Portland - Winter Edition",
 "venue": "Portland United Church",
@@ -1593,21 +1837,6 @@
 {
 "date": "2027-01-10",
 "time": "14:30",
-"title": "*SOLD OUT* January Kids Sew Club : Sundays",
-"venue": "chavahlindsay",
-"address": "686 Nerepis Rd, Grand Bay-Westfield, NB E5K 3B4",
-"town": "Grand Bay-Westfield",
-"types": [
-"family",
-"arts"
-],
-"url": "https://www.facebook.com/events/2253618745197410/",
-"source": "chavahlindsay (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-10",
-"time": "14:30",
 "title": "The Solvers Club (kids, register)",
 "venue": "Saint John Free Public Library (Market Square)",
 "address": "1 Market Square, Saint John, NB E2L 4Z6",
@@ -1617,6 +1846,34 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
 "source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "15:00",
+"title": "Free Public Skate - Rothesay Arena",
+"venue": "Rothesay Arena",
+"address": "65 Hampton Road, Rothesay, NB E2E 5L6",
+"town": "Rothesay",
+"types": [
+"sports"
+],
+"url": "https://www.rothesay.ca/recreation/facilities/rothesay-arena/",
+"source": "Rothesay Arena (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-10",
+"time": "15:15",
+"title": "Free Public Skate - Stewart Hurley Arena",
+"venue": "Stewart Hurley Arena",
+"address": "1500 Hickey Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://saintjohn.ca/sites/default/files/documents/Stewart%20Hurley%20-%20Public%20Skating%20Schedule%20%2826-27%29.pdf",
+"source": "Stewart Hurley Arena (weekly)",
 "multi": false
 },
 {
@@ -1655,11 +1912,26 @@
 "address": "Saint John",
 "town": "Saint John",
 "types": [
+"nightlife",
 "arts"
 ],
 "url": "https://www.instagram.com/p/Df98te6BzEk/",
 "source": "@area506fest (Instagram, T825 deep read)",
 "multi": false
+},
+{
+"date": "2027-01-10",
+"time": "",
+"title": "Brick City Beatdown 2027 (ultimate frisbee tournament, free to watch)",
+"venue": "Irving Oil Field House",
+"address": "55 Majors Brook Drive, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/921803804013340/",
+"source": "Saint John Ultimate (own Facebook event, via Apify)",
+"multi": true
 },
 {
 "date": "2027-01-11",
@@ -1714,7 +1986,7 @@
 "arts"
 ],
 "url": "https://marketsquaresj.com/event/bling-me-2027-art-workshop/",
-"source": "Market Square",
+"source": "Market Square + Market Square (Facebook)",
 "multi": false
 },
 {
@@ -1743,6 +2015,20 @@
 ],
 "url": "https://www.rothesay.ca/event/council-meeting-3-2018-02-12/2027-01-11/",
 "source": "Town of Rothesay",
+"multi": false
+},
+{
+"date": "2027-01-11",
+"time": "",
+"title": "Memory Café with Alzheimer Society of New Brunswick: January 11, 2027",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/memory-cafe-january-2027/",
+"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -1871,6 +2157,34 @@
 ],
 "url": "https://www.instagram.com/p/DgFl3szBdFf/",
 "source": "@area506fest (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-12",
+"time": "",
+"title": "Future Engage Seniors Community Program (2027)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program-2027/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2027-01-13",
+"time": "10:30",
+"title": "Infant Massage",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
 "multi": false
 },
 {
@@ -2043,6 +2357,20 @@
 },
 {
 "date": "2027-01-14",
+"time": "18:30",
+"title": "Chapter by Chapter meeting",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-14",
 "time": "19:00",
 "title": "Trivia Night at Wasted Day Brewing",
 "venue": "Wasted Day Brewing",
@@ -2141,6 +2469,20 @@
 ],
 "url": "https://yoursaintjohn.ca/events/carnegie-colours/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "",
+"title": "Fibre Fest 2027 (Fibre-Related Arts Gathering)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"arts"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/fibre-fest-2027-fibre-related-arts-gathering/",
+"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -2367,6 +2709,21 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/painting-floral-watercolors-svitlana-goncharova-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "10:00",
+"title": "Park Run Post-Run Meet-up",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports",
+"community"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -2707,6 +3064,20 @@
 },
 {
 "date": "2027-01-17",
+"time": "10:00",
+"title": "Saint John Writes",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-17",
 "time": "11:00",
 "title": "French Conversation Circle: Intermediate (ages 18+, register)",
 "venue": "Saint John Free Public Library (Market Square)",
@@ -2731,6 +3102,34 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/00_January_2027_-_FM_-_AYA_-_ENGLISH.jpg",
 "source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "12:00",
+"title": "Meet the Makers",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "12:00",
+"title": "Meet the Makers: Noortje Kunnen & Richard Duijnstee",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Unit 132, Saint John, NB, Canada E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1503064688658756/",
+"source": "The Write Cup Bookstore Cafe (Facebook)",
 "multi": false
 },
 {
@@ -2960,6 +3359,34 @@
 "multi": false
 },
 {
+"date": "2027-01-19",
+"time": "",
+"title": "Future Engage Seniors Community Program (2027)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program-2027/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2027-01-20",
+"time": "10:30",
+"title": "Infant Massage",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
 "date": "2027-01-20",
 "time": "16:00",
 "title": "After School Special",
@@ -3059,6 +3486,34 @@
 },
 {
 "date": "2027-01-21",
+"time": "11:00",
+"title": "St Mark's Book Club",
+"venue": "St Mark’s United Church",
+"address": "50 Dexter Dr, Saint John, NB E2M 4M4",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://yoursaintjohn.ca/events/st-marks-book-club-2/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "13:30",
+"title": "Pottery Painting",
+"venue": "Rothesay Hive",
+"address": "70 Hampton Rd, Rothesay",
+"town": "Rothesay",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/pottery-painting/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-21",
 "time": "16:00",
 "title": "After School Special",
 "venue": "The Mars Hotel Cocktail Lounge",
@@ -3102,15 +3557,15 @@
 {
 "date": "2027-01-21",
 "time": "18:30",
-"title": "Creative Night at Chroma",
+"title": "Chroma Creative Night",
 "venue": "Chroma NB",
-"address": "200 Carmarthen Street, Saint John, NB",
+"address": "200 Carmarthen, Saint John",
 "town": "Saint John",
 "types": [
 "community"
 ],
-"url": "https://www.eventbrite.ca/e/creative-night-at-chroma-tickets-2006213000089",
-"source": "Eventbrite",
+"url": "https://yoursaintjohn.ca/events/chroma-creative-night/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -3125,6 +3580,20 @@
 ],
 "url": "https://www.facebook.com/events/1806930440534598/",
 "source": "Chroma NB (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "18:30",
+"title": "Write Now Saint John",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -3151,8 +3620,8 @@
 "types": [
 "theatre"
 ],
-"url": "https://www.discoversaintjohn.com/event/banff-centre-mountain-film-festival-world-tour-0",
-"source": "Discover Saint John",
+"url": "https://yoursaintjohn.ca/events/banff-centre-mountain-film-festival-world-tour/",
+"source": "Your Saint John community calendar (Country 94 / K100) + Discover Saint John",
 "multi": false
 },
 {
@@ -3258,6 +3727,34 @@
 "multi": false
 },
 {
+"date": "2027-01-21",
+"time": "",
+"title": "Carnegie Colours",
+"venue": "Saint John Arts Centre",
+"address": "20 Peel Plaza, Saint John, NB E2L 3G6",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://yoursaintjohn.ca/events/carnegie-colours/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "",
+"title": "Fibre Fest 2027 (Fibre-Related Arts Gathering)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"arts"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/fibre-fest-2027-fibre-related-arts-gathering/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
 "date": "2027-01-22",
 "time": "10:30",
 "title": "Toddler Time",
@@ -3298,6 +3795,20 @@
 ],
 "url": "https://uptownsj.com/event/mix-live-music-and-cocktails-friday/2027-01-22/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "17:00",
+"title": "Queer Joy Photo Exhibition Reception",
+"venue": "Samuel-de-Champlain Community Centre",
+"address": "67 Ragged Point Road, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://chromanb.ca/events/",
+"source": "Chroma NB (own page)",
 "multi": false
 },
 {
@@ -3359,6 +3870,20 @@
 {
 "date": "2027-01-22",
 "time": "19:30",
+"title": "Chase the Ace: Lancaster Branch #69 Legion",
+"venue": "Royal Canadian Legion Branch #69",
+"address": "714 Wilson St, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/chase-the-ace-lancaster-branch-69-legion/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "19:30",
 "title": "SOLD OUT Stevie Ray Vaughan Tribute - Saint John",
 "venue": "Water Street Dinner Theatre",
 "address": "110 Water St, Saint John, NB E2L 5G1",
@@ -3382,6 +3907,21 @@
 ],
 "url": "https://www.parkrun.ca/fortlatour/",
 "source": "Fort La Tour (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "10:00",
+"title": "Park Run Post-Run Meet-up",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports",
+"community"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -3578,6 +4118,20 @@
 ],
 "url": "https://www.instagram.com/p/Dgk-9PWDb2R/",
 "source": "@vitossjnb (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "10:00",
+"title": "Saint John Writes",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -3863,6 +4417,34 @@
 "multi": false
 },
 {
+"date": "2027-01-26",
+"time": "",
+"title": "Future Engage Seniors Community Program (2027)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"community"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/future-engage-seniors-community-program-2027/",
+"source": "Town of Grand Bay-Westfield",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "10:30",
+"title": "Infant Massage",
+"venue": "Saint John Free Public Library (Market Square)",
+"address": "1 Market Square, Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
+"source": "Saint John Free Public Library newsletter (January calendar)",
+"multi": false
+},
+{
 "date": "2027-01-27",
 "time": "13:30",
 "title": "Tai Chi with Andre",
@@ -4018,6 +4600,20 @@
 },
 {
 "date": "2027-01-28",
+"time": "18:30",
+"title": "Chapter by Chapter meeting",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-28",
 "time": "19:00",
 "title": "Riverdance",
 "venue": "TD Station",
@@ -4102,6 +4698,20 @@
 ],
 "url": "https://uptownsj.com/event/beer-breads-56710-thursdays-with-live-music/2027-01-28/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "",
+"title": "Fibre Fest 2027 (Fibre-Related Arts Gathering)",
+"venue": "Community Centrum (rear entrance)",
+"address": "609 River Valley Drive, Grand Bay-Westfield, NB E5K 1B3",
+"town": "Grand Bay-Westfield",
+"types": [
+"arts"
+],
+"url": "https://grandbaywestfield.ca/eventscalendar/fibre-fest-2027-fibre-related-arts-gathering/",
+"source": "Town of Grand Bay-Westfield",
 "multi": false
 },
 {
@@ -4215,6 +4825,21 @@
 ],
 "url": "https://www.parkrun.ca/fortlatour/",
 "source": "Fort La Tour (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "10:00",
+"title": "Park Run Post-Run Meet-up",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"sports",
+"community"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -4376,6 +5001,20 @@
 },
 {
 "date": "2027-01-31",
+"time": "10:00",
+"title": "Saint John Writes",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-31",
 "time": "11:00",
 "title": "French Conversation Circle: Intermediate (ages 18+, register)",
 "venue": "Saint John Free Public Library (Market Square)",
@@ -4456,6 +5095,20 @@
 ],
 "url": "https://www.instagram.com/p/Df98te6BzEk/",
 "source": "@area506fest (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-31",
+"time": "18:30",
+"title": "Saint John Voices",
+"venue": "The Write Cup Bookstore Cafe",
+"address": "1 Market Square, Saint John, NB",
+"town": "Saint John",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhqEu77D1Nz/",
+"source": "thewritecupbookstorecafe (Instagram)",
 "multi": false
 },
 {
@@ -15568,6 +16221,62 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/we-were-here/2027-07-02/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "10:00",
+"title": "The Saturday Bakery",
+"venue": "East Coast Bistro",
+"address": "60 Prince William Street, Saint John, NB E2L 2B1",
+"town": "Saint John",
+"types": [
+"food"
+],
+"url": "https://uptownsj.com/event/the-saturday-bakery/2027-07-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "17:00",
+"title": "Saturday Early Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/saturday-early-karaoke/2027-07-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-07-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-07-03/",
 "source": "Uptown Saint John",
 "multi": false
 },

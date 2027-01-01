@@ -596,20 +596,6 @@
 {
 "date": "2027-01-05",
 "time": "19:00",
-"title": "Colour Your Pet, Canvas & Cocktails at the Provincial",
-"venue": "The Provincial Lounge – Restaurant & Cocktail Bar",
-"address": "550 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/colour-your-pet-canvas-cocktails-at-the-provincial-tickets-2007375848199",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-05",
-"time": "19:00",
 "title": "REDS Men's Hockey - StFX vs UNB",
 "venue": "Aitken Center",
 "address": "20 Mackay Drive, Fredericton, NB",
@@ -1016,6 +1002,20 @@
 "multi": false
 },
 {
+"date": "2027-01-09",
+"time": "",
+"title": "Saturday Market",
+"venue": "Fredericton Boyce Farmers Market",
+"address": "",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
+"source": "Fredericton Boyce Farmers Market",
+"multi": false
+},
+{
 "date": "2027-01-10",
 "time": "11:00",
 "title": "Beaverbrook Highlights Drop-in Tour (English)",
@@ -1343,13 +1343,13 @@
 "time": "18:30",
 "title": "The Other Side of the Glass | A Dry January Tasting @ The Rogue!",
 "venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9",
+"address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "food"
 ],
-"url": "https://www.facebook.com/events/1660509195865376/",
-"source": "The Lunar Rogue Pub (Facebook)",
+"url": "https://allevents.in/fredericton/the-other-side-of-the-glass-a-dry-january-tasting-the-rogue/200031278470321",
+"source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
 "multi": false
 },
 {
@@ -1707,6 +1707,20 @@
 {
 "date": "2027-01-16",
 "time": "",
+"title": "Saturday Market",
+"venue": "Fredericton Boyce Farmers Market",
+"address": "",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
+"source": "Fredericton Boyce Farmers Market",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "",
 "title": "The Department of Improvised Comedy",
 "venue": "York County Cider - Ed's Garage & Tap Room",
 "address": "38 Main Street, Fredericton, NB E3A 1B8",
@@ -1807,13 +1821,13 @@
 "time": "16:00",
 "title": "🍽️ Sunday Suppers at The Rogue, Good Food Tastes Better Together!",
 "venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
+"address": "625 King St, Fredericton, NB E3B 1E9",
 "town": "Fredericton",
 "types": [
 "food"
 ],
-"url": "https://allevents.in/fredericton/sunday-suppers-at-the-rogue-good-food-tastes-better-together/200031303277721",
-"source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
+"url": "https://www.facebook.com/events/1895812584924860/",
+"source": "The Lunar Rogue Pub (Facebook) + The Lunar Rogue Pub (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -1956,6 +1970,20 @@
 ],
 "url": "https://thearthatchery.ca/calendar/",
 "source": "The Art Hatchery (own page)",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "19:00",
+"title": "Colour Your Pet, Canvas & Cocktails at the Provincial",
+"venue": "The Provincial Lounge – Restaurant & Cocktail Bar",
+"address": "550 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"nightlife"
+],
+"url": "https://www.eventbrite.ca/e/colour-your-pet-canvas-cocktails-at-the-provincial-tickets-2007375848199",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -2535,6 +2563,20 @@
 {
 "date": "2027-01-22",
 "time": "",
+"title": "BMO Apex Startup Challenge-FR",
+"venue": "Fredericton",
+"address": "Fredericton",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "",
+"source": "UNB event calendar",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "",
 "title": "Extreme Torque Motorsports King of the Mountain",
 "venue": "Crabbe Mountain",
 "address": "50 Crabbe Mountain Road, Central Hainesville, NB",
@@ -3008,6 +3050,20 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/peace-love-and-pickleball-pampering-day",
 "source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "",
+"title": "Saturday Market",
+"venue": "Fredericton Boyce Farmers Market",
+"address": "",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
+"source": "Fredericton Boyce Farmers Market",
 "multi": false
 },
 {
@@ -3922,7 +3978,21 @@
 "theatre"
 ],
 "url": "https://www.facebook.com/events/4204124753055168/",
-"source": "Theatre New Brunswick (Facebook)",
+"source": "Theatre New Brunswick (Facebook) + Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "15:00",
+"title": "Fredericton Ukulele Club",
+"venue": "York County Cider",
+"address": "38 Main Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"food"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/fredericton-ukulele-club",
+"source": "Tourism Fredericton",
 "multi": false
 },
 {
@@ -4012,6 +4082,20 @@
 "multi": false
 },
 {
+"date": "2027-01-30",
+"time": "",
+"title": "Saturday Market",
+"venue": "Fredericton Boyce Farmers Market",
+"address": "",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
+"source": "Fredericton Boyce Farmers Market",
+"multi": false
+},
+{
 "date": "2027-01-31",
 "time": "11:00",
 "title": "Beaverbrook Highlights Drop-in Tour (English)",
@@ -4056,6 +4140,20 @@
 {
 "date": "2027-01-31",
 "time": "14:00",
+"title": "4 The Love of FROST",
+"venue": "Halimac Axe Throwing",
+"address": "83 Cityview Ave., Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/4-love-frost-2",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-01-31",
+"time": "14:00",
 "title": "Chris Kirby & Cory Tetford: A Winter Matinee at Gallery 78",
 "venue": "Gallery 78",
 "address": "796 Queen St, Fredericton, NB E3B 1C6",
@@ -4065,20 +4163,6 @@
 ],
 "url": "https://www.facebook.com/events/2235251290404362/",
 "source": "Music Runs Through It (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-31",
-"time": "14:00",
-"title": "Open Mic with Derek Gullison",
-"venue": "York County Cider",
-"address": "38 Main Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"nightlife"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/open-mic-derek-gullison",
-"source": "Tourism Fredericton",
 "multi": false
 },
 {
@@ -4107,6 +4191,20 @@
 ],
 "url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/take-waltz-music-leonard-cohen",
 "source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-02-01",
+"time": "14:00",
+"title": "Education Career Fair-FR",
+"venue": "Fredericton",
+"address": "Fredericton",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "",
+"source": "UNB event calendar",
 "multi": false
 },
 {
@@ -4434,6 +4532,21 @@
 },
 {
 "date": "2027-02-05",
+"time": "18:30",
+"title": "Officers' Square Skating Party: DJ Skate",
+"venue": "Officers' Square",
+"address": "575 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"sports",
+"nightlife"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/officers-square-skating-party-dj-skate-0",
+"source": "Tourism Fredericton",
+"multi": false
+},
+{
+"date": "2027-02-05",
 "time": "19:00",
 "title": "Friday Live Music ($10 cover)",
 "venue": "York County Cider - Ed's Garage & Tap Room",
@@ -4444,20 +4557,6 @@
 ],
 "url": "https://www.yorkcountycider.net/general-7",
 "source": "York County Cider - Ed's Garage & Tap Room (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-05",
-"time": "19:00",
-"title": "UNB REDS Men’s Hockey vs StFX",
-"venue": "Aitken Centre",
-"address": "20 MacKay Drive, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/unb-reds-mens-hockey-vs-stfx",
-"source": "Tourism Fredericton",
 "multi": false
 },
 {
@@ -4734,15 +4833,15 @@
 {
 "date": "2027-02-06",
 "time": "18:00",
-"title": "East Coast Blues Legends",
-"venue": "Delta Hotels by Marriott Fredericton",
-"address": "225 Woodstock Road, Fredericton, NB, Canada E3B 2H8",
+"title": "East Coast Blues Legend",
+"venue": "Delta Hotels Fredericton",
+"address": "225 Woodstock Road, Fredericton, NB",
 "town": "Fredericton",
 "types": [
 "community"
 ],
-"url": "https://www.facebook.com/events/1049760538064183/",
-"source": "Delta Hotels Fredericton (Facebook) + Tourism Fredericton",
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/east-coast-blues-legend",
+"source": "Tourism Fredericton",
 "multi": false
 },
 {
@@ -4843,6 +4942,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list/space-baddies",
 "source": "The Cap (incl. Wilser's Room) + The Cap (Showpass)",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "",
+"title": "Saturday Market",
+"venue": "Fredericton Boyce Farmers Market",
+"address": "",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "https://frederictonfarmersmarket.ca/events/weekly-on-mondays/",
+"source": "Fredericton Boyce Farmers Market",
 "multi": false
 },
 {
@@ -4998,6 +5111,21 @@
 ],
 "url": "https://www.instagram.com/p/DgUzmncGXpp/",
 "source": "@beaverbrook_ag (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-02-08",
+"time": "19:15",
+"title": "Beginner block - class 5 + social dancing",
+"venue": "Charlotte Street Arts Centre",
+"address": "732 Charlotte St, Fredericton, NB E3B 1M5, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts",
+"community"
+],
+"url": "https://allevents.in/fredericton/beginner-block-class-5-social-dancing/200031261089632",
+"source": "Fredericton Swing Dance (Facebook, via AllEvents)",
 "multi": false
 },
 {
@@ -5180,6 +5308,20 @@
 ],
 "url": "https://www.thecaplive.com/events-list",
 "source": "The Cap (Wilser's Room) (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-10",
+"time": "",
+"title": "UNB Fredericton Spring Career Fair-FR",
+"venue": "Fredericton",
+"address": "Fredericton",
+"town": "Fredericton",
+"types": [
+"markets"
+],
+"url": "",
+"source": "UNB event calendar",
 "multi": false
 },
 {
@@ -7863,6 +8005,20 @@
 "url": "https://picaroons.ca/tours/",
 "source": "Picaroons Roundhouse (weekly)",
 "multi": false
+},
+{
+"date": "2027-03-18",
+"time": "15:00",
+"title": "Preview Weekend 2027",
+"venue": "Northeast Christian College",
+"address": "128 River Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/preview-weekend-2027-tickets-2006837727666",
+"source": "Eventbrite",
+"multi": true
 },
 {
 "date": "2027-03-18",

@@ -1,6 +1,21 @@
 [
 {
 "date": "2027-01-01",
+"time": "10:00",
+"title": "Moncton Market Food Court",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"markets",
+"food"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
+"source": "City of Moncton",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "12:00",
 "title": "New Year's Levee 2027 (live music, moose milk) - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
@@ -168,6 +183,20 @@
 "url": "https://www.nbse.ca/wild-lights",
 "source": "Tourism Southeast NB + Magnetic Hill Zoo (own page)",
 "multi": true
+},
+{
+"date": "2027-01-01",
+"time": "17:00",
+"title": "Wild Lights at the Magnetic Hill Zoo / Zoo en Lumières au Zoo de Magnetic Hill",
+"venue": "Magnetic Hill Zoo",
+"address": "112 Chemin Mountain, Moncton, NB E1C",
+"town": "Moncton",
+"types": [
+"holiday"
+],
+"url": "https://www.facebook.com/events/1654262106238794/",
+"source": "Magnetic Hill Zoo (Facebook)",
+"multi": false
 },
 {
 "date": "2027-01-01",
@@ -1061,6 +1090,20 @@
 ],
 "url": "https://www.instagram.com/p/DgNdsOygehZ/",
 "source": "@thefurnaceroommoncton (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-04",
+"time": "",
+"title": "Card Club",
+"venue": "Lutz Mountain Heritage Museum",
+"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://lutzmtnheritage.ca/events/card-club-2/",
+"source": "Lutz Mountain Heritage Museum",
 "multi": false
 },
 {
@@ -2601,6 +2644,20 @@
 "multi": false
 },
 {
+"date": "2027-01-11",
+"time": "",
+"title": "Card Club",
+"venue": "Lutz Mountain Heritage Museum",
+"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://lutzmtnheritage.ca/events/card-club-2/",
+"source": "Lutz Mountain Heritage Museum",
+"multi": false
+},
+{
 "date": "2027-01-12",
 "time": "10:00",
 "title": "Make Your First Skirt: sewing course begins (morning group, 4 Tuesdays)",
@@ -3687,6 +3744,21 @@
 {
 "date": "2027-01-16",
 "time": "20:00",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248021894",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -3872,21 +3944,6 @@
 "multi": false
 },
 {
-"date": "2027-01-17",
-"time": "",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248021894",
-"source": "Eventbrite",
-"multi": false
-},
-{
 "date": "2027-01-18",
 "time": "10:00",
 "title": "Sensory Monday (EN/FR)",
@@ -3916,6 +3973,20 @@
 },
 {
 "date": "2027-01-18",
+"time": "11:00",
+"title": "Moncton Healthcare Job Fair - Moncton Career Fair",
+"venue": "Moncton",
+"address": "Job Fair, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://www.eventbrite.com/e/moncton-healthcare-job-fair-moncton-career-fair-registration-2006103498567",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-18",
 "time": "18:30",
 "title": "SENB Youth Group",
 "venue": "St. Paul's United Church (Riverview)",
@@ -3940,6 +4011,20 @@
 ],
 "url": "https://www.instagram.com/p/DgNdsOygehZ/",
 "source": "@thefurnaceroommoncton (Instagram, T825 deep read)",
+"multi": false
+},
+{
+"date": "2027-01-18",
+"time": "",
+"title": "Card Club",
+"venue": "Lutz Mountain Heritage Museum",
+"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://lutzmtnheritage.ca/events/card-club-2/",
+"source": "Lutz Mountain Heritage Museum",
 "multi": false
 },
 {
@@ -5576,6 +5661,20 @@
 "multi": false
 },
 {
+"date": "2027-01-25",
+"time": "",
+"title": "Card Club",
+"venue": "Lutz Mountain Heritage Museum",
+"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://lutzmtnheritage.ca/events/card-club/",
+"source": "Lutz Mountain Heritage Museum",
+"multi": false
+},
+{
 "date": "2027-01-26",
 "time": "10:15",
 "title": "Toddler Time (EN)",
@@ -7203,6 +7302,20 @@
 "multi": false
 },
 {
+"date": "2027-02-01",
+"time": "",
+"title": "Card Club",
+"venue": "Lutz Mountain Heritage Museum",
+"address": "3143 Mountain Road, Moncton, NB E1G 2X1",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://lutzmtnheritage.ca/events/card-club-2/",
+"source": "Lutz Mountain Heritage Museum",
+"multi": false
+},
+{
 "date": "2027-02-02",
 "time": "10:15",
 "title": "Toddler Time (EN)",
@@ -7424,6 +7537,20 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-02-03",
+"time": "11:00",
+"title": "Seniors Presentation: Public Parking/Présentation aux aînés : Stationnement",
+"venue": "The Community Hub on Joyce",
+"address": "140 Joyce Avenue, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/seniors-presentation-public-parkingpresentation-aux-aines-stationnement-tickets-2006495732750",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -8041,7 +8168,7 @@
 "sports"
 ],
 "url": "https://www.facebook.com/events/28874447498900270/",
-"source": "IHW Wrestling (Facebook)",
+"source": "Town of Riverview (Facebook)",
 "multi": false
 },
 {
@@ -9296,6 +9423,21 @@
 },
 {
 "date": "2027-02-13",
+"time": "17:30",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248032927",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-13",
 "time": "19:00",
 "title": "(Men's Ice Hockey) Acadia vs. Moncton",
 "venue": "Université de Moncton Aigles Bleus (home games)",
@@ -9339,6 +9481,21 @@
 {
 "date": "2027-02-13",
 "time": "20:00",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248058002",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-02-13",
+"time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -9349,21 +9506,6 @@
 ],
 "url": "https://www.moncton.ca/en/media/3903",
 "source": "Royal Canadian Legion Branch #6 (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-13",
-"time": "22:30",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248032927",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -9618,21 +9760,6 @@
 ],
 "url": "https://monctonlivemusic.ca/event/tims-jam-moncton-dart-club-155/",
 "source": "Moncton Dart Club (weekly)",
-"multi": false
-},
-{
-"date": "2027-02-14",
-"time": "",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248058002",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -12838,6 +12965,20 @@
 },
 {
 "date": "2027-03-06",
+"time": "19:00",
+"title": "SUGAR SAMMY - MONCTON",
+"venue": "Aberdeen Cultural Centre",
+"address": "140 Botsford St, Moncton, NB E1C 4X5, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://allevents.in/moncton/sugar-sammy-moncton/200031418571909",
+"source": "Aberdeen Cultural Centre (Facebook, via AllEvents)",
+"multi": false
+},
+{
+"date": "2027-03-06",
 "time": "20:00",
 "title": "Hert et Rhéal LeBlanc",
 "venue": "Capitol Theatre",
@@ -14006,6 +14147,21 @@
 {
 "date": "2027-03-13",
 "time": "20:00",
+"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
+"venue": "Antlers Lounge",
+"address": "706 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"theatre",
+"nightlife"
+],
+"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248080068",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-03-13",
+"time": "20:00",
 "title": "Saturday Dance with Live Band - Legion Branch 6",
 "venue": "Royal Canadian Legion Branch #6",
 "address": "100 War Veterans Ave, Moncton, NB",
@@ -14214,21 +14370,6 @@
 ],
 "url": "https://monctonlivemusic.ca/event/tims-jam-moncton-dart-club-155/",
 "source": "Moncton Dart Club (weekly)",
-"multi": false
-},
-{
-"date": "2027-03-14",
-"time": "",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008248080068",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -19524,7 +19665,7 @@
 "music"
 ],
 "url": "https://www.songkick.com/concerts/43484752-rock-orchestra-by-candlelight-at-avenir-centre?utm_medium=organic&utm_source=microformat",
-"source": "Songkick (Moncton metro) + Broadway in Moncton (Facebook) + Avenir Centre (Facebook) + Tourism Southeast NB",
+"source": "Songkick (Moncton metro) + Avenir Centre (Facebook) + Tourism Southeast NB",
 "multi": false
 },
 {
@@ -22877,6 +23018,20 @@
 {
 "date": "2027-05-29",
 "time": "08:00",
+"title": "Karaoke at the Legion",
+"venue": "Royal Canadian Legion",
+"address": "31 Legion St, Hillsborough, NB E4H 2W7",
+"town": "Hillsborough",
+"types": [
+"nightlife"
+],
+"url": "https://tockify.com/connecting.albert.county/detail/3114/1811588400000",
+"source": "Connecting Albert County (Hillsborough community calendar)",
+"multi": false
+},
+{
+"date": "2027-05-29",
+"time": "08:00",
 "title": "The Moncton Market",
 "venue": "",
 "address": "120 Westmorland Street, Moncton, NB",
@@ -25422,6 +25577,132 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "08:00",
+"title": "Shediac Lobster Festival",
+"venue": "",
+"address": "Shediac, NB",
+"town": "Shediac",
+"types": [
+"community"
+],
+"url": "https://www.nbse.ca/shediac-lobster-festival",
+"source": "Tourism Southeast NB",
+"multi": true
+},
+{
+"date": "2027-07-03",
+"time": "08:00",
+"title": "The Moncton Market",
+"venue": "",
+"address": "120 Westmorland Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://www.nbse.ca/moncton-market",
+"source": "Tourism Southeast NB",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "10:00",
+"title": "Book Club: Historical Fiction (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "10:00",
+"title": "Moncton Anime-Fest 2027",
+"venue": "Moncton Coliseum",
+"address": "377 Killam Drive, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.com/e/moncton-anime-fest-2027-tickets-2004586638598",
+"source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "11:30",
+"title": "Les Saveurs du Monde / Global Lunch 2027",
+"venue": "Maison Tait House",
+"address": "293 Rue Main, Shediac, NB E4P 2A8",
+"town": "Shediac",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1131857602800050/",
+"source": "Maison Tait House (Shediac) (Facebook)",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "11:30",
+"title": "Queer Social Crafternoons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "14:00",
+"title": "Chinese Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "14:00",
+"title": "Dungeons & Dragons (EN)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-07-03",
+"time": "19:00",
+"title": "Le Succulent",
+"venue": "Parlee Beach Provincial park",
+"address": "Shediac, NB",
+"town": "Shediac",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1358862032938608/",
+"source": "Shediac Lobster Festival (Facebook)",
 "multi": false
 },
 {
