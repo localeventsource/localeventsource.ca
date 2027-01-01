@@ -1,469 +1,5 @@
 [
 {
-"date": "2026-12-31",
-"time": "10:00",
-"title": "Moncton Market Food Court",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"markets",
-"food"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "10:00",
-"title": "Morning Mingle (drop-in social)",
-"venue": "Uplands Baptist Church",
-"address": "398 Salisbury Rd, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/media/3903",
-"source": "Uplands Baptist Church (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "10:30",
-"title": "NYE MINI RAVE",
-"venue": "9 Zack Rd",
-"address": "9 Zack Road, Berry Mills, NB",
-"town": "Berry Mills",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/nye-mini-rave-tickets-2007768809557",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "12:00",
-"title": "New Year's Eve Family Fun Fest",
-"venue": "Downtown Place",
-"address": "150 Canada St., Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/new-years-eve-family-fun-fest",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "12:00",
-"title": "New Year's Eve Family Fun Fest in Moncton",
-"venue": "",
-"address": "150 Canada Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "https://www.nbse.ca/new-years-eve-family-fun-fest-moncton",
-"source": "Tourism Southeast NB",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "13:00",
-"title": "THURSDAY NOON CONFESSIONS AND 1PM MASSES AT OUR LADY OF MERCY CHURCH",
-"venue": "olol.liturgy",
-"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1554042099429975/",
-"source": "olol.liturgy (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "14:30",
-"title": "🎉 New Year’s Eve Family Fun Fest | Fête familiale de la veille du Nouvel An 🎉",
-"venue": "City of Moncton",
-"address": "150 Canada St, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "https://www.facebook.com/events/1788118046067519/",
-"source": "City of Moncton (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "16:00",
-"title": "Moncton Wildcats vs. Charlottetown Islanders",
-"venue": "Avenir Centre",
-"address": "150 Canada Street, Moncton, NB E1C 0V2",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://www.facebook.com/events/1832721457914575/",
-"source": "Avenir Centre (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "17:00",
-"title": "New Year's Eve 2027 at Tait House",
-"venue": "Tait House by Bower Boutique Hotels",
-"address": "293 Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/new-years-eve-2027-at-tait-house-tickets-2005095763404",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "Magnetic Hill Zoo, 125 Magic Mountain road, Moncton, NB",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-31",
-"time": "17:00",
-"title": "Wild Lights at Magnetic Hill Zoo",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://zoodemagnetichillzoo.ca/wild-lights",
-"source": "Magnetic Hill Zoo (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "18:00",
-"title": "Chris Colepaugh at Holy Whale (Fox n Hound)",
-"venue": "Holy Whale (Fox n Hound)",
-"address": "720 Coverdale Road, Riverview, NB E1B 3L8",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://monctonlivemusic.ca/events/",
-"source": "Moncton Live Music (listing)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "18:30",
-"title": "New YEARS EVE MASS AT OUR LADY OF MERCY..MESSE",
-"venue": "olol.liturgy",
-"address": "11 St-Andrews Rd, Pointe-du-Chene, NB E4P 5E4",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/2426230368194377/",
-"source": "olol.liturgy (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "19:00",
-"title": "Shediac's Most Exclusive New Year's Eve Party!",
-"venue": "Shediac",
-"address": "Main Street, Shediac, NB",
-"town": "Shediac",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.com/e/shediacs-most-exclusive-new-years-eve-party-tickets-2005659286918",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "19:30",
-"title": "New Year's Eve 2026 with DJ Ron Gallant",
-"venue": "Danse Natalie Pomerleau Dance",
-"address": "5 Keillor Street, Moncton, NB, Canada E1C 9N6",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.facebook.com/events/28256842904008128/",
-"source": "100089995267246 (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "20:00",
-"title": "Midnight Fever NYE with DRIPSTATE at The Furnace Room",
-"venue": "The Furnace Room",
-"address": "Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/DgsV2gJBF7a",
-"source": "thefurnaceroommoncton (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "20:00",
-"title": "Midnight Fever: New Years Eve at The Furnace Room",
-"venue": "The Furnace Room",
-"address": "191 Robinson Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/midnight-fever-new-years-eve-at-the-furnace-room-tickets-2006092207796",
-"source": "Eventbrite + The Furnace Room (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "20:00",
-"title": "RLC New Year's Eve Dance",
-"venue": "100064529896584",
-"address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
-"town": "Riverview",
-"types": [
-"arts"
-],
-"url": "https://www.facebook.com/events/2186686435307439/",
-"source": "100064529896584 (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "20:00",
-"title": "Sunday Sermon New Year's Eve Party!",
-"venue": "Holy Whale Beer Hall",
-"address": "391 Coverdale Road, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/sunday-sermon-new-years-eve-party-tickets-2002818986503",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "20:30",
-"title": "Jam with Tim at the Igloo (open jam)",
-"venue": "Igloo Beverage Room",
-"address": "300 Elmwood Dr, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://monctonlivemusic.ca/event/jam-with-tim-at-the-igloo-88/",
-"source": "Igloo Beverage Room (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "20:30",
-"title": "Midnight & Martinis '27 with Mike Tibz at Palette",
-"venue": "Palette Rooftop Bar (Canvas Hotel)",
-"address": "55 Queen St, Moncton",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DgqBBrYH3Gp/",
-"source": "@paletterooftopbar (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "21:00",
-"title": "New Year Eve party with BAREBONES",
-"venue": "Igloo Pub and Steakhouse",
-"address": "300 Elmwood Drive, Moncton, NB, Canada E1A 6V2",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.facebook.com/events/1202644695448866/",
-"source": "Barebones (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "21:00",
-"title": "New Year's Eve with Crushed Ice at Gallagher's (no cover)",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB E1C 1E5",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhOXJM_htyl/",
-"source": "gallaghersirishpubmoncton (Instagram)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "21:00",
-"title": "New Years Eve 2027 - With Station 11 - The Mainlanders - Everythingjax - Httphil - Tania Maillet",
-"venue": "Tide & Boar",
-"address": "700 Main Street, Moncton, NB E1C 1E4",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.tickettailor.com/events/tideandboargastropubinc/2607586",
-"source": "Tide & Boar + Tide & Boar Gastropub and Ballroom (Facebook)",
-"multi": true
-},
-{
-"date": "2026-12-31",
-"time": "21:00",
-"title": "NUIT DE LA TRAVERSÉE",
-"venue": "Crowne Plaza Moncton Downtown by IHG",
-"address": "1005 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/billets-nuit-de-la-traversee-2007378887289",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "22:00",
-"title": "New Year's Eve Party at Tide & Boar",
-"venue": "Tide & Boar Gastropub and Ballroom",
-"address": "700 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"food"
-],
-"url": "https://www.instagram.com/p/DgYkf91gSHK/",
-"source": "@tideandboar (Instagram, T825 deep read)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "22:00",
-"title": "NYE at the Igloo!",
-"venue": "Igloo Beverage Room",
-"address": "300 Elmwood Drive, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/nye-at-the-igloo-tickets-2005042814031",
-"source": "Eventbrite + Igloo Beverage Room (Facebook, via AllEvents)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "22:30",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008247393013",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "",
-"title": "eat make share: a taste of immigration",
-"venue": "Resurgo Place",
-"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
-"source": "City of Moncton",
-"multi": true
-},
-{
-"date": "2026-12-31",
-"time": "",
-"title": "GOTH NIGHT",
-"venue": "Xeroz Arcade Bar",
-"address": "234 St George St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "",
-"source": "Xeroz Arcade Bar",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "",
-"title": "New Year's Eve Bash with 2Thirsty Duo",
-"venue": "Route 6 Spicy Bar & Grill",
-"address": "1905 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/Route6grill/posts/pfbid0nV6euK7xavQjQficXysKt8EkZsjb4ZM7UsAp5vBJ2NhdH3GA8byN68HTU1gyHevGl",
-"source": "Route 6 Spicy Bar & Grill (Facebook)",
-"multi": false
-},
-{
-"date": "2026-12-31",
-"time": "",
-"title": "New Year's Eve Family Fun Fest",
-"venue": "Avenir Centre",
-"address": "150 Canada St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "https://www.instagram.com/p/DgptG9mh3Rf",
-"source": "City of Moncton (moncton) (Instagram)",
-"multi": false
-},
-{
 "date": "2027-01-01",
 "time": "12:00",
 "title": "New Year's Levee 2027 (live music, moose milk) - Legion Branch 6",
@@ -592,6 +128,20 @@
 },
 {
 "date": "2027-01-01",
+"time": "15:00",
+"title": "New Year's Levee with Grand Atlantic at Grady's",
+"venue": "Grady's Pub",
+"address": "3145 Main Street, Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhmDCP9jXt8/",
+"source": "gradys_pub (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-01",
 "time": "17:00",
 "title": "Daryn Hudson at Gallagher's",
 "venue": "Gallagher's Irish Pub",
@@ -704,21 +254,6 @@
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
 "source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "",
-"title": "Next Stop Comedy at Antlers Whiskey Lounge! - Moncton, NB",
-"venue": "Antlers Lounge",
-"address": "706 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"theatre",
-"nightlife"
-],
-"url": "https://www.eventbrite.com/e/next-stop-comedy-at-antlers-whiskey-lounge-moncton-nb-tickets-2008247432130",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -1054,20 +589,6 @@
 },
 {
 "date": "2027-01-02",
-"time": "20:00",
-"title": "Waiting For Dave @ Grady's Pub",
-"venue": "Grady's Pub",
-"address": "Salisbury, NB",
-"town": "Salisbury",
-"types": [
-"music"
-],
-"url": "https://www.facebook.com/events/1522302683072453/",
-"source": "Bluesday Tuesdays  (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2027-01-02",
 "time": "20:45",
 "title": "Adult Skating - Arthur-J.-LeBlanc Centre",
 "venue": "Arthur-J.-LeBlanc Centre (Olympic surface)",
@@ -1078,6 +599,20 @@
 ],
 "url": "https://www.dieppe.ca/en/explorer-et-s-amuser/arenas-et-patinage/patinage-public/",
 "source": "Arthur-J.-LeBlanc Centre (Olympic surface) (own page, weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "21:00",
+"title": "Waiting For Dave @ Grady's Pub",
+"venue": "Grady's Pub",
+"address": "Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"music"
+],
+"url": "https://www.facebook.com/events/1522302683072453/",
+"source": "Bluesday Tuesdays  (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1107,6 +642,20 @@
 ],
 "url": "https://www.townofriverview.ca/events/light-riverview",
 "source": "Riverfront Trail (gazebo) (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "",
+"title": "Saturday Afternoon Blues Matinee with Travis Furlong at Grady's",
+"venue": "Grady's Pub",
+"address": "3145 Main Street, Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"music"
+],
+"url": "https://www.instagram.com/p/DhmDCP9jXt8/",
+"source": "gradys_pub (Instagram)",
 "multi": false
 },
 {
@@ -1327,6 +876,21 @@
 },
 {
 "date": "2027-01-03",
+"time": "15:00",
+"title": "Sunday Open Mic with Grand Atlantic at Grady's",
+"venue": "Grady's Pub",
+"address": "3145 Main Street, Salisbury, NB",
+"town": "Salisbury",
+"types": [
+"music",
+"nightlife"
+],
+"url": "https://www.instagram.com/p/DhmDCP9jXt8/",
+"source": "gradys_pub (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-03",
 "time": "17:30",
 "title": "Public Skating - Family (Shediac)",
 "venue": "Festival Arena",
@@ -1382,8 +946,8 @@
 "nightlife",
 "community"
 ],
-"url": "https://monctonlivemusic.ca/event/new-years-levee/",
-"source": "Years Apart (organizer's own listing on Moncton Live Music)",
+"url": "https://www.brixexperience.com/",
+"source": "Brix Experience (own page)",
 "multi": false
 },
 {
