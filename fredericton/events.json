@@ -1,146 +1,5 @@
 [
 {
-"date": "2027-01-01",
-"time": "11:00",
-"title": "New Year's service and Archbishop's New Year's reception",
-"venue": "Christ Church Cathedral",
-"address": "150 Church Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://cccath.ca/calendar",
-"source": "Christ Church Cathedral (own page)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "12:00",
-"title": "18th Annual Snow Bowl and Chili Cook-Off (weather permitting)",
-"venue": "Fredericton Loyalist Rugby Club",
-"address": "20 Cityview Avenue, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://allevents.in/fredericton/18-annual-snow-bowl-and-chilli-cook-off/200031341626658",
-"source": "AllEvents",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "Lieutenant-Governor's New Year's Day Levee",
-"venue": "Government House",
-"address": "51 Woodstock Road, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"community"
-],
-"url": "https://www.gnb.ca/en/news/n-b.2026.12.lieutenant-governors-levee-welcomes-the-new-year-0683.html",
-"source": "Office of the Lieutenant-Governor (GNB news release, Dec 29)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "New Year's Day with Teacher's Pets at the Legion",
-"venue": "Royal Canadian Legion Fredericton Branch 4",
-"address": "Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
-"source": "musicinfreddy (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "15:00",
-"title": "New Year's Day Levee with The Fraser Family Band",
-"venue": "Speedbumps Sports Bar",
-"address": "102 Main St, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music",
-"family"
-],
-"url": "https://www.instagram.com/p/DhgO1rflCxU/",
-"source": "speedbumpssportsbar (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "15:00",
-"title": "Public Swim",
-"venue": "Fredericton Indoor Pool",
-"address": "79 Carrington Lane, Fredericton, NB E3A 5R5",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.fredericton.ca/en/recreation/fredericton-indoor-pool",
-"source": "Fredericton Indoor Pool (own page)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "20:00",
-"title": "Acoustic Ease at O'Hickey's",
-"venue": "O'Hickey's Irish Pub",
-"address": "514 Queen Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
-"source": "musicinfreddy (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "22:00",
-"title": "Southern Comfort at Dolan's",
-"venue": "Dolan's Pub",
-"address": "349 King Street, Fredericton, NB",
-"town": "Fredericton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/Dhkw9mHpPOz/",
-"source": "musicinfreddy (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "",
-"title": "New Year's Day parkrun (free 5k)",
-"venue": "Bill Thorpe Walking Bridge parkrun (start at Picaroons Roundhouse)",
-"address": "912 Union Street, Fredericton, NB E3A 5M5",
-"town": "Fredericton",
-"types": [
-"sports"
-],
-"url": "https://www.parkrun.ca/special-events/",
-"source": "parkrun Canada (own special-events page)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "",
-"title": "The Clock - open around the clock for New Year's Day",
-"venue": "Beaverbrook Art Gallery",
-"address": "703 Queen St, Fredericton, NB E3B 1C4",
-"town": "Fredericton",
-"types": [
-"arts"
-],
-"url": "https://www.facebook.com/events/1188460687165838/",
-"source": "Beaverbrook Art Gallery (Facebook + newsletter) + Tourism Fredericton",
-"multi": true
-},
-{
 "date": "2027-01-02",
 "time": "09:00",
 "title": "Bill Thorpe Walking Bridge parkrun (free 5k)",
@@ -168,6 +27,20 @@
 "url": "https://www.eventbrite.ca/e/culturefest-new-year-family-potluck-tickets-2006816360757",
 "source": "Eventbrite",
 "multi": false
+},
+{
+"date": "2027-01-02",
+"time": "12:00",
+"title": "The Clock | Extended 24-Hour New Year's Opening / Ouverture prolongée de 24 h du Nouvel An",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen St, Fredericton, NB E3B 1C4",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1188460687165838/",
+"source": "Beaverbrook Art Gallery (Facebook)",
+"multi": true
 },
 {
 "date": "2027-01-02",
@@ -336,6 +209,20 @@
 ],
 "url": "https://www.quilli.ca/",
 "source": "NBEX / Fredericton Exhibition (Exhibition Grounds, Capital Exhibit Centre)",
+"multi": true
+},
+{
+"date": "2027-01-02",
+"time": "",
+"title": "Still Here: Preserving Our Legacy",
+"venue": "Beaverbrook Art Gallery",
+"address": "703 Queen Street, Fredericton, NB",
+"town": "Fredericton",
+"types": [
+"arts"
+],
+"url": "https://www.frederictoncapitalregion.ca/see-do/festivals-events/calendar-events/still-here-preserving-our-legacy-0",
+"source": "Tourism Fredericton",
 "multi": true
 },
 {
@@ -653,14 +540,14 @@
 "date": "2027-01-06",
 "time": "14:00",
 "title": "Memory Café - Oromocto",
-"venue": "Fay Tidd Public Library",
-"address": "54 Miramichi Road, Oromocto, NB",
+"venue": "Fay Tidd Public Library 54 Miramichi Road Oromocto NB",
+"address": "58 Miramichi Rd, Oromocto, NB E2V 1S2",
 "town": "Oromocto",
 "types": [
 "community"
 ],
-"url": "https://alzheimer.ca/nb/en/whats-happening/events/memory-cafe-oromocto-3",
-"source": "Alzheimer Society of New Brunswick (own calendar)",
+"url": "https://www.facebook.com/events/1687868416467506/",
+"source": "AlzheimerNB (Facebook)",
 "multi": false
 },
 {
@@ -1661,6 +1548,20 @@
 },
 {
 "date": "2027-01-11",
+"time": "14:00",
+"title": "Memory Café - Grand Bay Westfield",
+"venue": "River Valley Room 609 River Valley Drive Oromocto NB",
+"address": "66 Chemin Broad, Oromocto, NB E2V 1C2",
+"town": "Oromocto",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1701237484713053/",
+"source": "AlzheimerNB (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-11",
 "time": "19:15",
 "title": "Beginner block class 1 (7:15pm-8:15pm) + social dancing (8:15pm-10pm)",
 "venue": "Charlotte Street Arts Centre",
@@ -1776,14 +1677,14 @@
 "date": "2027-01-13",
 "time": "14:00",
 "title": "Memory Café - Fredericton",
-"venue": "Shannex",
-"address": "610 Cliffe Street, Fredericton, NB",
+"venue": "Shannex 610 Cliffe street Fredericton NB",
+"address": "Neill Hall, 610 Cliffe St, Fredericton, NB E3A 0C4",
 "town": "Fredericton",
 "types": [
 "community"
 ],
-"url": "https://alzheimer.ca/nb/en/whats-happening/events/memory-cafe-fredericton-18",
-"source": "Alzheimer Society of New Brunswick (own calendar)",
+"url": "https://www.facebook.com/events/2143084356337982/",
+"source": "AlzheimerNB (Facebook)",
 "multi": false
 },
 {
@@ -1805,13 +1706,13 @@
 "time": "18:30",
 "title": "The Other Side of the Glass | A Dry January Tasting @ The Rogue!",
 "venue": "The Lunar Rogue Pub",
-"address": "625 King St, Fredericton, NB E3B 1E9, Fredericton, NB",
+"address": "625 King St, Fredericton, NB E3B 1E9",
 "town": "Fredericton",
 "types": [
 "food"
 ],
-"url": "https://allevents.in/fredericton/the-other-side-of-the-glass-a-dry-january-tasting-the-rogue/200031278470321",
-"source": "The Lunar Rogue Pub (Facebook, via AllEvents) + The Lunar Rogue Pub (Facebook)",
+"url": "https://www.facebook.com/events/1660509195865376/",
+"source": "The Lunar Rogue Pub (Facebook)",
 "multi": false
 },
 {

@@ -1,120 +1,5 @@
 [
 {
-"date": "2027-01-01",
-"time": "10:00",
-"title": "Drift Into the New Year: 1st Annual New Year's Day Brunch",
-"venue": "Drifter Brew Co.",
-"address": "141 Hampton Rd, Rothesay, NB E2E 2N6",
-"town": "Rothesay",
-"types": [
-"food"
-],
-"url": "https://www.facebook.com/events/1677373397217032/",
-"source": "Drifter Brew Co. (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "10:30",
-"title": "New Year's Day Resolution Walk/Run (3 km, free)",
-"venue": "Spooner Island trail (parking lot)",
-"address": "56 Cemetery Road, Hampton, NB",
-"town": "Hampton",
-"types": [
-"sports"
-],
-"url": "https://www.facebook.com/events/1138549235843908/",
-"source": "Balance & Beyond Wellness (own Facebook event, via Apify)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "12:00",
-"title": "New Year's Day Skate 2027",
-"venue": "Rothesay Arena",
-"address": "65 Hampton Road, Rothesay, NB E2E 5L6",
-"town": "Rothesay",
-"types": [
-"family"
-],
-"url": "https://www.facebook.com/events/3527591664295133/",
-"source": "Town of Rothesay (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "Yip Cider Tour",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K4",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://www.discoversaintjohn.com/event/yip-cider-tour",
-"source": "Discover Saint John + Yip Cider (own page)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "15:00",
-"title": "Yip Cider Tour",
-"venue": "Yip Cider",
-"address": "3015 Route 845, Long Reach, NB E5S 2K4",
-"town": "Long Reach",
-"types": [
-"food"
-],
-"url": "https://yipcider.ca/pages/tastings-and-tours",
-"source": "Yip Cider (own page)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "16:30",
-"title": "Holiday Dreamland Light Display",
-"venue": "Quispamsis Arts & Culture Park",
-"address": "12 Landing Court, Quispamsis, NB",
-"town": "Quispamsis",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/holiday-dreamland-light-display-0",
-"source": "Discover Saint John + Town of Quispamsis",
-"multi": true
-},
-{
-"date": "2027-01-01",
-"time": "22:00",
-"title": "DJ Mike Redblue: No Sleep. Celebrate. (doors 10 PM, 19+)",
-"venue": "Five & Dime",
-"address": "40 Grannan St, Saint John, NB",
-"town": "Saint John",
-"types": [
-"music",
-"nightlife"
-],
-"url": "https://www.instagram.com/p/DhqQHhfo-56/",
-"source": "mike.redblue (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "",
-"title": "Explore the Lights at Hampton's Town Square",
-"venue": "Hampton Town Square",
-"address": "625 Main Street, Hampton, NB",
-"town": "Hampton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.discoversaintjohn.com/event/explore-lights-hamptons-town-square-0",
-"source": "Discover Saint John (Town of Hampton contact)",
-"multi": true
-},
-{
 "date": "2027-01-02",
 "time": "08:00",
 "title": "Quispamsis Lions Big Breakfast",
@@ -1140,6 +1025,20 @@
 },
 {
 "date": "2027-01-07",
+"time": "18:00",
+"title": "Disney Lorcana",
+"venue": "Heroes' Beacon",
+"address": "25 Charlotte Street, Saint John, NB E2L 2H3",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://heroesbeacon.com/events/disney-lorcana/",
+"source": "Heroes' Beacon",
+"multi": false
+},
+{
+"date": "2027-01-07",
 "time": "18:30",
 "title": "Write Now Saint John",
 "venue": "The Write Cup Bookstore Cafe",
@@ -1580,20 +1479,6 @@
 ],
 "url": "https://cdn.cyberimpact.com/clients/18184/public/60d9902e-9d3a-4f18-998e-4b1b32e2a6a7/image/Jan2027.png",
 "source": "Saint John Free Public Library (Market Square) (weekly)",
-"multi": false
-},
-{
-"date": "2027-01-09",
-"time": "11:00",
-"title": "PRUDE's Annual General Meeting",
-"venue": "PRUDE Inc",
-"address": "1 Market Square Unit W301 (3rd floor), Saint John, NB E2L 4Z6",
-"town": "Saint John",
-"types": [
-"community"
-],
-"url": "https://yoursaintjohn.ca/events/prudes-annual-general-meeting/",
-"source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
 {
@@ -3389,6 +3274,20 @@
 {
 "date": "2027-01-19",
 "time": "17:00",
+"title": "Free Magic the Gathering Drop In !",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1919205979522036/",
+"source": "The Forgotten Fern Oddities (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "17:00",
 "title": "Free Magic: The Gathering drop-in (register)",
 "venue": "The Forgotten Fern Oddities",
 "address": "96 Princess Street, Saint John, NB E2L 1K4",
@@ -3657,6 +3556,20 @@
 {
 "date": "2027-01-21",
 "time": "17:00",
+"title": "Introduction to Dungeons & Dragons",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2116995008985952/",
+"source": "The Forgotten Fern Oddities (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "17:00",
 "title": "Introduction to Dungeons & Dragons (free)",
 "venue": "The Forgotten Fern Oddities",
 "address": "96 Princess Street, Saint John, NB E2L 1K4",
@@ -3680,6 +3593,20 @@
 ],
 "url": "https://yoursaintjohn.ca/events/chroma-creative-night/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "18:30",
+"title": "Creative Night at Chroma",
+"venue": "Chroma NB",
+"address": "200 Carmarthen Street, Saint John, NB",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.eventbrite.ca/e/creative-night-at-chroma-tickets-2006213000089",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4105,7 +4032,7 @@
 "music"
 ],
 "url": "https://marketsquaresj.com/event/live-local-with-the-partyline-band/",
-"source": "Market Square + Market Square (Facebook) + Discover Saint John",
+"source": "Market Square + Your Saint John community calendar (Country 94 / K100) + Market Square (Facebook) + Discover Saint John",
 "multi": false
 },
 {
@@ -4195,6 +4122,20 @@
 {
 "date": "2027-01-23",
 "time": "18:00",
+"title": "Green Witch Winter Warmer",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/876127668896827/",
+"source": "The Forgotten Fern Oddities (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "18:00",
 "title": "Green Witch Winter Warmer: herbal tea class (register)",
 "venue": "The Forgotten Fern Oddities",
 "address": "96 Princess Street, Saint John, NB E2L 1K4",
@@ -4205,6 +4146,20 @@
 ],
 "url": "https://www.facebook.com/events/876127668896827/",
 "source": "The Forgotten Fern Oddities (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "18:00",
+"title": "Mini Beetle Cloche Workshop",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess st, Saint John, NB, Canada E2L 1K7",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1230423979563664/",
+"source": "The Forgotten Fern Oddities (Facebook)",
 "multi": false
 },
 {
@@ -4373,6 +4328,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-gatineau-olympiques-1",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "16:00",
+"title": "Green Witch Winter Warmer",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/992779940567075/",
+"source": "The Forgotten Fern Oddities (Facebook)",
 "multi": false
 },
 {
@@ -5298,6 +5267,20 @@
 "multi": false
 },
 {
+"date": "2027-02-02",
+"time": "17:00",
+"title": "Introduction to Dungeons & Dragons",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2060130078001969/",
+"source": "The Forgotten Fern Oddities (Facebook)",
+"multi": false
+},
+{
 "date": "2027-02-03",
 "time": "12:00",
 "title": "Aligning Passion with Profession: Your Soul's Journey - Saint John",
@@ -5647,6 +5630,20 @@
 ],
 "url": "https://uptownsj.com/event/saturday-early-karaoke/2027-02-06/",
 "source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-02-06",
+"time": "18:00",
+"title": "Valentines Entomology Workshop",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess st, Saint John, NB, Canada E2L 1K7",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/3848003608688715/",
+"source": "The Forgotten Fern Oddities (Facebook)",
 "multi": false
 },
 {
@@ -6565,6 +6562,20 @@
 },
 {
 "date": "2027-02-18",
+"time": "17:00",
+"title": "Free Magic the Gathering Drop In",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1561204149151511/",
+"source": "The Forgotten Fern Oddities (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-18",
 "time": "19:00",
 "title": "February Meeting: To be announced",
 "venue": "Annex",
@@ -6913,6 +6924,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-02-22",
+"time": "17:00",
+"title": "Owl needle felting workshop",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess st, Saint John, NB, Canada E2L 1K7",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/2932285590475802/",
+"source": "The Forgotten Fern Oddities (Facebook)",
 "multi": false
 },
 {
@@ -16435,6 +16460,48 @@
 "theatre"
 ],
 "url": "https://uptownsj.com/event/we-were-here/2027-07-03/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-07-04",
+"time": "17:00",
+"title": "Early Sunday Karaoke",
+"venue": "R-Bar",
+"address": "2 Charlotte Street, Saint John, NB E2L 2J7",
+"town": "Saint John",
+"types": [
+"nightlife"
+],
+"url": "https://uptownsj.com/event/early-sunday-karaoke/2027-07-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-07-04",
+"time": "19:30",
+"title": "LADY DAY AT EMERSON'S BAR & GRILL",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/lady-day-at-emersons-bar-grill/2027-07-04/",
+"source": "Uptown Saint John",
+"multi": false
+},
+{
+"date": "2027-07-04",
+"time": "19:30",
+"title": "We Were Here",
+"venue": "The BMO Studio Theatre",
+"address": "112 Princess St, 112 Princess St, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://uptownsj.com/event/we-were-here/2027-07-04/",
 "source": "Uptown Saint John",
 "multi": false
 },

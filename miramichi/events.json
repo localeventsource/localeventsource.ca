@@ -2810,7 +2810,7 @@
 "community"
 ],
 "url": "https://www.eventbrite.ca/e/greater-miramichi-regional-housing-and-construction-forum-2027-tickets-2003914848255",
-"source": "Eventbrite",
+"source": "Eventbrite + AllEvents",
 "multi": false
 },
 {
@@ -3917,20 +3917,6 @@
 ],
 "url": "https://www.facebook.com/events/1501916954386376/",
 "source": "Carrefour communautaire Beausoleil (Theatre Gilles-Laplante) (Facebook) + Discover Miramichi",
-"multi": false
-},
-{
-"date": "2027-04-23",
-"time": "20:00",
-"title": "John Muirhead - The Never Ending Road Tour",
-"venue": "New Maritime Beer Company",
-"address": "55 Newcastle Boulevard, Miramichi, NB",
-"town": "Miramichi",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/john-muirhead-the-never-ending-road-tour-tickets-2005970869871",
-"source": "Eventbrite",
 "multi": false
 },
 {

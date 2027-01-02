@@ -1,291 +1,5 @@
 [
 {
-"date": "2027-01-01",
-"time": "10:00",
-"title": "Moncton Market Food Court",
-"venue": "Moncton Market",
-"address": "120 Westmorland St., Moncton, NB E1C 0R9",
-"town": "Moncton",
-"types": [
-"markets",
-"food"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
-"source": "City of Moncton",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "12:00",
-"title": "New Year's Levee 2027 (live music, moose milk) - Legion Branch 6",
-"venue": "Royal Canadian Legion Branch #6",
-"address": "100 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community",
-"music"
-],
-"url": "https://www.royalcanadianlegionbranch6moncton.com",
-"source": "Royal Canadian Legion Branch 6 (own page)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "Dorchester's 33rd Annual Polar Dip",
-"venue": "Palmer's Pond",
-"address": "5095 Hwy 106, Dorchester, NB",
-"town": "",
-"types": [
-"community"
-],
-"url": "https://www.instagram.com/p/DhSogOAmwqo/",
-"source": "tantramarnb (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "New Year's Day in Moncton!",
-"venue": "Crossman Community Centre",
-"address": "99 Wynwood Drive, Moncton, NB E1A 2M4",
-"town": "Moncton",
-"types": [
-"family"
-],
-"url": "https://www.moncton.ca/en/things-do/events/calendar/new-years-day-moncton",
-"source": "City of Moncton + Tourism Southeast NB + City of Moncton (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "New Year's Day Levee",
-"venue": "Royal Canadian Legion Shediac Branch 33",
-"address": "386 Rue Main, Shediac, NB E4P 2G1",
-"town": "Shediac",
-"types": [
-"community"
-],
-"url": "https://www.facebook.com/events/1940468030653801/",
-"source": "Royal Canadian Legion Shediac Branch 33 (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "13:00",
-"title": "Riverview's New Year's Day Levee",
-"venue": "Riverview Town Hall",
-"address": "30 Honour House Court, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community"
-],
-"url": "https://www.nbse.ca/riverviews-new-years-day-levee",
-"source": "Tourism Southeast NB + Town of Riverview (own page)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "14:00",
-"title": "New Year's Day Levee with Pier 19 (doors noon)",
-"venue": "Noteworthy Brewing Co.",
-"address": "24 Rideout Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhgQ6mMBu3e/",
-"source": "noteworthybrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "14:00",
-"title": "New Year's Day Levee with The Divorcees (doors noon)",
-"venue": "Chris Rock Tavern",
-"address": "Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhiEpgozG8R/",
-"source": "chrisrocktavern (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "14:00",
-"title": "New Year's Levee at Cheers",
-"venue": "Cheers Beverage Room",
-"address": "Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://monctonlivemusic.ca/event/new-years-levee/",
-"source": "Years Apart (organizer's own listing on Moncton Live Music)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "14:00",
-"title": "Public Swim ($3) - Greater Moncton YMCA",
-"venue": "Greater Moncton YMCA",
-"address": "30 War Veterans Ave, Moncton, NB",
-"town": "Moncton",
-"types": [
-"sports"
-],
-"url": "https://moncton.ymca.ca/wp-content/uploads/2026/12/VH-Program-Schedule-Holiday-2026-V2.pdf",
-"source": "Greater Moncton YMCA (own page, weekly)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "15:00",
-"title": "New Year's Levee with Grand Atlantic at Grady's",
-"venue": "Grady's Pub",
-"address": "3145 Main Street, Salisbury, NB",
-"town": "Salisbury",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhmDCP9jXt8/",
-"source": "gradys_pub (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "17:00",
-"title": "Daryn Hudson at Gallagher's",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/Dhir1Y7Bsnu/",
-"source": "gallaghersirishpubmoncton (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "17:00",
-"title": "Wild Lights",
-"venue": "Magnetic Hill Zoo",
-"address": "125 Magic Mountain Rd, Moncton, NB E1G 4V7",
-"town": "Moncton",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.nbse.ca/wild-lights",
-"source": "Tourism Southeast NB + Magnetic Hill Zoo (own page)",
-"multi": true
-},
-{
-"date": "2027-01-01",
-"time": "17:00",
-"title": "Wild Lights at the Magnetic Hill Zoo / Zoo en Lumières au Zoo de Magnetic Hill",
-"venue": "Magnetic Hill Zoo",
-"address": "112 Chemin Mountain, Moncton, NB E1C",
-"town": "Moncton",
-"types": [
-"holiday"
-],
-"url": "https://www.facebook.com/events/1654262106238794/",
-"source": "Magnetic Hill Zoo (Facebook)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "18:00",
-"title": "New Year's Day Levee with Pat Russell and Andrew Long (no cover, doors noon)",
-"venue": "Noteworthy Brewing Co.",
-"address": "24 Rideout Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/DhinY6dhzrO/",
-"source": "noteworthybrewing (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "18:30",
-"title": "Hair of the Dog: Refresh & Reset (cocktail class)",
-"venue": "Brix Experience",
-"address": "245 St George St, Moncton, NB E1C 1W2",
-"town": "Moncton",
-"types": [
-"food",
-"nightlife",
-"community"
-],
-"url": "https://www.brixexperience.com/",
-"source": "Brix Experience (own page) via AllEvents",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "21:00",
-"title": "Fired Up at Moncton Dart Club",
-"venue": "Moncton Dart Club",
-"address": "28 Eaton St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://monctonlivemusic.ca/event/fired-up-moncton-dart-club-2027-01-01/",
-"source": "Moncton Live Music (listing)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "21:00",
-"title": "Living Out Loud at Gallagher's",
-"venue": "Gallagher's Irish Pub",
-"address": "751 Main St, Moncton, NB",
-"town": "Moncton",
-"types": [
-"music"
-],
-"url": "https://www.instagram.com/p/Dhir1Y7Bsnu/",
-"source": "gallaghersirishpubmoncton (Instagram)",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "22:00",
-"title": "01 : 01 NEW ERA ( Indian New Years Party )",
-"venue": "COSMO Dance Nightclub",
-"address": "837 Main Street, Moncton, NB",
-"town": "Moncton",
-"types": [
-"nightlife"
-],
-"url": "https://www.eventbrite.ca/e/01-01-new-era-indian-new-years-party-tickets-2005947761754",
-"source": "Eventbrite",
-"multi": false
-},
-{
-"date": "2027-01-01",
-"time": "",
-"title": "Light Up Riverview (lights on the Riverfront Trail)",
-"venue": "Riverfront Trail (gazebo)",
-"address": "359 Coverdale Rd, Riverview, NB",
-"town": "Riverview",
-"types": [
-"community",
-"holiday"
-],
-"url": "https://www.townofriverview.ca/events/light-riverview",
-"source": "Riverfront Trail (gazebo) (weekly)",
-"multi": false
-},
-{
 "date": "2027-01-02",
 "time": "08:00",
 "title": "Dieppe Market",
@@ -574,6 +288,20 @@
 {
 "date": "2027-01-02",
 "time": "18:30",
+"title": "The Winter Citrus & Herb Showcase",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1478585210456273/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-02",
+"time": "18:30",
 "title": "The Winter Citrus & Herb Showcase (cocktail class)",
 "venue": "Brix Experience",
 "address": "245 St George St, Moncton, NB E1C 1W2",
@@ -647,6 +375,20 @@
 {
 "date": "2027-01-02",
 "time": "",
+"title": "eat make share: a taste of immigration",
+"venue": "Resurgo Place",
+"address": "20 Mountain Rd., Moncton, NB E1C 2J8",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/eat-make-share-a-taste-immigration",
+"source": "City of Moncton",
+"multi": true
+},
+{
+"date": "2027-01-02",
+"time": "",
 "title": "Echoes of Yesterday - art exhibit by The Salvaged Muse (EN/FR)",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -714,6 +456,20 @@
 ],
 "url": "https://allevents.in/shediac/vision-board-restorative-yoga/200031168671452",
 "source": "AllEvents",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "11:00",
+"title": "(New!) Sunday Brunch with Chef Linda",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1695137158879130/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -966,6 +722,20 @@
 {
 "date": "2027-01-03",
 "time": "18:30",
+"title": "New Year, New Cheers!",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1834484227880746/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-03",
+"time": "18:30",
 "title": "New Year, New Cheers! (cocktail class)",
 "venue": "Brix Experience",
 "address": "245 St George St, Moncton, NB E1C 1W2",
@@ -1034,6 +804,21 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-04",
+"time": "10:00",
+"title": "Moncton Market Food Court",
+"venue": "Moncton Market",
+"address": "120 Westmorland St., Moncton, NB E1C 0R9",
+"town": "Moncton",
+"types": [
+"markets",
+"food"
+],
+"url": "https://www.moncton.ca/en/things-do/events/calendar/moncton-market-food-court",
+"source": "City of Moncton",
 "multi": false
 },
 {
@@ -1320,14 +1105,14 @@
 "date": "2027-01-05",
 "time": "19:00",
 "title": "Bi-Weekly Tuesday Night Crib",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "community"
 ],
 "url": "https://www.facebook.com/events/1143563655106470/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -1496,6 +1281,20 @@
 ],
 "url": "https://www.facebook.com/events/1445224054266454/",
 "source": "Capitol Theatre (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-06",
+"time": "18:00",
+"title": "A Taste of Thailand",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/4589240094678369/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -1710,6 +1509,20 @@
 },
 {
 "date": "2027-01-07",
+"time": "18:00",
+"title": "Tomahawk Pork Chop",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1851552512798802/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-07",
 "time": "18:30",
 "title": "Canada's Drag Race semi-final viewing party with Chiquita Mère and Paolo Perfección",
 "venue": "Shediac Multipurpose Centre",
@@ -1735,6 +1548,20 @@
 ],
 "url": "https://www.mcsweeneytheatreco.com/calendar.html",
 "source": "McSweeney's Dinner Theatre (own page)",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "18:30",
+"title": "The “Girly Pop” Vodka Bar",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2594357707730859/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -3577,6 +3404,20 @@
 },
 {
 "date": "2027-01-13",
+"time": "18:00",
+"title": "The Pizza Guy’s Pop-up Pizza Masterclass",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"markets"
+],
+"url": "https://www.facebook.com/events/29676605065325995/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-13",
 "time": "19:00",
 "title": "Dart Night at the Legion",
 "venue": "Royal Canadian Legion",
@@ -3676,6 +3517,20 @@
 {
 "date": "2027-01-14",
 "time": "18:00",
+"title": "(New!) Burger Fest: Burger Masterclass with Linda & Marcel",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1735787281610565/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "18:00",
 "title": "Burger Fest: Burger Masterclass with Linda & Marcel",
 "venue": "Brix Experience",
 "address": "245 St George St, Moncton, NB E1C 1W2",
@@ -3685,6 +3540,20 @@
 ],
 "url": "https://www.brixexperience.com/events",
 "source": "Brix Experience (own page)",
+"multi": false
+},
+{
+"date": "2027-01-14",
+"time": "18:30",
+"title": "The Sparkly & Sweet Hour",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2424325141661504/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -3804,14 +3673,14 @@
 "date": "2027-01-15",
 "time": "18:00",
 "title": "Cooking with Duck",
-"venue": "Brix Experience",
+"venue": "brixexperience",
 "address": "245 St George St, Moncton, NB E1C 1W2",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://www.brixexperience.com/events",
-"source": "Brix Experience (own page)",
+"url": "https://www.facebook.com/events/1197183872703907/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -3854,6 +3723,20 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-01-15-1830-Fun-on-Ice",
 "source": "City of Dieppe",
+"multi": false
+},
+{
+"date": "2027-01-15",
+"time": "18:30",
+"title": "The Great Old Fashioned Workshop",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1947538306412144/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -4041,6 +3924,20 @@
 },
 {
 "date": "2027-01-16",
+"time": "12:00",
+"title": "Workshop: Italian Baking",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1182050081316354/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
 "time": "13:00",
 "title": "(Women's Volleyball) Memorial vs. Moncton",
 "venue": "Université de Moncton Aigles Bleus (home games)",
@@ -4093,6 +3990,21 @@
 ],
 "url": "",
 "source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "14:00",
+"title": "LAST LIGHT Day Dance Party",
+"venue": "Soeur Claudette Cocktails Inc.",
+"address": "149 John Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"arts",
+"holiday"
+],
+"url": "https://www.eventbrite.com/e/last-light-day-dance-party-tickets-2008288006489",
+"source": "Eventbrite",
 "multi": false
 },
 {
@@ -4155,6 +4067,20 @@
 {
 "date": "2027-01-16",
 "time": "18:00",
+"title": "Pasta Class: Learn to Make Cannelloni",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1590523543103191/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "18:00",
 "title": "VEILED - A Midnight Gala (Masked Party)",
 "venue": "Lutz Mountain Heritage Museum & Meeting House",
 "address": "3143 Mountain Road, Moncton, NB",
@@ -4164,6 +4090,20 @@
 ],
 "url": "https://www.eventbrite.com/e/veiled-a-midnight-gala-masked-party-tickets-2005787529495",
 "source": "Eventbrite",
+"multi": false
+},
+{
+"date": "2027-01-16",
+"time": "18:30",
+"title": "Drink Outside the Box! Savory & Umami Frontiers",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2630196340827820/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -4266,6 +4206,20 @@
 ],
 "url": "https://www.instagram.com/p/DhgRu-ZMjiw/",
 "source": "happycraftbrewing (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "11:00",
+"title": "How to Eat with Your Hands: A Roti Workshop with Khalil Akhtar",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1000685716096855/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -4849,14 +4803,14 @@
 "date": "2027-01-20",
 "time": "18:00",
 "title": "French Bistro Classics",
-"venue": "Brix Experience",
+"venue": "brixexperience",
 "address": "245 St George St, Moncton, NB E1C 1W2",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://www.brixexperience.com/events",
-"source": "Brix Experience (own page)",
+"url": "https://www.facebook.com/events/1540093267966473/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -5085,6 +5039,34 @@
 },
 {
 "date": "2027-01-21",
+"time": "18:00",
+"title": "Pescatarian Perfection: Salmon Wellington",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1791891582943541/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "18:30",
+"title": "Tropical Escape (Girl’s Night Out)",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1523578242983107/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-21",
 "time": "19:30",
 "title": "HubCap Comedy Festival: St Louis Bar & Grill Dieppe",
 "venue": "St. Louis Bar & Grill Moncton",
@@ -5213,6 +5195,20 @@
 {
 "date": "2027-01-22",
 "time": "18:00",
+"title": "(New!) From Nonna’s Kitchen",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1851303172954171/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "18:00",
 "title": "Legion Cards",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -5236,6 +5232,34 @@
 ],
 "url": "https://www.facebook.com/events/989164780282574/",
 "source": "Centre des arts et de la culture de Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "18:00",
+"title": "So You Think You Know Wine? Blind Tasting for Beginners",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1842276280154610/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "18:30",
+"title": "Cocktail Classes The Espresso Martini Club",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"nightlife"
+],
+"url": "https://www.facebook.com/events/1200729139200551/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -5496,14 +5520,14 @@
 "date": "2027-01-23",
 "time": "10:00",
 "title": "Knife Sharpening Clinic with Adam Sweet",
-"venue": "Brix Experience",
+"venue": "brixexperience",
 "address": "245 St George St, Moncton, NB E1C 1W2",
 "town": "Moncton",
 "types": [
 "community"
 ],
-"url": "https://www.brixexperience.com/events",
-"source": "Brix Experience (own page)",
+"url": "https://www.facebook.com/events/1149332264573137/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -5649,6 +5673,34 @@
 },
 {
 "date": "2027-01-23",
+"time": "18:00",
+"title": "Spanish Paella",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2401552380593968/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "18:30",
+"title": "Big Bold Reds",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2244245976446042/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-23",
 "time": "18:30",
 "title": "Fierté Dieppe Pride annual general meeting",
 "venue": "Maison de jeunes de Dieppe Youth House",
@@ -5659,6 +5711,20 @@
 ],
 "url": "https://www.instagram.com/p/DhTmsH1mz4X/",
 "source": "fiertedieppepride (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "18:30",
+"title": "Let the Fun Be-Gin",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2371528270054382/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -5904,6 +5970,20 @@
 },
 {
 "date": "2027-01-24",
+"time": "11:00",
+"title": "Sunday Brunch International Series: North Africa",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1510653707866136/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-24",
 "time": "12:00",
 "title": "Book Club: Sunday Afternoon (FR)",
 "venue": "Moncton Public Library",
@@ -6042,6 +6122,20 @@
 ],
 "url": "https://www.gallaghersirishpub.ca/live-music-events",
 "source": "Gallagher's Irish Pub (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "18:30",
+"title": "Love Letter to Vodka",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1572523651600043/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -6593,6 +6687,20 @@
 {
 "date": "2027-01-27",
 "time": "18:00",
+"title": "Burger Fest: Burger Masterclass with Chef Jacob Brazil",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1985637609082727/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-27",
+"time": "18:00",
 "title": "French Conversation Circle",
 "venue": "Moncton Public Library",
 "address": "644 Main Street, Moncton, NB",
@@ -6748,6 +6856,20 @@
 {
 "date": "2027-01-28",
 "time": "18:00",
+"title": "All About Beef",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1924009165262560/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "18:00",
 "title": "HubCap Comedy Festival: Gallagher's Irish Pub",
 "venue": "Gallagher's Irish Pub",
 "address": "751 Main St, Moncton, NB E1C 1E5",
@@ -6757,6 +6879,20 @@
 ],
 "url": "https://www.showpass.com/gallaghers-irish-pub/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-28",
+"time": "18:30",
+"title": "The Botanical Gin Bar",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1731298732031160/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -7001,6 +7137,20 @@
 },
 {
 "date": "2027-01-29",
+"time": "18:00",
+"title": "Pizza Party with Chef Linda",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1511173207629919/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-29",
 "time": "18:30",
 "title": "Plaisirs sur glace / Fun on Ice",
 "venue": "City of Dieppe",
@@ -7011,6 +7161,20 @@
 ],
 "url": "https://www.facebook.com/events/1173461965440324/",
 "source": "City of Dieppe (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-29",
+"time": "18:30",
+"title": "The Daiquiri Evolution",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2383507939127938/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -7343,6 +7507,20 @@
 },
 {
 "date": "2027-01-30",
+"time": "10:00",
+"title": "Pasta Workshop with Chef Marcel",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1157488703737207/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-30",
 "time": "10:30",
 "title": "Storytime (EN/FR)",
 "venue": "Moncton Public Library (kids & family calendar)",
@@ -7453,6 +7631,34 @@
 ],
 "url": "https://www.showpass.com/tire-shack-brewing-co-2/",
 "source": "HubCap Comedy Festival de l'humour (Showpass)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "18:00",
+"title": "Seafood Extravaganza",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2226536604608649/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-01-30",
+"time": "18:30",
+"title": "The Velvet Textures (Sours & Flips)",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1070469426083135/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -8192,6 +8398,20 @@
 {
 "date": "2027-02-03",
 "time": "18:00",
+"title": "Pizza Party with Chef Marcel",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1894539908342265/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-03",
+"time": "18:00",
 "title": "Running Room Moncton Free Run Club",
 "venue": "Running Room Moncton (Landing at the Bend)",
 "address": "300 Main St, Moncton, NB",
@@ -8303,6 +8523,34 @@
 },
 {
 "date": "2027-02-04",
+"time": "18:00",
+"title": "Beef It Up",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/3309812446020925/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-04",
+"time": "18:30",
+"title": "Sweet & Sparkling Girl’s Night",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1718496366688543/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-04",
 "time": "20:30",
 "title": "Jam with Tim at the Igloo (open jam)",
 "venue": "Igloo Beverage Room",
@@ -8375,6 +8623,20 @@
 {
 "date": "2027-02-05",
 "time": "18:00",
+"title": "Goan Thaali",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2229230604372576/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "18:00",
 "title": "Legion Cards",
 "venue": "Royal Canadian Legion",
 "address": "31 Legion St, Hillsborough, NB E4H 2W7",
@@ -8389,6 +8651,20 @@
 {
 "date": "2027-02-05",
 "time": "18:30",
+"title": "(New!) Wines from South Africa",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"food"
+],
+"url": "https://www.facebook.com/events/1720275269774314/",
+"source": "brixexperience (Facebook)",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "18:30",
 "title": "Fun on Ice",
 "venue": "Place 1604",
 "address": "333 Avenue Acadie, Dieppe, NB E1A 0G3",
@@ -8398,6 +8674,20 @@
 ],
 "url": "https://calendrier-calendar.dieppe.ca/default/Detail/2027-02-05-1830-Fun-on-Ice",
 "source": "City of Dieppe",
+"multi": false
+},
+{
+"date": "2027-02-05",
+"time": "18:30",
+"title": "The Global Highball",
+"venue": "brixexperience",
+"address": "245 St George St, Moncton, NB E1C 1W2",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2232962783952642/",
+"source": "brixexperience (Facebook)",
 "multi": false
 },
 {
@@ -9795,14 +10085,14 @@
 "date": "2027-02-13",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/1926838778304420/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -10078,14 +10368,14 @@
 "date": "2027-02-14",
 "time": "10:00",
 "title": "RLC Monthly Community Market",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "markets"
 ],
 "url": "https://www.facebook.com/events/1174849484936554/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -14490,14 +14780,14 @@
 "date": "2027-03-13",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/2381248676050510/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -14716,14 +15006,14 @@
 "date": "2027-03-14",
 "time": "10:00",
 "title": "RLC Monthly Community Market",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "markets"
 ],
 "url": "https://www.facebook.com/events/1523300452944665/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -18326,14 +18616,14 @@
 "date": "2027-04-10",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/1053067283718261/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -18550,14 +18840,14 @@
 "date": "2027-04-11",
 "time": "10:00",
 "title": "RLC Monthly Community Market",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "markets"
 ],
 "url": "https://www.facebook.com/events/29729724246662374/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -21400,14 +21690,14 @@
 "date": "2027-05-08",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/3095931197280781/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -22361,20 +22651,6 @@
 ],
 "url": "https://www.instagram.com/p/Dg8L30oRGJ4/",
 "source": "Holy Whale Beer Hall (weekly)",
-"multi": false
-},
-{
-"date": "2027-05-19",
-"time": "09:00",
-"title": "La culture d'entreprise positive",
-"venue": "Formation continue de l'Université de Moncton",
-"address": "9 Rue St-Croix, Moncton, NB",
-"town": "Moncton",
-"types": [
-"community"
-],
-"url": "https://www.eventbrite.ca/e/la-culture-dentreprise-positive-tickets-2006863274076",
-"source": "Eventbrite",
 "multi": false
 },
 {
@@ -24706,14 +24982,14 @@
 "date": "2027-06-12",
 "time": "08:00",
 "title": "RLC Monthly Pancake Breakfast",
-"venue": "100064529896584",
+"venue": "Riverview Lions Club",
 "address": "701 Coverdale Rd, Riverview, NB E1B 3K9",
 "town": "Riverview",
 "types": [
 "food"
 ],
 "url": "https://www.facebook.com/events/1160895830239886/",
-"source": "100064529896584 (Facebook)",
+"source": "Riverview Lions Club (Facebook)",
 "multi": false
 },
 {
@@ -26227,6 +26503,62 @@
 ],
 "url": "https://www.instagram.com/p/Dgpl_MIH60-",
 "source": "Festival du homard de Shediac (festival.homardlobster.shediac) (Instagram)",
+"multi": false
+},
+{
+"date": "2027-07-04",
+"time": "08:30",
+"title": "La Course des pinces / The Claw Run 2027",
+"venue": "Shediac Lobster Festival",
+"address": "58 Festival St, Shediac, NB E4P 1S4",
+"town": "Shediac",
+"types": [
+"sports"
+],
+"url": "https://www.facebook.com/events/1029984582757785/",
+"source": "Shediac Lobster Festival (Facebook)",
+"multi": false
+},
+{
+"date": "2027-07-04",
+"time": "13:00",
+"title": "Drop-in Drawing Sessions (EN/FR)",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-07-04",
+"time": "15:00",
+"title": "English Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
+"multi": false
+},
+{
+"date": "2027-07-04",
+"time": "15:00",
+"title": "French Conversation Circle",
+"venue": "Moncton Public Library",
+"address": "644 Main Street, Moncton, NB",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "",
+"source": "Moncton Public Library",
 "multi": false
 },
 {
