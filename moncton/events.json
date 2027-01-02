@@ -1876,8 +1876,8 @@
 "types": [
 "food"
 ],
-"url": "https://www.brixexperience.ca/en/calendar/",
-"source": "Brix Experience (own calendar) via AllEvents",
+"url": "https://www.facebook.com/events/1210356114790690/",
+"source": "brixexperience (Facebook) + Brix Experience (own calendar)",
 "multi": false
 },
 {
@@ -1963,8 +1963,22 @@
 "types": [
 "food"
 ],
-"url": "https://www.brixexperience.ca/en/calendar/",
-"source": "Brix Experience (own calendar) via AllEvents",
+"url": "https://www.facebook.com/events/1836431488249935/",
+"source": "brixexperience (Facebook) + Brix Experience (own calendar)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "18:30",
+"title": "Fun Friday (learn to curl)",
+"venue": "Curl Moncton",
+"address": "",
+"town": "Moncton",
+"types": [
+"community"
+],
+"url": "https://www.instagram.com/p/Dg2Te6Nt_Q1/",
+"source": "curlinginmoncton (Instagram)",
 "multi": false
 },
 {
@@ -2022,8 +2036,8 @@
 "nightlife",
 "community"
 ],
-"url": "https://www.brixexperience.ca/en/calendar/",
-"source": "Brix Experience (own calendar) via AllEvents",
+"url": "https://www.facebook.com/events/1899168751075345/",
+"source": "brixexperience (Facebook) + Brix Experience (own calendar)",
 "multi": false
 },
 {
@@ -2036,7 +2050,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/mice/2026-27/boxscores/20270108_vm3d.xml",
+"url": "https://goaigles.ca/sports/mice/2026-27/boxscores/20270108_vm3d.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -2559,8 +2573,8 @@
 "food",
 "community"
 ],
-"url": "https://www.brixexperience.ca/en/calendar/",
-"source": "Brix Experience (own calendar) via AllEvents",
+"url": "https://www.facebook.com/events/2408297823336167/",
+"source": "brixexperience (Facebook) + Brix Experience (own calendar)",
 "multi": false
 },
 {
@@ -2604,8 +2618,8 @@
 "types": [
 "food"
 ],
-"url": "https://www.brixexperience.ca/en/calendar/",
-"source": "Brix Experience (own calendar) via AllEvents",
+"url": "https://www.facebook.com/events/2177172216235266/",
+"source": "brixexperience (Facebook) + Brix Experience (own calendar)",
 "multi": false
 },
 {
@@ -2618,7 +2632,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/mice/2026-27/boxscores/20270109_w5bp.xml",
+"url": "https://goaigles.ca/sports/mice/2026-27/boxscores/20270109_w5bp.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -2719,8 +2733,8 @@
 "types": [
 "food"
 ],
-"url": "https://www.brixexperience.com/events",
-"source": "Brix Experience (own page) via AllEvents",
+"url": "https://www.facebook.com/events/1731808501932342/",
+"source": "brixexperience (Facebook) + Brix Experience (own calendar)",
 "multi": false
 },
 {
@@ -3009,8 +3023,8 @@
 "nightlife",
 "community"
 ],
-"url": "https://www.brixexperience.ca/en/calendar/",
-"source": "Brix Experience (own calendar) via AllEvents",
+"url": "https://www.facebook.com/events/1512866910737880/",
+"source": "brixexperience (Facebook) + Brix Experience (own calendar)",
 "multi": false
 },
 {
@@ -3852,7 +3866,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wice/2026-27/boxscores/20270115_eth0.xml",
+"url": "https://goaigles.ca/sports/wice/2026-27/boxscores/20270115_eth0.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -3866,7 +3880,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wvball/2026-27/boxscores/20270115_wduy.xml",
+"url": "https://goaigles.ca/sports/wvball/2026-27/boxscores/20270115_wduy.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -4035,7 +4049,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wvball/2026-27/boxscores/20270116_ej5e.xml",
+"url": "https://goaigles.ca/sports/wvball/2026-27/boxscores/20270116_ej5e.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -4162,7 +4176,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/mice/2026-27/boxscores/20270116_u105.xml",
+"url": "https://goaigles.ca/sports/mice/2026-27/boxscores/20270116_u105.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -5248,7 +5262,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wice/2026-27/boxscores/20270122_18xn.xml",
+"url": "https://goaigles.ca/sports/wice/2026-27/boxscores/20270122_18xn.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -5600,7 +5614,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wice/2026-27/boxscores/20270123_6vqk.xml",
+"url": "https://goaigles.ca/sports/wice/2026-27/boxscores/20270123_6vqk.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -5657,7 +5671,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wvball/2026-27/boxscores/20270123_0yvc.xml",
+"url": "https://goaigles.ca/sports/wvball/2026-27/boxscores/20270123_0yvc.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -5912,7 +5926,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wvball/2026-27/boxscores/20270124_qyg0.xml",
+"url": "https://goaigles.ca/sports/wvball/2026-27/boxscores/20270124_qyg0.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -8396,7 +8410,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/mice/2026-27/boxscores/20270205_apz1.xml",
+"url": "https://goaigles.ca/sports/mice/2026-27/boxscores/20270205_apz1.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -8410,7 +8424,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wvball/2026-27/boxscores/20270205_fprd.xml",
+"url": "https://goaigles.ca/sports/wvball/2026-27/boxscores/20270205_fprd.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -8593,7 +8607,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wice/2026-27/boxscores/20270206_vatf.xml",
+"url": "https://goaigles.ca/sports/wice/2026-27/boxscores/20270206_vatf.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -8677,7 +8691,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/mice/2026-27/boxscores/20270206_rm82.xml",
+"url": "https://goaigles.ca/sports/mice/2026-27/boxscores/20270206_rm82.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -9871,7 +9885,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wice/2026-27/boxscores/20270213_xya5.xml",
+"url": "https://goaigles.ca/sports/wice/2026-27/boxscores/20270213_xya5.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -9942,7 +9956,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/mice/2026-27/boxscores/20270213_zmcw.xml",
+"url": "https://goaigles.ca/sports/mice/2026-27/boxscores/20270213_zmcw.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -10744,7 +10758,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/mice/2026-27/boxscores/20270217_o4rp.xml",
+"url": "https://goaigles.ca/sports/mice/2026-27/boxscores/20270217_o4rp.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -10955,7 +10969,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wvball/2026-27/boxscores/20270219_kb2r.xml",
+"url": "https://goaigles.ca/sports/wvball/2026-27/boxscores/20270219_kb2r.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },
@@ -11151,7 +11165,7 @@
 "types": [
 "sports"
 ],
-"url": "/sports/wvball/2026-27/boxscores/20270220_d5wq.xml",
+"url": "https://goaigles.ca/sports/wvball/2026-27/boxscores/20270220_d5wq.xml",
 "source": "Université de Moncton Aigles Bleus (home games)",
 "multi": false
 },

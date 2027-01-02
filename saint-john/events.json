@@ -1565,7 +1565,7 @@
 "theatre"
 ],
 "url": "https://www.instagram.com/p/DhixzbgAUF1/",
-"source": "sjtheatreco (Instagram)",
+"source": "Saint John Theatre Company (own page) + sjtheatreco (Instagram)",
 "multi": false
 },
 {
@@ -1593,6 +1593,20 @@
 "community"
 ],
 "url": "https://yoursaintjohn.ca/events/prudes-annual-general-meeting/",
+"source": "Your Saint John community calendar (Country 94 / K100)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "11:00",
+"title": "PRUDE’s Annual General Meeting",
+"venue": "PRUDE Inc",
+"address": "1 Market Square Unit W301 (3rd floor), Saint John, NB E2L 4Z6",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://yoursaintjohn.ca/events/prudes-annual-general-meeting-2/",
 "source": "Your Saint John community calendar (Country 94 / K100)",
 "multi": false
 },
@@ -1722,6 +1736,20 @@
 ],
 "url": "https://www.instagram.com/p/DhWAIxovUS-/",
 "source": "saintjohnswingdance (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-09",
+"time": "18:00",
+"title": "Green Witch Apothecary Blending: herbal face serum class (register)",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/3057638334596794/",
+"source": "The Forgotten Fern Oddities (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -1908,6 +1936,20 @@
 },
 {
 "date": "2027-01-10",
+"time": "16:00",
+"title": "Green Witch Apothecary Blending: herbal face serum class (register)",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1159294976676746/",
+"source": "The Forgotten Fern Oddities (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-10",
 "time": "17:00",
 "title": "Early Sunday Karaoke",
 "venue": "R-Bar",
@@ -1945,8 +1987,8 @@
 "nightlife",
 "arts"
 ],
-"url": "https://www.instagram.com/p/Df98te6BzEk/",
-"source": "@area506fest (Instagram, T825 deep read)",
+"url": "https://sjexhibitionpark.ca/event-directory/",
+"source": "Exhibition Park (own page)",
 "multi": false
 },
 {
@@ -3221,6 +3263,20 @@
 {
 "date": "2027-01-17",
 "time": "17:00",
+"title": "Mushroom needle felting workshop (register)",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/2397976870950175/",
+"source": "Workshop host (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-17",
+"time": "17:00",
 "title": "Puppy Social",
 "venue": "Bone & Co.",
 "address": "1 Princess St, Saint John, NB E2L 1J9",
@@ -3328,6 +3384,20 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/moosehead-brewery-tour-0",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-19",
+"time": "17:00",
+"title": "Free Magic: The Gathering drop-in (register)",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"theatre"
+],
+"url": "https://www.facebook.com/events/1919205979522036/",
+"source": "The Forgotten Fern Oddities (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -3582,6 +3652,20 @@
 ],
 "url": "https://www.instagram.com/p/DhGVppmjpe7/",
 "source": "saintjohnfpl (Instagram)",
+"multi": false
+},
+{
+"date": "2027-01-21",
+"time": "17:00",
+"title": "Introduction to Dungeons & Dragons (free)",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/2116995008985952/",
+"source": "The Forgotten Fern Oddities (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -4111,6 +4195,35 @@
 {
 "date": "2027-01-23",
 "time": "18:00",
+"title": "Green Witch Winter Warmer: herbal tea class (register)",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"food",
+"community"
+],
+"url": "https://www.facebook.com/events/876127668896827/",
+"source": "The Forgotten Fern Oddities (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "18:00",
+"title": "Mini Beetle Cloche Workshop (register)",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"arts"
+],
+"url": "https://www.facebook.com/events/1230423979563664/",
+"source": "Workshop host (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-23",
+"time": "18:00",
 "title": "Paint Your Pet Night",
 "venue": "Bone & Co.",
 "address": "1 Princess St, Saint John, NB E2L 1J9",
@@ -4260,6 +4373,21 @@
 ],
 "url": "https://www.discoversaintjohn.com/event/saint-john-sea-dogs-vs-gatineau-olympiques-1",
 "source": "Discover Saint John",
+"multi": false
+},
+{
+"date": "2027-01-24",
+"time": "16:00",
+"title": "Green Witch Winter Warmer: herbal tea class (register)",
+"venue": "The Forgotten Fern Oddities",
+"address": "96 Princess Street, Saint John, NB E2L 1K4",
+"town": "Saint John",
+"types": [
+"food",
+"community"
+],
+"url": "https://www.facebook.com/events/992779940567075/",
+"source": "The Forgotten Fern Oddities (own Facebook event, via Apify)",
 "multi": false
 },
 {

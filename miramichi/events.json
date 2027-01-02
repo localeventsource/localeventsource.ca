@@ -169,6 +169,20 @@
 },
 {
 "date": "2027-01-05",
+"time": "10:15",
+"title": "Infant Massage (4-week program starts, register)",
+"venue": "King Street Elementary School",
+"address": "101 King Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1187850093774883/",
+"source": "Talk With Me - Anglophone North (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-05",
 "time": "13:00",
 "title": "Senior Carpet Bowling",
 "venue": "French Fort Cove Eco Centre (main lobby)",
@@ -253,6 +267,20 @@
 },
 {
 "date": "2027-01-06",
+"time": "10:30",
+"title": "Songs & Rhymes for babies, newborn to 16 months (starts)",
+"venue": "River Valley Community Centre",
+"address": "Bartholomew Drive, Blackville, NB",
+"town": "Blackville",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1640904850570718/",
+"source": "Talk With Me - Anglophone North (own Facebook event, via Apify)",
+"multi": false
+},
+{
+"date": "2027-01-06",
 "time": "19:00",
 "title": "Bingo at Riverside Pub (early bird 6:30 PM)",
 "venue": "Riverside Pub & Coasters Lounge",
@@ -277,6 +305,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/cribbage-sunny-corner/?occurrence=2027-01-06",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-07",
+"time": "10:15",
+"title": "Songs & Rhymes for babies, newborn to 16 months (starts; also 1:15 PM)",
+"venue": "King Street Elementary School",
+"address": "101 King Street, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"community"
+],
+"url": "https://www.facebook.com/events/1810577000222803/",
+"source": "Talk With Me - Anglophone North (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -375,6 +417,20 @@
 ],
 "url": "https://www.miramichi.org/recreation-calendar",
 "source": "Golden Hawk Pool (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-08",
+"time": "10:15",
+"title": "Songs & Rhymes for children ages 16 months to 5 years (free, 8 weeks)",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/29497862796509250/",
+"source": "Talk With Me - Anglophone North (own Facebook event, via Apify)",
 "multi": false
 },
 {
@@ -841,6 +897,20 @@
 },
 {
 "date": "2027-01-15",
+"time": "10:15",
+"title": "Songs & Rhymes for children ages 16 months to 5 years (free, 8 weeks)",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/29497862796509250/",
+"source": "Max Aitken Academy (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-15",
 "time": "10:30",
 "title": "Storytime",
 "venue": "Chatham Public Library",
@@ -1285,6 +1355,20 @@
 ],
 "url": "https://miramichirivervalley.com/events/cribbage/?occurrence=2027-01-21",
 "source": "Municipality of Miramichi River Valley",
+"multi": false
+},
+{
+"date": "2027-01-22",
+"time": "10:15",
+"title": "Songs & Rhymes for children ages 16 months to 5 years (free, 8 weeks)",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/29497862796509250/",
+"source": "Max Aitken Academy (weekly)",
 "multi": false
 },
 {
@@ -1737,6 +1821,20 @@
 },
 {
 "date": "2027-01-29",
+"time": "10:15",
+"title": "Songs & Rhymes for children ages 16 months to 5 years (free, 8 weeks)",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/29497862796509250/",
+"source": "Max Aitken Academy (weekly)",
+"multi": false
+},
+{
+"date": "2027-01-29",
 "time": "10:30",
 "title": "Storytime",
 "venue": "Chatham Public Library",
@@ -2059,6 +2157,20 @@
 },
 {
 "date": "2027-02-05",
+"time": "10:15",
+"title": "Songs & Rhymes for children ages 16 months to 5 years (free, 8 weeks)",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/29497862796509250/",
+"source": "Max Aitken Academy (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-05",
 "time": "19:00",
 "title": "Cornhole Night",
 "venue": "Loggieville Community Center",
@@ -2283,6 +2395,20 @@
 },
 {
 "date": "2027-02-12",
+"time": "10:15",
+"title": "Songs & Rhymes for children ages 16 months to 5 years (free, 8 weeks)",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/29497862796509250/",
+"source": "Max Aitken Academy (weekly)",
+"multi": false
+},
+{
+"date": "2027-02-12",
 "time": "19:00",
 "title": "Cornhole Night",
 "venue": "Loggieville Community Center",
@@ -2489,6 +2615,20 @@
 ],
 "url": "http://chathamnblegion3.com/",
 "source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-19",
+"time": "10:15",
+"title": "Songs & Rhymes for children ages 16 months to 5 years (free, 8 weeks)",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/29497862796509250/",
+"source": "Max Aitken Academy (weekly)",
 "multi": false
 },
 {
@@ -2755,6 +2895,20 @@
 ],
 "url": "http://chathamnblegion3.com/",
 "source": "Royal Canadian Legion Branch 3 (own page)",
+"multi": false
+},
+{
+"date": "2027-02-26",
+"time": "10:15",
+"title": "Songs & Rhymes for children ages 16 months to 5 years (free, 8 weeks)",
+"venue": "Max Aitken Academy",
+"address": "58 Crocker Crescent, Miramichi, NB",
+"town": "Miramichi",
+"types": [
+"family"
+],
+"url": "https://www.facebook.com/events/29497862796509250/",
+"source": "Max Aitken Academy (weekly)",
 "multi": false
 },
 {
